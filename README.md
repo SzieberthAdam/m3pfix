@@ -77,6 +77,8 @@ Every function that changes the device has a technical page in [`docs/`](docs/RE
 
 ## Using it
 
+Download `m3pfix.exe` from the [releases](https://github.com/SzieberthAdam/m3pfix/releases) and put it into a folder of its own; there is nothing to install.
+
 1. Switch ADB on on the player: Settings → About, tap the SD card row 10 times until "ADB MODE" appears.
 2. Connect the player by USB and start `m3pfix.exe`; it reads the player by itself.
 3. The first time, m3pfix explains that it will make a full backup and waits for you to press "Start the full backup"; it changes nothing on the player until that backup is done.
@@ -165,3 +167,10 @@ The sources:
 - [`research/investigations/`](research/investigations/) — one report per bug or feature.
 - [`research/work/`](research/work/) — patch specs (`patch.json`) and their generators with emulators.
 - [`research/tools/`](research/tools/) — disassembly, symbol and cross-reference helpers, device capture tools.
+
+## Licence
+
+m3pfix, its documentation and the research in this repository are under the [MIT License](LICENSE).
+
+The licence does not cover FiiO's firmware, which is not in this repository; short excerpts of it (factory bytes, disassembly, names) appear here only to describe and check the changes.
+`m3pfix.exe` contains [raylib](https://www.raylib.com/), which is under the zlib/libpng licence.
