@@ -1,0 +1,23 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "B8b",
+  "description": "Seek: give up waiting after 10 s",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "3674d14999b86374593e45cdbca4032a",
+  "edits": [
+    {
+      "va": "0x875770",
+      "file_offset": "0x475770",
+      "orig": "07000010000000000a0004242083828f25c8400009f82003",
+      "new": "2000c48fdbc2140c000000001000dc8f0700001000000000",
+      "note": "av_task_seek: call seek_wait instead of the endless poll"
+    },
+    {
+      "va": "0x530b6c",
+      "file_offset": "0x130b6c",
+      "orig": "f41b2b0c000000001800c2afa100023cc40a4424f41b2b0c000000001800c2afa100023cfc0a4424f41b2b0c000000001800c2afa100023ca00d442424c2140c00000000211840000100022407006214",
+      "new": "e0ffbd271c00bfaf1800b0af1400b1af21808000e80311240404088e06000011000000005863100c0a000424ffff3126f9ff201600000000000000001c00bf8f1800b08f1400b18f0800e0032000bd27",
+      "note": "seek_wait in dead test_enter_usb_disk_mode"
+    }
+  ]
+}

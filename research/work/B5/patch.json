@@ -1,0 +1,44 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "B5",
+  "description": "Tap slop raised to 8 px: generic view click (both axes), click_able views (path length) and the scroll list view's tap-vs-vertical-scroll decision (stock: any vertical jitter turns a tap into a scroll)",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "7db04a92b271800395938833ccfaf01c",
+  "edits": [
+    {
+      "va": "0x6101fc",
+      "file_offset": "0x2101fc",
+      "orig": "02004228",
+      "new": "08004228",
+      "note": "def_deal_my_touch_event+0x418: click only if sum|dx| (obj+0xc8) < 2 -> < 8: slti $v0,$v0,2 -> slti $v0,$v0,8"
+    },
+    {
+      "va": "0x610210",
+      "file_offset": "0x210210",
+      "orig": "02004228",
+      "new": "08004228",
+      "note": "def_deal_my_touch_event+0x42c: click only if sum|dy| (obj+0xcc) < 2 -> < 8: slti $v0,$v0,2 -> slti $v0,$v0,8"
+    },
+    {
+      "va": "0x618f14",
+      "file_offset": "0x218f14",
+      "orig": "03004228",
+      "new": "08004228",
+      "note": "click_able_touch_event+0x2b4: click only if path length sum(|dx|+|dy|) (ctx+4) < 3 -> < 8: slti $v0,$v0,3 -> slti $v0,$v0,8"
+    },
+    {
+      "va": "0x694b88",
+      "file_offset": "0x294b88",
+      "orig": "1c00c28f",
+      "new": "5000428c",
+      "note": "on_list_view_touch_event+0x304: lw $v0,0x1c($fp) (redundant reload; $v0 already holds the context pointer) -> lw $v0,0x50($v0) (sum|dx|)"
+    },
+    {
+      "va": "0x694b8c",
+      "file_offset": "0x294b8c",
+      "orig": "5000428c",
+      "new": "07004224",
+      "note": "on_list_view_touch_event+0x308: lw $v0,0x50($v0) -> addiu $v0,$v0,7; the following slt $v0,$v0,$v1 now enters vertical-scroll mode only when sum|dy| >= sum|dx| + 8 (stock: sum|dy| > sum|dx|)"
+    }
+  ]
+}

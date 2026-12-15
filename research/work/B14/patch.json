@@ -1,0 +1,37 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "B14",
+  "description": "Player log: in the file within 5 s, and the previous megabyte kept at rotation",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "031592a06ee0486a9a0228cf176a4c97",
+  "edits": [
+    {
+      "va": "0x4690bc",
+      "file_offset": "0x690bc",
+      "orig": "8798100c",
+      "new": "f0ff190c",
+      "note": "timer_cb: jal get_M5_Mode -> jal b14_tick"
+    },
+    {
+      "va": "0x469f2c",
+      "file_offset": "0x69f2c",
+      "orig": "0c1f2b0c",
+      "new": "3a081a0c",
+      "note": "timer_cb log rotation: jal remove -> jal b14_rotate"
+    },
+    {
+      "va": "0x67ffc0",
+      "file_offset": "0x27ffc0",
+      "orig": "000000002000c48f8cba110c000000002110000021e8c0033c00bf8f3800be8f4000bd270800e00300000000",
+      "new": "e8ffbd271400bfafaf00043c3015848c0300801000000000501d2b0c000000001400bf8f879810081800bd27",
+      "note": "b14_tick (cave, 44 bytes)"
+    },
+    {
+      "va": "0x6820e8",
+      "file_offset": "0x2820e8",
+      "orig": "1400c38f080043ac0800c28f1800c38f0c0043ac21e8c0030400be8f0800bd270800e00300000000",
+      "new": "6800053cf820a524381c2b08000000002f646174612f7573657266732f6170702e6c6f672e310000",
+      "note": "b14_rotate (cave, 40 bytes)"
+    }
+  ]
+}

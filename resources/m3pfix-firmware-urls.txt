@@ -1,0 +1,21 @@
+# Where m3pfix downloads FiiO's official FW1.1.1 package (M3Pro.zip, 59 480 433 bytes, MD5 f23e26c64c076cd9744bd2c93a1245a3).
+# m3pfix tries the lines from top to bottom and keeps the first download whose size and MD5 match; any other file is thrown away.
+# Lines starting with '#' and empty lines are skipped.
+# This is the default list built into m3pfix.exe; a file of this name next to m3pfix.exe is used instead of it.
+#
+# Sources, read on 2026-12-10:
+#   FiiO's forum thread "M3 Pro firmware download": https://forum.fiio.com/note/showNoteContent.do?id=202105171714332143107
+#   its archived copy: https://web.archive.org/web/20211017225550/https://forum.fiio.com/note/showNoteContent.do?id=202105171714332143107
+# The thread links the FiiO server and a Google Drive backup; the other lines are the same file on FiiO's storage behind the server,
+# and the Internet Archive's copy of the server's file.
+
+# FiiO's firmware server (the thread's link, here over https)
+https://fiio-firmware.fiio.net/M3Pro/1.1.1/M3Pro.zip
+# the same, as written in the thread
+http://fiio-firmware.fiio.net/M3Pro/1.1.1/M3Pro.zip
+# FiiO's Alibaba Cloud storage (the thread's FW1.1.0 link points there)
+http://fiio-firmware.oss-us-west-1.aliyuncs.com/M3Pro/1.1.1/M3Pro.zip
+# the thread's backup link (Google Drive, file id 1obllupJgYJ4dQ9hD5hfK-Ia9RMWr9vtU), as a direct download
+https://drive.usercontent.google.com/download?id=1obllupJgYJ4dQ9hD5hfK-Ia9RMWr9vtU&export=download&confirm=t
+# the Internet Archive's copy of the FiiO server's file (saved 2023-01-02)
+https://web.archive.org/web/20230102194613id_/http://fiio-firmware.fiio.net/M3Pro/1.1.1/M3Pro.zip

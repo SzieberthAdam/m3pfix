@@ -1,0 +1,23 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "F10",
+  "description": "File browser letter bar: folders use their real first letter, not \"#\"",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "036d43019d800dcd382246e25a6c20a4",
+  "edits": [
+    {
+      "va": "0x5ee270",
+      "file_offset": "0x1ee270",
+      "orig": "04004010",
+      "new": "04000010",
+      "note": "sds_song_get_sort_code: b 0x5ee284 (was: beqz $v0 = idx < folder count -> \"#\")"
+    },
+    {
+      "va": "0x5ee0f0",
+      "file_offset": "0x1ee0f0",
+      "orig": "3401428c",
+      "new": "21100000",
+      "note": "sds_song_quick_search \"#\": move $v0,$zero (was: lw $v0,0x134($v0) = folder count)"
+    }
+  ]
+}

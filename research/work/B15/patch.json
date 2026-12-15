@@ -1,0 +1,59 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "B15",
+  "description": "A placeholder cover says that the embedded cover was too large (over 1.5 MB)",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "35973ed498a156a138cc9feabd4451e7",
+  "placeholder": "/usr/project/res/m3pfix_cover_too_large.png",
+  "edits": [
+    {
+      "va": "0x8cf958",
+      "file_offset": "0x4cf958",
+      "orig": "09f82003",
+      "new": "9c0e1a0c",
+      "note": "mov_read_udta_string: jalr t9 (the \"pic data too large!\" print) -> jal b15_big"
+    },
+    {
+      "va": "0x4b42e4",
+      "file_offset": "0xb42e4",
+      "orig": "d2e4120c",
+      "new": "a50e1a0c",
+      "note": "copy_code_info: jal print_media_info -> jal b15_info"
+    },
+    {
+      "va": "0x4bc1b8",
+      "file_offset": "0xbc1b8",
+      "orig": "d2e4120c",
+      "new": "a50e1a0c",
+      "note": "decoding: jal print_media_info -> jal b15_info"
+    },
+    {
+      "va": "0x4d1d54",
+      "file_offset": "0xd1d54",
+      "orig": "6f4f110c",
+      "new": "ab0e1a0c",
+      "note": "load_image_action: jal get_out_side_cover -> jal b15_outside"
+    },
+    {
+      "va": "0x683a70",
+      "file_offset": "0x283a70",
+      "orig": "c8ffbd273400bfaf3000beaf21f0a0033800c4af3c00c5affc291a0c000000002000c2af0100042410000524ec1b2b0c000000002400c2af2400c28f6800033cc43b6324000043ac2400c28f6800033ce03d6324040043ac2400c28f6800033c104163240c0043ac0100042410000524ec1b2b0c000000002800c2af2800c28f6800033c38446324000043ac2800c28f6800033c54466324040043ac2800c28f",
+      "new": "1800083c010008352a4068020300001501000924b300083c289a09ad0800200300000000b300083c289a098d289a00adb300083cd2e412082c9a09ade8ffbd271400bfaf6f4f110c0000000006004014b300083c2c9a088d03000011000000006800023ce43a42241400bf8f0800e0031800bd272f7573722f70726f6a6563742f7265732f6d33706669785f636f7665725f746f6f5f6c617267652e706e6700",
+      "note": "b15_big, b15_info, b15_outside and the placeholder path (cave, 160 bytes)"
+    },
+    {
+      "va": "0x4d1d94",
+      "file_offset": "0xd1d94",
+      "orig": "9f18190c",
+      "new": "c40e1a0c",
+      "note": "load_image_action: jal load_image (the folder picture) -> jal b15_load"
+    },
+    {
+      "va": "0x683b10",
+      "file_offset": "0x283b10",
+      "orig": "6800033c704863240c0043ac2400c48f2800c58f3800c68f3c00c78f9c691a0c000000002c00c2af2c00c28fff0203241000a3af21204000212800002130000054010724840e1a0c000000002000c28f0000428c200303241000a3af2120400021280000",
+      "new": "d8ffbd272400bfaf1800a5af1c00a6af2000a7af3800a88f1400a8af9f18190c1000a8af0c004010b300083c2c9a088d090000116800043ce43a84247000c4af1800a58f1c00a68f2000a78f1400a88f9f18190c1000a8af2400bf8f0800e0032800bd27",
+      "note": "b15_load (cave, 100 bytes)"
+    }
+  ]
+}

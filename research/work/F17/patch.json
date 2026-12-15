@@ -1,0 +1,16 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "F17",
+  "description": "A tap on the \"Updating media library\" dialog cancels the update",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "06a2dd617f522a9a866ff594aa736398",
+  "edits": [
+    {
+      "va": "0x5fb7c4",
+      "file_offset": "0x1fb7c4",
+      "orig": "3c00c38f100002240a006214000000004000c38f0e0002240600621400000000212000008885130c000000006000001000000000",
+      "new": "3c00c38f0100023caa8642340500621010000224070062144000c38f0e00022404006214212000008885130c000000005f000010",
+      "note": "umld_msg_handler: touch down (0x186aa) also calls cancel_scanning(0), like key 14"
+    }
+  ]
+}

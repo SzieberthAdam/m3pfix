@@ -1,0 +1,16 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "B16",
+  "description": "Keep the clock at a restart: a def_time.cfg that cannot be opened no longer sets 2020-01-01",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "fe6d8e9c7e7297a0d6a2cc9462c8886b",
+  "edits": [
+    {
+      "va": "0x51dbbc",
+      "file_offset": "0x11dbbc",
+      "orig": "01000224",
+      "new": "21100000",
+      "note": "need_set_def_time: the fopen-failed branch returns 0 (move v0,zero) instead of 1 (addiu v0,zero,1)"
+    }
+  ]
+}

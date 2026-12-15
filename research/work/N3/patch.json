@@ -1,0 +1,30 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "N3",
+  "description": "Settings -> Update media library -> Auto update: call save_sys_config right after set_uml_mode",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "a62d79bb61c669af9b1b578fe99a6a1d",
+  "edits": [
+    {
+      "va": "0x69fef0",
+      "file_offset": "0x29fef0",
+      "orig": "0000428c",
+      "new": "3b99110c",
+      "note": "jal set_uml_mode (was: lw $v0, 0($v0))"
+    },
+    {
+      "va": "0x69fef4",
+      "file_offset": "0x29fef4",
+      "orig": "21204000",
+      "new": "0000448c",
+      "note": "delay slot: lw $a0, 0($v0) = new switch value (was: move $a0, $v0)"
+    },
+    {
+      "va": "0x69fef8",
+      "file_offset": "0x29fef8",
+      "orig": "3b99110c",
+      "new": "4a66120c",
+      "note": "jal save_sys_config (was: jal set_uml_mode); the stock nop at 0x69fefc is its delay slot"
+    }
+  ]
+}

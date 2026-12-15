@@ -1,0 +1,42 @@
+stock md5   f52f17c351ec086b91154b490472d198 (expected f52f17c351ec086b91154b490472d198)
+
+== 0x534a74 (file 0x134a74, 4 bytes): load_usb_storage_module+0x34: addiu $a0,$v0,0x188c -> addiu $a0,$v0,0xd60 (functions string now at 0xa10d60)
+  before:
+     00534a6c: 1800c2af  sw       $v0, 0x18($fp)
+     00534a70: a100023c  lui      $v0, 0xa1
+   > 00534a74: 8c184424  addiu    $a0, $v0, 0x188c
+     00534a78: a100023c  lui      $v0, 0xa1
+     00534a7c: 9c184524  addiu    $a1, $v0, 0x189c
+  after:
+     00534a6c: 1800c2af  sw       $v0, 0x18($fp)
+     00534a70: a100023c  lui      $v0, 0xa1
+   > 00534a74: 600d4424  addiu    $a0, $v0, 0xd60
+     00534a78: a100023c  lui      $v0, 0xa1
+     00534a7c: 9c184524  addiu    $a1, $v0, 0x189c
+
+== 0xa10d60 (file 0x610d60, 18 bytes): new functions string over the head of the dead test_enter_usb_disk_mode command string (cave 0xa10d60-0xa10d71)
+  before:
+     00a10d60: 65 63 68 6f 20 27 6d 61 73 73 5f 73 74 6f 72 61 echo 'mass_stora
+     00a10d70: 67 65 27 20 3e 20 2f 73 79 73 2f 63 6c 61 73 73 ge' > /sys/class
+  after:
+     00a10d60: 6d 61 73 73 5f 73 74 6f 72 61 67 65 2c 61 64 62 mass_storage,adb
+     00a10d70: 0a 00 27 20 3e 20 2f 73 79 73 2f 63 6c 61 73 73 ..' > /sys/class
+
+== 0xa118c8 (file 0x6118c8, 4 bytes): mass-storage idVendor '2927
+' -> '18d1
+' (same VID as ADB mode)
+  before:
+     00a118c0: 74 69 6f 6e 73 00 00 00 32 39 32 37 0a 00 00 00 tions...2927....
+  after:
+     00a118c0: 74 69 6f 6e 73 00 00 00 31 38 64 31 0a 00 00 00 tions...18d1....
+
+== 0xa118fc (file 0x6118fc, 4 bytes): mass-storage idProduct '0021
+' -> 'd002
+' (same PID as ADB mode)
+  before:
+     00a118f0: 69 64 56 65 6e 64 6f 72 00 00 00 00 30 30 32 31 idVendor....0021
+  after:
+     00a118f0: 69 64 56 65 6e 64 6f 72 00 00 00 00 64 30 30 32 idVendor....d002
+
+patched md5 25da5db06e4f659756de8ad3f1e351a4 (patch.json says 25da5db06e4f659756de8ad3f1e351a4)
+written to work/N2/player.patched

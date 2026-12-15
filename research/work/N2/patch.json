@@ -1,0 +1,36 @@
+{
+  "id": "N2",
+  "target": "usr/project/bin/player",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "25da5db06e4f659756de8ad3f1e351a4",
+  "edits": [
+    {
+      "va": "0x534a74",
+      "file_offset": "0x134a74",
+      "orig": "8c184424",
+      "new": "600d4424",
+      "note": "load_usb_storage_module+0x34: addiu $a0,$v0,0x188c -> addiu $a0,$v0,0xd60 (functions string now at 0xa10d60)"
+    },
+    {
+      "va": "0xa10d60",
+      "file_offset": "0x610d60",
+      "orig": "6563686f20276d6173735f73746f72616765",
+      "new": "6d6173735f73746f726167652c6164620a00",
+      "note": "new functions string over the head of the dead test_enter_usb_disk_mode command string (cave 0xa10d60-0xa10d71)"
+    },
+    {
+      "va": "0xa118c8",
+      "file_offset": "0x6118c8",
+      "orig": "32393237",
+      "new": "31386431",
+      "note": "mass-storage idVendor '2927\n' -> '18d1\n' (same VID as ADB mode)"
+    },
+    {
+      "va": "0xa118fc",
+      "file_offset": "0x6118fc",
+      "orig": "30303231",
+      "new": "64303032",
+      "note": "mass-storage idProduct '0021\n' -> 'd002\n' (same PID as ADB mode)"
+    }
+  ]
+}

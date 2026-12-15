@@ -1,0 +1,16 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "B9",
+  "description": "Stop after 5 unplayable files, also in front",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "494e6057f727b29dd203ac1cfff848e1",
+  "edits": [
+    {
+      "va": "0x4b5cc4",
+      "file_offset": "0xb5cc4",
+      "orig": "08006214",
+      "new": "00000000",
+      "note": "loop: nop (was bne skip_method != 1 -> keep skipping)"
+    }
+  ]
+}

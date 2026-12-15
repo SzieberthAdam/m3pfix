@@ -1,0 +1,16 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "F22",
+  "description": "No swipe up to Home from the bottom edge",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "61efbf0f0e0b05f751769664bcc1c6f2",
+  "edits": [
+    {
+      "va": "0x68a8e0",
+      "file_offset": "0x28a8e0",
+      "orig": "ee020324",
+      "new": "21030324",
+      "note": "create_side_back_window: addiu $v1,$zero,0x2ee -> 0x321; the bottom zone (root view priv +0x60) becomes 801, below every root view (767 pixels high)"
+    }
+  ]
+}

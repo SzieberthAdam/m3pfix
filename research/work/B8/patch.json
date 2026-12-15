@@ -1,0 +1,16 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "B8",
+  "description": "Resume: forget the row once read",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "f55a15f445cbb5d12e05cd9e8056eef9",
+  "edits": [
+    {
+      "va": "0x4338f8",
+      "file_offset": "0x338f8",
+      "orig": "02000010",
+      "new": "4ece100c",
+      "note": "init_memory_play: jal restore_mem_play (was b 0x433904); the nop after it stays the delay slot"
+    }
+  ]
+}

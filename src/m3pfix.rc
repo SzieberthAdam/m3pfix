@@ -1,0 +1,11 @@
+// The default files built into m3pfix.exe (read with res_load in src/resources.c; a file of the same name next to
+// m3pfix.exe wins). The paths are relative to the repository root, where build.bat runs windres.
+// Keep this list in step with BUILT_IN in src/resources.c.
+FIRMWARE_URLS RCDATA "resources/m3pfix-firmware-urls.txt"
+
+// B15: the placeholder cover m3pfix copies to the player (drawn by research/tools/gen/make_cover_too_large.py).
+COVER_TOO_LARGE RCDATA "resources/m3pfix-cover-too-large.png"
+
+// The program icon (Explorer, taskbar, title bar). GLFW, under raylib, gives the window the icon of this name.
+// Drawn by research/tools/gen/make_icon.py.
+GLFW_ICON ICON "resources/m3pfix.ico"

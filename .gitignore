@@ -1,0 +1,39 @@
+# m3pfix build output and its local data (backups of the player, full NAND backups, saved settings,
+# the kept FW1.1.1 package and staged fonts)
+/build/
+/m3pfix.exe
+/m3pfix-data/
+
+# FiiO's firmware and everything extracted from it: copyrighted, not ours to publish.
+# Put your own copy here to run the mod test and the research scripts (see README.md, "Building").
+/firmware/
+
+# Device captures: logs, library databases, dmesg and state snapshots hold the owner's song names and
+# folders; patched player images and disassembly dumps are FiiO code.
+*.log
+*.db
+*.bin
+*.pkl
+*.dis
+*.asm
+research/work/**/player*
+research/work/**/*.txt
+!research/work/B11/iconv_list.txt
+research/work/B11/tagtests/
+research/work/B11/tagtests_src/
+
+# Screenshots of the device (song lists) and of m3pfix (local paths in the log)
+research/screenshots/
+research/work/m3pfix/*.png
+__pycache__/
+*.pyc
+
+# On-device check captures (screenshots and log excerpts of the owner's library)
+research/work/**/check/
+
+# FiiO kernel unpacked for the clock investigation (FiiO code, like firmware/)
+research/work/clock/vmlinux.bin
+research/work/clock/kallsyms.txt
+
+# ESS datasheets: their copyright, kept local only
+research/work/F6/datasheet/

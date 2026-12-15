@@ -1,0 +1,101 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "B1",
+  "description": "Gapless: start the pre-opened next track at once (same-format transitions continue sample by sample), keep the last chunk of each track, let the ring play out before a format change",
+  "cave": "0x56dfb0-0x56e047 (152 bytes of dead get_ss_power_supply + get_ss_usb_charge)",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "c946ce595826887f864f69362a85804e",
+  "edits": [
+    {
+      "va": "0x4bb6f8",
+      "file_offset": "0xbb6f8",
+      "orig": "01c7140c000000007000c2afaf00023cb00f568c7000c28f1400428c6c0755247000c28f1000428c010054247000c28f1800538c7000c28f0800528c7000c28f0400518c7000c28f0000508c48212b0c000000001000b3af1400b2af1800b1af1c00b0af2000a2afa000023cf12942242400a2afa000023cd83f42242800a2af8d0502242c00a2af2120c002a000023c502a4524",
+      "new": "5400c28f0400448c21304000c33f02004863100c020205245400c28f0400448c4c00063c9cf8c624213800004863100c010205245400c28f5a004384eaff63240300632c110060145007438c0400648c0800638c251864000c0060140400448c0000838c09006010000000005e006384eaff63240300632c0400601421300000213800004863100c030205244301001000000000",
+      "note": "decoding pre-open: 0x202/0x201 as before, then PLAY (0x203) the next handle at once unless DSD or cue entry (over the success log)"
+    },
+    {
+      "va": "0x8a7508",
+      "file_offset": "0x4a7508",
+      "orig": "41004010",
+      "new": "41000010",
+      "note": "pcm_play_task: short write at EOS is retried (b 0x8a7610), the last < 16 KB is no longer dropped"
+    },
+    {
+      "va": "0x8a1418",
+      "file_offset": "0x4a1418",
+      "orig": "480033ae4c0026ae",
+      "new": "ecb715081800a6af",
+      "note": "alsa_av_wo_create, format change: j ring_wait; (delay) sw a2,0x18(sp)"
+    },
+    {
+      "va": "0x56dfb0",
+      "file_offset": "0x16dfb0",
+      "orig": "d8ffbd272400bfaf2000beaf21f0a003199d110c000000001800c2a31800c2930900401000000000a100023cc04a4424a100023c144d4524b47e140c000000000700001000000000a100023cc04a4424a100023c104d4524",
+      "new": "2c0102241c00a2af0000228e0d0040107800238e7400228e0a0043101c00a28f08004010ffff42241c00a2af2083998f09f820030a0004241000bc8ff2ff0010000000001800a68f02000224480033ae088522084c0026ae",
+      "note": "ring_wait in dead get_ss_power_supply: wait until the PCM ring is empty (<= 300 x 10 ms) before close/reopen"
+    },
+    {
+      "va": "0x56e008",
+      "file_offset": "0x16e008",
+      "orig": "b47e140c0000000021e8c0032400bf8f2000be8f2800bd270800e00300000000d8ffbd272400bfaf2000beaf21f0a0033d9d110c000000001800c2a31800c293",
+      "new": "e8ffbd271400bfaf1000a4afaf00023c2414428c0400448c0300801000000000fcad120c040040ac1000a48ffcad120c000000001400bf8f0800e0031800bd27",
+      "note": "release_cur_and_next in dead get_ss_power_supply/get_ss_usb_charge: release ps->handle1 first, then the current handle"
+    },
+    {
+      "va": "0x4b20d8",
+      "file_offset": "0xb20d8",
+      "orig": "fcad120c",
+      "new": "02b8150c",
+      "note": "jal release_cur_and_next (was jal release_decoder_handler on ps->handle0)"
+    },
+    {
+      "va": "0x4bd188",
+      "file_offset": "0xbd188",
+      "orig": "fcad120c",
+      "new": "02b8150c",
+      "note": "jal release_cur_and_next (was jal release_decoder_handler on ps->handle0)"
+    },
+    {
+      "va": "0x4bd278",
+      "file_offset": "0xbd278",
+      "orig": "fcad120c",
+      "new": "02b8150c",
+      "note": "jal release_cur_and_next (was jal release_decoder_handler on ps->handle0)"
+    },
+    {
+      "va": "0x4bf65c",
+      "file_offset": "0xbf65c",
+      "orig": "fcad120c",
+      "new": "02b8150c",
+      "note": "jal release_cur_and_next (was jal release_decoder_handler on ps->handle0)"
+    },
+    {
+      "va": "0x4c88a0",
+      "file_offset": "0xc88a0",
+      "orig": "fcad120c",
+      "new": "02b8150c",
+      "note": "jal release_cur_and_next (was jal release_decoder_handler on ps->handle0)"
+    },
+    {
+      "va": "0x4c7094",
+      "file_offset": "0xc7094",
+      "orig": "fcad120c",
+      "new": "02b8150c",
+      "note": "jal release_cur_and_next (was jal release_decoder_handler on ps->handle0)"
+    },
+    {
+      "va": "0x4b7f68",
+      "file_offset": "0xb7f68",
+      "orig": "fcad120c",
+      "new": "02b8150c",
+      "note": "jal release_cur_and_next (was jal release_decoder_handler on ps->handle0)"
+    },
+    {
+      "va": "0x4bd3e4",
+      "file_offset": "0xbd3e4",
+      "orig": "fcad120c",
+      "new": "02b8150c",
+      "note": "jal release_cur_and_next (was jal release_decoder_handler on ps->handle0)"
+    }
+  ]
+}

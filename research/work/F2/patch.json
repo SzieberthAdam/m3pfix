@@ -1,0 +1,30 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "F2",
+  "description": "Touch while the screen is off (player awake) turns the screen on; the rest of that swipe is swallowed",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "157684b946d1914f774958a532b62ef0",
+  "edits": [
+    {
+      "va": "0x421eac",
+      "file_offset": "0x21eac",
+      "orig": "01c7140c00000000a800c2afaf00023cb00f528ca800c28f1400428c6c075124a800c28f1000428c",
+      "new": "2c02c38f0100023caa8642346900621401000924b300083c5081120cfc9f09ad6400001000000000",
+      "note": "main_msg_handler screen-off block: touch down -> flag = 1, power_key_screen_action, return 0"
+    },
+    {
+      "va": "0x420048",
+      "file_offset": "0x20048",
+      "orig": "78ffbd278400bfaf",
+      "new": "baff190800000000",
+      "note": "dist_message: j guard (the two displaced instructions run in the guard)"
+    },
+    {
+      "va": "0x67fee8",
+      "file_offset": "0x27fee8",
+      "orig": "00000000ffff0424ffff05240100062402000724ac431a0c000000002800c2afa200023c803f44242c00c58f1000062404631a0c000000003000c2af2800c48f3000c58f5b3d180c00000000a200023c883f44242c00c58f1000062404631a0c000000003000c2af2800c48f",
+      "new": "b300083cfc9f098d1500201101000a3caa864a3506008a1401000b240e002b1100000000fc9f00ad0d0000100000000001004b2504008b1402000b24fc9f0bad050000100000000002004b2504008b1400000000fc9f00ad0800e0032110000078ffbd27148010088400bfaf",
+      "note": "guard in dead show_linear_layout_test (108 bytes)"
+    }
+  ]
+}

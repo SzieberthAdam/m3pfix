@@ -1,0 +1,66 @@
+{
+  "target": "usr/project/bin/player",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "address_map": "file_offset = va - 0x400000 (first PT_LOAD: vaddr 0x400000, offset 0, filesz 0x6c8640); the tables are in .rodata of that segment, no relocations apply (non-PIC executable)",
+  "index": "each table is a C switch jump table indexed by the item id stored at view+0x84; id 0 is the switch default (unused, must stay unchanged); ids 1..8 are the 8 grid slots",
+  "slots": [
+    {"id": 1, "row": 1, "col": "left"},
+    {"id": 2, "row": 1, "col": "right"},
+    {"id": 3, "row": 2, "col": "left"},
+    {"id": 4, "row": 2, "col": "right"},
+    {"id": 5, "row": 3, "col": "left"},
+    {"id": 6, "row": 3, "col": "right"},
+    {"id": 7, "row": 4, "col": "left"},
+    {"id": 8, "row": 4, "col": "right"}
+  ],
+  "tables": [
+    {
+      "name": "icon",
+      "va": "0xa17d40",
+      "file_offset": "0x617d40",
+      "entry_size": 4,
+      "count": 9,
+      "endian": "little",
+      "used_by": "main_item_draw 0x5ad4d4 (sltiu id,9 / jr at 0x5ad56c..0x5ad58c)",
+      "entries": ["0x5ad6b4", "0x5ad624", "0x5ad594", "0x5ad5b8", "0x5ad600", "0x5ad5dc", "0x5ad648", "0x5ad66c", "0x5ad690"]
+    },
+    {
+      "name": "click",
+      "va": "0xa17d6c",
+      "file_offset": "0x617d6c",
+      "entry_size": 4,
+      "count": 9,
+      "endian": "little",
+      "used_by": "main_item_click 0x5adac4 (sltiu id,9 / jr at 0x5adae8..0x5adb08)",
+      "entries": ["0x5adc54", "0x5adbb4", "0x5adb10", "0x5adb7c", "0x5adba4", "0x5adb94", "0x5adbc4", "0x5adc10", "0x5adc20"]
+    },
+    {
+      "name": "title",
+      "va": "0xa17e2c",
+      "file_offset": "0x617e2c",
+      "entry_size": 4,
+      "count": 9,
+      "endian": "little",
+      "used_by": "main_item_get_name 0x5adef8 (sltiu id,9 / jr at 0x5adf14..0x5adf38)",
+      "entries": ["0x5ae060", "0x5adf40", "0x5adf64", "0x5adfac", "0x5adfd0", "0x5adf88", "0x5adff4", "0x5ae018", "0x5ae03c"]
+    }
+  ],
+  "items": [
+    {"id": 0, "key": "default", "name": "switch default (no icon, no action, no title)", "icon_fn": null, "click_fn": null, "title_key": null},
+    {"id": 1, "key": "library", "name": "Library (music categories)", "icon_fn": "get_theme_home_cate", "click_fn": "show_cate_main_win", "title_key": "category"},
+    {"id": 2, "key": "playing", "name": "Now playing", "icon_fn": "get_theme_home_playing", "click_fn": "show_new_playing_win / show_song_win_list", "title_key": "playing"},
+    {"id": 3, "key": "files", "name": "File browser", "icon_fn": "get_theme_home_file", "click_fn": "show_file_browser_win", "title_key": "browser_file"},
+    {"id": 4, "key": "recorder", "name": "Recorder", "icon_fn": "get_theme_home_recorder", "click_fn": "show_recorder_win", "title_key": "recorder"},
+    {"id": 5, "key": "settings", "name": "Settings", "icon_fn": "get_theme_home_setting", "click_fn": "show_settings", "title_key": "settings"},
+    {"id": 6, "key": "ebook", "name": "E-book", "icon_fn": "get_theme_home_ebook", "click_fn": "show_ebook_scan_win / show_ebook_main_win", "title_key": "ebook"},
+    {"id": 7, "key": "calculator", "name": "Calculator", "icon_fn": "get_theme_home_calculator", "click_fn": "show_calculator_win", "title_key": "calculator"},
+    {"id": 8, "key": "gallery", "name": "Gallery (pictures)", "icon_fn": "get_theme_home_picture", "click_fn": "show_pictures_list_win / show_pic_scan_win", "title_key": "picture"}
+  ],
+  "permutation_rule": "order[s-1] = stock item id shown in slot s (s = 1..8); for every table T: new T[s] = stock T[order[s-1]]; T[0] is never changed; all three tables get the same permutation",
+  "position_bound_data_not_moved": [
+    "view+0x84 item id: set by immediates in show_action 0x5abfcc..0x5ac1bc; it is the slot index, keep it",
+    "view+0xec layout margin (0x1d, 0x23, 0x23, 0x23, 0x19 for ids 1, 3, 5, 7, 8): read by relative_layout_on_layout, belongs to the slot",
+    "id & 1 column parity in main_item_draw 0x5ad6dc (icon x) and 0x5ad904 (title x): belongs to the slot"
+  ],
+  "example_order": [3, 1, 2, 4, 5, 6, 7, 8]
+}

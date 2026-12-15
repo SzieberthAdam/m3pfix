@@ -1,0 +1,23 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "B4",
+  "description": "wait_scanner_done: 1 s timed waits while the scan runs, so a lost scanner signal cannot hang the UI",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "1484895407d701f3f8723e7196028bfa",
+  "edits": [
+    {
+      "va": "0x4e7d2c",
+      "file_offset": "0xe7d2c",
+      "orig": "af00023cb8144424af00023ca0144524a41f2b0c00000000",
+      "new": "efc2140c0000000000000000000000000000000000000000",
+      "note": "wait_scanner_done: jal scan_wait (was: load cond and mutex, jal pthread_cond_wait)"
+    },
+    {
+      "va": "0x530bbc",
+      "file_offset": "0x130bbc",
+      "orig": "00000000a100023cb00d4424f41b2b0c000000000d00001000000000a100023cf80d442424c2140c0000000021184000010002240500621400000000a100023c080e4424f41b2b0c0000000021e8c0032400bf8f2000be8f2800bd270800e00300000000",
+      "new": "d8ffbd272400bfaf1000a4270c1d2b0c212800001000a88f010008251800a8af1400a98fe8030a2402482a711c00a9afaf00043ca0148524b8148424741c2b0c1800a62704004010af00083c95140881edff0015000000002400bf8f0800e0032800bd27",
+      "note": "scan_wait in dead test_enter_usb_disk_mode (100 bytes)"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "F21",
+  "description": "No delete on the player: the delete controls that delete files are not shown (file browser and M3U mark-mode delete button, Now Playing menu \"Delete\", the playing control view's delete button, the key menu's delete); the deletion itself is blocked as well (no do_delete for the file browser and M3U data sets, \"failed\" messages, remove_song removes nothing).  Formatting the card stays.  Removing songs from favourites, play lists, recent songs and the library database is unchanged.",
+  "cave": "show_relative_layout_test 0x681f10-0x68200f (dead): f21_bar 0x681f10, f21_menu_bg 0x681f60",
+  "functions": {
+    "f21_bar": "0x681f10",
+    "f21_menu_bg": "0x681f60"
+  },
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "1088384e513239f1311347570b01d6f8",
+  "edits": [
+    {
+      "va": "0x5e779c",
+      "file_offset": "0x1e779c",
+      "orig": "100043ac",
+      "new": "100040ac",
+      "note": "create_storage_song_data_set: `sw v1,0x10(v0)` -> `sw zero,0x10(v0)` (the file browser has no do_delete: the mark-mode delete button deletes nothing)"
+    },
+    {
+      "va": "0x5e197c",
+      "file_offset": "0x1e197c",
+      "orig": "100043ac",
+      "new": "100040ac",
+      "note": "create_m3u_data_set: `sw v1,0x10(v0)` -> `sw zero,0x10(v0)` (the M3U window's delete, which deleted the listed songs' files, does nothing)"
+    },
+    {
+      "va": "0x5bb7c0",
+      "file_offset": "0x1bb7c0",
+      "orig": "01c7140c000000006800c2afaf00023cb00f528c6800c28f1400428c6c0751246800c28f1000428c",
+      "new": "a200043ca08d8424a200053c548fa524b47e140c00000000eed4170c212040005802001000000000",
+      "note": "action_click, delete without do_delete and with marked rows: the \"do_delete not implement\" log block -> show_def_msg_dlg(get_text(\"listopration\", \"pitch_rm_failed\")) (\"Files deletion failed\"), then the stock exit"
+    },
+    {
+      "va": "0x591f1c",
+      "file_offset": "0x191f1c",
+      "orig": "79004010",
+      "new": "00000000",
+      "note": "play_menu_view.c item_on_click, Delete: `beqz v0` (not a cue or ISO song) -> nop: the stock refusal \"File deletion failed\" for every song, no confirmation"
+    },
+    {
+      "va": "0x596ea4",
+      "file_offset": "0x196ea4",
+      "orig": "79004010",
+      "new": "00000000",
+      "note": "playing_control_2sec_view.c btn_on_clicked, delete: the same"
+    },
+    {
+      "va": "0x58fb98",
+      "file_offset": "0x18fb98",
+      "orig": "87004010",
+      "new": "00000000",
+      "note": "play_menu.c enter_key_handler, delete: the same (key menu; its message is playmenu/delete_failed)"
+    },
+    {
+      "va": "0x51e760",
+      "file_offset": "0x11e760",
+      "orig": "80ffbd277c00bfaf",
+      "new": "0800e003ffff0224",
+      "note": "remove_song: `jr ra; addiu v0,zero,-1` (safety net: no file is removed or renamed; every caller reports \"deletion failed\")"
+    },
+    {
+      "va": "0x58db08",
+      "file_offset": "0x18db08",
+      "orig": "06004228",
+      "new": "05004228",
+      "note": "play_menu.c show_menu_win: `slti v0,v0,6` -> 5: the key menu has five items, the sixth (delete) is not built"
+    },
+    {
+      "va": "0x58ee80",
+      "file_offset": "0x18ee80",
+      "orig": "05004228",
+      "new": "04004228",
+      "note": "play_menu.c menu_msg_handler: \"down\" stops at the fifth item (`slti v0,v0,5` -> 4)"
+    },
+    {
+      "va": "0x5918e4",
+      "file_offset": "0x1918e4",
+      "orig": "040004246b46160c",
+      "new": "0c00001000000000",
+      "note": "create_play_menu_view: `addiu a0,zero,4; jal new_menu_item` -> `b 0x591918; nop`: the fourth item (\"Delete\") is neither created nor added; the menu has three items"
+    },
+    {
+      "va": "0x591b48",
+      "file_offset": "0x191b48",
+      "orig": "b7010324",
+      "new": "04020324",
+      "note": "new_menu_item: the first item's top margin 0x1b7 -> 0x204 (one item lower, so the three items end where the four ended)"
+    },
+    {
+      "va": "0x591cdc",
+      "file_offset": "0x191cdc",
+      "orig": "7c1f2b0c",
+      "new": "d8071a0c",
+      "note": "pmv_on_draw: `jal FillBoxWithBitmap` -> `jal f21_menu_bg` (cave): the menu bitmap drawn 77 px lower with the dimming above extended (three-item panel)"
+    },
+    {
+      "va": "0x592ad8",
+      "file_offset": "0x192ad8",
+      "orig": "b7014228",
+      "new": "04024228",
+      "note": "play_menu_click: a tap above y 0x204 (was 0x1b7) closes the menu, as a tap on the dimmed area did"
+    },
+    {
+      "va": "0x5965c0",
+      "file_offset": "0x1965c0",
+      "orig": "3400c28f",
+      "new": "9c0040ac",
+      "note": "playing_control_2sec_view.c add_child: `lw v0,0x34(fp)` -> `sw zero,0x9c(v0)` (v0 is already the delete button): the delete button is created hidden (not laid out, not drawn, not hit by a tap)"
+    },
+    {
+      "va": "0x5bacf0",
+      "file_offset": "0x1bacf0",
+      "orig": "5b3d180c",
+      "new": "c4071a0c",
+      "note": "show_data_set_action_win: the unmark-all button's `jal insert_gv` -> `jal f21_bar` (cave): no delete button for a data set without do_delete, the other buttons 113/113/114 px wide"
+    },
+    {
+      "va": "0xa16d68",
+      "file_offset": "0x616d68",
+      "orig": "306a5900",
+      "new": "cc695900",
+      "note": "control_2sec_on_layout jump table, entry 0x10 (track info button): 0x596a30 (bottom centre) -> 0x5969cc (bottom left, the delete button's place) (data)"
+    },
+    {
+      "va": "0x681f10",
+      "file_offset": "0x281f10",
+      "orig": "c8ffbd273400bfaf3000beaf21f0a00389c1110c000000002000c2af2000c28f4c000324400043ac54010424ff02052474471a0c000000002400c2afff0002241000a2af21200000ff000524ff000624ff00072477bf100c000000002800c2afa200023c604444242800c58f1000062404631a0c000000002c00c2af010002241000a2af050002241400a2af2400c48f2c00c58f0100062421380000af471a0c00000000a200023c684444242800c58f1000062404631a0c000000002c00c2af040002241000a2af010002241400a2af2400c48f2c00c58f0100062421380000af471a0c00000000a200023c744444242800c58f1000062404631a0c00000000",
+      "new": "7000c88f1000088d0f0000153c00c98f9c0020ad71000a243400c98fb000298d4c002aad3800c98fb000298d4c002aad72000a244000c98fb000298d4c002aadb000a98c4c002aad5b3d180800000000b0ffbd274c00bfaf4800b0af4400b1af4000b2af218080006400b18f2190e00021200002cc1f2b0c2000a5273000a0af3400a0af3800b2af4d0008243c00a8af2120000200212b0c3000a527212000022128000000000624213840026000a88f1000a8af7c1f2b0c1400b1af212000026c1f2b0c2000a52721200002212800004d000624213840026000a88f1000a8af7c1f2b0c1400b1af4c00bf8f4800b08f4400b18f4000b28f0800e0035000bd27",
+      "note": "code cave in show_relative_layout_test (dead): f21_bar (0x681f10) and f21_menu_bg (0x681f60)"
+    }
+  ]
+}

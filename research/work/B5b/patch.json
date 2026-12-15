@@ -1,0 +1,34 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "B5b",
+  "description": "File browser rows and scroll text views: a tap clicks when |vx| and |vy| <= 2 (stock: only at exactly zero fling velocity)",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "0dcea25ec8dd90f30a38e73a005b6471",
+  "parameter": {
+    "name": "velocity tolerance T",
+    "default": 2,
+    "factory_equivalent": 0,
+    "words": [
+      "0x69f968",
+      "0x6980b8"
+    ],
+    "encoding": "addiu $v1,$zero,T = 0x2403TTTT (little-endian in the file: TT TT 03 24), 0 <= T <= 0x3fff",
+    "note": "off = write the orig bytes back; T = 0 behaves like stock but is not byte-identical"
+  },
+  "edits": [
+    {
+      "va": "0x69f954",
+      "file_offset": "0x29f954",
+      "orig": "4000c28fc800428c1a004014000000004000c28fcc00428c16004014000000004400c28f13004014000000004800c28f10004014000000004000c28f5800428c0c00401000000000",
+      "new": "4000c28fc800438c1a006014cc00438c18006014020003244400c28f21104300402003002b108200120040144800c28f211043002b1082000e0040144000c28f5800428c0b004010",
+      "note": "item_touch_event: click on the fling message if |vx| <= T and |vy| <= T (stock: vx == vy == 0); T = 2 is the low half of the word at 0x69f968 (addiu $v1,$zero,T)"
+    },
+    {
+      "va": "0x6980a4",
+      "file_offset": "0x2980a4",
+      "orig": "4000c28fc800428c1a004014000000004000c28fcc00428c16004014000000004400c28f13004014000000004800c28f10004014000000004000c28f5800428c0c00401000000000",
+      "new": "4000c28fc800438c1a006014cc00438c18006014020003244400c28f21104300402003002b108200120040144800c28f211043002b1082000e0040144000c28f5800428c0b004010",
+      "note": "scroll_text_touch_event: click on the fling message if |vx| <= T and |vy| <= T (stock: vx == vy == 0); T = 2 is the low half of the word at 0x6980b8 (addiu $v1,$zero,T)"
+    }
+  ]
+}

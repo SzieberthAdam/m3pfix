@@ -1,0 +1,30 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "B7",
+  "description": "SD card: longer settle and mount retries after insert and wake",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "f1b3af60fac27dbf35cad89600bd4210",
+  "edits": [
+    {
+      "va": "0x4a3370",
+      "file_offset": "0xa3370",
+      "orig": "c8000424",
+      "new": "e8030424",
+      "note": "on_sd_action add: av_delay(1000) (was 200)"
+    },
+    {
+      "va": "0x468e1c",
+      "file_offset": "0x68e1c",
+      "orig": "04004228",
+      "new": "0c004228",
+      "note": "app_sleep wake mount retries: slti 12 (was 4)"
+    },
+    {
+      "va": "0x468e28",
+      "file_offset": "0x68e28",
+      "orig": "32000424",
+      "new": "fa000424",
+      "note": "app_sleep wake retry delay: av_delay(250) (was 50)"
+    }
+  ]
+}

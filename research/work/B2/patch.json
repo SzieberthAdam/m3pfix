@@ -1,0 +1,40 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "B2",
+  "description": "Custom lock-screen wallpaper survives an SD 'remove' uevent: on_sd_action no longer clears IS_LOCKSCREEN_LOCKSCREEN_PIC and no longer posts updata_init_bg (which reloads the wallpaper from the just-unmounted card and falls back to the theme default)",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "dd64c5d9a3ca58020af8060c6790b9b0",
+  "edits": [
+    {
+      "va": "0x4a38a8",
+      "file_offset": "0xa38a8",
+      "orig": "6a9c110c",
+      "new": "00000000",
+      "note": "on_sd_action+0x75c, remove branch: jal set_is_lockscreen_screenshot(0) -> nop (delay slot 0x4a38ac is already nop; the move $a0,$zero before it is now dead)"
+    },
+    {
+      "va": "0x4a3c94",
+      "file_offset": "0xa3c94",
+      "orig": "ce92100c",
+      "new": "00000000",
+      "note": "on_sd_action+0xb48, remove branch: jal send_msg(0x186a7, updata_init_bg, 0) -> nop (delay slot 0x4a3c98 is already nop; the argument setup before it is now dead; $v0 is not read afterwards)"
+    }
+  ],
+  "optional_edits": [
+    {
+      "va": "0x4a389c",
+      "file_offset": "0xa389c",
+      "orig": "599c110c",
+      "new": "00000000",
+      "note": "OPTIONAL (custom home/theme background): on_sd_action+0x750: jal set_is_theme_screenshot(0) -> nop (delay slot 0x4a38a0 is nop)"
+    },
+    {
+      "va": "0x4a3cb4",
+      "file_offset": "0xa3cb4",
+      "orig": "ce92100c",
+      "new": "00000000",
+      "note": "OPTIONAL (custom home/theme background): on_sd_action+0xb68: jal send_msg(0x186a7, set_theme_picture, 0) -> nop (delay slot 0x4a3cb8 is nop)"
+    }
+  ],
+  "patched_md5_with_optional": "19463161fdb7b2df43dadc2890e2bcc7"
+}

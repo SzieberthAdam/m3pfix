@@ -1,0 +1,31 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "N3b",
+  "description": "Settings autosave: every 5 s the system timer posts n3b_autosave to the UI thread, which saves SYSCONFIG and PLAYCONFIG (save_config) and the Bluetooth state 5-10 s after the last change of any setting, volume included",
+  "cave": "0x682ba0-0x682cb7 (280 bytes of the dead show_scroll_list_view_test group, after F19)",
+  "in_place": "0x425d2c-0x425d73 (get_fast_save_pow, rewritten)",
+  "bss": "0xb29a10-0xb29a1b (+0 hash saved, +4 hash of the previous tick, +8 BT value saved + 1)",
+  "functions": {
+    "n3b_autosave": "0x682ba0"
+  },
+  "compatible_with": "N3 (independent bytes; N3 becomes redundant but harmless)",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "fd8979f63f5047195e9ac034dc0729c5",
+  "patched_md5_stock_plus_n3_plus_n3b": "c10e6b1f036288c6f6e96a6839cf1444",
+  "edits": [
+    {
+      "va": "0x425d2c",
+      "file_offset": "0x25d2c",
+      "orig": "f8ffbd270400beaf21f0a003af00023ca010428c0600401000000000af00023ca010428c8400428c02000010000000002110000021e8c0030400be8f0800bd270800e00300000000",
+      "new": "e8ffbd271400bfaf0100043ca78684346800053ca02ba524ce92100c21300000af00023ca010428c02004010000000008400428c1400bf8f0800e0031800bd270000000000000000",
+      "note": "get_fast_save_pow rewritten in place: send_msg(0x186a7, n3b_autosave, 0) every system-timer tick (5 s), then return app_data->is_fast_save_pow as before"
+    },
+    {
+      "va": "0x682ba0",
+      "file_offset": "0x282ba0",
+      "orig": "21204000eed4170c000000001800c28f240040ac1e000010000000001800c28f1800428c1a004010000000001800c28f0400438c1800c28f1800428c211862001800c28f040043ac1800c28f0400428c05004018000000001800c28f040040ac09000010000000001800c28f0400428c9cff422804004010000000001800c28f9cff0324040043acef91100c000000000100022421e8c0036400bf8f6000be8f6800bd270800e00300000000e0ffbd271c00bfaf1800beaf21f0a0032000c4af2400c5af2800c6af2c00c7af2400c38f1200022409006214000000002800c38f7400022405006214000000002300042421280000ffc2110c000000000100022421e8c0031c00bf8f1800be8f2000bd270800e00300000000",
+      "new": "e0ffbd271c00bfaf1800b0afaf00023ca010428c4400438c3b0060145400488c5c00438c404908002140280121400301af00023c6040438c4049080021402801214003018011448c700085240000838c040084244049080021402801fbff8514214003013011448c400085240000838c040084244049080021402801fbff85142140030101000835b300103c109a10260000028e0400038e040008ae130040100000000018000211000000001600031500000000550a190c000008aeaf00023c6040428c010042382b2002000800038e010082240c004310080002ae06d3110c000000000800001000000000000008aeaf00023c6040428c010042382b10020001004224080002ae1800b08f1c00bf8f0800e0032000bd27",
+      "note": "n3b_autosave (UI thread) in the dead show_scroll_list_view_test group: if app_status == 0, hash sys_config, play_config, vol, bt_vol and BT state; save_config when stable for one tick and not yet saved; bluetooth_save_last_status when the BT state changed; state in .bss 0xb29a10-0xb29a1b"
+    }
+  ]
+}

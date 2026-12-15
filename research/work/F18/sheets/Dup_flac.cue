@@ -1,0 +1,9 @@
+PERFORMER "Test Artist"
+TITLE "Dup"
+FILE "Dup.flac" WAVE
+  TRACK 01 AUDIO
+    TITLE "One"
+    INDEX 01 00:00:00
+  TRACK 02 AUDIO
+    TITLE "Two"
+    INDEX 01 03:00:00

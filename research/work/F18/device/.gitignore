@@ -1,0 +1,3 @@
+# Cue sheets pulled read-only from the owner's card: they hold song names, keep them out of git.
+*
+!.gitignore

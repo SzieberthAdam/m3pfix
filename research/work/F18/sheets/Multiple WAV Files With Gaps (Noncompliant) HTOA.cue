@@ -1,0 +1,13 @@
+REM COMMENT "ExactAudioCopy v1.6"
+PERFORMER "Test Artist"
+TITLE "HTOA"
+FILE "01. One.wav" WAVE
+  TRACK 01 AUDIO
+    TITLE "One"
+    INDEX 00 00:00:00
+    INDEX 01 00:35:00
+  TRACK 02 AUDIO
+    TITLE "Two"
+    INDEX 00 05:01:00
+FILE "02. Two.wav" WAVE
+    INDEX 01 00:00:00

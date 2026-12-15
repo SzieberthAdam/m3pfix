@@ -1,0 +1,156 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "B3",
+  "description": "Custom EQ: digital headroom = minus the largest band boost (FiiO eq_max) instead of a fixed -12 dB; recomputed on every EQ change",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "393f4d497c4701ab7298fdbc89df7ee0",
+  "edits": [
+    {
+      "va": "0x547274",
+      "file_offset": "0x147274",
+      "orig": "01c7140c",
+      "new": "ae00033c",
+      "note": "lui $v1, 0xae"
+    },
+    {
+      "va": "0x547278",
+      "file_offset": "0x147278",
+      "orig": "00000000",
+      "new": "c0bd648c",
+      "note": "lw $a0, eq_mode"
+    },
+    {
+      "va": "0x54727c",
+      "file_offset": "0x14727c",
+      "orig": "4800c2af",
+      "new": "0b00822c",
+      "note": "sltiu $v0, $a0, 11  (0 <= eq_mode <= 10)"
+    },
+    {
+      "va": "0x547280",
+      "file_offset": "0x147280",
+      "orig": "af00023c",
+      "new": "05004010",
+      "note": "beqz $v0, -> addiu $v0, $v0, -12 (headroom 0)"
+    },
+    {
+      "va": "0x547284",
+      "file_offset": "0x147284",
+      "orig": "b00f528c",
+      "new": "0c000224",
+      "note": "delay slot: $v0 = 12"
+    },
+    {
+      "va": "0x547288",
+      "file_offset": "0x147288",
+      "orig": "4800c28f",
+      "new": "c4ba120c",
+      "note": "jal get_eq_gain  ($v0 = &eq_rate[eq_mode][0])"
+    },
+    {
+      "va": "0x54728c",
+      "file_offset": "0x14728c",
+      "orig": "1400428c",
+      "new": "00000000",
+      "note": "delay slot"
+    },
+    {
+      "va": "0x547290",
+      "file_offset": "0x147290",
+      "orig": "6c075124",
+      "new": "4551150c",
+      "note": "jal eq_max  ($v0 = 12 - largest boost, or 12)"
+    },
+    {
+      "va": "0x547294",
+      "file_offset": "0x147294",
+      "orig": "4800c28f",
+      "new": "21204000",
+      "note": "delay slot: move $a0, $v0"
+    },
+    {
+      "va": "0x547298",
+      "file_offset": "0x147298",
+      "orig": "1000428c",
+      "new": "f4ff4224",
+      "note": "addiu $v0, $v0, -12  (headroom in dB, <= 0)"
+    },
+    {
+      "va": "0x54729c",
+      "file_offset": "0x14729c",
+      "orig": "01005024",
+      "new": "00608244",
+      "note": "mtc1 $v0, $f12"
+    },
+    {
+      "va": "0x5472a0",
+      "file_offset": "0x1472a0",
+      "orig": "4800c28f",
+      "new": "a417130c",
+      "note": "jal set_digital_volume"
+    },
+    {
+      "va": "0x5472a4",
+      "file_offset": "0x1472a4",
+      "orig": "1800568c",
+      "new": "20638046",
+      "note": "delay slot: cvt.s.w $f12, $f12"
+    },
+    {
+      "va": "0x5472a8",
+      "file_offset": "0x1472a8",
+      "orig": "4800c28f",
+      "new": "66000010",
+      "note": "b 0x547444 (store vol, return)"
+    },
+    {
+      "va": "0x5472ac",
+      "file_offset": "0x1472ac",
+      "orig": "0800558c",
+      "new": "00000000",
+      "note": "delay slot"
+    },
+    {
+      "va": "0x4addac",
+      "file_offset": "0xaddac",
+      "orig": "01c7140c",
+      "new": "ed1b150c",
+      "note": "jal get_virtual_vol"
+    },
+    {
+      "va": "0x4addb0",
+      "file_offset": "0xaddb0",
+      "orig": "00000000",
+      "new": "00000000",
+      "note": "delay slot"
+    },
+    {
+      "va": "0x4addb4",
+      "file_offset": "0xaddb4",
+      "orig": "3c00c2af",
+      "new": "fa1b150c",
+      "note": "jal set_virtual_vol  (re-applies the custom EQ headroom)"
+    },
+    {
+      "va": "0x4addb8",
+      "file_offset": "0xaddb8",
+      "orig": "af00023c",
+      "new": "21204000",
+      "note": "delay slot: move $a0, $v0"
+    },
+    {
+      "va": "0x4addbc",
+      "file_offset": "0xaddbc",
+      "orig": "b00f528c",
+      "new": "66000010",
+      "note": "b 0x4adf58 (skip the log block, go on to config_eq)"
+    },
+    {
+      "va": "0x4addc0",
+      "file_offset": "0xaddc0",
+      "orig": "3c00c28f",
+      "new": "00000000",
+      "note": "delay slot"
+    }
+  ]
+}

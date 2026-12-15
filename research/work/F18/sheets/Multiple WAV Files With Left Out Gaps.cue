@@ -1,0 +1,17 @@
+REM COMMENT "ExactAudioCopy v1.6"
+PERFORMER "Test Artist"
+TITLE "Left Out Gaps"
+FILE "01. One.wav" WAVE
+  TRACK 01 AUDIO
+    TITLE "One"
+    INDEX 01 00:00:00
+FILE "02. Two.wav" WAVE
+  TRACK 02 AUDIO
+    TITLE "Two"
+    PREGAP 00:02:10
+    INDEX 01 00:00:00
+FILE "03. Three.wav" WAVE
+  TRACK 03 AUDIO
+    TITLE "FILE UNDER ROCK"
+    PREGAP 00:01:00
+    INDEX 01 00:00:00

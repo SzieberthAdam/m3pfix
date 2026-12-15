@@ -1,0 +1,30 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "B17",
+  "description": "cover.*, folder.* and front.* win as folder pictures",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "a2b5299928ff09eaaab2ba7a446550e1",
+  "edits": [
+    {
+      "va": "0x454e78",
+      "file_offset": "0x54e78",
+      "orig": "a0a34524",
+      "new": "f4944524",
+      "note": "get_out_side_cover: map_get_ key \"folder\" -> \"FOLDER\""
+    },
+    {
+      "va": "0x455078",
+      "file_offset": "0x55078",
+      "orig": "b4a34524",
+      "new": "ec944524",
+      "note": "get_out_side_cover: map_get_ key \"cover\" -> \"COVER\""
+    },
+    {
+      "va": "0x455278",
+      "file_offset": "0x55278",
+      "orig": "a0a34524",
+      "new": "e4944524",
+      "note": "get_out_side_cover: map_get_ key \"folder\" -> \"FRONT\""
+    }
+  ]
+}

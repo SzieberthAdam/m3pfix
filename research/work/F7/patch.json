@@ -1,0 +1,30 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "F7",
+  "description": "Scroll lists: one empty row of room below the last item (not in anchor/picker lists)",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "49a309a113495844986cc640c9cfd859",
+  "edits": [
+    {
+      "va": "0x530b40",
+      "file_offset": "0x130b40",
+      "orig": "240a4424f41b2b0c000000001800c2afa100023c600d4424f41b2b0c000000001800c2afa100023c8c0a4424",
+      "new": "e8ffbd271400bfaf09f82003000000001400bf8f1800bd273400c88f6400088d0100082d0800e00321104800",
+      "note": "helper in dead test_enter_usb_disk_mode: get_count, +1 unless anchor mode"
+    },
+    {
+      "va": "0x693d14",
+      "file_offset": "0x293d14",
+      "orig": "09f82003",
+      "new": "d0c2140c",
+      "note": "jal 0x530b40 (was: jalr $t9 = get_count)"
+    },
+    {
+      "va": "0x693e44",
+      "file_offset": "0x293e44",
+      "orig": "09f82003",
+      "new": "d0c2140c",
+      "note": "jal 0x530b40 (was: jalr $t9 = get_count)"
+    }
+  ]
+}

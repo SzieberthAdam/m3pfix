@@ -1,0 +1,92 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "F3",
+  "description": "Home grid order: slot s shows stock item order[s-1] (icon, click and title jump tables permuted identically)",
+  "order": [
+    3,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "order_names": [
+    "files",
+    "library",
+    "playing",
+    "recorder",
+    "settings",
+    "ebook",
+    "calculator",
+    "gallery"
+  ],
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "26e825056d0b8bf657b708052c3e3a5a",
+  "edits": [
+    {
+      "va": "0xa17d44",
+      "file_offset": "0x617d44",
+      "orig": "24d65a00",
+      "new": "b8d55a00",
+      "note": "icon table, slot 1: library -> files"
+    },
+    {
+      "va": "0xa17d48",
+      "file_offset": "0x617d48",
+      "orig": "94d55a00",
+      "new": "24d65a00",
+      "note": "icon table, slot 2: playing -> library"
+    },
+    {
+      "va": "0xa17d4c",
+      "file_offset": "0x617d4c",
+      "orig": "b8d55a00",
+      "new": "94d55a00",
+      "note": "icon table, slot 3: files -> playing"
+    },
+    {
+      "va": "0xa17d70",
+      "file_offset": "0x617d70",
+      "orig": "b4db5a00",
+      "new": "7cdb5a00",
+      "note": "click table, slot 1: library -> files"
+    },
+    {
+      "va": "0xa17d74",
+      "file_offset": "0x617d74",
+      "orig": "10db5a00",
+      "new": "b4db5a00",
+      "note": "click table, slot 2: playing -> library"
+    },
+    {
+      "va": "0xa17d78",
+      "file_offset": "0x617d78",
+      "orig": "7cdb5a00",
+      "new": "10db5a00",
+      "note": "click table, slot 3: files -> playing"
+    },
+    {
+      "va": "0xa17e30",
+      "file_offset": "0x617e30",
+      "orig": "40df5a00",
+      "new": "acdf5a00",
+      "note": "title table, slot 1: library -> files"
+    },
+    {
+      "va": "0xa17e34",
+      "file_offset": "0x617e34",
+      "orig": "64df5a00",
+      "new": "40df5a00",
+      "note": "title table, slot 2: playing -> library"
+    },
+    {
+      "va": "0xa17e38",
+      "file_offset": "0x617e38",
+      "orig": "acdf5a00",
+      "new": "64df5a00",
+      "note": "title table, slot 3: files -> playing"
+    }
+  ]
+}

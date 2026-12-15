@@ -1,0 +1,51 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "B12",
+  "description": "Taps at the bottom edge reach their button; the swipe up to Home stays",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "80d527798900ac3b05ca1fbf412ee83c",
+  "edits": [
+    {
+      "va": "0x68ad54",
+      "file_offset": "0x28ad54",
+      "orig": "4400c28f6000438c5800c28f2a106200",
+      "new": "d5ff190c00000000110040102a106200",
+      "note": "root_view_on_touch_event touch-down zone test: jal b12_down; nop; beqz v0,0x68ada4; slt v0,v1,v0 (window 0x14 goes on with the stock test)"
+    },
+    {
+      "va": "0x68adb4",
+      "file_offset": "0x28adb4",
+      "orig": "ac00c28f5100401400000000",
+      "new": "2c081a0c0000000050004014",
+      "note": "root_view_on_touch_event other events: jal b12_track; nop; bnez v0,0x68af00 (delay slot: the stock lw v0,0x44(fp))"
+    },
+    {
+      "va": "0x68af00",
+      "file_offset": "0x28af00",
+      "orig": "4400c28f0800428c4200401000000000",
+      "new": "04081a0c000000004200401000000000",
+      "note": "root_view_on_touch_event dispatch to the child: jal b12_end; nop; beqz v0,0x68b014; nop"
+    },
+    {
+      "va": "0x67ff54",
+      "file_offset": "0x27ff54",
+      "orig": "3000c58f5b3d180c000000002400c48f2800c58f5b3d180c000000002000c28f0000428c000040ac2000c28f0000428c21000324040043ac2000c28f0000428c54010324080043ac2000c28f0000428c200303240c0043ac2000c28f0000428c212040002400c58f5b3d180c",
+      "new": "4400c98fb300083c1c9a0825000000ad4800cc8f40008c8d14000d2403008d155800c28f0800e0036000238d08002d8d0c00a01100000000040020ad60002b8d2a58620107006011000000004c002b8d0400601101000b2400000bad040002ad080002ad0800e00321100000",
+      "note": "b12_down (cave, 108 bytes)"
+    },
+    {
+      "va": "0x6820b0",
+      "file_offset": "0x2820b0",
+      "orig": "f8ffbd270400beaf21f0a0030800c4af0c00c5af1000c6af1400c7af0800c28f0c00c38f000043ac0800c28f1000c38f040043ac0800c28f",
+      "new": "ac00c28f0200482c09000011b300093c1c9a292500002a8d0500401100000000a800ca8f00540a0003540a0008002aad0800e00300000000",
+      "note": "b12_track (cave, 56 bytes)"
+    },
+    {
+      "va": "0x682010",
+      "file_offset": "0x282010",
+      "orig": "2c00c2af050002241000a2af030002241400a2af2400c48f2c00c58f0100062421380000af471a0c000000002000c28f0000428c212040002400c58f5b3d180c000000002000c28f0000428c200303241000a3af21204000212800002100062454010724ac071a0c000000002000c48f8cba110c000000002110000021e8c003",
+      "new": "4400c98f0800228dac00ca8f02000b2419004b15b300083c1c9a082500000a8d1500401100000000000000ad04000a8d08000b8d23504b01a000cc8f0c008d8d04008c8d2368ac01aa2a0c3cabaa8c351800ac011060000043600c00c36f0d0023608d012a584c01030060150000000004002aad211000000800e00300000000",
+      "note": "b12_end (cave, 128 bytes)"
+    }
+  ]
+}
