@@ -1,0 +1,1755 @@
+# m3pfix window texts: Korean (ko). Format: src/i18n.h; updated by research/tools/dev/i18n_catalog.py.
+# "en" is the English text (do not change it), "tr" its translation; \n is a line break.
+# Keep every %s, %d, %02d, ... in the same order; keep m3pfix, M3 Pro, ADB, FW1.1.1 and file names.
+
+# charsets.c:18
+en Factory setting (Chinese first)
+tr 공장 설정 (중국어 우선)
+
+# charsets.c:19
+en As shipped by FiiO. Old tags in Chinese (GBK) show correctly; accented European letters usually do not.
+tr FiiO 출하 상태입니다. 중국어(GBK)로 된 오래된 태그는 올바르게 표시되지만, 악센트가 있는 유럽 문자는 대개 올바르게 표시되지 않습니다.
+
+# charsets.c:21
+en Central European
+tr 중부 유럽
+
+# charsets.c:22
+en Hungarian, Polish, Czech, Slovak, Slovenian, Croatian, Bosnian, Serbian (Latin), Romanian, Albanian.
+tr 헝가리어, 폴란드어, 체코어, 슬로바키아어, 슬로베니아어, 크로아티아어, 보스니아어, 세르비아어(라틴 문자), 루마니아어, 알바니아어.
+
+# charsets.c:24
+en Western European and Americas
+tr 서유럽 및 미주
+
+# charsets.c:25
+en English, German, French, Spanish, Portuguese, Italian, Dutch, Danish, Norwegian, Swedish, Finnish, Icelandic, Catalan, Irish, Indonesian, Malay, Swahili.
+tr 영어, 독일어, 프랑스어, 스페인어, 포르투갈어, 이탈리아어, 네덜란드어, 덴마크어, 노르웨이어, 스웨덴어, 핀란드어, 아이슬란드어, 카탈루냐어, 아일랜드어, 인도네시아어, 말레이어, 스와힐리어.
+
+# charsets.c:28
+en Cyrillic
+tr 키릴 문자
+
+# charsets.c:29
+en Russian, Ukrainian, Belarusian, Bulgarian, Serbian (Cyrillic), Macedonian, Kazakh, Kyrgyz, Mongolian.
+tr 러시아어, 우크라이나어, 벨라루스어, 불가리아어, 세르비아어(키릴 문자), 마케도니아어, 카자흐어, 키르기스어, 몽골어.
+
+# charsets.c:31, language.c:442
+en Greek
+tr 그리스어
+
+# charsets.c:31
+en Greek.
+tr 그리스어.
+
+# charsets.c:32, language.c:457
+en Turkish
+tr 터키어
+
+# charsets.c:32
+en Turkish, Azerbaijani (Latin).
+tr 터키어, 아제르바이잔어(라틴 문자).
+
+# charsets.c:33
+en Baltic
+tr 발트어
+
+# charsets.c:33
+en Estonian, Latvian, Lithuanian.
+tr 에스토니아어, 라트비아어, 리투아니아어.
+
+# charsets.c:34
+en Hebrew
+tr 히브리어
+
+# charsets.c:34
+en Hebrew, Yiddish.
+tr 히브리어, 이디시어.
+
+# charsets.c:35
+en Arabic
+tr 아랍어
+
+# charsets.c:35
+en Arabic, Persian (Farsi), Urdu.
+tr 아랍어, 페르시아어, 우르두어.
+
+# charsets.c:36
+en Vietnamese
+tr 베트남어
+
+# charsets.c:36
+en Vietnamese.
+tr 베트남어.
+
+# charsets.c:37, language.c:17, language.c:427
+en Thai
+tr 태국어
+
+# charsets.c:37
+en Thai.
+tr 태국어.
+
+# charsets.c:38, language.c:16, language.c:422
+en Japanese
+tr 일본어
+
+# charsets.c:38
+en Japanese.
+tr 일본어.
+
+# charsets.c:39, language.c:16, language.c:423
+en Korean
+tr 한국어
+
+# charsets.c:39
+en Korean.
+tr 한국어.
+
+# charsets.c:40, language.c:15, language.c:420
+en Chinese (Traditional)
+tr 중국어 (번체)
+
+# charsets.c:40
+en Taiwan, Hong Kong, Macau.
+tr 대만, 홍콩, 마카오.
+
+# charsets.c:41, language.c:15, language.c:419
+en Chinese (Simplified)
+tr 중국어 (간체)
+
+# charsets.c:41
+en Mainland China, Singapore. Same as the factory setting.
+tr 중국 본토, 싱가포르. 공장 설정과 같습니다.
+
+# charsets.c:46
+en Windows Central European
+tr Windows 중부 유럽어
+
+# charsets.c:47
+en ISO Central European (Latin-2)
+tr ISO 중부 유럽어 (Latin-2)
+
+# charsets.c:48
+en Windows Western European
+tr Windows 서유럽어
+
+# charsets.c:49
+en ISO Western European (Latin-1)
+tr ISO 서유럽어 (Latin-1)
+
+# charsets.c:50
+en ISO Western European with euro (Latin-9)
+tr ISO 서유럽어, 유로 포함 (Latin-9)
+
+# charsets.c:51
+en Windows Cyrillic
+tr Windows 키릴 문자
+
+# charsets.c:52
+en Russian KOI8-R
+tr 러시아어 KOI8-R
+
+# charsets.c:53
+en Ukrainian KOI8-U
+tr 우크라이나어 KOI8-U
+
+# charsets.c:54
+en DOS Cyrillic
+tr DOS 키릴 문자
+
+# charsets.c:55
+en Windows Greek
+tr Windows 그리스어
+
+# charsets.c:56
+en ISO Greek
+tr ISO 그리스어
+
+# charsets.c:57
+en Windows Turkish
+tr Windows 터키어
+
+# charsets.c:58
+en ISO Turkish (Latin-5)
+tr ISO 터키어 (Latin-5)
+
+# charsets.c:59
+en Windows Baltic
+tr Windows 발트어
+
+# charsets.c:60
+en ISO Baltic (Latin-7)
+tr ISO 발트어 (Latin-7)
+
+# charsets.c:61
+en Windows Hebrew
+tr Windows 히브리어
+
+# charsets.c:62
+en ISO Hebrew
+tr ISO 히브리어
+
+# charsets.c:63
+en Windows Arabic
+tr Windows 아랍어
+
+# charsets.c:64
+en ISO Arabic
+tr ISO 아랍어
+
+# charsets.c:65
+en Windows Vietnamese
+tr Windows 베트남어
+
+# charsets.c:66
+en Windows Thai
+tr Windows 태국어
+
+# charsets.c:67
+en Thai TIS-620
+tr 태국어 TIS-620
+
+# charsets.c:68
+en ISO South-Eastern European (Romanian, Latin-10)
+tr ISO 남동유럽어 (루마니아어, Latin-10)
+
+# charsets.c:69
+en ISO South European (Maltese, Esperanto)
+tr ISO 남유럽어 (몰타어, 에스페란토)
+
+# charsets.c:70
+en ISO North European (Latin-4)
+tr ISO 북유럽어 (Latin-4)
+
+# charsets.c:71
+en ISO Nordic (Latin-6)
+tr ISO 노르딕 (Latin-6)
+
+# charsets.c:72
+en ISO Celtic (Latin-8)
+tr ISO 켈트어 (Latin-8)
+
+# charsets.c:73
+en Armenian
+tr 아르메니아어
+
+# charsets.c:74
+en Georgian
+tr 조지아어
+
+# charsets.c:75
+en Mac Roman (old Mac files)
+tr Mac Roman (오래된 Mac 파일)
+
+# charsets.c:76
+en Mac Central European
+tr Mac 중부 유럽어
+
+# charsets.c:77
+en DOS Western European
+tr DOS 서유럽어
+
+# charsets.c:78
+en Chinese Simplified (GBK)
+tr 중국어 간체 (GBK)
+
+# charsets.c:79
+en Chinese Simplified (GB18030)
+tr 중국어 간체 (GB18030)
+
+# charsets.c:80
+en Chinese Simplified (GB2312)
+tr 중국어 간체 (GB2312)
+
+# charsets.c:81
+en Chinese Simplified (Windows)
+tr 중국어 간체 (Windows)
+
+# charsets.c:82
+en Chinese Simplified (EUC-CN)
+tr 중국어 간체 (EUC-CN)
+
+# charsets.c:83
+en Chinese Simplified (HZ)
+tr 중국어 간체 (HZ)
+
+# charsets.c:84
+en Chinese (ISO-2022-CN)
+tr 중국어 (ISO-2022-CN)
+
+# charsets.c:85
+en Chinese (ISO-2022-CN-EXT)
+tr 중국어 (ISO-2022-CN-EXT)
+
+# charsets.c:86
+en Chinese Traditional (Big5)
+tr 중국어 번체 (Big5)
+
+# charsets.c:87
+en Chinese Traditional (Windows)
+tr 중국어 번체 (Windows)
+
+# charsets.c:88
+en Chinese Traditional, Hong Kong
+tr 중국어 번체, 홍콩
+
+# charsets.c:89
+en Chinese Traditional, Hong Kong 2004
+tr 중국어 번체, 홍콩 2004
+
+# charsets.c:90
+en Chinese Traditional, Hong Kong 2001
+tr 중국어 번체, 홍콩 2001
+
+# charsets.c:91
+en Chinese Traditional, Hong Kong 1999
+tr 중국어 번체, 홍콩 1999
+
+# charsets.c:92
+en Japanese (Windows)
+tr 일본어 (Windows)
+
+# charsets.c:93
+en Japanese (Shift JIS)
+tr 일본어 (Shift JIS)
+
+# charsets.c:94
+en Japanese (EUC-JP)
+tr 일본어 (EUC-JP)
+
+# charsets.c:95
+en Korean (Windows)
+tr 한국어 (Windows)
+
+# charsets.c:96
+en Korean (EUC-KR)
+tr 한국어 (EUC-KR)
+
+# charsets.c:97
+en Korean (Johab)
+tr 한국어 (Johab)
+
+# charsets.c:98
+en Korean (ISO-2022-KR)
+tr 한국어 (ISO-2022-KR)
+
+# eq.c:12
+en Rock
+tr Rock
+
+# eq.c:12
+en Classical
+tr Classical
+
+# eq.c:12
+en Jazz
+tr Jazz
+
+# eq.c:12
+en Pop
+tr Pop
+
+# eq.c:12
+en Dance
+tr Dance
+
+# eq.c:13
+en Vocal
+tr Vocal
+
+# eq.c:13
+en Metal
+tr Metal
+
+# language.c:15, language.c:421
+en English
+tr 영어
+
+# language.c:16, language.c:424
+en French
+tr 프랑스어
+
+# language.c:16, language.c:425
+en German
+tr 독일어
+
+# language.c:17, language.c:426
+en Spanish
+tr 스페인어
+
+# language.c:17, language.c:428
+en Russian
+tr 러시아어
+
+# language.c:17, language.c:429
+en Italian
+tr 이탈리아어
+
+# language.c:431
+en Albanian
+tr 알바니아어
+
+# language.c:432
+en Belarusian
+tr 벨라루스어
+
+# language.c:433
+en Bulgarian
+tr 불가리아어
+
+# language.c:434
+en Catalan
+tr 카탈루냐어
+
+# language.c:435
+en Croatian
+tr 크로아티아어
+
+# language.c:436
+en Czech
+tr 체코어
+
+# language.c:437
+en Danish
+tr 덴마크어
+
+# language.c:438
+en Dutch
+tr 네덜란드어
+
+# language.c:439
+en Estonian
+tr 에스토니아어
+
+# language.c:440
+en Finnish
+tr 핀란드어
+
+# language.c:441
+en Galician
+tr 갈리시아어
+
+# language.c:443
+en Hungarian
+tr 헝가리어
+
+# language.c:444
+en Icelandic
+tr 아이슬란드어
+
+# language.c:445
+en Indonesian
+tr 인도네시아어
+
+# language.c:446
+en Latvian
+tr 라트비아어
+
+# language.c:447
+en Lithuanian
+tr 리투아니아어
+
+# language.c:448
+en Macedonian
+tr 마케도니아어
+
+# language.c:449
+en Norwegian
+tr 노르웨이어
+
+# language.c:450
+en Polish
+tr 폴란드어
+
+# language.c:451
+en Portuguese
+tr 포르투갈어
+
+# language.c:452
+en Romanian
+tr 루마니아어
+
+# language.c:453
+en Serbian
+tr 세르비아어
+
+# language.c:454
+en Slovak
+tr 슬로바키아어
+
+# language.c:455
+en Slovenian
+tr 슬로베니아어
+
+# language.c:456
+en Swedish
+tr 스웨덴어
+
+# language.c:458
+en Ukrainian
+tr 우크라이나어
+
+# main.c:78
+en Player
+tr 플레이어
+
+# main.c:78
+en Maintenance
+tr 유지 관리
+
+# main.c:79
+en Bug fixes
+tr 버그 수정
+
+# main.c:79
+en Equalizer
+tr 이퀄라이저
+
+# main.c:80
+en Features
+tr 기능
+
+# main.c:80
+en Language
+tr 언어
+
+# main.c:81
+en Log
+tr 로그
+
+# main.c:148
+en Unsupported firmware
+tr 지원되지 않는 펌웨어
+
+# main.c:148
+en Not read yet
+tr 아직 읽지 않음
+
+# main.c:263
+en USB connection
+tr USB 연결
+
+# main.c:267
+en Connect by USB with ADB enabled.
+tr ADB를 켠 상태로 USB로 연결하십시오.
+
+# main.c:269
+en FW1.1.1  /  Factory code pages
+tr FW1.1.1  /  공장 코드 페이지
+
+# main.c:269
+en FW1.1.1  /  Modified code pages
+tr FW1.1.1  /  수정된 코드 페이지
+
+# main.c:274, main.c:318
+en Read player
+tr 플레이어 읽기
+
+# main.c:275
+en Full backup (zip)
+tr 전체 백업 (zip)
+
+# main.c:277
+en Full backup and player copies are in m3pfix-data\\backups.
+tr 전체 백업과 플레이어 사본은 m3pfix-data\\backups에 있습니다.
+
+# main.c:278
+en Full backup required: press "Full backup (zip)". Until it exists, m3pfix changes nothing on the player and the other controls stay locked.
+tr 전체 백업이 필요합니다. "전체 백업 (zip)"을 누르십시오. 백업이 있을 때까지 m3pfix는 플레이어에서 아무것도 변경하지 않으며 다른 컨트롤은 잠겨 있습니다.
+
+# main.c:282
+en Copy FW1.1.1 update to SD card
+tr FW1.1.1 업데이트를 SD 카드에 복사
+
+# main.c:283
+en Drop FiiO's M3Pro.zip here, then copy the update and install it on the player.
+tr FiiO의 M3Pro.zip을 여기에 끌어다 놓은 다음, 업데이트를 복사하여 플레이어에서 설치하십시오.
+
+# main.c:291
+en Connect the player to this PC with a USB data cable and switch it on.
+tr USB 데이터 케이블로 플레이어를 이 PC에 연결하고 전원을 켜십시오.
+
+# main.c:292
+en On the player open Settings, then System settings.
+tr 플레이어에서 설정을 열고 시스템 설정을 엽니다.
+
+# main.c:293
+en Scroll to the end of the list and open About M3 Pro (the last row).
+tr 목록 끝까지 스크롤하여 M3 Pro 정보(마지막 행)를 엽니다.
+
+# main.c:294
+en Tap the 3rd row - the SD card size, right under the firmware version (FW1.1.1) - 10 times quickly, less than half a second apart.
+tr 3번째 행(펌웨어 버전(FW1.1.1) 바로 아래의 SD 카드 용량)을 0.5초 이내 간격으로 빠르게 10번 탭합니다.
+
+# main.c:296
+en The player shows ADB MODE. m3pfix then finds and reads the player by itself.
+tr 플레이어에 ADB MODE가 표시됩니다. 그러면 m3pfix가 플레이어를 자동으로 찾아 읽습니다.
+
+# main.c:298
+en Player found, reading...
+tr 플레이어를 찾았습니다. 읽는 중...
+
+# main.c:298
+en Connect the player
+tr 플레이어 연결
+
+# main.c:311
+en ADB switched on this way stays on until the player restarts. With Permanent ADB (Maintenance page) it is on after every start, and steps 2 to 4 are not needed.
+tr 이렇게 켠 ADB는 플레이어가 다시 시작될 때까지 켜져 있습니다. 영구 ADB(유지 관리 페이지)를 사용하면 시작할 때마다 켜지므로 2~4단계가 필요 없습니다.
+
+# main.c:314
+en The first time, m3pfix asks you to make a full backup of the player before anything else; it takes about a minute and a half.
+tr 처음에는 m3pfix가 무엇보다 먼저 플레이어의 전체 백업을 요청합니다. 약 1분 30초가 걸립니다.
+
+# main.c:326
+en System settings
+tr 시스템 설정
+
+# main.c:330, main.c:334
+en Keep USB debugging available after a restart.
+tr 다시 시작한 후에도 USB 디버깅을 사용할 수 있게 유지합니다.
+
+# main.c:332
+en %s Boot script MD5: %s%s.
+tr %s 부팅 스크립트 MD5: %s%s.
+
+# main.c:333
+en On, with a different boot script: switch it off and on to replace it.
+tr 켜져 있으나 다른 부팅 스크립트입니다. 교체하려면 껐다가 다시 켜십시오.
+
+# main.c:335
+en unknown
+tr 알 수 없음
+
+# main.c:336
+en  (different)
+tr  (다름)
+
+# main.c:336
+en  (current)
+tr  (현재)
+
+# main.c:337
+en Permanent ADB
+tr 영구 ADB
+
+# main.c:344
+en File transfer (mass storage) keeps ADB on, so m3pfix reaches the player in that mode too. Takes effect with 'Write to player'.
+tr 파일 전송(대용량 저장 장치)에서도 ADB가 켜져 있으므로 m3pfix가 이 모드에서도 플레이어에 연결됩니다. '플레이어에 쓰기'로 적용됩니다.
+
+# main.c:355
+en Use this computer's local date and time.
+tr 이 컴퓨터의 현지 날짜와 시간을 사용합니다.
+
+# main.c:362
+en Use this computer's local date and time. The M3 Pro's clock: %s.
+tr 이 컴퓨터의 현지 날짜와 시간을 사용합니다. M3 Pro의 시계: %s.
+
+# main.c:364
+en Set clock from PC
+tr PC 시간으로 시계 설정
+
+# main.c:368, main.c:2026
+en Restart player
+tr 플레이어 다시 시작
+
+# main.c:386, main.c:1217
+en Saved as %s in %s
+tr %s(으)로 %s에 저장했습니다
+
+# main.c:390, main.c:1245
+en Loaded %s from %s. Press 'Write to player' to use it.
+tr %s을(를) %s에서 불러왔습니다. 적용하려면 '플레이어에 쓰기'를 누르십시오.
+
+# main.c:394, main.c:1248
+en %s failed: %s
+tr %s 실패: %s
+
+# main.c:394, main.c:1248
+en Saving
+tr 저장
+
+# main.c:394, main.c:1248
+en Loading
+tr 불러오기
+
+# main.c:405
+en Factory reset (everything)
+tr 공장 초기화 (전체)
+
+# main.c:406
+en Reset fixes, features, scrolling text, touch limits, home order, EQ and code pages, then review the write. Permanent ADB is kept.
+tr 수정, 기능, 스크롤 텍스트, 터치 한계값, 홈 화면 순서, EQ와 코드 페이지를 공장 값으로 되돌린 후 쓰기 내용을 검토합니다. 영구 ADB는 유지됩니다.
+
+# main.c:415
+en My settings
+tr 내 설정
+
+# main.c:416
+en Code pages, switches, touch limits and home order in a small text file. After loading, 'Write to player' puts them on the player.
+tr 코드 페이지, 스위치, 터치 한계값과 홈 화면 순서를 작은 텍스트 파일에 담습니다. 불러온 후 '플레이어에 쓰기'를 누르면 플레이어에 적용됩니다.
+
+# main.c:419, main.c:1321
+en Save as...
+tr 다른 이름으로 저장...
+
+# main.c:420, main.c:1322
+en Load...
+tr 불러오기...
+
+# main.c:444
+en Activity log
+tr 활동 로그
+
+# main.c:444
+en Latest activity
+tr 최근 활동
+
+# main.c:455
+en An older version is on the player; 'Write to player' updates it. 
+tr 플레이어에 이전 버전이 있습니다. '플레이어에 쓰기'로 업데이트합니다.
+
+# main.c:466
+en Feature switches
+tr 기능 스위치
+
+# main.c:466
+en Bug fix switches
+tr 버그 수정 스위치
+
+# main.c:469, main.c:540
+en Switch all on
+tr 모두 켜기
+
+# main.c:488
+en Letter bar and slider
+tr 문자 막대와 슬라이더
+
+# main.c:494
+en Letter bar
+tr 문자 막대
+
+# main.c:495
+en The strip of letters at the right edge of the album, artist, genre and song lists and of the file browser while they scroll; a drag on it jumps to a letter. Off: no strip, the right edge scrolls the list like the rest of it, and the file names reach closer to the right edge.
+tr 앨범, 아티스트, 장르, 노래 목록과 파일 브라우저를 스크롤할 때 오른쪽 가장자리에 나타나는 문자 띠입니다. 그 위를 끌면 해당 문자로 이동합니다. 끔: 띠가 없고 오른쪽 가장자리도 나머지처럼 목록을 스크롤하며, 파일 이름이 오른쪽 가장자리에 더 가깝게 표시됩니다.
+
+# main.c:502
+en Highlight the letters on screen
+tr 화면의 문자 강조 표시
+
+# main.c:503
+en On the letter bar, a green box from the letter of the first item on screen to the letter of the last.
+tr 문자 막대에서 화면에 보이는 첫 항목의 문자부터 마지막 항목의 문자까지 녹색 상자로 표시합니다.
+
+# main.c:508
+en Position slider
+tr 위치 슬라이더
+
+# main.c:509
+en A thin green bar at the very right edge while a list scrolls: where it sits shows where the view is in the list, its length how much of the list is on the screen.
+tr 목록을 스크롤하는 동안 맨 오른쪽 가장자리에 나타나는 가는 녹색 막대입니다. 위치는 목록에서 보이는 부분이 어디인지, 길이는 목록의 얼마가 화면에 있는지를 보여 줍니다.
+
+# main.c:521, main.c:659
+en The player's setting
+tr 플레이어 설정
+
+# main.c:522
+en Always
+tr 항상
+
+# main.c:523
+en %d.%d s
+tr %d.%d초
+
+# main.c:524, main.c:661
+en %d s
+tr %d초
+
+# main.c:526
+en Stays after scrolling
+tr 스크롤 후 표시 시간
+
+# main.c:529
+en How long the letter bar and the slider stay on the screen after the list stops. The player's setting: they go at the end of a swipe and at every new touch. Always: they are always there.
+tr 목록이 멈춘 뒤 문자 막대와 슬라이더가 화면에 남아 있는 시간입니다. 플레이어 설정: 스와이프가 끝날 때와 새로 터치할 때마다 사라집니다. 항상: 늘 표시됩니다.
+
+# main.c:537
+en Scrolling text
+tr 스크롤 텍스트
+
+# main.c:538
+en A line that does not fit shows its start for 3 s, then slides slowly to its end, waits a moment there and slides back. Choose where.
+tr 칸에 다 들어가지 않는 줄은 3초 동안 앞부분을 보여 준 뒤 천천히 끝까지 이동하고, 그곳에서 잠시 기다렸다가 다시 돌아옵니다. 적용할 곳을 선택하십시오.
+
+# main.c:584, mods.c:1216
+en Lock screen
+tr 잠금화면
+
+# main.c:587
+en The playing song
+tr 재생 중인 곡
+
+# main.c:587
+en The song's title and artist on the lock screen while music plays.
+tr 음악이 재생되는 동안 잠금화면에 곡의 제목과 아티스트를 표시합니다.
+
+# main.c:591
+en Play/pause and skip buttons
+tr 재생/일시정지 및 건너뛰기 버튼
+
+# main.c:591
+en Under the song on the lock screen. Off: the panel shows only the song, and the swipe that unlocks works anywhere.
+tr 잠금화면에서 곡 아래에 표시됩니다. 끄면 패널에 곡만 표시되고, 잠금 해제 스와이프는 어디에서나 작동합니다.
+
+# main.c:596
+en The home screen editor can also place a Lock screen icon.
+tr 홈 화면 편집기에서 잠금화면 아이콘도 배치할 수 있습니다.
+
+# main.c:602
+en Date and time
+tr 날짜 및 시간
+
+# main.c:603
+en The status bar clock and the clock faces of the lock screen; the date shows on the lock screen.
+tr 상태 표시줄 시계와 잠금화면의 시계 얼굴. 날짜는 잠금화면에 표시됩니다.
+
+# main.c:608
+en Own date and time format
+tr 사용자 지정 날짜 및 시간 형식
+
+# main.c:608
+en Off: the player's own formats.
+tr 끄기: 플레이어 자체 형식.
+
+# main.c:615
+en Match the player's language (%s)
+tr 플레이어 언어에 맞춤 (%s)
+
+# main.c:619
+en Each clock face's own
+tr 각 시계 얼굴의 형식
+
+# main.c:620
+en Date
+tr 날짜
+
+# main.c:622
+en The player's 24-hour setting
+tr 플레이어의 24시간 시스템 설정
+
+# main.c:622
+en 24 h
+tr 24시간
+
+# main.c:622
+en 12 h
+tr 12시간
+
+# main.c:623
+en Clock
+tr 시계
+
+# main.c:626
+en Day of the week
+tr 요일
+
+# main.c:626
+en The player's own weekday name after the date.
+tr 날짜 뒤에 플레이어 자체의 요일 이름을 표시합니다.
+
+# main.c:630
+en AM/PM
+tr 오전/오후
+
+# main.c:630
+en In 12 h mode; on the lock screen it moves to the date line when the time has seconds.
+tr 12시간 모드에서. 시간에 초가 있으면 잠금화면에서는 날짜 줄로 이동합니다.
+
+# main.c:636
+en Seconds on the lock screen
+tr 잠금화면에 초 표시
+
+# main.c:636
+en The lock screen's clock shows the seconds.
+tr 잠금화면 시계에 초가 표시됩니다.
+
+# main.c:639
+en Seconds in the status bar
+tr 상태 표시줄에 초 표시
+
+# main.c:640
+en Uses more battery: the status bar is redrawn every second while the screen is on (the player's own clock is redrawn every 5 seconds).
+tr 배터리 소모가 늘어납니다: 화면이 켜져 있는 동안 상태 표시줄을 매초 다시 그립니다(플레이어 자체 시계는 5초마다).
+
+# main.c:650
+en Status bar: %s. Lock screen: %s, %s.
+tr 상태 표시줄: %s. 잠금화면: %s, %s.
+
+# main.c:651
+en each clock face's own date
+tr 각 시계 얼굴의 날짜
+
+# main.c:660
+en Never
+tr 끄지 않음
+
+# main.c:662
+en %d min
+tr %d분
+
+# main.c:663
+en %d h
+tr %d시간
+
+# main.c:669
+en Screen off
+tr 화면 꺼짐
+
+# main.c:670
+en How long the screen stays on without a touch or a key. "The player's setting" is the Backlight time of the player's own settings (30 s to 2 min); the player checks every 5 seconds. On the charger: while a charger or a computer powers the player.
+tr 터치나 키 입력 없이 화면이 켜져 있는 시간입니다. '플레이어 설정'은 플레이어 자체 설정의 백라이트 시간(30초~2분)입니다. 플레이어는 5초마다 확인합니다. 충전 중: 충전기나 컴퓨터가 플레이어에 전원을 공급하는 동안.
+
+# main.c:673
+en On battery
+tr 배터리
+
+# main.c:673
+en On the charger
+tr 충전 중
+
+# main.c:684
+en Never on battery: the screen stays on until the power key turns it off, which drains the battery.
+tr 배터리에서 끄지 않음: 전원 키로 끌 때까지 화면이 켜져 있어 배터리가 소모됩니다.
+
+# main.c:691
+en Not recommended features
+tr 권장하지 않는 기능
+
+# main.c:692
+en These change how the player works in ways most owners do not want. They are not recommended for general use: switch one on only if you know you need it.
+tr 이 기능들은 대부분의 사용자가 원하지 않는 방식으로 플레이어의 동작을 바꿉니다. 일반적인 사용에는 권장하지 않습니다. 꼭 필요한 경우에만 켜십시오.
+
+# main.c:700
+en Touch limits
+tr 터치 한계값
+
+# main.c:703
+en %s Factory %d%s%s.
+tr %s 공장값 %d%s%s.
+
+# main.c:725
+en Factory values
+tr 공장값
+
+# main.c:730
+en Player font
+tr 플레이어 글꼴
+
+# main.c:731
+en Read the player to see its font.
+tr 글꼴을 보려면 플레이어를 읽으십시오.
+
+# main.c:732
+en Factory font (Microsoft YaHei, all languages).
+tr 공장 글꼴 (Microsoft YaHei, 모든 언어).
+
+# main.c:733
+en Custom font on trial, confirmed after a minute of use.
+tr 사용자 글꼴 시험 중이며, 1분 동안 사용하면 확정됩니다.
+
+# main.c:733
+en Custom font installed.
+tr 사용자 글꼴이 설치되었습니다.
+
+# main.c:735
+en Drop a .ttf or .otf file onto the window to use it for all text on the player.
+tr .ttf 또는 .otf 파일을 창에 끌어다 놓으면 플레이어의 모든 텍스트에 사용됩니다.
+
+# main.c:736
+en Factory reset
+tr 공장 초기화
+
+# main.c:744
+en Home screen
+tr 홈 화면
+
+# main.c:745
+en Drag icons to swap places. Empty slots stay where you leave them. Settings always stays on the home screen.
+tr 아이콘을 끌어서 위치를 바꾸십시오. 빈 칸은 놓아 둔 자리에 남습니다. 설정은 항상 홈 화면에 남습니다.
+
+# main.c:757
+en Empty
+tr 빈 칸
+
+# main.c:761
+en Hide
+tr 숨기기
+
+# main.c:769
+en Hidden icons. Drag onto a slot, or click to fill the first empty slot.
+tr 숨겨진 아이콘입니다. 칸으로 끌어 놓거나, 클릭하면 첫 번째 빈 칸을 채웁니다.
+
+# main.c:769
+en No hidden icons.
+tr 숨겨진 아이콘이 없습니다.
+
+# main.c:799, main.c:925
+en Factory order
+tr 공장 순서
+
+# main.c:836
+en Unknown encoding
+tr 알 수 없는 인코딩
+
+# main.c:896
+en Code page editor
+tr 코드 페이지 편집기
+
+# main.c:897
+en Drag an encoding from the left onto a row to replace it, or select a row and click an arrow. Drag a row on the right to reorder.
+tr 왼쪽의 인코딩을 행으로 끌어 놓아 바꾸거나, 행을 선택하고 화살표를 클릭하십시오. 오른쪽의 행을 끌어서 순서를 바꿉니다.
+
+# main.c:902
+en Fallback order  /  Row %02d
+tr 대체 순서  /  %02d행
+
+# main.c:903
+en Available encodings
+tr 사용 가능한 인코딩
+
+# main.c:917, main.c:1104, main.c:1316
+en Move up
+tr 위로 이동
+
+# main.c:919, main.c:1106, main.c:1318
+en Move down
+tr 아래로 이동
+
+# main.c:922
+en Undo my changes
+tr 내 변경 사항 취소
+
+# main.c:927
+en Old ID3v1 and ANSI ID3v2 tags need a code page to display their letters. Unicode tags always show correctly.
+tr 오래된 ID3v1 태그와 ANSI ID3v2 태그는 문자를 표시하려면 코드 페이지가 필요합니다. 유니코드 태그는 항상 올바르게 표시됩니다.
+
+# main.c:928
+en The player uses the first encoding that reads the whole title. The factory list starts with Chinese and contains only Asian encodings.
+tr 플레이어는 제목 전체를 읽을 수 있는 첫 번째 인코딩을 사용합니다. 공장 목록은 중국어로 시작하며 아시아 인코딩만 들어 있습니다.
+
+# main.c:929
+en Put the encodings of your language first, then write to the player. European encodings accept almost any text, so old Chinese, Japanese or Korean tags may then display incorrectly. 'Factory order' restores the original order.
+tr 자신의 언어 인코딩을 앞에 두고 플레이어에 쓰십시오. 유럽 인코딩은 거의 모든 텍스트를 받아들이므로 오래된 중국어, 일본어, 한국어 태그가 잘못 표시될 수 있습니다. '공장 순서'은(는) 원래 순서로 되돌립니다.
+
+# main.c:1003
+en Player language
+tr 플레이어 언어
+
+# main.c:1011
+en The player's Language menu always has 11 languages. Drag a language from the left onto a row to put it there, or select a row and click an arrow; the language it replaces leaves the list. Drag a row, or use the buttons, to change the order. English, Chinese, Japanese and Korean stay in their rows, because the player treats those rows differently. Click a circle to choose the language the player starts in. The player program does not change.
+tr 플레이어의 언어 메뉴에는 항상 11개 언어가 있습니다. 왼쪽의 언어를 행으로 끌어 놓으면 그 행에 들어갑니다. 또는 행을 선택하고 화살표를 클릭합니다. 대체된 언어는 목록에서 빠집니다. 행을 끌거나 버튼을 사용해 순서를 바꿀 수 있습니다. 영어, 중국어, 일본어, 한국어는 제자리에 남습니다. 플레이어가 이 행들을 다르게 처리하기 때문입니다. 원을 클릭하면 플레이어가 시작할 때의 언어를 고를 수 있습니다. 플레이어 프로그램은 바뀌지 않습니다.
+
+# main.c:1021
+en Language list  /  Row %02d
+tr 언어 목록  /  %02d행
+
+# main.c:1022
+en Available languages
+tr 사용할 수 있는 언어
+
+# main.c:1071, main.c:1075
+en fixed
+tr 고정
+
+# main.c:1112
+en Set on the player
+tr 플레이어에 설정
+
+# main.c:1114
+en Factory list
+tr 공장 목록
+
+# main.c:1258
+en EQ presets
+tr EQ 프리셋
+
+# main.c:1261
+en The player's EQ menu: seven presets and Custom 1-3. Select one to edit it on the right. Drag a preset, or use the buttons, to change their order; Custom 1-3 stay at the end. 'Write to player' puts the changes on the player.
+tr 플레이어의 EQ 메뉴: 프리셋 7개와 Custom 1-3. 하나를 선택하면 오른쪽에서 편집할 수 있습니다. 프리셋을 끌거나 버튼을 사용하여 순서를 바꾸십시오. Custom 1-3은 항상 끝에 있습니다. '플레이어에 쓰기'를 누르면 변경 사항이 플레이어에 적용됩니다.
+
+# main.c:1265
+en The preset names could not be read from the player: names and order cannot be changed now.
+tr 플레이어에서 프리셋 이름을 읽을 수 없습니다. 지금은 이름과 순서를 바꿀 수 없습니다.
+
+# main.c:1275, main.c:1385
+en Custom %d
+tr Custom %d
+
+# main.c:1324
+en Factory EQ
+tr 공장 EQ
+
+# main.c:1393
+en Name (empty: the factory name, in every language of the player):
+tr 이름 (비우면: 플레이어의 모든 언어에서 공장 이름):
+
+# main.c:1480
+en A preset gets no headroom: a band above 0 dB can clip loud music. Prefer cuts.
+tr 프리셋에는 헤드룸이 없습니다. 0 dB를 넘는 밴드는 큰 음악에서 클리핑될 수 있습니다. 감쇠를 권장합니다.
+
+# main.c:1482
+en Custom curves use the player's fixed bands; the player's own EQ editor changes them too.
+tr Custom 곡선은 플레이어의 고정 밴드를 사용합니다. 플레이어 자체 EQ 편집기로도 바뀝니다.
+
+# main.c:1651
+en %s  /  %s
+tr %s  /  %s
+
+# main.c:1651
+en Replace row
+tr 행 바꾸기
+
+# main.c:1651
+en Move row
+tr 행 이동
+
+# main.c:1677
+en Player found
+tr 플레이어를 찾았습니다
+
+# main.c:1678, main.c:1682
+en Reading over USB
+tr USB로 읽는 중
+
+# main.c:1678
+en USB detected
+tr USB 감지됨
+
+# main.c:1681
+en Working
+tr 작업 중
+
+# main.c:1682
+en Job in progress
+tr 작업 진행 중
+
+# main.c:1685
+en M3 Pro connected
+tr M3 Pro 연결됨
+
+# main.c:1689
+en Not connected
+tr 연결되지 않음
+
+# main.c:1690
+en Waiting for USB
+tr USB 대기 중
+
+# main.c:1736, main.c:1740, main.c:1747
+en Pages
+tr 페이지
+
+# main.c:1741
+en Language & code pages
+tr 언어 및 코드 페이지
+
+# main.c:1747
+en Close
+tr 닫기
+
+# main.c:1763
+en Row %d is empty. Every row needs an encoding name.
+tr %d행이 비어 있습니다. 모든 행에 인코딩 이름이 필요합니다.
+
+# main.c:1764
+en Row %d: "%s" is not an encoding the player knows.
+tr %d행: "%s"은(는) 플레이어가 아는 인코딩이 아닙니다.
+
+# main.c:1768
+en Changes not yet written
+tr 아직 쓰지 않은 변경 사항
+
+# main.c:1768
+en Full backup required
+tr 전체 백업 필요
+
+# main.c:1769
+en Language changes not yet set: 'Set on the player' on the Language page
+tr 언어 변경이 아직 적용되지 않았습니다: 언어 페이지의 '플레이어에 설정'
+
+# main.c:1770
+en No pending changes
+tr 대기 중인 변경 사항 없음
+
+# main.c:1770
+en Read the player to compare settings
+tr 설정을 비교하려면 플레이어를 읽으십시오
+
+# main.c:1777, main.c:1793
+en Undo all changes
+tr 모든 변경 사항 취소
+
+# main.c:1777, main.c:1796, main.c:2014
+en Write to player
+tr 플레이어에 쓰기
+
+# main.c:1830
+en Language of m3pfix
+tr m3pfix 언어
+
+# main.c:1830
+en The player's own menu language is set on the Language page.
+tr 플레이어 자체의 메뉴 언어는 언어 페이지에서 설정합니다.
+
+# main.c:1923
+en Before anything else, m3pfix makes a full backup of your player.
+tr m3pfix는 무엇보다 먼저 플레이어의 전체 백업을 만듭니다.
+
+# main.c:1924
+en It copies the whole memory of the player (every NAND partition and /data) into a zip file on this PC, in m3pfix-data\\backups. It only reads: nothing on the player changes. It takes about a minute and a half; keep the player connected until it is done.
+tr 플레이어의 전체 메모리(모든 NAND 파티션과 /data)를 이 PC의 m3pfix-data\\backups에 있는 zip 파일로 복사합니다. 읽기만 하므로 플레이어에서는 아무것도 바뀌지 않습니다. 약 1분 30초가 걸리며, 끝날 때까지 플레이어를 연결해 두십시오.
+
+# main.c:1927
+en Until this backup exists, m3pfix changes nothing on the player. With it, the player can always be brought back to the state it is in now.
+tr 이 백업이 있을 때까지 m3pfix는 플레이어에서 아무것도 변경하지 않습니다. 백업이 있으면 플레이어를 언제든지 지금 상태로 되돌릴 수 있습니다.
+
+# main.c:1939
+en Your M3 Pro is connected
+tr M3 Pro가 연결되었습니다
+
+# main.c:1946
+en Start the full backup
+tr 전체 백업 시작
+
+# main.c:1947
+en Not now
+tr 나중에
+
+# main.c:1952
+en Full backup in progress
+tr 전체 백업 진행 중
+
+# main.c:1953
+en Full backup complete
+tr 전체 백업 완료
+
+# main.c:1953
+en Full backup failed
+tr 전체 백업 실패
+
+# main.c:1956
+en m3pfix is copying the whole memory of the player (every NAND partition and /data) into a zip file on this PC. It only reads: nothing on the player changes.
+tr m3pfix가 플레이어의 전체 메모리(모든 NAND 파티션과 /data)를 이 PC의 zip 파일로 복사하고 있습니다. 읽기만 하므로 플레이어에서는 아무것도 바뀌지 않습니다.
+
+# main.c:1958
+en Do not unplug the player and do not close m3pfix until it is done. It takes about a minute and a half.
+tr 끝날 때까지 플레이어를 분리하거나 m3pfix를 닫지 마십시오. 약 1분 30초가 걸립니다.
+
+# main.c:1962
+en The whole player is saved in m3pfix-data\\backups\\%s on this PC. The other controls are unlocked now.
+tr 플레이어 전체가 이 PC의 m3pfix-data\\backups\\%s에 저장되었습니다. 이제 다른 컨트롤의 잠금이 해제되었습니다.
+
+# main.c:1964
+en Keep this file: with it the player can be brought back to this state.
+tr 이 파일을 보관하십시오. 이 파일로 플레이어를 이 상태로 되돌릴 수 있습니다.
+
+# main.c:1967
+en The backup did not finish and its file was deleted. The player was not changed. Check the cable and ADB, then press "Full backup (zip)" on the Player page.
+tr 백업이 완료되지 않아 파일을 삭제했습니다. 플레이어는 변경되지 않았습니다. 케이블과 ADB를 확인한 다음 플레이어 페이지에서 "전체 백업 (zip)"을 누르십시오.
+
+# main.c:1996
+en %d %%  -  partition %d of %d (%s)  -  %llu of %llu MB  -  %d:%02d
+tr %d %%  -  파티션 %d/%d (%s)  -  %llu/%llu MB  -  %d:%02d
+
+# main.c:1999
+en %d %%  -  %s  -  %d:%02d
+tr %d %%  -  %s  -  %d:%02d
+
+# main.c:2003
+en OK
+tr 확인
+
+# main.c:2014, main.c:2047
+en Write and restart
+tr 쓰기 및 다시 시작
+
+# main.c:2015
+en The player will stop. The code pages, fixes, touch limits and home order are written and checked. If the check fails, the old bytes are put back automatically.\n\nDo not unplug the cable until the log says it is done.\n\nThe player saves settings only when switched off normally. Changes since the last power-off will be lost. If you changed any settings, switch the player off and on first.
+tr 플레이어가 정지합니다. 코드 페이지, 수정, 터치 한계값과 홈 화면 순서를 쓰고 확인합니다. 확인에 실패하면 이전 바이트가 자동으로 복원됩니다.\n\n로그에 완료되었다고 표시될 때까지 케이블을 분리하지 마십시오.\n\n플레이어는 정상적으로 전원을 끌 때만 설정을 저장합니다. 마지막으로 전원을 끈 이후의 변경 사항은 사라집니다. 설정을 변경했다면 먼저 플레이어 전원을 껐다가 다시 켜십시오.
+
+# main.c:2020
+en Turn permanent ADB off
+tr 영구 ADB 끄기
+
+# main.c:2020
+en Turn permanent ADB on
+tr 영구 ADB 켜기
+
+# main.c:2021
+en Turn off
+tr 끄기
+
+# main.c:2021
+en Turn on
+tr 켜기
+
+# main.c:2022
+en The boot script is removed. After the next restart, ADB needs the 10-tap trick again.
+tr 부팅 스크립트가 제거됩니다. 다음에 다시 시작한 후에는 ADB를 켜려면 다시 10번 탭해야 합니다.
+
+# main.c:2023
+en A small boot script switches USB ADB on at every start, as the 10-tap trick does. Factory scripts are unchanged. Turning it off removes the script.
+tr 작은 부팅 스크립트가 10번 탭과 마찬가지로 시작할 때마다 USB ADB를 켭니다. 공장 스크립트는 변경되지 않습니다. 끄면 스크립트가 제거됩니다.
+
+# main.c:2026
+en Restart
+tr 다시 시작
+
+# main.c:2027
+en The player reboots. Without permanent ADB, enable ADB again afterwards to make further changes.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr 플레이어가 재부팅됩니다. 영구 ADB가 없으면 이후 추가로 변경하려면 ADB를 다시 켜야 합니다.\n\n마지막으로 정상적으로 전원을 끈 이후에 변경한 설정은 사라집니다. 플레이어는 전원을 끌 때만 설정을 저장합니다.
+
+# main.c:2031
+en Factory font reset
+tr 공장 글꼴 복원
+
+# main.c:2031
+en Restore
+tr 복원
+
+# main.c:2032
+en The configuration is pointed at the factory font again, any custom font is deleted and the player reboots.\n\nSettings changed since the last normal power-off are lost.
+tr 설정이 다시 공장 글꼴을 가리키도록 바뀌고, 사용자 글꼴은 삭제되며, 플레이어가 재부팅됩니다.\n\n마지막으로 정상적으로 전원을 끈 이후에 변경한 설정은 사라집니다.
+
+# main.c:2036
+en Use this font on the player
+tr 이 글꼴을 플레이어에서 사용
+
+# main.c:2036
+en Install
+tr 설치
+
+# main.c:2037
+en %s, %.1f MB\nAccented Latin %d/%d, Cyrillic %d/%d, Greek %d/%d, Chinese/Japanese/Korean %d/%d.\n\nMissing letters appear empty in song titles and menus. The font goes to the data partition and the player reboots. If the player does not start with the font, the boot script restores the factory font.\n\nSettings changed since the last normal power-off are lost.
+tr %s, %.1f MB\n악센트 라틴 문자 %d/%d, 키릴 문자 %d/%d, 그리스 문자 %d/%d, 한중일 문자 %d/%d.\n\n없는 문자는 노래 제목과 메뉴에서 빈칸으로 표시됩니다. 글꼴은 데이터 파티션에 저장되고 플레이어가 재부팅됩니다. 플레이어가 이 글꼴로 시작되지 않으면 부팅 스크립트가 공장 글꼴을 복원합니다.\n\n마지막으로 정상적으로 전원을 끈 이후에 변경한 설정은 사라집니다.
+
+# main.c:2047
+en Write the language list
+tr 언어 목록 쓰기
+
+# main.c:2048
+en The player stops, the language texts are put into their places in its list, and it restarts. The first time, the factory language folders are copied on the player (about 1 MB), so that the factory list can always be put back.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr 플레이어가 멈추고 각 언어의 텍스트가 목록의 자리에 들어간 뒤 다시 시작합니다. 처음에는 공장 언어 폴더를 플레이어에 복사하여(약 1 MB) 언제든지 공장 목록으로 되돌릴 수 있게 합니다.\n\n마지막 정상 종료 이후 바꾼 설정은 사라집니다. 플레이어는 전원을 끌 때만 설정을 저장합니다.
+
+# main.c:2056
+en It starts in %s.
+tr 시작 언어: %s.
+
+# main.c:2059
+en Change the player's language
+tr 플레이어 언어 변경
+
+# main.c:2059
+en Change and restart
+tr 변경 후 다시 시작
+
+# main.c:2060
+en The player stops, its menu language is set to %s, and it restarts in it.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr 플레이어가 정지하고, 메뉴 언어가 %s(으)로 설정된 다음, 그 언어로 다시 시작됩니다.\n\n마지막으로 정상적으로 전원을 끈 이후에 변경한 설정은 사라집니다. 플레이어는 전원을 끌 때만 설정을 저장합니다.
+
+# main.c:2100
+en Write only
+tr 쓰기만
+
+# main.c:2101
+en Cancel
+tr 취소
+
+# mods.c:951
+en Keep ADB in file transfer mode
+tr 파일 전송 모드에서 ADB 유지
+
+# mods.c:952
+en File transfer (mass storage) keeps ADB on. The player then shows up with the ADB USB id 18d1:d002 in this mode too.
+tr 파일 전송(대용량 저장 장치)에서도 ADB가 켜져 있습니다. 이 모드에서도 플레이어가 ADB USB ID 18d1:d002로 표시됩니다.
+
+# mods.c:955
+en Keep the lock-screen picture
+tr 잠금 화면 사진 유지
+
+# mods.c:956
+en A custom lock-screen picture is no longer reset to the theme default when the SD card is unmounted (around sleep).
+tr SD 카드가 마운트 해제될 때(절전 전후) 사용자 잠금 화면 사진이 더 이상 테마 기본값으로 초기화되지 않습니다.
+
+# mods.c:959
+en Recognise UTF-8 tags
+tr UTF-8 태그 인식
+
+# mods.c:960
+en Tags already in UTF-8 (M4A, FLAC, ID3v2.4) are shown as they are, not converted again as old code page tags (which garbled accented letters).
+tr 이미 UTF-8인 태그(M4A, FLAC, ID3v2.4)는 그대로 표시되며, 오래된 코드 페이지 태그처럼 다시 변환되지 않습니다(이 변환 때문에 악센트 문자가 깨졌습니다).
+
+# mods.c:963
+en Room below the last list item
+tr 마지막 항목 아래 여백
+
+# mods.c:964
+en Lists scroll one empty row further, so the last item is no longer at the bottom edge of the screen. Picker wheels are unchanged.
+tr 목록이 빈 행 하나만큼 더 스크롤되므로 마지막 항목이 더 이상 화면 아래쪽 가장자리에 붙지 않습니다. 선택 휠은 변경되지 않습니다.
+
+# mods.c:967
+en Letter bar follows the finger
+tr 문자 막대가 손가락을 따라감
+
+# mods.c:968
+en Dragging on the letter bar at the right edge of the lists jumps to the letter under the finger, not one letter per 10 px of movement.
+tr 목록 오른쪽 가장자리의 문자 막대를 끌면 10 px 이동마다 한 글자씩이 아니라 손가락 아래의 문자로 바로 이동합니다.
+
+# mods.c:971
+en Letter bar: highlight and slider
+tr 문자 막대: 강조 표시와 슬라이더
+
+# mods.c:972
+en The letters of the items on screen are highlighted on the letter bar, and a green slider at the edge shows the position and size of the view in the list.
+tr 화면에 보이는 항목의 문자가 문자 막대에 강조 표시되고, 가장자리의 녹색 슬라이더가 목록에서 현재 보기의 위치와 크기를 보여 줍니다.
+
+# mods.c:975
+en Letters for folders
+tr 폴더용 문자
+
+# mods.c:976
+en In the file browser, folders use their first letter for the letter bar and its big letter, instead of always '#'.
+tr 파일탐색에서 폴더가 항상 '#' 대신 첫 글자를 문자 막대와 큰 문자에 사용합니다.
+
+# mods.c:979
+en SD card: wait and retry longer
+tr SD 카드: 더 오래 대기 및 재시도
+
+# mods.c:980
+en After a card insert the player waits 1 s instead of 0.2 s, and after waking it retries the mount for about 3 s instead of 0.25 s.
+tr 카드를 넣은 후 플레이어가 0.2 s 대신 1 s 동안 기다리고, 절전 해제 후 마운트를 0.25 s 대신 약 3 s 동안 재시도합니다.
+
+# mods.c:983
+en Resume: read the saved song once
+tr 이어 재생: 저장된 곡을 한 번만 읽기
+
+# mods.c:984
+en The resume point is deleted right after it is read at power-on, so a song that hangs on resume cannot hang every start. A normal power-off saves a new one.
+tr 이어 재생 지점은 전원을 켤 때 읽은 직후 삭제되므로, 이어 재생 시 멈추는 곡이 매번 시작을 멈추게 할 수 없습니다. 정상적으로 전원을 끄면 새 지점이 저장됩니다.
+
+# mods.c:987
+en Seek: stop waiting after 10 s
+tr 탐색: 10 s 후 대기 중단
+
+# mods.c:988
+en A seek (resume position or seek bar) waited forever for the decoder; now it gives up after 10 s, so a file whose seek never ends cannot freeze playback.
+tr 탐색(이어 재생 위치 또는 탐색 막대)은 디코더를 무한정 기다렸지만, 이제 10 s 후 포기하므로 탐색이 끝나지 않는 파일이 재생을 멈추게 할 수 없습니다.
+
+# mods.c:991
+en Stop after 5 unplayable files
+tr 재생할 수 없는 파일 5개 후 정지
+
+# mods.c:992
+en Five unplayable files in a row stop playback also while the play screen is open; before, it kept skipping through the whole list.
+tr 재생할 수 없는 파일이 연속으로 5개이면 재생 화면이 열려 있을 때도 재생이 정지합니다. 이전에는 목록 전체를 계속 건너뛰었습니다.
+
+# mods.c:995
+en USB during a scan: no endless wait
+tr 스캔 중 USB: 무한 대기 없음
+
+# mods.c:996
+en Plugging in USB while the library is scanned can no longer freeze the player: the wait for the scanner checks every second whether the scan has ended.
+tr 라이브러리 스캔 중에 USB를 연결해도 더 이상 플레이어가 멈추지 않습니다. 스캐너 대기 중에 스캔이 끝났는지 1초마다 확인합니다.
+
+# mods.c:999
+en Touch turns the screen on
+tr 터치로 화면 켜기
+
+# mods.c:1000
+en Screen off while playing: a touch turns it on like the power key (not from deep sleep); the rest of that swipe is ignored, so it cannot change the volume or the song.
+tr 재생 중 화면이 꺼져 있을 때: 터치하면 전원 키처럼 화면이 켜집니다(딥 슬립에서는 제외). 그 스와이프의 나머지는 무시되므로 볼륨이나 곡이 바뀌지 않습니다.
+
+# mods.c:1003
+en Tap to cancel a library update
+tr 탭하여 라이브러리 업데이트 취소
+
+# mods.c:1004
+en While the media library is updated, a tap on the 'Updating' box stops the update; the songs found so far are kept, and 'Update now' scans again.
+tr 미디어 라이브러리 업데이트 중에 '업데이트중' 상자를 탭하면 업데이트가 중지됩니다. 지금까지 찾은 곡은 유지되며, '지금 업데이트'로 다시 스캔합니다.
+
+# mods.c:1007
+en Custom EQ: no fixed 12 dB cut
+tr Custom EQ: 고정 12 dB 감쇠 없음
+
+# mods.c:1008
+en A Custom EQ lowered the sound by 12 dB even with flat bands; now it lowers it only by the largest boost, so a curve without boosts keeps the full level and boosts still cannot clip.
+tr Custom EQ는 밴드가 평탄해도 소리를 12 dB 낮췄습니다. 이제 가장 큰 부스트만큼만 낮추므로 부스트가 없는 곡선은 원래 레벨을 유지하고, 부스트가 있어도 클리핑되지 않습니다.
+
+# mods.c:1010
+en Gapless: no pause between tracks
+tr Gapless: 트랙 사이 끊김 없음
+
+# mods.c:1011
+en With Gapless on (Play settings), the next track starts right after the last sample of the current one when both have the same format (another sample rate starts the normal way, with the DAC set up for it), and no track loses its last moment. Also from the last entry of a cue sheet to the next file, and MP3 (LAME/Xing header) and AAC M4A files (iTunSMPB or edit list) lose the encoder's silence at their start and end. A sample-rate change and DSD still pause briefly.
+tr Gapless를 켜면(재생 설정) 두 트랙의 형식이 같을 때 다음 트랙이 현재 트랙의 마지막 샘플 직후에 시작되며(샘플레이트가 다르면 DAC를 그에 맞게 설정하여 일반적인 방식으로 시작), 어떤 트랙도 마지막 순간을 잃지 않습니다. 큐 시트의 마지막 항목에서 다음 파일로 넘어갈 때도 마찬가지이며, MP3(LAME/Xing 헤더) 및 AAC M4A 파일(iTunSMPB 또는 edit list)은 시작과 끝의 인코더 무음이 제거됩니다. 샘플레이트 변경과 DSD는 여전히 잠깐 멈춥니다.
+
+# mods.c:1013
+en Cue sheets: every EAC layout
+tr 큐 시트: 모든 EAC 레이아웃
+
+# mods.c:1014
+en Cue sheets with one file per track (EAC 'Multiple WAV Files With Gaps (Noncompliant)', 'With Corrected Gaps', 'With Left Out Gaps') play as their tracks, like 'Single WAV File' sheets. A file named with another extension (.wav for .flac) is found too. Files a sheet covers are not played twice; a sheet with a missing file is ignored and its files play as plain files.
+tr 트랙마다 파일이 하나인 큐 시트(EAC 'Multiple WAV Files With Gaps (Noncompliant)', 'With Corrected Gaps', 'With Left Out Gaps')도 'Single WAV File' 시트처럼 트랙별로 재생됩니다. 다른 확장자로 적힌 파일(.flac 대신 .wav)도 찾습니다. 시트에 포함된 파일은 두 번 재생되지 않으며, 파일이 없는 시트는 무시되고 그 파일들은 일반 파일로 재생됩니다.
+
+# mods.c:1016
+en Cue sheets as folders
+tr 큐 시트를 폴더로
+
+# mods.c:1017
+en In the file browser a cue sheet is one folder row beside the audio files, instead of its tracks at the end of the list. Tapping it lists its tracks, and a track plays on through the sheet only; tapping an audio file plays the folder's files as they are, so nothing plays twice. Marked sheet rows add their tracks to favourites and play lists.
+tr 파일탐색에서 큐 시트가 목록 끝에 트랙으로 나열되는 대신 오디오 파일 옆에 폴더 행 하나로 표시됩니다. 탭하면 트랙 목록이 표시되고, 트랙은 시트 안에서만 이어서 재생됩니다. 오디오 파일을 탭하면 폴더의 파일이 그대로 재생되므로 두 번 재생되는 것은 없습니다. 선택한 시트 행은 해당 트랙을 즐겨찾기와 재생 리스트에 추가합니다.
+
+# mods.c:1019
+en Save every setting without a power-off
+tr 전원을 끄지 않아도 모든 설정 저장
+
+# mods.c:1020
+en Changed settings (play and system settings, volume, play mode, Bluetooth) are saved 5 to 10 seconds after the last change, so a restart or a flat battery does not lose them; before, many were saved only when leaving the menu or at a normal power-off. Auto update (media library) is saved at the tap.
+tr 변경한 설정(재생 및 시스템 설정, 볼륨, 재생 모드, 블루투스)이 마지막 변경 후 5~10초 뒤에 저장되므로 다시 시작하거나 배터리가 방전되어도 사라지지 않습니다. 이전에는 많은 설정이 메뉴를 나갈 때나 정상적으로 전원을 끌 때만 저장되었습니다. 자동 업데이트(미디어 라이브러리)는 탭하는 즉시 저장됩니다.
+
+# mods.c:1022
+en Track numbers in cue sheets
+tr 큐 시트의 트랙 번호
+
+# mods.c:1023
+en The file browser shows each cue sheet track with its track number before the title ("01 Title"). Only the list row changes, not the title on the Now Playing screen.
+tr 파일탐색에서 각 큐 시트 트랙의 제목 앞에 트랙 번호가 표시됩니다("01 Title"). 목록 행만 바뀌며 재생 중 화면의 제목은 바뀌지 않습니다.
+
+# mods.c:1025
+en No delete on the player
+tr 플레이어에서 삭제 불가
+
+# mods.c:1026
+en The player cannot delete files: the Delete buttons of the file browser, M3U lists and the Now Playing screen are gone. Removing songs from favourites, play lists and the library, and formatting the card in Settings, still work.
+tr 플레이어에서 파일을 삭제할 수 없습니다. 파일탐색, M3U 리스트, 재생 중 화면의 삭제 버튼이 없어집니다. 즐겨찾기, 재생 리스트, 라이브러리에서 곡을 제거하는 것과 설정에서 카드를 포맷하는 것은 계속 가능합니다.
+
+# mods.c:1028
+en Taps at the bottom edge
+tr 아래쪽 가장자리 탭
+
+# mods.c:1029
+en A touch in the bottom 17 pixels of the screen started the 'swipe up to Home' and never reached a button, so the buttons of the bulk management bar took many taps. Now every tap there reaches its button, and a swipe up from the bottom edge still goes Home.
+tr 화면 아래쪽 17픽셀 안의 터치는 '위로 스와이프하여 홈으로'를 시작하고 버튼에 전달되지 않아, 일괄 관리 막대의 버튼을 여러 번 탭해야 했습니다. 이제 그곳의 모든 탭이 해당 버튼에 전달되며, 아래쪽 가장자리에서 위로 스와이프하면 여전히 홈으로 이동합니다.
+
+# mods.c:1031
+en No swipe up to Home
+tr 위로 스와이프하여 홈으로 이동 안 함
+
+# mods.c:1032
+en Swiping up from the bottom edge of the screen no longer goes to the Home screen (the Now Playing screen keeps its own swipes). Without B12 this also lets every tap at the bottom edge reach its button.
+tr 화면 아래쪽 가장자리에서 위로 스와이프해도 더 이상 홈 화면으로 이동하지 않습니다(재생 중 화면은 자체 스와이프를 유지). B12가 없어도 이 설정으로 아래쪽 가장자리의 모든 탭이 해당 버튼에 전달됩니다.
+
+# mods.c:1034
+en Player log: written at once, kept
+tr 플레이어 로그: 즉시 기록, 보존
+
+# mods.c:1035
+en The player's log (/data/userfs/app.log) reaches the file within 5 seconds instead of in 4 KB chunks, and when it passes 1 MB it is renamed to app.log.1 instead of deleted, so the last megabyte before it is kept.
+tr 플레이어의 로그(/data/userfs/app.log)가 4 KB 단위가 아니라 5초 이내에 파일에 기록되며, 1 MB를 넘으면 삭제되는 대신 app.log.1로 이름이 바뀌므로 그 직전의 마지막 1 MB가 보존됩니다.
+
+# mods.c:1037
+en Say when a cover is too large
+tr 커버가 너무 클 때 알림
+
+# mods.c:1038
+en The player skips a cover embedded in an M4A file when it is larger than 1.5 MB, and showed the default cover (or nothing better, when the folder's picture is too large to load) as if the song had none. Now it shows a picture that says 'Embedded cover too large'.
+tr 플레이어는 M4A 파일에 포함된 커버가 1.5 MB보다 크면 건너뛰고, 곡에 커버가 없는 것처럼 기본 커버를 표시했습니다(폴더의 사진이 너무 커서 불러올 수 없을 때는 그보다 나은 것이 없음). 이제 'Embedded cover too large'라고 적힌 그림을 표시합니다.
+
+# mods.c:1040
+en Keep the clock at a restart
+tr 다시 시작할 때 시계 유지
+
+# mods.c:1041
+en During every restart or power-off FiiO's start script launches the player again; when it no longer finds its settings it set the clock to 2020-01-01, so the time was sometimes lost. Now the clock is kept.
+tr 다시 시작하거나 전원을 끌 때마다 FiiO의 시작 스크립트가 플레이어를 다시 실행하는데, 설정을 더 이상 찾지 못하면 시계를 2020-01-01로 설정했기 때문에 가끔 시간이 사라졌습니다. 이제 시계가 유지됩니다.
+
+# mods.c:1043
+en Bitrate in Track Info
+tr 트랙 정보의 비트레이트
+
+# mods.c:1044
+en Track Info shows the average bitrate next to the file size ("26.3MB  1411kbps"): file size by duration, so embedded pictures count too. A cue sheet track keeps only the size.
+tr 트랙 정보에서 파일 크기 옆에 평균 비트레이트가 표시됩니다("26.3MB  1411kbps"). 파일 크기를 재생 시간으로 나눈 값이므로 포함된 그림도 계산에 들어갑니다. 큐 시트 트랙은 크기만 표시됩니다.
+
+# mods.c:1046
+en Cover pictures: cover, folder, front first
+tr 커버 사진: cover, folder, front 우선
+
+# mods.c:1047
+en When a song has no embedded cover, the player looked for folder and cover pictures by a name that never matched, and showed whichever picture of the folder came first. Now a picture named folder, cover or front (any case, JPG, PNG or BMP) is preferred, after one named like the song.
+tr 곡에 포함된 커버가 없을 때 플레이어는 절대 일치하지 않는 이름으로 folder 및 cover 사진을 찾았고, 폴더에서 처음 나오는 사진을 표시했습니다. 이제 곡과 같은 이름의 사진 다음으로 folder, cover 또는 front라는 이름의 사진(대소문자 무관, JPG, PNG 또는 BMP)을 우선합니다.
+
+# mods.c:1049
+en ReplayGain
+tr ReplayGain
+
+# mods.c:1050
+en Plays every song at the level its ReplayGain tags ask for. The player reads such tags but never used them and has no setting for it; this adds a "ReplayGain" row at the end of Play settings: OFF (the start value), Album or Track. Works with the EQ and on every output; DSD is never changed.
+tr 모든 곡을 ReplayGain 태그가 요구하는 레벨로 재생합니다. 플레이어는 이런 태그를 읽지만 사용한 적이 없고 이에 대한 설정도 없습니다. 이 기능은 재생 설정 끝에 "ReplayGain" 행을 추가합니다: OFF(초기값), 앨범 또는 Track. EQ와 함께, 그리고 모든 출력에서 작동하며 DSD는 절대 변경되지 않습니다.
+
+# mods.c:1052
+en Shuffle: no skipped songs
+tr 셔플: 건너뛰는 곡 없음
+
+# mods.c:1053
+en In shuffle play with Gapless on, every gapless track change skipped a song of the shuffled order, and Previous on the first song made it play twice. Now every song of a round plays once, in order; the first song of a new round starts the normal way.
+tr Gapless를 켜고 셔플 재생할 때 gapless 트랙 전환마다 셔플 순서의 곡 하나를 건너뛰었고, 첫 곡에서 이전을 누르면 그 곡이 두 번 재생되었습니다. 이제 한 회차의 모든 곡이 순서대로 한 번씩 재생되며, 새 회차의 첫 곡은 일반적인 방식으로 시작됩니다.
+
+# mods.c:1055
+en Seek: the right place in MP3 and FLAC
+tr 탐색: MP3와 FLAC에서 정확한 위치
+
+# mods.c:1056
+en Seeking in an MP3 with a LAME/Xing header, or in a FLAC with a picture, landed too early (by almost a minute with a large cover, or inside the picture), so the clock ran past the end of the song. Now the seek lands where the bar says.
+tr LAME/Xing 헤더가 있는 MP3나 그림이 있는 FLAC에서 탐색하면 너무 앞쪽에 도달하여(큰 커버가 있으면 거의 1분, 또는 그림 내부), 시간 표시가 곡 끝을 넘어 계속 갔습니다. 이제 탐색이 막대가 가리키는 위치에 도달합니다.
+
+# mods.c:1058
+en Seek: no click in MP3
+tr 탐색: MP3에서 딸깍 소리 없음
+
+# mods.c:1059
+en After every seek in an MP3 the decoder made its first one or two frames from missing data, a burst of noise up to full volume. Now these frames are silent and the music fades in within 6 ms.
+tr MP3에서 탐색할 때마다 디코더가 처음 한두 프레임을 누락된 데이터로 만들어, 최대 볼륨까지의 잡음이 터졌습니다. 이제 이 프레임은 무음이며 음악은 6 ms 안에 페이드 인됩니다.
+
+# mods.c:1061
+en Covers: fast, never the old one
+tr 커버: 빠르게, 이전 커버 표시 안 함
+
+# mods.c:1062
+en After a track change the previous cover stayed on screen while the new one was decoded at full size. Now JPEG covers are decoded at a reduced size (2-10 times faster), the cover area turns black at once while a new cover loads (the default cover at once when there is none), a track from the same folder with the same picture keeps the cover on screen, and a track change stops a slow load at once.
+tr 트랙이 바뀐 후 새 커버를 원본 크기로 디코딩하는 동안 이전 커버가 화면에 남아 있었습니다. 이제 JPEG 커버를 줄인 크기로 디코딩하고(2~10배 빠름), 새 커버를 불러오는 동안 커버 영역이 즉시 검게 바뀌며(커버가 없으면 즉시 기본 커버), 같은 폴더의 같은 그림을 쓰는 트랙은 커버를 화면에 그대로 두고, 트랙을 바꾸면 느린 로딩이 즉시 중지됩니다.
+
+# mods.c:1064
+en Settings: Lock screen row
+tr 설정: 잠금화면 행
+
+# mods.c:1065
+en A fourth row in the Settings menu, under System settings, goes to the lock screen at once (as the power key does with Lockscreen clock on).
+tr 설정 메뉴의 시스템 설정 아래 네 번째 행으로, 바로 잠금화면으로 이동합니다(잠금화면 시계가 켜져 있을 때 전원 키처럼).
+
+# mods.c:1067
+en Resume paused
+tr 일시정지 상태로 재개
+
+# mods.c:1068
+en After a restart, with Resume mode (Play settings) on Song or Position, the interrupted song comes back at its place but paused: nothing plays until the play key.
+tr 재시작 후 메모리재생(재생 설정)이 음악 또는 위치로 설정되어 있으면 중단된 곡이 원래 위치로 돌아오지만 일시정지 상태입니다: 재생 키를 누를 때까지 아무것도 재생되지 않습니다.
+
+# mods.c:1070
+en Wake to Now Playing
+tr 깨울 때 재생 중 화면
+
+# mods.c:1071
+en While music plays, the screen comes back on Now Playing after the power key or the screen timeout turned it off (after the unlock swipe when the lock screen is on). Paused or stopped: as before.
+tr 음악이 재생 중이면 전원 키나 화면 시간 초과로 꺼진 화면이 재생 중 화면으로 다시 켜집니다(잠금화면이 켜져 있으면 잠금 해제 스와이프 후). 일시정지 또는 정지 상태: 이전과 같습니다.
+
+# mods.c:1087
+en Tap: most views
+tr 탭: 대부분의 화면
+
+# mods.c:1087
+en List rows, icons, text, sliders: most movement still a tap.
+tr 목록 행, 아이콘, 텍스트, 슬라이더: 탭으로 인정되는 최대 이동량.
+
+# mods.c:1088
+en Tap: settings, buttons
+tr 탭: 설정, 버튼
+
+# mods.c:1088
+en Settings rows and buttons: most movement still a tap.
+tr 설정 행과 버튼: 탭으로 인정되는 최대 이동량.
+
+# mods.c:1089
+en List scroll start
+tr 목록 스크롤 시작
+
+# mods.c:1089
+en Scrolls when up/down movement beats sideways by this much.
+tr 위/아래 이동이 옆 이동보다 이만큼 클 때 스크롤합니다.
+
+# mods.c:1090
+en Tap: file browser rows
+tr 탭: 파일탐색 행
+
+# mods.c:1090
+en File browser rows, scrolling titles, pictures, e-book: finger speed at release still a tap (0 = only a perfectly still finger).
+tr 파일탐색 행, 스크롤되는 제목, 사진, 전자 책: 손을 뗄 때 탭으로 인정되는 최대 손가락 속도(0 = 완전히 멈춘 손가락만).
+
+# mods.c:1215
+en (empty)
+tr (빈 칸)
+
+# mods.c:1215
+en Library
+tr 카테고리
+
+# mods.c:1215
+en Now playing
+tr 재생 중
+
+# mods.c:1215
+en File browser
+tr 파일탐색
+
+# mods.c:1215
+en Recorder
+tr 녹음
+
+# mods.c:1215
+en Settings
+tr 설정
+
+# mods.c:1215
+en E-book
+tr 전자 책
+
+# mods.c:1215
+en Calculator
+tr 계산자
+
+# mods.c:1215
+en Gallery
+tr 갤러리
+
+# mods.c:2015
+en Now Playing: title, artist, album
+tr 재생 중: 제목, 아티스트, 앨범
+
+# mods.c:2015
+en The title and the artist above the cover, the album under it; the screen also gets a 12 px margin at both edges.
+tr 제목과 아티스트는 커버 위에, 앨범은 아래에 표시됩니다. 화면 양쪽 가장자리에도 12 px 여백이 생깁니다.
+
+# mods.c:2017
+en Track Info: title, artist, album, genre
+tr 트랙 정보: 제목, 아티스트, 앨범, 장르
+
+# mods.c:2017
+en The rows of the Track Info screen (from the Now Playing menu).
+tr 트랙 정보 화면의 행(재생 중 화면의 메뉴에서 엶).
+
+# mods.c:2019
+en File browser: file and folder names
+tr 파일탐색: 파일 및 폴더 이름
+
+# mods.c:2019
+en The names in the file browser rows.
+tr 파일탐색 행의 이름.
+
+# mods.c:2020
+en Everywhere else
+tr 그 밖의 모든 곳
+
+# mods.c:2020
+en Every other single-line text field: menus, settings, picture and e-book titles.
+tr 그 밖의 모든 한 줄 텍스트 필드: 메뉴, 설정, 사진과 전자 책 제목.

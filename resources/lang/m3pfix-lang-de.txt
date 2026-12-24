@@ -1,0 +1,1755 @@
+# m3pfix window texts: German (de). Format: src/i18n.h; updated by research/tools/dev/i18n_catalog.py.
+# "en" is the English text (do not change it), "tr" its translation; \n is a line break.
+# Keep every %s, %d, %02d, ... in the same order; keep m3pfix, M3 Pro, ADB, FW1.1.1 and file names.
+
+# charsets.c:18
+en Factory setting (Chinese first)
+tr Werkseinstellung (Chinesisch zuerst)
+
+# charsets.c:19
+en As shipped by FiiO. Old tags in Chinese (GBK) show correctly; accented European letters usually do not.
+tr Wie von FiiO ausgeliefert. Alte Tags auf Chinesisch (GBK) werden korrekt angezeigt, europäische Buchstaben mit Akzenten meist nicht.
+
+# charsets.c:21
+en Central European
+tr Mitteleuropäisch
+
+# charsets.c:22
+en Hungarian, Polish, Czech, Slovak, Slovenian, Croatian, Bosnian, Serbian (Latin), Romanian, Albanian.
+tr Ungarisch, Polnisch, Tschechisch, Slowakisch, Slowenisch, Kroatisch, Bosnisch, Serbisch (lateinisch), Rumänisch, Albanisch.
+
+# charsets.c:24
+en Western European and Americas
+tr Westeuropäisch und Amerika
+
+# charsets.c:25
+en English, German, French, Spanish, Portuguese, Italian, Dutch, Danish, Norwegian, Swedish, Finnish, Icelandic, Catalan, Irish, Indonesian, Malay, Swahili.
+tr Englisch, Deutsch, Französisch, Spanisch, Portugiesisch, Italienisch, Niederländisch, Dänisch, Norwegisch, Schwedisch, Finnisch, Isländisch, Katalanisch, Irisch, Indonesisch, Malaiisch, Swahili.
+
+# charsets.c:28
+en Cyrillic
+tr Kyrillisch
+
+# charsets.c:29
+en Russian, Ukrainian, Belarusian, Bulgarian, Serbian (Cyrillic), Macedonian, Kazakh, Kyrgyz, Mongolian.
+tr Russisch, Ukrainisch, Belarussisch, Bulgarisch, Serbisch (kyrillisch), Mazedonisch, Kasachisch, Kirgisisch, Mongolisch.
+
+# charsets.c:31, language.c:442
+en Greek
+tr Griechisch
+
+# charsets.c:31
+en Greek.
+tr Griechisch.
+
+# charsets.c:32, language.c:457
+en Turkish
+tr Türkisch
+
+# charsets.c:32
+en Turkish, Azerbaijani (Latin).
+tr Türkisch, Aserbaidschanisch (lateinisch).
+
+# charsets.c:33
+en Baltic
+tr Baltisch
+
+# charsets.c:33
+en Estonian, Latvian, Lithuanian.
+tr Estnisch, Lettisch, Litauisch.
+
+# charsets.c:34
+en Hebrew
+tr Hebräisch
+
+# charsets.c:34
+en Hebrew, Yiddish.
+tr Hebräisch, Jiddisch.
+
+# charsets.c:35
+en Arabic
+tr Arabisch
+
+# charsets.c:35
+en Arabic, Persian (Farsi), Urdu.
+tr Arabisch, Persisch (Farsi), Urdu.
+
+# charsets.c:36
+en Vietnamese
+tr Vietnamesisch
+
+# charsets.c:36
+en Vietnamese.
+tr Vietnamesisch.
+
+# charsets.c:37, language.c:17, language.c:427
+en Thai
+tr Thailändisch
+
+# charsets.c:37
+en Thai.
+tr Thailändisch.
+
+# charsets.c:38, language.c:16, language.c:422
+en Japanese
+tr Japanisch
+
+# charsets.c:38
+en Japanese.
+tr Japanisch.
+
+# charsets.c:39, language.c:16, language.c:423
+en Korean
+tr Koreanisch
+
+# charsets.c:39
+en Korean.
+tr Koreanisch.
+
+# charsets.c:40, language.c:15, language.c:420
+en Chinese (Traditional)
+tr Chinesisch (traditionell)
+
+# charsets.c:40
+en Taiwan, Hong Kong, Macau.
+tr Taiwan, Hongkong, Macau.
+
+# charsets.c:41, language.c:15, language.c:419
+en Chinese (Simplified)
+tr Chinesisch (vereinfacht)
+
+# charsets.c:41
+en Mainland China, Singapore. Same as the factory setting.
+tr Festlandchina, Singapur. Wie die Werkseinstellung.
+
+# charsets.c:46
+en Windows Central European
+tr Windows Mitteleuropäisch
+
+# charsets.c:47
+en ISO Central European (Latin-2)
+tr ISO Mitteleuropäisch (Latin-2)
+
+# charsets.c:48
+en Windows Western European
+tr Windows Westeuropäisch
+
+# charsets.c:49
+en ISO Western European (Latin-1)
+tr ISO Westeuropäisch (Latin-1)
+
+# charsets.c:50
+en ISO Western European with euro (Latin-9)
+tr ISO Westeuropäisch mit Euro (Latin-9)
+
+# charsets.c:51
+en Windows Cyrillic
+tr Windows Kyrillisch
+
+# charsets.c:52
+en Russian KOI8-R
+tr Russisch KOI8-R
+
+# charsets.c:53
+en Ukrainian KOI8-U
+tr Ukrainisch KOI8-U
+
+# charsets.c:54
+en DOS Cyrillic
+tr DOS Kyrillisch
+
+# charsets.c:55
+en Windows Greek
+tr Windows Griechisch
+
+# charsets.c:56
+en ISO Greek
+tr ISO Griechisch
+
+# charsets.c:57
+en Windows Turkish
+tr Windows Türkisch
+
+# charsets.c:58
+en ISO Turkish (Latin-5)
+tr ISO Türkisch (Latin-5)
+
+# charsets.c:59
+en Windows Baltic
+tr Windows Baltisch
+
+# charsets.c:60
+en ISO Baltic (Latin-7)
+tr ISO Baltisch (Latin-7)
+
+# charsets.c:61
+en Windows Hebrew
+tr Windows Hebräisch
+
+# charsets.c:62
+en ISO Hebrew
+tr ISO Hebräisch
+
+# charsets.c:63
+en Windows Arabic
+tr Windows Arabisch
+
+# charsets.c:64
+en ISO Arabic
+tr ISO Arabisch
+
+# charsets.c:65
+en Windows Vietnamese
+tr Windows Vietnamesisch
+
+# charsets.c:66
+en Windows Thai
+tr Windows Thailändisch
+
+# charsets.c:67
+en Thai TIS-620
+tr Thailändisch TIS-620
+
+# charsets.c:68
+en ISO South-Eastern European (Romanian, Latin-10)
+tr ISO Südosteuropäisch (Rumänisch, Latin-10)
+
+# charsets.c:69
+en ISO South European (Maltese, Esperanto)
+tr ISO Südeuropäisch (Maltesisch, Esperanto)
+
+# charsets.c:70
+en ISO North European (Latin-4)
+tr ISO Nordeuropäisch (Latin-4)
+
+# charsets.c:71
+en ISO Nordic (Latin-6)
+tr ISO Nordisch (Latin-6)
+
+# charsets.c:72
+en ISO Celtic (Latin-8)
+tr ISO Keltisch (Latin-8)
+
+# charsets.c:73
+en Armenian
+tr Armenisch
+
+# charsets.c:74
+en Georgian
+tr Georgisch
+
+# charsets.c:75
+en Mac Roman (old Mac files)
+tr Mac Roman (alte Mac-Dateien)
+
+# charsets.c:76
+en Mac Central European
+tr Mac Mitteleuropäisch
+
+# charsets.c:77
+en DOS Western European
+tr DOS Westeuropäisch
+
+# charsets.c:78
+en Chinese Simplified (GBK)
+tr Chinesisch vereinfacht (GBK)
+
+# charsets.c:79
+en Chinese Simplified (GB18030)
+tr Chinesisch vereinfacht (GB18030)
+
+# charsets.c:80
+en Chinese Simplified (GB2312)
+tr Chinesisch vereinfacht (GB2312)
+
+# charsets.c:81
+en Chinese Simplified (Windows)
+tr Chinesisch vereinfacht (Windows)
+
+# charsets.c:82
+en Chinese Simplified (EUC-CN)
+tr Chinesisch vereinfacht (EUC-CN)
+
+# charsets.c:83
+en Chinese Simplified (HZ)
+tr Chinesisch vereinfacht (HZ)
+
+# charsets.c:84
+en Chinese (ISO-2022-CN)
+tr Chinesisch (ISO-2022-CN)
+
+# charsets.c:85
+en Chinese (ISO-2022-CN-EXT)
+tr Chinesisch (ISO-2022-CN-EXT)
+
+# charsets.c:86
+en Chinese Traditional (Big5)
+tr Chinesisch traditionell (Big5)
+
+# charsets.c:87
+en Chinese Traditional (Windows)
+tr Chinesisch traditionell (Windows)
+
+# charsets.c:88
+en Chinese Traditional, Hong Kong
+tr Chinesisch traditionell, Hongkong
+
+# charsets.c:89
+en Chinese Traditional, Hong Kong 2004
+tr Chinesisch traditionell, Hongkong 2004
+
+# charsets.c:90
+en Chinese Traditional, Hong Kong 2001
+tr Chinesisch traditionell, Hongkong 2001
+
+# charsets.c:91
+en Chinese Traditional, Hong Kong 1999
+tr Chinesisch traditionell, Hongkong 1999
+
+# charsets.c:92
+en Japanese (Windows)
+tr Japanisch (Windows)
+
+# charsets.c:93
+en Japanese (Shift JIS)
+tr Japanisch (Shift JIS)
+
+# charsets.c:94
+en Japanese (EUC-JP)
+tr Japanisch (EUC-JP)
+
+# charsets.c:95
+en Korean (Windows)
+tr Koreanisch (Windows)
+
+# charsets.c:96
+en Korean (EUC-KR)
+tr Koreanisch (EUC-KR)
+
+# charsets.c:97
+en Korean (Johab)
+tr Koreanisch (Johab)
+
+# charsets.c:98
+en Korean (ISO-2022-KR)
+tr Koreanisch (ISO-2022-KR)
+
+# eq.c:12
+en Rock
+tr Rock
+
+# eq.c:12
+en Classical
+tr Klassik
+
+# eq.c:12
+en Jazz
+tr Jazz
+
+# eq.c:12
+en Pop
+tr Pop
+
+# eq.c:12
+en Dance
+tr Dance
+
+# eq.c:13
+en Vocal
+tr Vocal
+
+# eq.c:13
+en Metal
+tr Metal
+
+# language.c:15, language.c:421
+en English
+tr Englisch
+
+# language.c:16, language.c:424
+en French
+tr Französisch
+
+# language.c:16, language.c:425
+en German
+tr Deutsch
+
+# language.c:17, language.c:426
+en Spanish
+tr Spanisch
+
+# language.c:17, language.c:428
+en Russian
+tr Russisch
+
+# language.c:17, language.c:429
+en Italian
+tr Italienisch
+
+# language.c:431
+en Albanian
+tr Albanisch
+
+# language.c:432
+en Belarusian
+tr Belarussisch
+
+# language.c:433
+en Bulgarian
+tr Bulgarisch
+
+# language.c:434
+en Catalan
+tr Katalanisch
+
+# language.c:435
+en Croatian
+tr Kroatisch
+
+# language.c:436
+en Czech
+tr Tschechisch
+
+# language.c:437
+en Danish
+tr Dänisch
+
+# language.c:438
+en Dutch
+tr Niederländisch
+
+# language.c:439
+en Estonian
+tr Estnisch
+
+# language.c:440
+en Finnish
+tr Finnisch
+
+# language.c:441
+en Galician
+tr Galicisch
+
+# language.c:443
+en Hungarian
+tr Ungarisch
+
+# language.c:444
+en Icelandic
+tr Isländisch
+
+# language.c:445
+en Indonesian
+tr Indonesisch
+
+# language.c:446
+en Latvian
+tr Lettisch
+
+# language.c:447
+en Lithuanian
+tr Litauisch
+
+# language.c:448
+en Macedonian
+tr Mazedonisch
+
+# language.c:449
+en Norwegian
+tr Norwegisch
+
+# language.c:450
+en Polish
+tr Polnisch
+
+# language.c:451
+en Portuguese
+tr Portugiesisch
+
+# language.c:452
+en Romanian
+tr Rumänisch
+
+# language.c:453
+en Serbian
+tr Serbisch
+
+# language.c:454
+en Slovak
+tr Slowakisch
+
+# language.c:455
+en Slovenian
+tr Slowenisch
+
+# language.c:456
+en Swedish
+tr Schwedisch
+
+# language.c:458
+en Ukrainian
+tr Ukrainisch
+
+# main.c:78
+en Player
+tr Player
+
+# main.c:78
+en Maintenance
+tr Wartung
+
+# main.c:79
+en Bug fixes
+tr Fehlerbehebungen
+
+# main.c:79
+en Equalizer
+tr Equalizer
+
+# main.c:80
+en Features
+tr Funktionen
+
+# main.c:80
+en Language
+tr Sprache
+
+# main.c:81
+en Log
+tr Protokoll
+
+# main.c:148
+en Unsupported firmware
+tr Nicht unterstützte Firmware
+
+# main.c:148
+en Not read yet
+tr Noch nicht gelesen
+
+# main.c:263
+en USB connection
+tr USB-Verbindung
+
+# main.c:267
+en Connect by USB with ADB enabled.
+tr Per USB mit aktiviertem ADB verbinden.
+
+# main.c:269
+en FW1.1.1  /  Factory code pages
+tr FW1.1.1  /  Codepages ab Werk
+
+# main.c:269
+en FW1.1.1  /  Modified code pages
+tr FW1.1.1  /  Geänderte Codepages
+
+# main.c:274, main.c:318
+en Read player
+tr Player lesen
+
+# main.c:275
+en Full backup (zip)
+tr Vollsicherung (zip)
+
+# main.c:277
+en Full backup and player copies are in m3pfix-data\\backups.
+tr Vollsicherung und Player-Kopien liegen in m3pfix-data\\backups.
+
+# main.c:278
+en Full backup required: press "Full backup (zip)". Until it exists, m3pfix changes nothing on the player and the other controls stay locked.
+tr Vollsicherung erforderlich: Klicken Sie auf "Vollsicherung (zip)". Solange sie nicht existiert, ändert m3pfix nichts am Player, und die übrigen Bedienelemente bleiben gesperrt.
+
+# main.c:282
+en Copy FW1.1.1 update to SD card
+tr FW1.1.1-Update auf SD-Karte kopieren
+
+# main.c:283
+en Drop FiiO's M3Pro.zip here, then copy the update and install it on the player.
+tr FiiOs M3Pro.zip hier ablegen, dann das Update kopieren und auf dem Player installieren.
+
+# main.c:291
+en Connect the player to this PC with a USB data cable and switch it on.
+tr Verbinden Sie den Player über ein USB-Datenkabel mit diesem PC und schalten Sie ihn ein.
+
+# main.c:292
+en On the player open Settings, then System settings.
+tr Öffnen Sie auf dem Player Einstellungen, dann System-Einstellungen.
+
+# main.c:293
+en Scroll to the end of the list and open About M3 Pro (the last row).
+tr Scrollen Sie ans Ende der Liste und öffnen Sie Über den M3 Pro (die letzte Zeile).
+
+# main.c:294
+en Tap the 3rd row - the SD card size, right under the firmware version (FW1.1.1) - 10 times quickly, less than half a second apart.
+tr Tippen Sie 10-mal schnell auf die 3. Zeile - die SD-Kartengröße, direkt unter der Firmware-Version (FW1.1.1) -, mit weniger als einer halben Sekunde Abstand.
+
+# main.c:296
+en The player shows ADB MODE. m3pfix then finds and reads the player by itself.
+tr Der Player zeigt ADB MODE an. m3pfix findet und liest den Player dann selbstständig.
+
+# main.c:298
+en Player found, reading...
+tr Player gefunden, wird gelesen...
+
+# main.c:298
+en Connect the player
+tr Player verbinden
+
+# main.c:311
+en ADB switched on this way stays on until the player restarts. With Permanent ADB (Maintenance page) it is on after every start, and steps 2 to 4 are not needed.
+tr So eingeschaltetes ADB bleibt bis zum Neustart des Players aktiv. Mit Dauerhaftes ADB (Seite Wartung) ist es nach jedem Start aktiv, und die Schritte 2 bis 4 entfallen.
+
+# main.c:314
+en The first time, m3pfix asks you to make a full backup of the player before anything else; it takes about a minute and a half.
+tr Beim ersten Mal fordert m3pfix Sie auf, vor allem anderen eine Vollsicherung des Players zu erstellen; das dauert etwa anderthalb Minuten.
+
+# main.c:326
+en System settings
+tr System-Einstellungen
+
+# main.c:330, main.c:334
+en Keep USB debugging available after a restart.
+tr USB-Debugging nach einem Neustart verfügbar halten.
+
+# main.c:332
+en %s Boot script MD5: %s%s.
+tr %s Boot-Skript-MD5: %s%s.
+
+# main.c:333
+en On, with a different boot script: switch it off and on to replace it.
+tr Ein, mit einem anderen Boot-Skript: zum Ersetzen aus- und wieder einschalten.
+
+# main.c:335
+en unknown
+tr unbekannt
+
+# main.c:336
+en  (different)
+tr  (abweichend)
+
+# main.c:336
+en  (current)
+tr  (aktuell)
+
+# main.c:337
+en Permanent ADB
+tr Dauerhaftes ADB
+
+# main.c:344
+en File transfer (mass storage) keeps ADB on, so m3pfix reaches the player in that mode too. Takes effect with 'Write to player'.
+tr Die Dateiübertragung (Massenspeicher) lässt ADB an, sodass m3pfix den Player auch in diesem Modus erreicht. Wirkt nach 'Auf Player schreiben'.
+
+# main.c:355
+en Use this computer's local date and time.
+tr Lokales Datum und Uhrzeit dieses Computers verwenden.
+
+# main.c:362
+en Use this computer's local date and time. The M3 Pro's clock: %s.
+tr Lokales Datum und Uhrzeit dieses Computers verwenden. Uhr des M3 Pro: %s.
+
+# main.c:364
+en Set clock from PC
+tr Uhr vom PC stellen
+
+# main.c:368, main.c:2026
+en Restart player
+tr Player neu starten
+
+# main.c:386, main.c:1217
+en Saved as %s in %s
+tr Gespeichert als %s in %s
+
+# main.c:390, main.c:1245
+en Loaded %s from %s. Press 'Write to player' to use it.
+tr %s aus %s geladen. Zum Übernehmen 'Auf Player schreiben' klicken.
+
+# main.c:394, main.c:1248
+en %s failed: %s
+tr %s fehlgeschlagen: %s
+
+# main.c:394, main.c:1248
+en Saving
+tr Speichern
+
+# main.c:394, main.c:1248
+en Loading
+tr Laden
+
+# main.c:405
+en Factory reset (everything)
+tr Werkszustand (alles)
+
+# main.c:406
+en Reset fixes, features, scrolling text, touch limits, home order, EQ and code pages, then review the write. Permanent ADB is kept.
+tr Setzt Fehlerbehebungen, Funktionen, Lauftext, Touch-Grenzwerte, Startbildschirm-Reihenfolge, EQ und Codepages auf den Werkszustand zurück; danach können Sie das Schreiben prüfen. Dauerhaftes ADB bleibt erhalten.
+
+# main.c:415
+en My settings
+tr Meine Einstellungen
+
+# main.c:416
+en Code pages, switches, touch limits and home order in a small text file. After loading, 'Write to player' puts them on the player.
+tr Codepages, Schalter, Touch-Grenzwerte und Startbildschirm-Reihenfolge in einer kleinen Textdatei. Nach dem Laden überträgt 'Auf Player schreiben' sie auf den Player.
+
+# main.c:419, main.c:1321
+en Save as...
+tr Speichern unter...
+
+# main.c:420, main.c:1322
+en Load...
+tr Laden...
+
+# main.c:444
+en Activity log
+tr Aktivitätsprotokoll
+
+# main.c:444
+en Latest activity
+tr Letzte Aktivität
+
+# main.c:455
+en An older version is on the player; 'Write to player' updates it. 
+tr Auf dem Player ist eine ältere Version; 'Auf Player schreiben' aktualisiert sie. 
+
+# main.c:466
+en Feature switches
+tr Funktionsschalter
+
+# main.c:466
+en Bug fix switches
+tr Schalter für Fehlerbehebungen
+
+# main.c:469, main.c:540
+en Switch all on
+tr Alle einschalten
+
+# main.c:488
+en Letter bar and slider
+tr Buchstabenleiste und Schieber
+
+# main.c:494
+en Letter bar
+tr Buchstabenleiste
+
+# main.c:495
+en The strip of letters at the right edge of the album, artist, genre and song lists and of the file browser while they scroll; a drag on it jumps to a letter. Off: no strip, the right edge scrolls the list like the rest of it, and the file names reach closer to the right edge.
+tr Die Leiste mit Buchstaben am rechten Rand der Album-, Interpreten-, Genre- und Titellisten und des Dateibrowsers beim Scrollen; Ziehen darauf springt zu einem Buchstaben. Aus: keine Leiste, der rechte Rand scrollt die Liste wie der Rest, und die Dateinamen reichen näher an den rechten Rand.
+
+# main.c:502
+en Highlight the letters on screen
+tr Buchstaben auf dem Bildschirm hervorheben
+
+# main.c:503
+en On the letter bar, a green box from the letter of the first item on screen to the letter of the last.
+tr Auf der Buchstabenleiste ein grünes Feld vom Buchstaben des ersten Eintrags auf dem Bildschirm bis zu dem des letzten.
+
+# main.c:508
+en Position slider
+tr Positionsschieber
+
+# main.c:509
+en A thin green bar at the very right edge while a list scrolls: where it sits shows where the view is in the list, its length how much of the list is on the screen.
+tr Ein schmaler grüner Balken ganz am rechten Rand, während eine Liste scrollt: seine Lage zeigt, wo die Ansicht in der Liste ist, seine Länge, wie viel der Liste auf dem Bildschirm ist.
+
+# main.c:521, main.c:659
+en The player's setting
+tr Einstellung des Players
+
+# main.c:522
+en Always
+tr Immer
+
+# main.c:523
+en %d.%d s
+tr %d,%d s
+
+# main.c:524, main.c:661
+en %d s
+tr %d s
+
+# main.c:526
+en Stays after scrolling
+tr Bleibt nach dem Scrollen
+
+# main.c:529
+en How long the letter bar and the slider stay on the screen after the list stops. The player's setting: they go at the end of a swipe and at every new touch. Always: they are always there.
+tr Wie lange Buchstabenleiste und Schieber auf dem Bildschirm bleiben, nachdem die Liste anhält. Einstellung des Players: Sie verschwinden am Ende eines Wischens und bei jeder neuen Berührung. Immer: Sie sind immer da.
+
+# main.c:537
+en Scrolling text
+tr Lauftext
+
+# main.c:538
+en A line that does not fit shows its start for 3 s, then slides slowly to its end, waits a moment there and slides back. Choose where.
+tr Eine Zeile, die nicht passt, zeigt 3 s lang ihren Anfang, gleitet dann langsam bis zu ihrem Ende, wartet dort kurz und gleitet zurück. Wählen Sie, wo.
+
+# main.c:584, mods.c:1216
+en Lock screen
+tr Sperrbildschirm
+
+# main.c:587
+en The playing song
+tr Der laufende Song
+
+# main.c:587
+en The song's title and artist on the lock screen while music plays.
+tr Titel und Interpret des Songs auf dem Sperrbildschirm, solange Musik spielt.
+
+# main.c:591
+en Play/pause and skip buttons
+tr Wiedergabe/Pause- und Sprungtasten
+
+# main.c:591
+en Under the song on the lock screen. Off: the panel shows only the song, and the swipe that unlocks works anywhere.
+tr Unter dem Song auf dem Sperrbildschirm. Aus: Das Feld zeigt nur den Song, und die Wischgeste zum Entsperren funktioniert überall.
+
+# main.c:596
+en The home screen editor can also place a Lock screen icon.
+tr Der Startbildschirm-Editor kann auch ein Sperrbildschirm-Symbol platzieren.
+
+# main.c:602
+en Date and time
+tr Datum und Uhrzeit
+
+# main.c:603
+en The status bar clock and the clock faces of the lock screen; the date shows on the lock screen.
+tr Die Uhr der Statusleiste und die Uhransichten des Sperrbildschirms; das Datum erscheint auf dem Sperrbildschirm.
+
+# main.c:608
+en Own date and time format
+tr Eigenes Datums- und Uhrzeitformat
+
+# main.c:608
+en Off: the player's own formats.
+tr Aus: die eigenen Formate des Players.
+
+# main.c:615
+en Match the player's language (%s)
+tr Sprache des Players übernehmen (%s)
+
+# main.c:619
+en Each clock face's own
+tr Das der jeweiligen Uhransicht
+
+# main.c:620
+en Date
+tr Datum
+
+# main.c:622
+en The player's 24-hour setting
+tr Die 24-Stunden-Einstellung des Players
+
+# main.c:622
+en 24 h
+tr 24 h
+
+# main.c:622
+en 12 h
+tr 12 h
+
+# main.c:623
+en Clock
+tr Uhr
+
+# main.c:626
+en Day of the week
+tr Wochentag
+
+# main.c:626
+en The player's own weekday name after the date.
+tr Der eigene Wochentagsname des Players nach dem Datum.
+
+# main.c:630
+en AM/PM
+tr AM/PM
+
+# main.c:630
+en In 12 h mode; on the lock screen it moves to the date line when the time has seconds.
+tr Im 12-h-Modus; auf dem Sperrbildschirm rückt es in die Datumszeile, wenn die Uhrzeit Sekunden hat.
+
+# main.c:636
+en Seconds on the lock screen
+tr Sekunden auf dem Sperrbildschirm
+
+# main.c:636
+en The lock screen's clock shows the seconds.
+tr Die Uhr des Sperrbildschirms zeigt die Sekunden.
+
+# main.c:639
+en Seconds in the status bar
+tr Sekunden in der Statusleiste
+
+# main.c:640
+en Uses more battery: the status bar is redrawn every second while the screen is on (the player's own clock is redrawn every 5 seconds).
+tr Verbraucht mehr Akku: Die Statusleiste wird bei eingeschaltetem Bildschirm jede Sekunde neu gezeichnet (die eigene Uhr des Players alle 5 Sekunden).
+
+# main.c:650
+en Status bar: %s. Lock screen: %s, %s.
+tr Statusleiste: %s. Sperrbildschirm: %s, %s.
+
+# main.c:651
+en each clock face's own date
+tr das eigene Datum der jeweiligen Uhransicht
+
+# main.c:660
+en Never
+tr Nie
+
+# main.c:662
+en %d min
+tr %d min
+
+# main.c:663
+en %d h
+tr %d h
+
+# main.c:669
+en Screen off
+tr Bildschirm aus
+
+# main.c:670
+en How long the screen stays on without a touch or a key. "The player's setting" is the Backlight time of the player's own settings (30 s to 2 min); the player checks every 5 seconds. On the charger: while a charger or a computer powers the player.
+tr Wie lange der Bildschirm ohne Berührung oder Taste an bleibt. „Einstellung des Players“ ist die Beleuchtungsdauer in den Einstellungen des Players (30 s bis 2 min); der Player prüft alle 5 Sekunden. Am Ladegerät: solange ein Ladegerät oder ein Computer den Player versorgt.
+
+# main.c:673
+en On battery
+tr Mit Akku
+
+# main.c:673
+en On the charger
+tr Am Ladegerät
+
+# main.c:684
+en Never on battery: the screen stays on until the power key turns it off, which drains the battery.
+tr Nie mit Akku: Der Bildschirm bleibt an, bis die Ein-/Aus-Taste ihn ausschaltet, und leert so den Akku.
+
+# main.c:691
+en Not recommended features
+tr Nicht empfohlene Funktionen
+
+# main.c:692
+en These change how the player works in ways most owners do not want. They are not recommended for general use: switch one on only if you know you need it.
+tr Diese ändern die Arbeitsweise des Players auf eine Art, die die meisten Besitzer nicht wollen. Für den allgemeinen Gebrauch sind sie nicht empfohlen: Schalten Sie eine nur ein, wenn Sie wissen, dass Sie sie brauchen.
+
+# main.c:700
+en Touch limits
+tr Touch-Grenzwerte
+
+# main.c:703
+en %s Factory %d%s%s.
+tr %s Werkswert %d%s%s.
+
+# main.c:725
+en Factory values
+tr Werkswerte
+
+# main.c:730
+en Player font
+tr Player-Schriftart
+
+# main.c:731
+en Read the player to see its font.
+tr Player lesen, um seine Schriftart zu sehen.
+
+# main.c:732
+en Factory font (Microsoft YaHei, all languages).
+tr Werksschriftart (Microsoft YaHei, alle Sprachen).
+
+# main.c:733
+en Custom font on trial, confirmed after a minute of use.
+tr Eigene Schriftart auf Probe, wird nach einer Minute Nutzung bestätigt.
+
+# main.c:733
+en Custom font installed.
+tr Eigene Schriftart installiert.
+
+# main.c:735
+en Drop a .ttf or .otf file onto the window to use it for all text on the player.
+tr Eine .ttf- oder .otf-Datei auf das Fenster ziehen, um sie für alle Texte auf dem Player zu verwenden.
+
+# main.c:736
+en Factory reset
+tr Werkszustand
+
+# main.c:744
+en Home screen
+tr Startbildschirm
+
+# main.c:745
+en Drag icons to swap places. Empty slots stay where you leave them. Settings always stays on the home screen.
+tr Symbole ziehen, um Plätze zu tauschen. Leere Plätze bleiben, wo Sie sie lassen. Einstellungen bleibt immer auf dem Startbildschirm.
+
+# main.c:757
+en Empty
+tr Leer
+
+# main.c:761
+en Hide
+tr Ausblenden
+
+# main.c:769
+en Hidden icons. Drag onto a slot, or click to fill the first empty slot.
+tr Ausgeblendete Symbole. Auf einen Platz ziehen oder klicken, um den ersten leeren Platz zu füllen.
+
+# main.c:769
+en No hidden icons.
+tr Keine ausgeblendeten Symbole.
+
+# main.c:799, main.c:925
+en Factory order
+tr Werksreihenfolge
+
+# main.c:836
+en Unknown encoding
+tr Unbekannte Kodierung
+
+# main.c:896
+en Code page editor
+tr Codepage-Editor
+
+# main.c:897
+en Drag an encoding from the left onto a row to replace it, or select a row and click an arrow. Drag a row on the right to reorder.
+tr Eine Kodierung von links auf eine Zeile ziehen, um sie zu ersetzen, oder eine Zeile wählen und auf einen Pfeil klicken. Eine Zeile rechts ziehen, um die Reihenfolge zu ändern.
+
+# main.c:902
+en Fallback order  /  Row %02d
+tr Ausweichreihenfolge  /  Zeile %02d
+
+# main.c:903
+en Available encodings
+tr Verfügbare Kodierungen
+
+# main.c:917, main.c:1104, main.c:1316
+en Move up
+tr Nach oben
+
+# main.c:919, main.c:1106, main.c:1318
+en Move down
+tr Nach unten
+
+# main.c:922
+en Undo my changes
+tr Meine Änderungen verwerfen
+
+# main.c:927
+en Old ID3v1 and ANSI ID3v2 tags need a code page to display their letters. Unicode tags always show correctly.
+tr Alte ID3v1- und ANSI-ID3v2-Tags brauchen eine Codepage, um ihre Buchstaben anzuzeigen. Unicode-Tags werden immer korrekt angezeigt.
+
+# main.c:928
+en The player uses the first encoding that reads the whole title. The factory list starts with Chinese and contains only Asian encodings.
+tr Der Player verwendet die erste Kodierung, die den ganzen Titel lesen kann. Die Werksliste beginnt mit Chinesisch und enthält nur asiatische Kodierungen.
+
+# main.c:929
+en Put the encodings of your language first, then write to the player. European encodings accept almost any text, so old Chinese, Japanese or Korean tags may then display incorrectly. 'Factory order' restores the original order.
+tr Die Kodierungen der eigenen Sprache nach vorne setzen, dann auf den Player schreiben. Europäische Kodierungen akzeptieren fast jeden Text, daher können alte chinesische, japanische oder koreanische Tags dann falsch erscheinen. „Werksreihenfolge“ stellt die ursprüngliche Reihenfolge wieder her.
+
+# main.c:1003
+en Player language
+tr Player-Sprache
+
+# main.c:1011
+en The player's Language menu always has 11 languages. Drag a language from the left onto a row to put it there, or select a row and click an arrow; the language it replaces leaves the list. Drag a row, or use the buttons, to change the order. English, Chinese, Japanese and Korean stay in their rows, because the player treats those rows differently. Click a circle to choose the language the player starts in. The player program does not change.
+tr Das Sprachmenü des Players hat immer 11 Sprachen. Eine Sprache von links auf eine Zeile ziehen, um sie dort einzusetzen, oder eine Zeile wählen und auf einen Pfeil klicken; die ersetzte Sprache verlässt die Liste. Eine Zeile ziehen oder die Schaltflächen nutzen, um die Reihenfolge zu ändern. Englisch, Chinesisch, Japanisch und Koreanisch bleiben in ihren Zeilen, weil der Player diese Zeilen anders behandelt. Einen Kreis anklicken, um die Sprache zu wählen, in der der Player startet. Das Player-Programm ändert sich nicht.
+
+# main.c:1021
+en Language list  /  Row %02d
+tr Sprachliste  /  Zeile %02d
+
+# main.c:1022
+en Available languages
+tr Verfügbare Sprachen
+
+# main.c:1071, main.c:1075
+en fixed
+tr fest
+
+# main.c:1112
+en Set on the player
+tr Auf dem Player einstellen
+
+# main.c:1114
+en Factory list
+tr Werksliste
+
+# main.c:1258
+en EQ presets
+tr EQ-Voreinstellungen
+
+# main.c:1261
+en The player's EQ menu: seven presets and Custom 1-3. Select one to edit it on the right. Drag a preset, or use the buttons, to change their order; Custom 1-3 stay at the end. 'Write to player' puts the changes on the player.
+tr Das EQ-Menü des Players: sieben Voreinstellungen und Persönlich 1-3. Wählen Sie eine aus, um sie rechts zu bearbeiten. Ziehen Sie eine Voreinstellung oder nutzen Sie die Schaltflächen, um die Reihenfolge zu ändern; Persönlich 1-3 bleiben am Ende. 'Auf Player schreiben' überträgt die Änderungen auf den Player.
+
+# main.c:1265
+en The preset names could not be read from the player: names and order cannot be changed now.
+tr Die Namen der Voreinstellungen konnten nicht vom Player gelesen werden: Namen und Reihenfolge lassen sich jetzt nicht ändern.
+
+# main.c:1275, main.c:1385
+en Custom %d
+tr Persönlich %d
+
+# main.c:1324
+en Factory EQ
+tr EQ ab Werk
+
+# main.c:1393
+en Name (empty: the factory name, in every language of the player):
+tr Name (leer: der Werksname, in jeder Sprache des Players):
+
+# main.c:1480
+en A preset gets no headroom: a band above 0 dB can clip loud music. Prefer cuts.
+tr Eine Voreinstellung erhält keine Aussteuerungsreserve: Ein Band über 0 dB kann laute Musik übersteuern. Besser absenken.
+
+# main.c:1482
+en Custom curves use the player's fixed bands; the player's own EQ editor changes them too.
+tr Persönliche Kurven nutzen die festen Bänder des Players; auch der EQ-Editor des Players selbst ändert sie.
+
+# main.c:1651
+en %s  /  %s
+tr %s  /  %s
+
+# main.c:1651
+en Replace row
+tr Zeile ersetzen
+
+# main.c:1651
+en Move row
+tr Zeile verschieben
+
+# main.c:1677
+en Player found
+tr Player gefunden
+
+# main.c:1678, main.c:1682
+en Reading over USB
+tr Lesen über USB
+
+# main.c:1678
+en USB detected
+tr USB erkannt
+
+# main.c:1681
+en Working
+tr In Arbeit
+
+# main.c:1682
+en Job in progress
+tr Vorgang läuft
+
+# main.c:1685
+en M3 Pro connected
+tr M3 Pro verbunden
+
+# main.c:1689
+en Not connected
+tr Nicht verbunden
+
+# main.c:1690
+en Waiting for USB
+tr Warte auf USB
+
+# main.c:1736, main.c:1740, main.c:1747
+en Pages
+tr Seiten
+
+# main.c:1741
+en Language & code pages
+tr Sprache & Codepages
+
+# main.c:1747
+en Close
+tr Schließen
+
+# main.c:1763
+en Row %d is empty. Every row needs an encoding name.
+tr Zeile %d ist leer. Jede Zeile braucht einen Kodierungsnamen.
+
+# main.c:1764
+en Row %d: "%s" is not an encoding the player knows.
+tr Zeile %d: "%s" ist keine Kodierung, die der Player kennt.
+
+# main.c:1768
+en Changes not yet written
+tr Änderungen noch nicht geschrieben
+
+# main.c:1768
+en Full backup required
+tr Vollsicherung erforderlich
+
+# main.c:1769
+en Language changes not yet set: 'Set on the player' on the Language page
+tr Sprachänderungen noch nicht übernommen: „Auf dem Player einstellen“ auf der Seite Sprache
+
+# main.c:1770
+en No pending changes
+tr Keine ausstehenden Änderungen
+
+# main.c:1770
+en Read the player to compare settings
+tr Player lesen, um Einstellungen zu vergleichen
+
+# main.c:1777, main.c:1793
+en Undo all changes
+tr Alle Änderungen verwerfen
+
+# main.c:1777, main.c:1796, main.c:2014
+en Write to player
+tr Auf Player schreiben
+
+# main.c:1830
+en Language of m3pfix
+tr Sprache von m3pfix
+
+# main.c:1830
+en The player's own menu language is set on the Language page.
+tr Die Menüsprache des Players selbst wird auf der Seite Sprache eingestellt.
+
+# main.c:1923
+en Before anything else, m3pfix makes a full backup of your player.
+tr Vor allem anderen erstellt m3pfix eine Vollsicherung Ihres Players.
+
+# main.c:1924
+en It copies the whole memory of the player (every NAND partition and /data) into a zip file on this PC, in m3pfix-data\\backups. It only reads: nothing on the player changes. It takes about a minute and a half; keep the player connected until it is done.
+tr Sie kopiert den gesamten Speicher des Players (jede NAND-Partition und /data) in eine zip-Datei auf diesem PC, in m3pfix-data\\backups. Es wird nur gelesen: Auf dem Player ändert sich nichts. Das dauert etwa anderthalb Minuten; lassen Sie den Player verbunden, bis der Vorgang abgeschlossen ist.
+
+# main.c:1927
+en Until this backup exists, m3pfix changes nothing on the player. With it, the player can always be brought back to the state it is in now.
+tr Solange diese Sicherung nicht existiert, ändert m3pfix nichts am Player. Mit ihr lässt sich der Player jederzeit in den jetzigen Zustand zurückversetzen.
+
+# main.c:1939
+en Your M3 Pro is connected
+tr Ihr M3 Pro ist verbunden
+
+# main.c:1946
+en Start the full backup
+tr Vollsicherung starten
+
+# main.c:1947
+en Not now
+tr Nicht jetzt
+
+# main.c:1952
+en Full backup in progress
+tr Vollsicherung läuft
+
+# main.c:1953
+en Full backup complete
+tr Vollsicherung abgeschlossen
+
+# main.c:1953
+en Full backup failed
+tr Vollsicherung fehlgeschlagen
+
+# main.c:1956
+en m3pfix is copying the whole memory of the player (every NAND partition and /data) into a zip file on this PC. It only reads: nothing on the player changes.
+tr m3pfix kopiert den gesamten Speicher des Players (jede NAND-Partition und /data) in eine zip-Datei auf diesem PC. Es wird nur gelesen: Auf dem Player ändert sich nichts.
+
+# main.c:1958
+en Do not unplug the player and do not close m3pfix until it is done. It takes about a minute and a half.
+tr Trennen Sie den Player nicht und schließen Sie m3pfix nicht, bis der Vorgang abgeschlossen ist. Er dauert etwa anderthalb Minuten.
+
+# main.c:1962
+en The whole player is saved in m3pfix-data\\backups\\%s on this PC. The other controls are unlocked now.
+tr Der gesamte Player ist in m3pfix-data\\backups\\%s auf diesem PC gesichert. Die übrigen Bedienelemente sind jetzt freigegeben.
+
+# main.c:1964
+en Keep this file: with it the player can be brought back to this state.
+tr Bewahren Sie diese Datei auf: Mit ihr lässt sich der Player in diesen Zustand zurückversetzen.
+
+# main.c:1967
+en The backup did not finish and its file was deleted. The player was not changed. Check the cable and ADB, then press "Full backup (zip)" on the Player page.
+tr Die Sicherung wurde nicht abgeschlossen und ihre Datei gelöscht. Der Player wurde nicht verändert. Prüfen Sie Kabel und ADB und klicken Sie dann auf der Seite Player auf "Vollsicherung (zip)".
+
+# main.c:1996
+en %d %%  -  partition %d of %d (%s)  -  %llu of %llu MB  -  %d:%02d
+tr %d %%  -  Partition %d von %d (%s)  -  %llu von %llu MB  -  %d:%02d
+
+# main.c:1999
+en %d %%  -  %s  -  %d:%02d
+tr %d %%  -  %s  -  %d:%02d
+
+# main.c:2003
+en OK
+tr OK
+
+# main.c:2014, main.c:2047
+en Write and restart
+tr Schreiben und neu starten
+
+# main.c:2015
+en The player will stop. The code pages, fixes, touch limits and home order are written and checked. If the check fails, the old bytes are put back automatically.\n\nDo not unplug the cable until the log says it is done.\n\nThe player saves settings only when switched off normally. Changes since the last power-off will be lost. If you changed any settings, switch the player off and on first.
+tr Der Player hält an. Codepages, Fehlerbehebungen, Touch-Grenzwerte und Startbildschirm-Reihenfolge werden geschrieben und geprüft. Schlägt die Prüfung fehl, werden die alten Bytes automatisch zurückgeschrieben.\n\nZiehen Sie das Kabel nicht ab, bevor das Protokoll den Abschluss meldet.\n\nDer Player speichert Einstellungen nur beim normalen Ausschalten. Änderungen seit dem letzten Ausschalten gehen verloren. Wenn Sie Einstellungen geändert haben, schalten Sie den Player zuerst aus und wieder ein.
+
+# main.c:2020
+en Turn permanent ADB off
+tr Dauerhaftes ADB ausschalten
+
+# main.c:2020
+en Turn permanent ADB on
+tr Dauerhaftes ADB einschalten
+
+# main.c:2021
+en Turn off
+tr Ausschalten
+
+# main.c:2021
+en Turn on
+tr Einschalten
+
+# main.c:2022
+en The boot script is removed. After the next restart, ADB needs the 10-tap trick again.
+tr Das Boot-Skript wird entfernt. Nach dem nächsten Neustart braucht ADB wieder den 10-Tipp-Trick.
+
+# main.c:2023
+en A small boot script switches USB ADB on at every start, as the 10-tap trick does. Factory scripts are unchanged. Turning it off removes the script.
+tr Ein kleines Boot-Skript schaltet USB-ADB bei jedem Start ein, wie es der 10-Tipp-Trick tut. Die Werksskripte bleiben unverändert. Beim Ausschalten wird das Skript entfernt.
+
+# main.c:2026
+en Restart
+tr Neustart
+
+# main.c:2027
+en The player reboots. Without permanent ADB, enable ADB again afterwards to make further changes.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Der Player startet neu. Ohne dauerhaftes ADB müssen Sie ADB danach erneut aktivieren, um weitere Änderungen vorzunehmen.\n\nSeit dem letzten normalen Ausschalten geänderte Einstellungen gehen verloren. Der Player speichert sie nur beim Ausschalten.
+
+# main.c:2031
+en Factory font reset
+tr Werksschriftart wiederherstellen
+
+# main.c:2031
+en Restore
+tr Wiederherstellen
+
+# main.c:2032
+en The configuration is pointed at the factory font again, any custom font is deleted and the player reboots.\n\nSettings changed since the last normal power-off are lost.
+tr Die Konfiguration verweist wieder auf die Werksschriftart, eine eigene Schriftart wird gelöscht und der Player startet neu.\n\nSeit dem letzten normalen Ausschalten geänderte Einstellungen gehen verloren.
+
+# main.c:2036
+en Use this font on the player
+tr Diese Schriftart auf dem Player verwenden
+
+# main.c:2036
+en Install
+tr Installieren
+
+# main.c:2037
+en %s, %.1f MB\nAccented Latin %d/%d, Cyrillic %d/%d, Greek %d/%d, Chinese/Japanese/Korean %d/%d.\n\nMissing letters appear empty in song titles and menus. The font goes to the data partition and the player reboots. If the player does not start with the font, the boot script restores the factory font.\n\nSettings changed since the last normal power-off are lost.
+tr %s, %.1f MB\nLatein mit Akzenten %d/%d, Kyrillisch %d/%d, Griechisch %d/%d, Chinesisch/Japanisch/Koreanisch %d/%d.\n\nFehlende Buchstaben erscheinen in Songtiteln und Menüs leer. Die Schriftart kommt auf die Datenpartition und der Player startet neu. Startet der Player mit der Schriftart nicht, stellt das Boot-Skript die Werksschriftart wieder her.\n\nSeit dem letzten normalen Ausschalten geänderte Einstellungen gehen verloren.
+
+# main.c:2047
+en Write the language list
+tr Sprachliste schreiben
+
+# main.c:2048
+en The player stops, the language texts are put into their places in its list, and it restarts. The first time, the factory language folders are copied on the player (about 1 MB), so that the factory list can always be put back.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Der Player stoppt, die Sprachtexte kommen an ihre Plätze in seiner Liste, und er startet neu. Beim ersten Mal werden die Sprachordner ab Werk auf dem Player kopiert (etwa 1 MB), damit die Werksliste immer zurückgeholt werden kann.\n\nSeit dem letzten normalen Ausschalten geänderte Einstellungen gehen verloren. Der Player speichert sie nur beim Ausschalten.
+
+# main.c:2056
+en It starts in %s.
+tr Er startet in dieser Sprache: %s.
+
+# main.c:2059
+en Change the player's language
+tr Sprache des Players ändern
+
+# main.c:2059
+en Change and restart
+tr Ändern und neu starten
+
+# main.c:2060
+en The player stops, its menu language is set to %s, and it restarts in it.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Der Player hält an, seine Menüsprache wird auf %s gesetzt, und er startet darin neu.\n\nSeit dem letzten normalen Ausschalten geänderte Einstellungen gehen verloren. Der Player speichert sie nur beim Ausschalten.
+
+# main.c:2100
+en Write only
+tr Nur schreiben
+
+# main.c:2101
+en Cancel
+tr Abbrechen
+
+# mods.c:951
+en Keep ADB in file transfer mode
+tr ADB im Dateiübertragungsmodus behalten
+
+# mods.c:952
+en File transfer (mass storage) keeps ADB on. The player then shows up with the ADB USB id 18d1:d002 in this mode too.
+tr Die Dateiübertragung (Massenspeicher) lässt ADB an. Der Player erscheint dann auch in diesem Modus mit der ADB-USB-ID 18d1:d002.
+
+# mods.c:955
+en Keep the lock-screen picture
+tr Sperrbildschirm-Bild behalten
+
+# mods.c:956
+en A custom lock-screen picture is no longer reset to the theme default when the SD card is unmounted (around sleep).
+tr Ein eigenes Sperrbildschirm-Bild wird nicht mehr auf den Standard des Themes zurückgesetzt, wenn die SD-Karte ausgehängt wird (rund um den Ruhezustand).
+
+# mods.c:959
+en Recognise UTF-8 tags
+tr UTF-8-Tags erkennen
+
+# mods.c:960
+en Tags already in UTF-8 (M4A, FLAC, ID3v2.4) are shown as they are, not converted again as old code page tags (which garbled accented letters).
+tr Tags, die bereits in UTF-8 vorliegen (M4A, FLAC, ID3v2.4), werden unverändert angezeigt und nicht erneut wie alte Codepage-Tags umgewandelt (was Buchstaben mit Akzenten verstümmelte).
+
+# mods.c:963
+en Room below the last list item
+tr Platz unter dem letzten Listeneintrag
+
+# mods.c:964
+en Lists scroll one empty row further, so the last item is no longer at the bottom edge of the screen. Picker wheels are unchanged.
+tr Listen scrollen eine leere Zeile weiter, sodass der letzte Eintrag nicht mehr am unteren Bildschirmrand steht. Auswahlräder bleiben unverändert.
+
+# mods.c:967
+en Letter bar follows the finger
+tr Buchstabenleiste folgt dem Finger
+
+# mods.c:968
+en Dragging on the letter bar at the right edge of the lists jumps to the letter under the finger, not one letter per 10 px of movement.
+tr Ziehen auf der Buchstabenleiste am rechten Rand der Listen springt zum Buchstaben unter dem Finger, statt einen Buchstaben pro 10 px Bewegung weiterzugehen.
+
+# mods.c:971
+en Letter bar: highlight and slider
+tr Buchstabenleiste: Markierung und Schieber
+
+# mods.c:972
+en The letters of the items on screen are highlighted on the letter bar, and a green slider at the edge shows the position and size of the view in the list.
+tr Die Buchstaben der Einträge auf dem Bildschirm werden auf der Buchstabenleiste hervorgehoben, und ein grüner Schieber am Rand zeigt Position und Größe der Ansicht in der Liste.
+
+# mods.c:975
+en Letters for folders
+tr Buchstaben für Ordner
+
+# mods.c:976
+en In the file browser, folders use their first letter for the letter bar and its big letter, instead of always '#'.
+tr Im Dateibrowser verwenden Ordner ihren ersten Buchstaben für die Buchstabenleiste und deren großen Buchstaben statt immer '#'.
+
+# mods.c:979
+en SD card: wait and retry longer
+tr SD-Karte: länger warten und wiederholen
+
+# mods.c:980
+en After a card insert the player waits 1 s instead of 0.2 s, and after waking it retries the mount for about 3 s instead of 0.25 s.
+tr Nach dem Einlegen einer Karte wartet der Player 1 s statt 0.2 s, und nach dem Aufwachen wiederholt er das Einhängen etwa 3 s lang statt 0.25 s.
+
+# mods.c:983
+en Resume: read the saved song once
+tr Fortsetzen: gespeicherten Song einmal lesen
+
+# mods.c:984
+en The resume point is deleted right after it is read at power-on, so a song that hangs on resume cannot hang every start. A normal power-off saves a new one.
+tr Der Fortsetzungspunkt wird direkt nach dem Lesen beim Einschalten gelöscht, sodass ein Song, der beim Fortsetzen hängt, nicht jeden Start blockieren kann. Ein normales Ausschalten speichert einen neuen.
+
+# mods.c:987
+en Seek: stop waiting after 10 s
+tr Spulen: nach 10 s aufgeben
+
+# mods.c:988
+en A seek (resume position or seek bar) waited forever for the decoder; now it gives up after 10 s, so a file whose seek never ends cannot freeze playback.
+tr Ein Spulvorgang (Fortsetzungsposition oder Positionsleiste) wartete endlos auf den Decoder; jetzt gibt er nach 10 s auf, sodass eine Datei, deren Spulvorgang nie endet, die Wiedergabe nicht einfrieren kann.
+
+# mods.c:991
+en Stop after 5 unplayable files
+tr Stopp nach 5 nicht abspielbaren Dateien
+
+# mods.c:992
+en Five unplayable files in a row stop playback also while the play screen is open; before, it kept skipping through the whole list.
+tr Fünf nicht abspielbare Dateien in Folge beenden die Wiedergabe auch bei geöffnetem Wiedergabe-Bildschirm; vorher wurde die ganze Liste durchgesprungen.
+
+# mods.c:995
+en USB during a scan: no endless wait
+tr USB beim Scannen: kein endloses Warten
+
+# mods.c:996
+en Plugging in USB while the library is scanned can no longer freeze the player: the wait for the scanner checks every second whether the scan has ended.
+tr Das Anschließen von USB während des Scannens der Bibliothek kann den Player nicht mehr einfrieren: Das Warten auf den Scanner prüft jede Sekunde, ob der Scan beendet ist.
+
+# mods.c:999
+en Touch turns the screen on
+tr Berührung schaltet Bildschirm ein
+
+# mods.c:1000
+en Screen off while playing: a touch turns it on like the power key (not from deep sleep); the rest of that swipe is ignored, so it cannot change the volume or the song.
+tr Bildschirm aus während der Wiedergabe: Eine Berührung schaltet ihn ein wie die Ein/Aus-Taste (nicht aus dem Tiefschlaf); der Rest dieser Wischgeste wird ignoriert, sodass sie weder Lautstärke noch Song ändern kann.
+
+# mods.c:1003
+en Tap to cancel a library update
+tr Tippen bricht Bibliotheks-Update ab
+
+# mods.c:1004
+en While the media library is updated, a tap on the 'Updating' box stops the update; the songs found so far are kept, and 'Update now' scans again.
+tr Während die Medienbibliothek aktualisiert wird, beendet ein Tippen auf das Feld 'Medienbibliothek Update…' die Aktualisierung; die bisher gefundenen Songs bleiben erhalten, und 'Jetzt aktualisieren' scannt erneut.
+
+# mods.c:1007
+en Custom EQ: no fixed 12 dB cut
+tr EQ Persönlich: keine feste 12-dB-Absenkung
+
+# mods.c:1008
+en A Custom EQ lowered the sound by 12 dB even with flat bands; now it lowers it only by the largest boost, so a curve without boosts keeps the full level and boosts still cannot clip.
+tr Der EQ 'Persönlich' senkte den Pegel selbst bei flachen Bändern um 12 dB; jetzt senkt er ihn nur um die größte Anhebung, sodass eine Kurve ohne Anhebungen den vollen Pegel behält und Anhebungen trotzdem nicht übersteuern können.
+
+# mods.c:1010
+en Gapless: no pause between tracks
+tr Gapless: keine Pause zwischen Titeln
+
+# mods.c:1011
+en With Gapless on (Play settings), the next track starts right after the last sample of the current one when both have the same format (another sample rate starts the normal way, with the DAC set up for it), and no track loses its last moment. Also from the last entry of a cue sheet to the next file, and MP3 (LAME/Xing header) and AAC M4A files (iTunSMPB or edit list) lose the encoder's silence at their start and end. A sample-rate change and DSD still pause briefly.
+tr Mit Gapless an (Playerkonfig) beginnt der nächste Titel direkt nach dem letzten Sample des aktuellen, wenn beide dasselbe Format haben (eine andere Abtastrate startet normal, mit dafür eingerichtetem DAC), und kein Titel verliert seinen letzten Moment. Auch vom letzten Eintrag eines Cue Sheets zur nächsten Datei; außerdem verlieren MP3- (LAME/Xing-Header) und AAC-M4A-Dateien (iTunSMPB oder Edit List) die Encoder-Stille an Anfang und Ende. Ein Wechsel der Abtastrate und DSD pausieren weiterhin kurz.
+
+# mods.c:1013
+en Cue sheets: every EAC layout
+tr Cue Sheets: jedes EAC-Layout
+
+# mods.c:1014
+en Cue sheets with one file per track (EAC 'Multiple WAV Files With Gaps (Noncompliant)', 'With Corrected Gaps', 'With Left Out Gaps') play as their tracks, like 'Single WAV File' sheets. A file named with another extension (.wav for .flac) is found too. Files a sheet covers are not played twice; a sheet with a missing file is ignored and its files play as plain files.
+tr Cue Sheets mit einer Datei pro Titel (EAC 'Multiple WAV Files With Gaps (Noncompliant)', 'With Corrected Gaps', 'With Left Out Gaps') werden als ihre Titel abgespielt, wie Sheets vom Typ 'Single WAV File'. Auch eine Datei, die mit einer anderen Endung angegeben ist (.wav für .flac), wird gefunden. Dateien, die ein Sheet abdeckt, werden nicht doppelt abgespielt; ein Sheet mit fehlender Datei wird ignoriert, und seine Dateien werden als normale Dateien abgespielt.
+
+# mods.c:1016
+en Cue sheets as folders
+tr Cue Sheets als Ordner
+
+# mods.c:1017
+en In the file browser a cue sheet is one folder row beside the audio files, instead of its tracks at the end of the list. Tapping it lists its tracks, and a track plays on through the sheet only; tapping an audio file plays the folder's files as they are, so nothing plays twice. Marked sheet rows add their tracks to favourites and play lists.
+tr Im Dateibrowser ist ein Cue Sheet eine Ordnerzeile neben den Audiodateien statt seiner Titel am Ende der Liste. Antippen listet seine Titel auf, und ein Titel wird nur innerhalb des Sheets weitergespielt; Antippen einer Audiodatei spielt die Dateien des Ordners unverändert, sodass nichts doppelt läuft. Markierte Sheet-Zeilen fügen ihre Titel zu Favoriten und Playlists hinzu.
+
+# mods.c:1019
+en Save every setting without a power-off
+tr Alle Einstellungen ohne Ausschalten speichern
+
+# mods.c:1020
+en Changed settings (play and system settings, volume, play mode, Bluetooth) are saved 5 to 10 seconds after the last change, so a restart or a flat battery does not lose them; before, many were saved only when leaving the menu or at a normal power-off. Auto update (media library) is saved at the tap.
+tr Geänderte Einstellungen (Playerkonfig und System-Einstellungen, Lautstärke, Wiedergabemodus, Bluetooth) werden 5 bis 10 Sekunden nach der letzten Änderung gespeichert, sodass ein Neustart oder ein leerer Akku sie nicht verliert; vorher wurden viele erst beim Verlassen des Menüs oder beim normalen Ausschalten gespeichert. Automatische Aktualisierung (Medienbibliothek) wird beim Antippen gespeichert.
+
+# mods.c:1022
+en Track numbers in cue sheets
+tr Titelnummern in Cue Sheets
+
+# mods.c:1023
+en The file browser shows each cue sheet track with its track number before the title ("01 Title"). Only the list row changes, not the title on the Now Playing screen.
+tr Der Dateibrowser zeigt jeden Cue-Sheet-Titel mit seiner Titelnummer vor dem Namen ("01 Titel"). Nur die Listenzeile ändert sich, nicht der Titel auf dem Wiedergabe-Bildschirm.
+
+# mods.c:1025
+en No delete on the player
+tr Kein Löschen auf dem Player
+
+# mods.c:1026
+en The player cannot delete files: the Delete buttons of the file browser, M3U lists and the Now Playing screen are gone. Removing songs from favourites, play lists and the library, and formatting the card in Settings, still work.
+tr Der Player kann keine Dateien löschen: Die Löschen-Schaltflächen des Dateibrowsers, der M3U-Listen und des Wiedergabe-Bildschirms entfallen. Songs aus Favoriten, Playlists und der Bibliothek entfernen sowie die Karte in Einstellungen formatieren funktioniert weiterhin.
+
+# mods.c:1028
+en Taps at the bottom edge
+tr Tippen am unteren Rand
+
+# mods.c:1029
+en A touch in the bottom 17 pixels of the screen started the 'swipe up to Home' and never reached a button, so the buttons of the bulk management bar took many taps. Now every tap there reaches its button, and a swipe up from the bottom edge still goes Home.
+tr Eine Berührung in den unteren 17 Pixeln des Bildschirms startete das 'Nach oben wischen zum Startbildschirm' und erreichte nie eine Schaltfläche, sodass die Schaltflächen der Leiste für die Mehrfachverwaltung viele Tipps brauchten. Jetzt erreicht jeder Tipp dort seine Schaltfläche, und Wischen nach oben vom unteren Rand führt weiterhin zum Startbildschirm.
+
+# mods.c:1031
+en No swipe up to Home
+tr Kein Wischen zum Startbildschirm
+
+# mods.c:1032
+en Swiping up from the bottom edge of the screen no longer goes to the Home screen (the Now Playing screen keeps its own swipes). Without B12 this also lets every tap at the bottom edge reach its button.
+tr Wischen nach oben vom unteren Bildschirmrand führt nicht mehr zum Startbildschirm (der Wiedergabe-Bildschirm behält seine eigenen Wischgesten). Ohne B12 erreicht damit auch jeder Tipp am unteren Rand seine Schaltfläche.
+
+# mods.c:1034
+en Player log: written at once, kept
+tr Player-Protokoll: sofort geschrieben, behalten
+
+# mods.c:1035
+en The player's log (/data/userfs/app.log) reaches the file within 5 seconds instead of in 4 KB chunks, and when it passes 1 MB it is renamed to app.log.1 instead of deleted, so the last megabyte before it is kept.
+tr Das Protokoll des Players (/data/userfs/app.log) gelangt innerhalb von 5 Sekunden in die Datei statt in 4-KB-Blöcken, und wenn es 1 MB überschreitet, wird es in app.log.1 umbenannt statt gelöscht, sodass das letzte Megabyte davor erhalten bleibt.
+
+# mods.c:1037
+en Say when a cover is too large
+tr Melden, wenn ein Cover zu groß ist
+
+# mods.c:1038
+en The player skips a cover embedded in an M4A file when it is larger than 1.5 MB, and showed the default cover (or nothing better, when the folder's picture is too large to load) as if the song had none. Now it shows a picture that says 'Embedded cover too large'.
+tr Der Player überspringt ein in eine M4A-Datei eingebettetes Cover, wenn es größer als 1.5 MB ist, und zeigte das Standard-Cover (oder nichts Besseres, wenn das Ordnerbild zu groß zum Laden ist), als hätte der Song keines. Jetzt zeigt er ein Bild mit dem Text 'Embedded cover too large'.
+
+# mods.c:1040
+en Keep the clock at a restart
+tr Uhrzeit beim Neustart behalten
+
+# mods.c:1041
+en During every restart or power-off FiiO's start script launches the player again; when it no longer finds its settings it set the clock to 2020-01-01, so the time was sometimes lost. Now the clock is kept.
+tr Bei jedem Neustart oder Ausschalten startet FiiOs Startskript den Player erneut; fand dieser seine Einstellungen nicht mehr, setzte er die Uhr auf 2020-01-01, sodass die Uhrzeit manchmal verloren ging. Jetzt bleibt die Uhrzeit erhalten.
+
+# mods.c:1043
+en Bitrate in Track Info
+tr Bitrate in Track Info
+
+# mods.c:1044
+en Track Info shows the average bitrate next to the file size ("26.3MB  1411kbps"): file size by duration, so embedded pictures count too. A cue sheet track keeps only the size.
+tr Track Info zeigt die durchschnittliche Bitrate neben der Dateigröße ("26.3MB  1411kbps"): Dateigröße geteilt durch Dauer, daher zählen eingebettete Bilder mit. Ein Cue-Sheet-Titel behält nur die Größe.
+
+# mods.c:1046
+en Cover pictures: cover, folder, front first
+tr Coverbilder: cover, folder, front zuerst
+
+# mods.c:1047
+en When a song has no embedded cover, the player looked for folder and cover pictures by a name that never matched, and showed whichever picture of the folder came first. Now a picture named folder, cover or front (any case, JPG, PNG or BMP) is preferred, after one named like the song.
+tr Hat ein Song kein eingebettetes Cover, suchte der Player Ordner- und Coverbilder unter einem Namen, der nie passte, und zeigte das Bild des Ordners, das zuerst kam. Jetzt wird ein Bild namens folder, cover oder front (beliebige Groß-/Kleinschreibung, JPG, PNG oder BMP) bevorzugt, nach einem, das wie der Song heißt.
+
+# mods.c:1049
+en ReplayGain
+tr ReplayGain
+
+# mods.c:1050
+en Plays every song at the level its ReplayGain tags ask for. The player reads such tags but never used them and has no setting for it; this adds a "ReplayGain" row at the end of Play settings: OFF (the start value), Album or Track. Works with the EQ and on every output; DSD is never changed.
+tr Spielt jeden Song mit dem Pegel ab, den seine ReplayGain-Tags vorgeben. Der Player liest solche Tags, nutzte sie aber nie und hat keine Einstellung dafür; dies fügt am Ende von Playerkonfig eine Zeile "ReplayGain" hinzu: AUS (der Startwert), Album oder Titel. Funktioniert mit dem EQ und an jedem Ausgang; DSD wird nie verändert.
+
+# mods.c:1052
+en Shuffle: no skipped songs
+tr Zufällige Wiedergabe: kein Song übersprungen
+
+# mods.c:1053
+en In shuffle play with Gapless on, every gapless track change skipped a song of the shuffled order, and Previous on the first song made it play twice. Now every song of a round plays once, in order; the first song of a new round starts the normal way.
+tr Bei zufälliger Wiedergabe mit Gapless an übersprang jeder lückenlose Titelwechsel einen Song der gemischten Reihenfolge, und Zurück beim ersten Song ließ ihn zweimal laufen. Jetzt läuft jeder Song einer Runde einmal, der Reihe nach; der erste Song einer neuen Runde startet auf normale Weise.
+
+# mods.c:1055
+en Seek: the right place in MP3 and FLAC
+tr Spulen: richtige Stelle in MP3 und FLAC
+
+# mods.c:1056
+en Seeking in an MP3 with a LAME/Xing header, or in a FLAC with a picture, landed too early (by almost a minute with a large cover, or inside the picture), so the clock ran past the end of the song. Now the seek lands where the bar says.
+tr Spulen in einer MP3 mit LAME/Xing-Header oder in einer FLAC mit Bild landete zu früh (bei großem Cover um fast eine Minute oder innerhalb des Bildes), sodass die Zeitanzeige über das Songende hinauslief. Jetzt landet der Sprung dort, wo die Leiste es anzeigt.
+
+# mods.c:1058
+en Seek: no click in MP3
+tr Spulen: kein Knacken in MP3
+
+# mods.c:1059
+en After every seek in an MP3 the decoder made its first one or two frames from missing data, a burst of noise up to full volume. Now these frames are silent and the music fades in within 6 ms.
+tr Nach jedem Spulen in einer MP3 erzeugte der Decoder seine ersten ein oder zwei Frames aus fehlenden Daten, ein Rauschstoß bis zur vollen Lautstärke. Jetzt sind diese Frames stumm, und die Musik wird innerhalb von 6 ms eingeblendet.
+
+# mods.c:1061
+en Covers: fast, never the old one
+tr Cover: schnell, nie das alte
+
+# mods.c:1062
+en After a track change the previous cover stayed on screen while the new one was decoded at full size. Now JPEG covers are decoded at a reduced size (2-10 times faster), the cover area turns black at once while a new cover loads (the default cover at once when there is none), a track from the same folder with the same picture keeps the cover on screen, and a track change stops a slow load at once.
+tr Nach einem Titelwechsel blieb das vorherige Cover sichtbar, während das neue in voller Größe dekodiert wurde. Jetzt werden JPEG-Cover in reduzierter Größe dekodiert (2-10-mal schneller), der Coverbereich wird sofort schwarz, während ein neues Cover lädt (sofort das Standard-Cover, wenn es keines gibt), ein Titel aus demselben Ordner mit demselben Bild behält das Cover auf dem Bildschirm, und ein Titelwechsel bricht ein langsames Laden sofort ab.
+
+# mods.c:1064
+en Settings: Lock screen row
+tr Einstellungen: Zeile Sperrbildschirm
+
+# mods.c:1065
+en A fourth row in the Settings menu, under System settings, goes to the lock screen at once (as the power key does with Lockscreen clock on).
+tr Eine vierte Zeile im Menü Einstellungen, unter System-Einstellungen, führt sofort zum Sperrbildschirm (wie die Ein/Aus-Taste bei eingeschalteter Sperrbildschirm-Uhr).
+
+# mods.c:1067
+en Resume paused
+tr Pausiert fortsetzen
+
+# mods.c:1068
+en After a restart, with Resume mode (Play settings) on Song or Position, the interrupted song comes back at its place but paused: nothing plays until the play key.
+tr Nach einem Neustart, mit Wiedergabemodus (Playerkonfig) auf Lied oder Position, kommt der unterbrochene Titel an seiner Stelle zurück, aber pausiert: Nichts spielt bis zur Play-Taste.
+
+# mods.c:1070
+en Wake to Now Playing
+tr Aufwecken mit Wiedergabe
+
+# mods.c:1071
+en While music plays, the screen comes back on Now Playing after the power key or the screen timeout turned it off (after the unlock swipe when the lock screen is on). Paused or stopped: as before.
+tr Während Musik spielt, kommt der von der Ein-/Aus-Taste oder dem Bildschirm-Timeout abgeschaltete Bildschirm mit der Wiedergabe-Ansicht zurück (bei eingeschaltetem Sperrbildschirm nach dem Entsperr-Wischen). Pausiert oder gestoppt: wie bisher.
+
+# mods.c:1087
+en Tap: most views
+tr Tippen: die meisten Ansichten
+
+# mods.c:1087
+en List rows, icons, text, sliders: most movement still a tap.
+tr Listenzeilen, Symbole, Text, Schieberegler: größte Bewegung, die noch als Tippen gilt.
+
+# mods.c:1088
+en Tap: settings, buttons
+tr Tippen: Einstellungen, Schaltflächen
+
+# mods.c:1088
+en Settings rows and buttons: most movement still a tap.
+tr Einstellungszeilen und Schaltflächen: größte Bewegung, die noch als Tippen gilt.
+
+# mods.c:1089
+en List scroll start
+tr Listen-Scrollbeginn
+
+# mods.c:1089
+en Scrolls when up/down movement beats sideways by this much.
+tr Scrollt, wenn die Auf-/Ab-Bewegung die seitliche um so viel übertrifft.
+
+# mods.c:1090
+en Tap: file browser rows
+tr Tippen: Dateibrowser-Zeilen
+
+# mods.c:1090
+en File browser rows, scrolling titles, pictures, e-book: finger speed at release still a tap (0 = only a perfectly still finger).
+tr Dateibrowser-Zeilen, Lauftitel, Bilder, E-Book: Fingergeschwindigkeit beim Loslassen, die noch als Tippen gilt (0 = nur ein völlig ruhiger Finger).
+
+# mods.c:1215
+en (empty)
+tr (leer)
+
+# mods.c:1215
+en Library
+tr Kategorie
+
+# mods.c:1215
+en Now playing
+tr Wiedergabe
+
+# mods.c:1215
+en File browser
+tr Dateien
+
+# mods.c:1215
+en Recorder
+tr Aufnahme
+
+# mods.c:1215
+en Settings
+tr Einstellungen
+
+# mods.c:1215
+en E-book
+tr E-Book
+
+# mods.c:1215
+en Calculator
+tr Taschenrechner
+
+# mods.c:1215
+en Gallery
+tr Galerie
+
+# mods.c:2015
+en Now Playing: title, artist, album
+tr Wiedergabe: Titel, Interpret, Album
+
+# mods.c:2015
+en The title and the artist above the cover, the album under it; the screen also gets a 12 px margin at both edges.
+tr Titel und Interpret über dem Cover, das Album darunter; der Bildschirm erhält außerdem an beiden Seiten einen Rand von 12 px.
+
+# mods.c:2017
+en Track Info: title, artist, album, genre
+tr Track Info: Titel, Interpret, Album, Genre
+
+# mods.c:2017
+en The rows of the Track Info screen (from the Now Playing menu).
+tr Die Zeilen des Track-Info-Bildschirms (aus dem Menü des Wiedergabe-Bildschirms).
+
+# mods.c:2019
+en File browser: file and folder names
+tr Dateien: Datei- und Ordnernamen
+
+# mods.c:2019
+en The names in the file browser rows.
+tr Die Namen in den Dateibrowser-Zeilen.
+
+# mods.c:2020
+en Everywhere else
+tr Überall sonst
+
+# mods.c:2020
+en Every other single-line text field: menus, settings, picture and e-book titles.
+tr Alle anderen einzeiligen Textfelder: Menüs, Einstellungen, Bild- und E-Book-Titel.

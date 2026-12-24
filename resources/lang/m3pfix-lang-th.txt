@@ -1,0 +1,1755 @@
+# m3pfix window texts: Thai (th). Format: src/i18n.h; updated by research/tools/dev/i18n_catalog.py.
+# "en" is the English text (do not change it), "tr" its translation; \n is a line break.
+# Keep every %s, %d, %02d, ... in the same order; keep m3pfix, M3 Pro, ADB, FW1.1.1 and file names.
+
+# charsets.c:18
+en Factory setting (Chinese first)
+tr ค่าจากโรงงาน (ภาษาจีนก่อน)
+
+# charsets.c:19
+en As shipped by FiiO. Old tags in Chinese (GBK) show correctly; accented European letters usually do not.
+tr ตามที่ FiiO จัดส่งมา แท็กเก่าภาษาจีน (GBK) แสดงผลถูกต้อง แต่ตัวอักษรยุโรปที่มีเครื่องหมายเน้นเสียงมักแสดงผลไม่ถูกต้อง
+
+# charsets.c:21
+en Central European
+tr ยุโรปกลาง
+
+# charsets.c:22
+en Hungarian, Polish, Czech, Slovak, Slovenian, Croatian, Bosnian, Serbian (Latin), Romanian, Albanian.
+tr ภาษาฮังการี, โปแลนด์, เช็ก, สโลวัก, สโลวีเนีย, โครเอเชีย, บอสเนีย, เซอร์เบีย (ละติน), โรมาเนีย, แอลเบเนีย
+
+# charsets.c:24
+en Western European and Americas
+tr ยุโรปตะวันตกและทวีปอเมริกา
+
+# charsets.c:25
+en English, German, French, Spanish, Portuguese, Italian, Dutch, Danish, Norwegian, Swedish, Finnish, Icelandic, Catalan, Irish, Indonesian, Malay, Swahili.
+tr ภาษาอังกฤษ, เยอรมัน, ฝรั่งเศส, สเปน, โปรตุเกส, อิตาลี, ดัตช์, เดนมาร์ก, นอร์เวย์, สวีเดน, ฟินแลนด์, ไอซ์แลนด์, คาตาลัน, ไอริช, อินโดนีเซีย, มลายู, สวาฮีลี
+
+# charsets.c:28
+en Cyrillic
+tr ซีริลลิก
+
+# charsets.c:29
+en Russian, Ukrainian, Belarusian, Bulgarian, Serbian (Cyrillic), Macedonian, Kazakh, Kyrgyz, Mongolian.
+tr ภาษารัสเซีย, ยูเครน, เบลารุส, บัลแกเรีย, เซอร์เบีย (ซีริลลิก), มาซิโดเนีย, คาซัค, คีร์กีซ, มองโกเลีย
+
+# charsets.c:31, language.c:442
+en Greek
+tr กรีก
+
+# charsets.c:31
+en Greek.
+tr ภาษากรีก
+
+# charsets.c:32, language.c:457
+en Turkish
+tr ตุรกี
+
+# charsets.c:32
+en Turkish, Azerbaijani (Latin).
+tr ภาษาตุรกี, อาเซอร์ไบจาน (ละติน)
+
+# charsets.c:33
+en Baltic
+tr บอลติก
+
+# charsets.c:33
+en Estonian, Latvian, Lithuanian.
+tr ภาษาเอสโตเนีย, ลัตเวีย, ลิทัวเนีย
+
+# charsets.c:34
+en Hebrew
+tr ฮีบรู
+
+# charsets.c:34
+en Hebrew, Yiddish.
+tr ภาษาฮีบรู, ยิดดิช
+
+# charsets.c:35
+en Arabic
+tr อาหรับ
+
+# charsets.c:35
+en Arabic, Persian (Farsi), Urdu.
+tr ภาษาอาหรับ, เปอร์เซีย (ฟาร์ซี), อูรดู
+
+# charsets.c:36
+en Vietnamese
+tr เวียดนาม
+
+# charsets.c:36
+en Vietnamese.
+tr ภาษาเวียดนาม
+
+# charsets.c:37, language.c:17, language.c:427
+en Thai
+tr ไทย
+
+# charsets.c:37
+en Thai.
+tr ภาษาไทย
+
+# charsets.c:38, language.c:16, language.c:422
+en Japanese
+tr ญี่ปุ่น
+
+# charsets.c:38
+en Japanese.
+tr ภาษาญี่ปุ่น
+
+# charsets.c:39, language.c:16, language.c:423
+en Korean
+tr เกาหลี
+
+# charsets.c:39
+en Korean.
+tr ภาษาเกาหลี
+
+# charsets.c:40, language.c:15, language.c:420
+en Chinese (Traditional)
+tr จีน (ตัวเต็ม)
+
+# charsets.c:40
+en Taiwan, Hong Kong, Macau.
+tr ไต้หวัน, ฮ่องกง, มาเก๊า
+
+# charsets.c:41, language.c:15, language.c:419
+en Chinese (Simplified)
+tr จีน (ตัวย่อ)
+
+# charsets.c:41
+en Mainland China, Singapore. Same as the factory setting.
+tr จีนแผ่นดินใหญ่, สิงคโปร์ เหมือนกับค่าจากโรงงาน
+
+# charsets.c:46
+en Windows Central European
+tr Windows ยุโรปกลาง
+
+# charsets.c:47
+en ISO Central European (Latin-2)
+tr ISO ยุโรปกลาง (Latin-2)
+
+# charsets.c:48
+en Windows Western European
+tr Windows ยุโรปตะวันตก
+
+# charsets.c:49
+en ISO Western European (Latin-1)
+tr ISO ยุโรปตะวันตก (Latin-1)
+
+# charsets.c:50
+en ISO Western European with euro (Latin-9)
+tr ISO ยุโรปตะวันตกพร้อมยูโร (Latin-9)
+
+# charsets.c:51
+en Windows Cyrillic
+tr Windows ซีริลลิก
+
+# charsets.c:52
+en Russian KOI8-R
+tr รัสเซีย KOI8-R
+
+# charsets.c:53
+en Ukrainian KOI8-U
+tr ยูเครน KOI8-U
+
+# charsets.c:54
+en DOS Cyrillic
+tr DOS ซีริลลิก
+
+# charsets.c:55
+en Windows Greek
+tr Windows กรีก
+
+# charsets.c:56
+en ISO Greek
+tr ISO กรีก
+
+# charsets.c:57
+en Windows Turkish
+tr Windows ตุรกี
+
+# charsets.c:58
+en ISO Turkish (Latin-5)
+tr ISO ตุรกี (Latin-5)
+
+# charsets.c:59
+en Windows Baltic
+tr Windows บอลติก
+
+# charsets.c:60
+en ISO Baltic (Latin-7)
+tr ISO บอลติก (Latin-7)
+
+# charsets.c:61
+en Windows Hebrew
+tr Windows ฮีบรู
+
+# charsets.c:62
+en ISO Hebrew
+tr ISO ฮีบรู
+
+# charsets.c:63
+en Windows Arabic
+tr Windows อาหรับ
+
+# charsets.c:64
+en ISO Arabic
+tr ISO อาหรับ
+
+# charsets.c:65
+en Windows Vietnamese
+tr Windows เวียดนาม
+
+# charsets.c:66
+en Windows Thai
+tr Windows ไทย
+
+# charsets.c:67
+en Thai TIS-620
+tr ไทย TIS-620
+
+# charsets.c:68
+en ISO South-Eastern European (Romanian, Latin-10)
+tr ISO ยุโรปตะวันออกเฉียงใต้ (โรมาเนีย, Latin-10)
+
+# charsets.c:69
+en ISO South European (Maltese, Esperanto)
+tr ISO ยุโรปใต้ (มอลตา, เอสเปรันโต)
+
+# charsets.c:70
+en ISO North European (Latin-4)
+tr ISO ยุโรปเหนือ (Latin-4)
+
+# charsets.c:71
+en ISO Nordic (Latin-6)
+tr ISO นอร์ดิก (Latin-6)
+
+# charsets.c:72
+en ISO Celtic (Latin-8)
+tr ISO เคลต์ (Latin-8)
+
+# charsets.c:73
+en Armenian
+tr อาร์เมเนีย
+
+# charsets.c:74
+en Georgian
+tr จอร์เจีย
+
+# charsets.c:75
+en Mac Roman (old Mac files)
+tr Mac Roman (ไฟล์ Mac รุ่นเก่า)
+
+# charsets.c:76
+en Mac Central European
+tr Mac ยุโรปกลาง
+
+# charsets.c:77
+en DOS Western European
+tr DOS ยุโรปตะวันตก
+
+# charsets.c:78
+en Chinese Simplified (GBK)
+tr จีนตัวย่อ (GBK)
+
+# charsets.c:79
+en Chinese Simplified (GB18030)
+tr จีนตัวย่อ (GB18030)
+
+# charsets.c:80
+en Chinese Simplified (GB2312)
+tr จีนตัวย่อ (GB2312)
+
+# charsets.c:81
+en Chinese Simplified (Windows)
+tr จีนตัวย่อ (Windows)
+
+# charsets.c:82
+en Chinese Simplified (EUC-CN)
+tr จีนตัวย่อ (EUC-CN)
+
+# charsets.c:83
+en Chinese Simplified (HZ)
+tr จีนตัวย่อ (HZ)
+
+# charsets.c:84
+en Chinese (ISO-2022-CN)
+tr จีน (ISO-2022-CN)
+
+# charsets.c:85
+en Chinese (ISO-2022-CN-EXT)
+tr จีน (ISO-2022-CN-EXT)
+
+# charsets.c:86
+en Chinese Traditional (Big5)
+tr จีนตัวเต็ม (Big5)
+
+# charsets.c:87
+en Chinese Traditional (Windows)
+tr จีนตัวเต็ม (Windows)
+
+# charsets.c:88
+en Chinese Traditional, Hong Kong
+tr จีนตัวเต็ม, ฮ่องกง
+
+# charsets.c:89
+en Chinese Traditional, Hong Kong 2004
+tr จีนตัวเต็ม, ฮ่องกง 2004
+
+# charsets.c:90
+en Chinese Traditional, Hong Kong 2001
+tr จีนตัวเต็ม, ฮ่องกง 2001
+
+# charsets.c:91
+en Chinese Traditional, Hong Kong 1999
+tr จีนตัวเต็ม, ฮ่องกง 1999
+
+# charsets.c:92
+en Japanese (Windows)
+tr ญี่ปุ่น (Windows)
+
+# charsets.c:93
+en Japanese (Shift JIS)
+tr ญี่ปุ่น (Shift JIS)
+
+# charsets.c:94
+en Japanese (EUC-JP)
+tr ญี่ปุ่น (EUC-JP)
+
+# charsets.c:95
+en Korean (Windows)
+tr เกาหลี (Windows)
+
+# charsets.c:96
+en Korean (EUC-KR)
+tr เกาหลี (EUC-KR)
+
+# charsets.c:97
+en Korean (Johab)
+tr เกาหลี (Johab)
+
+# charsets.c:98
+en Korean (ISO-2022-KR)
+tr เกาหลี (ISO-2022-KR)
+
+# eq.c:12
+en Rock
+tr ร๊อค
+
+# eq.c:12
+en Classical
+tr คลาสสิค
+
+# eq.c:12
+en Jazz
+tr แจ๊ส
+
+# eq.c:12
+en Pop
+tr ป๊อป
+
+# eq.c:12
+en Dance
+tr แด๊นซ์
+
+# eq.c:13
+en Vocal
+tr เสียงร้อง
+
+# eq.c:13
+en Metal
+tr เมทัล
+
+# language.c:15, language.c:421
+en English
+tr อังกฤษ
+
+# language.c:16, language.c:424
+en French
+tr ฝรั่งเศส
+
+# language.c:16, language.c:425
+en German
+tr เยอรมัน
+
+# language.c:17, language.c:426
+en Spanish
+tr สเปน
+
+# language.c:17, language.c:428
+en Russian
+tr รัสเซีย
+
+# language.c:17, language.c:429
+en Italian
+tr อิตาลี
+
+# language.c:431
+en Albanian
+tr แอลเบเนีย
+
+# language.c:432
+en Belarusian
+tr เบลารุส
+
+# language.c:433
+en Bulgarian
+tr บัลแกเรีย
+
+# language.c:434
+en Catalan
+tr คาตาลัน
+
+# language.c:435
+en Croatian
+tr โครเอเชีย
+
+# language.c:436
+en Czech
+tr เช็ก
+
+# language.c:437
+en Danish
+tr เดนมาร์ก
+
+# language.c:438
+en Dutch
+tr ดัตช์
+
+# language.c:439
+en Estonian
+tr เอสโตเนีย
+
+# language.c:440
+en Finnish
+tr ฟินแลนด์
+
+# language.c:441
+en Galician
+tr กาลิเซีย
+
+# language.c:443
+en Hungarian
+tr ภาษาฮังการี
+
+# language.c:444
+en Icelandic
+tr ไอซ์แลนด์
+
+# language.c:445
+en Indonesian
+tr อินโดนีเซีย
+
+# language.c:446
+en Latvian
+tr ลัตเวีย
+
+# language.c:447
+en Lithuanian
+tr ลิทัวเนีย
+
+# language.c:448
+en Macedonian
+tr มาซิโดเนีย
+
+# language.c:449
+en Norwegian
+tr นอร์เวย์
+
+# language.c:450
+en Polish
+tr โปแลนด์
+
+# language.c:451
+en Portuguese
+tr โปรตุเกส
+
+# language.c:452
+en Romanian
+tr โรมาเนีย
+
+# language.c:453
+en Serbian
+tr เซอร์เบีย
+
+# language.c:454
+en Slovak
+tr สโลวัก
+
+# language.c:455
+en Slovenian
+tr สโลวีเนีย
+
+# language.c:456
+en Swedish
+tr สวีเดน
+
+# language.c:458
+en Ukrainian
+tr ยูเครน
+
+# main.c:78
+en Player
+tr เครื่องเล่น
+
+# main.c:78
+en Maintenance
+tr การบำรุงรักษา
+
+# main.c:79
+en Bug fixes
+tr แก้ไขข้อบกพร่อง
+
+# main.c:79
+en Equalizer
+tr ปรับแต่งเสียง
+
+# main.c:80
+en Features
+tr ฟีเจอร์
+
+# main.c:80
+en Language
+tr ภาษา
+
+# main.c:81
+en Log
+tr บันทึก
+
+# main.c:148
+en Unsupported firmware
+tr เฟิร์มแวร์ที่ไม่รองรับ
+
+# main.c:148
+en Not read yet
+tr ยังไม่ได้อ่าน
+
+# main.c:263
+en USB connection
+tr การเชื่อมต่อ USB
+
+# main.c:267
+en Connect by USB with ADB enabled.
+tr เชื่อมต่อผ่าน USB โดยเปิด ADB ไว้
+
+# main.c:269
+en FW1.1.1  /  Factory code pages
+tr FW1.1.1  /  โค้ดเพจจากโรงงาน
+
+# main.c:269
+en FW1.1.1  /  Modified code pages
+tr FW1.1.1  /  โค้ดเพจที่แก้ไขแล้ว
+
+# main.c:274, main.c:318
+en Read player
+tr อ่านเครื่องเล่น
+
+# main.c:275
+en Full backup (zip)
+tr สำรองข้อมูลทั้งหมด (zip)
+
+# main.c:277
+en Full backup and player copies are in m3pfix-data\\backups.
+tr ข้อมูลสำรองทั้งหมดและสำเนาจากเครื่องเล่น อยู่ใน m3pfix-data\\backups
+
+# main.c:278
+en Full backup required: press "Full backup (zip)". Until it exists, m3pfix changes nothing on the player and the other controls stay locked.
+tr ต้องสำรองข้อมูลทั้งหมดก่อน: กด "สำรองข้อมูลทั้งหมด (zip)" จนกว่าจะมีข้อมูลสำรองนี้ m3pfix จะไม่เปลี่ยนแปลงสิ่งใดบนเครื่องเล่น และตัวควบคุมอื่น ๆ จะถูกล็อกไว้
+
+# main.c:282
+en Copy FW1.1.1 update to SD card
+tr คัดลอกอัปเดต FW1.1.1 ลงการ์ด SD
+
+# main.c:283
+en Drop FiiO's M3Pro.zip here, then copy the update and install it on the player.
+tr ลากไฟล์ M3Pro.zip ของ FiiO มาวางที่นี่ จากนั้นคัดลอกอัปเดต แล้วติดตั้งบนเครื่องเล่น
+
+# main.c:291
+en Connect the player to this PC with a USB data cable and switch it on.
+tr เชื่อมต่อเครื่องเล่นกับพีซีเครื่องนี้ ด้วยสาย USB สำหรับรับส่งข้อมูล แล้วเปิดเครื่อง
+
+# main.c:292
+en On the player open Settings, then System settings.
+tr บนเครื่องเล่น เปิด "ตั้งค่า" แล้วเปิด "ตั้งค่าระบบ"
+
+# main.c:293
+en Scroll to the end of the list and open About M3 Pro (the last row).
+tr เลื่อนไปที่ท้ายรายการ แล้วเปิด "เกี่ยวกับ M3 Pro" (แถวสุดท้าย)
+
+# main.c:294
+en Tap the 3rd row - the SD card size, right under the firmware version (FW1.1.1) - 10 times quickly, less than half a second apart.
+tr แตะแถวที่ 3 - "ความจุของ Micro SD" ซึ่งอยู่ใต้รุ่นเฟิร์มแวร์ (FW1.1.1) - 10 ครั้งอย่างรวดเร็ว ห่างกันไม่ถึงครึ่งวินาที
+
+# main.c:296
+en The player shows ADB MODE. m3pfix then finds and reads the player by itself.
+tr เครื่องเล่นจะแสดง ADB MODE จากนั้น m3pfix จะค้นหาและอ่านเครื่องเล่นเอง
+
+# main.c:298
+en Player found, reading...
+tr พบเครื่องเล่นแล้ว กำลังอ่าน...
+
+# main.c:298
+en Connect the player
+tr เชื่อมต่อเครื่องเล่น
+
+# main.c:311
+en ADB switched on this way stays on until the player restarts. With Permanent ADB (Maintenance page) it is on after every start, and steps 2 to 4 are not needed.
+tr ADB ที่เปิดด้วยวิธีนี้ จะเปิดอยู่จนกว่าเครื่องเล่นจะรีสตาร์ท หากใช้ ADB ถาวร (หน้า การบำรุงรักษา) ADB จะเปิดทุกครั้งที่เริ่มเครื่อง และไม่ต้องทำขั้นตอนที่ 2 ถึง 4
+
+# main.c:314
+en The first time, m3pfix asks you to make a full backup of the player before anything else; it takes about a minute and a half.
+tr ในครั้งแรก m3pfix จะขอให้คุณสำรองข้อมูลทั้งหมดของเครื่องเล่น ก่อนสิ่งอื่นใด ใช้เวลาประมาณหนึ่งนาทีครึ่ง
+
+# main.c:326
+en System settings
+tr ตั้งค่าระบบ
+
+# main.c:330, main.c:334
+en Keep USB debugging available after a restart.
+tr ให้การดีบัก USB ยังใช้งานได้หลังรีสตาร์ท
+
+# main.c:332
+en %s Boot script MD5: %s%s.
+tr %s MD5 ของสคริปต์บูต: %s%s
+
+# main.c:333
+en On, with a different boot script: switch it off and on to replace it.
+tr เปิดอยู่ แต่สคริปต์บูตต่างออกไป: ปิดแล้วเปิดใหม่เพื่อแทนที่
+
+# main.c:335
+en unknown
+tr ไม่ทราบ
+
+# main.c:336
+en  (different)
+tr  (ต่างออกไป)
+
+# main.c:336
+en  (current)
+tr  (ปัจจุบัน)
+
+# main.c:337
+en Permanent ADB
+tr ADB ถาวร
+
+# main.c:344
+en File transfer (mass storage) keeps ADB on, so m3pfix reaches the player in that mode too. Takes effect with 'Write to player'.
+tr โหมดรับส่งไฟล์ (mass storage) จะคง ADB ไว้ ทำให้ m3pfix เข้าถึงเครื่องเล่นได้ในโหมดนั้นด้วย มีผลเมื่อกด 'เขียนลงเครื่องเล่น'
+
+# main.c:355
+en Use this computer's local date and time.
+tr ใช้วันที่และเวลาท้องถิ่นของคอมพิวเตอร์เครื่องนี้
+
+# main.c:362
+en Use this computer's local date and time. The M3 Pro's clock: %s.
+tr ใช้วันที่และเวลาท้องถิ่นของคอมพิวเตอร์เครื่องนี้ นาฬิกาของ M3 Pro: %s
+
+# main.c:364
+en Set clock from PC
+tr ตั้งนาฬิกาจากพีซี
+
+# main.c:368, main.c:2026
+en Restart player
+tr รีสตาร์ทเครื่องเล่น
+
+# main.c:386, main.c:1217
+en Saved as %s in %s
+tr บันทึกเป็น %s ใน %s แล้ว
+
+# main.c:390, main.c:1245
+en Loaded %s from %s. Press 'Write to player' to use it.
+tr โหลด %s จาก %s แล้ว กด 'เขียนลงเครื่องเล่น' เพื่อใช้งาน
+
+# main.c:394, main.c:1248
+en %s failed: %s
+tr %s ล้มเหลว: %s
+
+# main.c:394, main.c:1248
+en Saving
+tr การบันทึก
+
+# main.c:394, main.c:1248
+en Loading
+tr การโหลด
+
+# main.c:405
+en Factory reset (everything)
+tr รีเซ็ตเป็นค่าจากโรงงาน (ทั้งหมด)
+
+# main.c:406
+en Reset fixes, features, scrolling text, touch limits, home order, EQ and code pages, then review the write. Permanent ADB is kept.
+tr รีเซ็ตการแก้ไข ฟีเจอร์ ข้อความเลื่อน ขีดจำกัดการสัมผัส ลำดับหน้าจอหลัก EQ และโค้ดเพจเป็นค่าจากโรงงาน จากนั้นตรวจทานการเขียน ADB ถาวรยังคงอยู่
+
+# main.c:415
+en My settings
+tr การตั้งค่าของฉัน
+
+# main.c:416
+en Code pages, switches, touch limits and home order in a small text file. After loading, 'Write to player' puts them on the player.
+tr โค้ดเพจ สวิตช์ ขีดจำกัดการสัมผัส และลำดับหน้าจอหลัก ในไฟล์ข้อความขนาดเล็ก หลังโหลดแล้ว 'เขียนลงเครื่องเล่น' จะนำไปใช้บนเครื่องเล่น
+
+# main.c:419, main.c:1321
+en Save as...
+tr บันทึกเป็น...
+
+# main.c:420, main.c:1322
+en Load...
+tr โหลด...
+
+# main.c:444
+en Activity log
+tr บันทึกกิจกรรม
+
+# main.c:444
+en Latest activity
+tr กิจกรรมล่าสุด
+
+# main.c:455
+en An older version is on the player; 'Write to player' updates it. 
+tr มีเวอร์ชันเก่ากว่าอยู่บนเครื่องเล่น 'เขียนลงเครื่องเล่น' จะอัปเดตให้ 
+
+# main.c:466
+en Feature switches
+tr สวิตช์ฟีเจอร์
+
+# main.c:466
+en Bug fix switches
+tr สวิตช์แก้ไขข้อบกพร่อง
+
+# main.c:469, main.c:540
+en Switch all on
+tr เปิดทั้งหมด
+
+# main.c:488
+en Letter bar and slider
+tr แถบตัวอักษรและแถบเลื่อน
+
+# main.c:494
+en Letter bar
+tr แถบตัวอักษร
+
+# main.c:495
+en The strip of letters at the right edge of the album, artist, genre and song lists and of the file browser while they scroll; a drag on it jumps to a letter. Off: no strip, the right edge scrolls the list like the rest of it, and the file names reach closer to the right edge.
+tr แถบตัวอักษรที่ขอบขวาของรายการอัลบั้ม ศิลปิน แนวเพลง และเพลง และของตัวเรียกดูไฟล์ขณะเลื่อน ลากบนแถบนี้เพื่อข้ามไปยังตัวอักษร ปิด: ไม่มีแถบ ขอบขวาเลื่อนรายการได้เหมือนส่วนอื่น และชื่อไฟล์แสดงได้ใกล้ขอบขวามากขึ้น
+
+# main.c:502
+en Highlight the letters on screen
+tr ไฮไลต์ตัวอักษรบนหน้าจอ
+
+# main.c:503
+en On the letter bar, a green box from the letter of the first item on screen to the letter of the last.
+tr บนแถบตัวอักษร กรอบสีเขียวตั้งแต่ตัวอักษรของรายการแรกบนหน้าจอจนถึงตัวอักษรของรายการสุดท้าย
+
+# main.c:508
+en Position slider
+tr แถบเลื่อนตำแหน่ง
+
+# main.c:509
+en A thin green bar at the very right edge while a list scrolls: where it sits shows where the view is in the list, its length how much of the list is on the screen.
+tr แถบสีเขียวบาง ๆ ที่ขอบขวาสุดขณะเลื่อนรายการ ตำแหน่งของแถบบอกว่ามุมมองอยู่ตรงไหนในรายการ และความยาวบอกว่ารายการแสดงบนหน้าจอมากเท่าใด
+
+# main.c:521, main.c:659
+en The player's setting
+tr การตั้งค่าของเครื่องเล่น
+
+# main.c:522
+en Always
+tr ตลอดเวลา
+
+# main.c:523
+en %d.%d s
+tr %d.%d วิ
+
+# main.c:524, main.c:661
+en %d s
+tr %d วิ
+
+# main.c:526
+en Stays after scrolling
+tr แสดงค้างหลังเลื่อน
+
+# main.c:529
+en How long the letter bar and the slider stay on the screen after the list stops. The player's setting: they go at the end of a swipe and at every new touch. Always: they are always there.
+tr ระยะเวลาที่แถบตัวอักษรและแถบเลื่อนยังอยู่บนหน้าจอหลังจากรายการหยุด การตั้งค่าของเครื่องเล่น: จะหายไปเมื่อปัดจบและทุกครั้งที่แตะใหม่ ตลอดเวลา: แสดงอยู่เสมอ
+
+# main.c:537
+en Scrolling text
+tr ข้อความเลื่อน
+
+# main.c:538
+en A line that does not fit shows its start for 3 s, then slides slowly to its end, waits a moment there and slides back. Choose where.
+tr บรรทัดที่ยาวเกินกรอบจะแสดงส่วนต้นเป็นเวลา 3 วินาที จากนั้นค่อย ๆ เลื่อนไปจนสุด รอสักครู่ แล้วเลื่อนกลับ เลือกว่าจะใช้ที่ใด
+
+# main.c:584, mods.c:1216
+en Lock screen
+tr หน้าจอล็อก
+
+# main.c:587
+en The playing song
+tr เพลงที่กำลังเล่น
+
+# main.c:587
+en The song's title and artist on the lock screen while music plays.
+tr ชื่อเพลงและศิลปินบนหน้าจอล็อกขณะเล่นเพลง
+
+# main.c:591
+en Play/pause and skip buttons
+tr ปุ่มเล่น/หยุดชั่วคราวและข้ามเพลง
+
+# main.c:591
+en Under the song on the lock screen. Off: the panel shows only the song, and the swipe that unlocks works anywhere.
+tr อยู่ใต้เพลงบนหน้าจอล็อก เมื่อปิด: แผงจะแสดงเฉพาะเพลง และการปัดเพื่อปลดล็อกใช้ได้ทุกที่
+
+# main.c:596
+en The home screen editor can also place a Lock screen icon.
+tr ตัวแก้ไขหน้าจอหลักสามารถวางไอคอน "หน้าจอล็อก" ได้ด้วย
+
+# main.c:602
+en Date and time
+tr วันที่และเวลา
+
+# main.c:603
+en The status bar clock and the clock faces of the lock screen; the date shows on the lock screen.
+tr นาฬิกาบนแถบสถานะและหน้าปัดนาฬิกาของหน้าจอล็อก วันที่จะแสดงบนหน้าจอล็อก
+
+# main.c:608
+en Own date and time format
+tr รูปแบบวันที่และเวลาแบบกำหนดเอง
+
+# main.c:608
+en Off: the player's own formats.
+tr ปิด: ใช้รูปแบบของเครื่องเล่นเอง
+
+# main.c:615
+en Match the player's language (%s)
+tr ตามภาษาของเครื่องเล่น (%s)
+
+# main.c:619
+en Each clock face's own
+tr ตามหน้าปัดนาฬิกาแต่ละแบบ
+
+# main.c:620
+en Date
+tr วันที่
+
+# main.c:622
+en The player's 24-hour setting
+tr การตั้งค่า "รูปแบบ 24ชม." ของเครื่องเล่น
+
+# main.c:622
+en 24 h
+tr 24 ชม.
+
+# main.c:622
+en 12 h
+tr 12 ชม.
+
+# main.c:623
+en Clock
+tr นาฬิกา
+
+# main.c:626
+en Day of the week
+tr วันในสัปดาห์
+
+# main.c:626
+en The player's own weekday name after the date.
+tr ชื่อวันของเครื่องเล่นเองต่อท้ายวันที่
+
+# main.c:630
+en AM/PM
+tr AM/PM
+
+# main.c:630
+en In 12 h mode; on the lock screen it moves to the date line when the time has seconds.
+tr ในโหมด 12 ชม. บนหน้าจอล็อกจะย้ายไปอยู่บรรทัดวันที่เมื่อเวลามีวินาที
+
+# main.c:636
+en Seconds on the lock screen
+tr วินาทีบนหน้าจอล็อก
+
+# main.c:636
+en The lock screen's clock shows the seconds.
+tr นาฬิกาของหน้าจอล็อกแสดงวินาที
+
+# main.c:639
+en Seconds in the status bar
+tr วินาทีบนแถบสถานะ
+
+# main.c:640
+en Uses more battery: the status bar is redrawn every second while the screen is on (the player's own clock is redrawn every 5 seconds).
+tr ใช้แบตเตอรี่มากขึ้น: แถบสถานะจะถูกวาดใหม่ทุกวินาทีขณะหน้าจอเปิด (นาฬิกาของเครื่องเล่นเองวาดใหม่ทุก 5 วินาที)
+
+# main.c:650
+en Status bar: %s. Lock screen: %s, %s.
+tr แถบสถานะ: %s หน้าจอล็อก: %s, %s
+
+# main.c:651
+en each clock face's own date
+tr วันที่ของหน้าปัดนาฬิกาแต่ละแบบ
+
+# main.c:660
+en Never
+tr ไม่ปิด
+
+# main.c:662
+en %d min
+tr %d นาที
+
+# main.c:663
+en %d h
+tr %d ชม.
+
+# main.c:669
+en Screen off
+tr ปิดหน้าจอ
+
+# main.c:670
+en How long the screen stays on without a touch or a key. "The player's setting" is the Backlight time of the player's own settings (30 s to 2 min); the player checks every 5 seconds. On the charger: while a charger or a computer powers the player.
+tr ระยะเวลาที่หน้าจอเปิดค้างไว้เมื่อไม่มีการแตะหรือกดปุ่ม "การตั้งค่าของเครื่องเล่น" คือเวลาไฟพื้นหลังในการตั้งค่าของเครื่องเล่นเอง (30 วิ ถึง 2 นาที) เครื่องเล่นตรวจสอบทุก 5 วินาที ขณะชาร์จ: ขณะที่ที่ชาร์จหรือคอมพิวเตอร์จ่ายไฟให้เครื่องเล่น
+
+# main.c:673
+en On battery
+tr ใช้แบตเตอรี่
+
+# main.c:673
+en On the charger
+tr ขณะชาร์จ
+
+# main.c:684
+en Never on battery: the screen stays on until the power key turns it off, which drains the battery.
+tr ไม่ปิดเมื่อใช้แบตเตอรี่: หน้าจอจะเปิดค้างจนกว่าจะกดปุ่มเปิด/ปิด ซึ่งทำให้แบตเตอรี่หมดเร็ว
+
+# main.c:691
+en Not recommended features
+tr ฟีเจอร์ที่ไม่แนะนำ
+
+# main.c:692
+en These change how the player works in ways most owners do not want. They are not recommended for general use: switch one on only if you know you need it.
+tr ฟีเจอร์เหล่านี้เปลี่ยนการทำงานของเครื่องเล่นในแบบที่ผู้ใช้ส่วนใหญ่ไม่ต้องการ ไม่แนะนำสำหรับการใช้งานทั่วไป: เปิดใช้เฉพาะเมื่อคุณรู้ว่าจำเป็นต้องใช้
+
+# main.c:700
+en Touch limits
+tr ขีดจำกัดการสัมผัส
+
+# main.c:703
+en %s Factory %d%s%s.
+tr %s ค่าจากโรงงาน: %d%s%s
+
+# main.c:725
+en Factory values
+tr ค่าจากโรงงาน
+
+# main.c:730
+en Player font
+tr ฟอนต์ของเครื่องเล่น
+
+# main.c:731
+en Read the player to see its font.
+tr อ่านเครื่องเล่นเพื่อดูฟอนต์
+
+# main.c:732
+en Factory font (Microsoft YaHei, all languages).
+tr ฟอนต์จากโรงงาน (Microsoft YaHei, ทุกภาษา)
+
+# main.c:733
+en Custom font on trial, confirmed after a minute of use.
+tr กำลังทดลองใช้ฟอนต์ที่กำหนดเอง จะยืนยันหลังใช้งานไปหนึ่งนาที
+
+# main.c:733
+en Custom font installed.
+tr ติดตั้งฟอนต์ที่กำหนดเองแล้ว
+
+# main.c:735
+en Drop a .ttf or .otf file onto the window to use it for all text on the player.
+tr ลากไฟล์ .ttf หรือ .otf มาวางบนหน้าต่าง เพื่อใช้กับข้อความทั้งหมดบนเครื่องเล่น
+
+# main.c:736
+en Factory reset
+tr รีเซ็ตเป็นค่าจากโรงงาน
+
+# main.c:744
+en Home screen
+tr หน้าจอหลัก
+
+# main.c:745
+en Drag icons to swap places. Empty slots stay where you leave them. Settings always stays on the home screen.
+tr ลากไอคอนเพื่อสลับตำแหน่ง ช่องว่างจะอยู่ตรงที่คุณวางไว้ "ตั้งค่า" จะอยู่บนหน้าจอหลักเสมอ
+
+# main.c:757
+en Empty
+tr ว่าง
+
+# main.c:761
+en Hide
+tr ซ่อน
+
+# main.c:769
+en Hidden icons. Drag onto a slot, or click to fill the first empty slot.
+tr ไอคอนที่ซ่อนอยู่ ลากไปวางบนช่อง หรือคลิกเพื่อใส่ในช่องว่างช่องแรก
+
+# main.c:769
+en No hidden icons.
+tr ไม่มีไอคอนที่ซ่อนอยู่
+
+# main.c:799, main.c:925
+en Factory order
+tr ลำดับจากโรงงาน
+
+# main.c:836
+en Unknown encoding
+tr การเข้ารหัสที่ไม่รู้จัก
+
+# main.c:896
+en Code page editor
+tr ตัวแก้ไขโค้ดเพจ
+
+# main.c:897
+en Drag an encoding from the left onto a row to replace it, or select a row and click an arrow. Drag a row on the right to reorder.
+tr ลากการเข้ารหัสจากด้านซ้ายไปวางบนแถวเพื่อแทนที่ หรือเลือกแถวแล้วคลิกลูกศร ลากแถวทางด้านขวาเพื่อจัดลำดับใหม่
+
+# main.c:902
+en Fallback order  /  Row %02d
+tr ลำดับสำรอง  /  แถว %02d
+
+# main.c:903
+en Available encodings
+tr การเข้ารหัสที่ใช้ได้
+
+# main.c:917, main.c:1104, main.c:1316
+en Move up
+tr เลื่อนขึ้น
+
+# main.c:919, main.c:1106, main.c:1318
+en Move down
+tr เลื่อนลง
+
+# main.c:922
+en Undo my changes
+tr เลิกทำการเปลี่ยนแปลงของฉัน
+
+# main.c:927
+en Old ID3v1 and ANSI ID3v2 tags need a code page to display their letters. Unicode tags always show correctly.
+tr แท็ก ID3v1 แบบเก่าและ ID3v2 แบบ ANSI ต้องใช้โค้ดเพจเพื่อแสดงตัวอักษร แท็ก Unicode แสดงผลถูกต้องเสมอ
+
+# main.c:928
+en The player uses the first encoding that reads the whole title. The factory list starts with Chinese and contains only Asian encodings.
+tr เครื่องเล่นจะใช้การเข้ารหัสแรกที่อ่านชื่อเพลงได้ทั้งหมด รายการจากโรงงานเริ่มด้วยภาษาจีน และมีเฉพาะการเข้ารหัสของเอเชีย
+
+# main.c:929
+en Put the encodings of your language first, then write to the player. European encodings accept almost any text, so old Chinese, Japanese or Korean tags may then display incorrectly. 'Factory order' restores the original order.
+tr วางการเข้ารหัสของภาษาคุณไว้ก่อน แล้วเขียนลงเครื่องเล่น การเข้ารหัสแบบยุโรปรับข้อความได้แทบทุกแบบ แท็กภาษาจีน ญี่ปุ่น หรือเกาหลีแบบเก่าจึงอาจแสดงผิด 'ลำดับจากโรงงาน' จะคืนลำดับเดิม
+
+# main.c:1003
+en Player language
+tr ภาษาของเครื่องเล่น
+
+# main.c:1011
+en The player's Language menu always has 11 languages. Drag a language from the left onto a row to put it there, or select a row and click an arrow; the language it replaces leaves the list. Drag a row, or use the buttons, to change the order. English, Chinese, Japanese and Korean stay in their rows, because the player treats those rows differently. Click a circle to choose the language the player starts in. The player program does not change.
+tr เมนูภาษาของเครื่องเล่นมี 11 ภาษาเสมอ ลากภาษาจากด้านซ้ายไปวางบนแถวเพื่อใส่ภาษานั้น หรือเลือกแถวแล้วคลิกลูกศร ภาษาที่ถูกแทนที่จะออกจากรายการ ลากแถวหรือใช้ปุ่มเพื่อเปลี่ยนลำดับ ภาษาอังกฤษ จีน ญี่ปุ่น และเกาหลี อยู่ในแถวเดิม เพราะเครื่องเล่นจัดการแถวเหล่านี้ต่างออกไป คลิกวงกลมเพื่อเลือกภาษาที่เครื่องเล่นใช้เมื่อเริ่มต้น โปรแกรมของเครื่องเล่นไม่เปลี่ยนแปลง
+
+# main.c:1021
+en Language list  /  Row %02d
+tr รายการภาษา  /  แถว %02d
+
+# main.c:1022
+en Available languages
+tr ภาษาที่ใช้ได้
+
+# main.c:1071, main.c:1075
+en fixed
+tr คงที่
+
+# main.c:1112
+en Set on the player
+tr ตั้งค่าบนเครื่องเล่น
+
+# main.c:1114
+en Factory list
+tr รายการจากโรงงาน
+
+# main.c:1258
+en EQ presets
+tr พรีเซ็ต EQ
+
+# main.c:1261
+en The player's EQ menu: seven presets and Custom 1-3. Select one to edit it on the right. Drag a preset, or use the buttons, to change their order; Custom 1-3 stay at the end. 'Write to player' puts the changes on the player.
+tr เมนู EQ ของเครื่องเล่น: พรีเซ็ต 7 แบบ และ ปรับแต่ง 1-3 เลือกหนึ่งรายการเพื่อแก้ไขทางด้านขวา ลากพรีเซ็ตหรือใช้ปุ่มเพื่อเปลี่ยนลำดับ ปรับแต่ง 1-3 จะอยู่ท้ายสุดเสมอ 'เขียนลงเครื่องเล่น' จะนำการเปลี่ยนแปลงไปใช้บนเครื่องเล่น
+
+# main.c:1265
+en The preset names could not be read from the player: names and order cannot be changed now.
+tr อ่านชื่อพรีเซ็ตจากเครื่องเล่นไม่ได้: ตอนนี้จึงเปลี่ยนชื่อและลำดับไม่ได้
+
+# main.c:1275, main.c:1385
+en Custom %d
+tr ปรับแต่ง %d
+
+# main.c:1324
+en Factory EQ
+tr EQ จากโรงงาน
+
+# main.c:1393
+en Name (empty: the factory name, in every language of the player):
+tr ชื่อ (เว้นว่าง: ใช้ชื่อจากโรงงานในทุกภาษาของเครื่องเล่น):
+
+# main.c:1480
+en A preset gets no headroom: a band above 0 dB can clip loud music. Prefer cuts.
+tr พรีเซ็ตไม่มีเฮดรูม: ย่านความถี่ที่สูงกว่า 0 dB อาจทำให้เพลงที่ดังเสียงแตก ควรใช้การลดแทน
+
+# main.c:1482
+en Custom curves use the player's fixed bands; the player's own EQ editor changes them too.
+tr เส้นโค้งปรับแต่งใช้ย่านความถี่คงที่ของเครื่องเล่น ตัวแก้ไข EQ ของเครื่องเล่นเองก็เปลี่ยนค่าเหล่านี้ได้เช่นกัน
+
+# main.c:1651
+en %s  /  %s
+tr %s  /  %s
+
+# main.c:1651
+en Replace row
+tr แทนที่แถว
+
+# main.c:1651
+en Move row
+tr ย้ายแถว
+
+# main.c:1677
+en Player found
+tr พบเครื่องเล่นแล้ว
+
+# main.c:1678, main.c:1682
+en Reading over USB
+tr กำลังอ่านผ่าน USB
+
+# main.c:1678
+en USB detected
+tr ตรวจพบ USB
+
+# main.c:1681
+en Working
+tr กำลังทำงาน
+
+# main.c:1682
+en Job in progress
+tr งานกำลังดำเนินการ
+
+# main.c:1685
+en M3 Pro connected
+tr เชื่อมต่อ M3 Pro แล้ว
+
+# main.c:1689
+en Not connected
+tr ไม่ได้เชื่อมต่อ
+
+# main.c:1690
+en Waiting for USB
+tr กำลังรอ USB
+
+# main.c:1736, main.c:1740, main.c:1747
+en Pages
+tr หน้า
+
+# main.c:1741
+en Language & code pages
+tr ภาษาและโค้ดเพจ
+
+# main.c:1747
+en Close
+tr ปิด
+
+# main.c:1763
+en Row %d is empty. Every row needs an encoding name.
+tr แถว %d ว่างอยู่ ทุกแถวต้องมีชื่อการเข้ารหัส
+
+# main.c:1764
+en Row %d: "%s" is not an encoding the player knows.
+tr แถว %d: "%s" ไม่ใช่การเข้ารหัสที่เครื่องเล่นรู้จัก
+
+# main.c:1768
+en Changes not yet written
+tr การเปลี่ยนแปลงที่ยังไม่ได้เขียน
+
+# main.c:1768
+en Full backup required
+tr ต้องสำรองข้อมูลทั้งหมด
+
+# main.c:1769
+en Language changes not yet set: 'Set on the player' on the Language page
+tr การเปลี่ยนภาษายังไม่ได้ตั้งค่า: 'ตั้งค่าบนเครื่องเล่น' ในหน้า ภาษา
+
+# main.c:1770
+en No pending changes
+tr ไม่มีการเปลี่ยนแปลงที่รอดำเนินการ
+
+# main.c:1770
+en Read the player to compare settings
+tr อ่านเครื่องเล่นเพื่อเปรียบเทียบการตั้งค่า
+
+# main.c:1777, main.c:1793
+en Undo all changes
+tr เลิกทำการเปลี่ยนแปลงทั้งหมด
+
+# main.c:1777, main.c:1796, main.c:2014
+en Write to player
+tr เขียนลงเครื่องเล่น
+
+# main.c:1830
+en Language of m3pfix
+tr ภาษาของ m3pfix
+
+# main.c:1830
+en The player's own menu language is set on the Language page.
+tr ภาษาเมนูของเครื่องเล่น ตั้งได้ในหน้า ภาษา
+
+# main.c:1923
+en Before anything else, m3pfix makes a full backup of your player.
+tr ก่อนสิ่งอื่นใด m3pfix จะสำรองข้อมูลทั้งหมดของเครื่องเล่นของคุณ
+
+# main.c:1924
+en It copies the whole memory of the player (every NAND partition and /data) into a zip file on this PC, in m3pfix-data\\backups. It only reads: nothing on the player changes. It takes about a minute and a half; keep the player connected until it is done.
+tr m3pfix จะคัดลอกหน่วยความจำทั้งหมดของเครื่องเล่น (ทุกพาร์ติชัน NAND และ /data) ลงในไฟล์ zip บนพีซีเครื่องนี้ ใน m3pfix-data\\backups เป็นการอ่านเท่านั้น: ไม่มีสิ่งใดบนเครื่องเล่นเปลี่ยนแปลง ใช้เวลาประมาณหนึ่งนาทีครึ่ง เชื่อมต่อเครื่องเล่นไว้จนกว่าจะเสร็จ
+
+# main.c:1927
+en Until this backup exists, m3pfix changes nothing on the player. With it, the player can always be brought back to the state it is in now.
+tr จนกว่าจะมีข้อมูลสำรองนี้ m3pfix จะไม่เปลี่ยนแปลงสิ่งใดบนเครื่องเล่น เมื่อมีแล้ว จะสามารถนำเครื่องเล่นกลับสู่สถานะปัจจุบันได้เสมอ
+
+# main.c:1939
+en Your M3 Pro is connected
+tr M3 Pro ของคุณเชื่อมต่ออยู่
+
+# main.c:1946
+en Start the full backup
+tr เริ่มสำรองข้อมูลทั้งหมด
+
+# main.c:1947
+en Not now
+tr ไม่ใช่ตอนนี้
+
+# main.c:1952
+en Full backup in progress
+tr กำลังสำรองข้อมูลทั้งหมด
+
+# main.c:1953
+en Full backup complete
+tr สำรองข้อมูลทั้งหมดเสร็จสมบูรณ์
+
+# main.c:1953
+en Full backup failed
+tr สำรองข้อมูลทั้งหมดล้มเหลว
+
+# main.c:1956
+en m3pfix is copying the whole memory of the player (every NAND partition and /data) into a zip file on this PC. It only reads: nothing on the player changes.
+tr m3pfix กำลังคัดลอกหน่วยความจำทั้งหมดของเครื่องเล่น (ทุกพาร์ติชัน NAND และ /data) ลงในไฟล์ zip บนพีซีเครื่องนี้ เป็นการอ่านเท่านั้น: ไม่มีสิ่งใดบนเครื่องเล่นเปลี่ยนแปลง
+
+# main.c:1958
+en Do not unplug the player and do not close m3pfix until it is done. It takes about a minute and a half.
+tr อย่าถอดสายเครื่องเล่น และอย่าปิด m3pfix จนกว่าจะเสร็จ ใช้เวลาประมาณหนึ่งนาทีครึ่ง
+
+# main.c:1962
+en The whole player is saved in m3pfix-data\\backups\\%s on this PC. The other controls are unlocked now.
+tr ข้อมูลทั้งหมดของเครื่องเล่นถูกบันทึกไว้ใน m3pfix-data\\backups\\%s บนพีซีเครื่องนี้ ตัวควบคุมอื่น ๆ ปลดล็อกแล้ว
+
+# main.c:1964
+en Keep this file: with it the player can be brought back to this state.
+tr เก็บไฟล์นี้ไว้: ด้วยไฟล์นี้ จะสามารถนำเครื่องเล่นกลับสู่สถานะนี้ได้
+
+# main.c:1967
+en The backup did not finish and its file was deleted. The player was not changed. Check the cable and ADB, then press "Full backup (zip)" on the Player page.
+tr การสำรองข้อมูลไม่เสร็จสมบูรณ์ และไฟล์ถูกลบแล้ว เครื่องเล่นไม่ได้ถูกเปลี่ยนแปลง ตรวจสอบสายและ ADB แล้วกด "สำรองข้อมูลทั้งหมด (zip)" ในหน้า เครื่องเล่น
+
+# main.c:1996
+en %d %%  -  partition %d of %d (%s)  -  %llu of %llu MB  -  %d:%02d
+tr %d %%  -  พาร์ติชัน %d จาก %d (%s)  -  %llu จาก %llu MB  -  %d:%02d
+
+# main.c:1999
+en %d %%  -  %s  -  %d:%02d
+tr %d %%  -  %s  -  %d:%02d
+
+# main.c:2003
+en OK
+tr ตกลง
+
+# main.c:2014, main.c:2047
+en Write and restart
+tr เขียนและรีสตาร์ท
+
+# main.c:2015
+en The player will stop. The code pages, fixes, touch limits and home order are written and checked. If the check fails, the old bytes are put back automatically.\n\nDo not unplug the cable until the log says it is done.\n\nThe player saves settings only when switched off normally. Changes since the last power-off will be lost. If you changed any settings, switch the player off and on first.
+tr เครื่องเล่นจะหยุดทำงาน โค้ดเพจ การแก้ไข ขีดจำกัดการสัมผัส และลำดับหน้าจอหลัก จะถูกเขียนและตรวจสอบ หากการตรวจสอบล้มเหลว ไบต์เดิมจะถูกใส่กลับโดยอัตโนมัติ\n\nอย่าถอดสาย จนกว่าบันทึกจะแจ้งว่าเสร็จแล้ว\n\nเครื่องเล่นจะบันทึกการตั้งค่า เฉพาะเมื่อปิดเครื่องตามปกติเท่านั้น การเปลี่ยนแปลงตั้งแต่การปิดเครื่องครั้งล่าสุดจะสูญหาย หากคุณเปลี่ยนการตั้งค่าใด ๆ ให้ปิดแล้วเปิดเครื่องเล่นก่อน
+
+# main.c:2020
+en Turn permanent ADB off
+tr ปิด ADB ถาวร
+
+# main.c:2020
+en Turn permanent ADB on
+tr เปิด ADB ถาวร
+
+# main.c:2021
+en Turn off
+tr ปิดใช้งาน
+
+# main.c:2021
+en Turn on
+tr เปิดใช้งาน
+
+# main.c:2022
+en The boot script is removed. After the next restart, ADB needs the 10-tap trick again.
+tr สคริปต์บูตถูกลบแล้ว หลังรีสตาร์ทครั้งถัดไป ADB จะต้องใช้วิธีแตะ 10 ครั้งอีกครั้ง
+
+# main.c:2023
+en A small boot script switches USB ADB on at every start, as the 10-tap trick does. Factory scripts are unchanged. Turning it off removes the script.
+tr สคริปต์บูตขนาดเล็กจะเปิด USB ADB ทุกครั้งที่เริ่มเครื่อง เช่นเดียวกับวิธีแตะ 10 ครั้ง สคริปต์จากโรงงานไม่ถูกเปลี่ยนแปลง การปิดจะลบสคริปต์นี้
+
+# main.c:2026
+en Restart
+tr รีสตาร์ท
+
+# main.c:2027
+en The player reboots. Without permanent ADB, enable ADB again afterwards to make further changes.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr เครื่องเล่นจะรีบูต หากไม่มี ADB ถาวร ให้เปิด ADB อีกครั้งหลังจากนั้น เพื่อทำการเปลี่ยนแปลงเพิ่มเติม\n\nการตั้งค่าที่เปลี่ยนตั้งแต่การปิดเครื่องตามปกติครั้งล่าสุดจะสูญหาย เครื่องเล่นจะบันทึกการตั้งค่า เฉพาะเมื่อปิดเครื่องเท่านั้น
+
+# main.c:2031
+en Factory font reset
+tr รีเซ็ตฟอนต์เป็นค่าจากโรงงาน
+
+# main.c:2031
+en Restore
+tr คืนค่า
+
+# main.c:2032
+en The configuration is pointed at the factory font again, any custom font is deleted and the player reboots.\n\nSettings changed since the last normal power-off are lost.
+tr การกำหนดค่าจะชี้กลับไปที่ฟอนต์จากโรงงาน ฟอนต์ที่กำหนดเองจะถูกลบ และเครื่องเล่นจะรีบูต\n\nการตั้งค่าที่เปลี่ยนตั้งแต่การปิดเครื่องตามปกติครั้งล่าสุดจะสูญหาย
+
+# main.c:2036
+en Use this font on the player
+tr ใช้ฟอนต์นี้บนเครื่องเล่น
+
+# main.c:2036
+en Install
+tr ติดตั้ง
+
+# main.c:2037
+en %s, %.1f MB\nAccented Latin %d/%d, Cyrillic %d/%d, Greek %d/%d, Chinese/Japanese/Korean %d/%d.\n\nMissing letters appear empty in song titles and menus. The font goes to the data partition and the player reboots. If the player does not start with the font, the boot script restores the factory font.\n\nSettings changed since the last normal power-off are lost.
+tr %s, %.1f MB\nละตินที่มีเครื่องหมาย %d/%d, ซีริลลิก %d/%d, กรีก %d/%d, จีน/ญี่ปุ่น/เกาหลี %d/%d\n\nตัวอักษรที่ขาดหายจะแสดงเป็นช่องว่าง ในชื่อเพลงและเมนู ฟอนต์จะถูกเก็บไว้ในพาร์ติชันข้อมูล และเครื่องเล่นจะรีบูต หากเครื่องเล่นไม่เริ่มทำงานด้วยฟอนต์นี้ สคริปต์บูตจะคืนค่าฟอนต์จากโรงงาน\n\nการตั้งค่าที่เปลี่ยนตั้งแต่การปิดเครื่องตามปกติครั้งล่าสุดจะสูญหาย
+
+# main.c:2047
+en Write the language list
+tr เขียนรายการภาษา
+
+# main.c:2048
+en The player stops, the language texts are put into their places in its list, and it restarts. The first time, the factory language folders are copied on the player (about 1 MB), so that the factory list can always be put back.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr เครื่องเล่นจะหยุด ข้อความของแต่ละภาษาจะถูกใส่ในช่องของรายการ แล้วเริ่มใหม่ ครั้งแรกจะคัดลอกโฟลเดอร์ภาษาจากโรงงานไว้บนเครื่องเล่น (ประมาณ 1 MB) เพื่อให้คืนรายการจากโรงงานได้เสมอ\n\nการตั้งค่าที่เปลี่ยนตั้งแต่การปิดเครื่องตามปกติครั้งล่าสุดจะหายไป เครื่องเล่นบันทึกการตั้งค่าเฉพาะตอนปิดเครื่องเท่านั้น
+
+# main.c:2056
+en It starts in %s.
+tr ภาษาเมื่อเริ่มต้น: %s
+
+# main.c:2059
+en Change the player's language
+tr เปลี่ยนภาษาของเครื่องเล่น
+
+# main.c:2059
+en Change and restart
+tr เปลี่ยนและรีสตาร์ท
+
+# main.c:2060
+en The player stops, its menu language is set to %s, and it restarts in it.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr เครื่องเล่นจะหยุดทำงาน ภาษาเมนูจะถูกตั้งเป็นภาษา%s และเครื่องจะรีสตาร์ทด้วยภาษานั้น\n\nการตั้งค่าที่เปลี่ยนตั้งแต่การปิดเครื่องตามปกติครั้งล่าสุดจะสูญหาย เครื่องเล่นจะบันทึกการตั้งค่า เฉพาะเมื่อปิดเครื่องเท่านั้น
+
+# main.c:2100
+en Write only
+tr เขียนอย่างเดียว
+
+# main.c:2101
+en Cancel
+tr ยกเลิก
+
+# mods.c:951
+en Keep ADB in file transfer mode
+tr คง ADB ไว้ในโหมดรับส่งไฟล์
+
+# mods.c:952
+en File transfer (mass storage) keeps ADB on. The player then shows up with the ADB USB id 18d1:d002 in this mode too.
+tr โหมดรับส่งไฟล์ (mass storage) จะคง ADB ไว้ ในโหมดนี้ เครื่องเล่นจะปรากฏด้วย USB id ของ ADB 18d1:d002 เช่นกัน
+
+# mods.c:955
+en Keep the lock-screen picture
+tr คงภาพหน้าจอล็อกไว้
+
+# mods.c:956
+en A custom lock-screen picture is no longer reset to the theme default when the SD card is unmounted (around sleep).
+tr ภาพหน้าจอล็อกที่กำหนดเอง จะไม่ถูกรีเซ็ตกลับเป็นค่าเริ่มต้นของธีมอีกต่อไป เมื่อการ์ด SD ถูกยกเลิกการเมานต์ (ช่วงเข้าและออกจากโหมดหลับ)
+
+# mods.c:959
+en Recognise UTF-8 tags
+tr จดจำแท็ก UTF-8
+
+# mods.c:960
+en Tags already in UTF-8 (M4A, FLAC, ID3v2.4) are shown as they are, not converted again as old code page tags (which garbled accented letters).
+tr แท็กที่เป็น UTF-8 อยู่แล้ว (M4A, FLAC, ID3v2.4) จะแสดงตามเดิม ไม่ถูกแปลงซ้ำแบบแท็กโค้ดเพจเก่า (ซึ่งทำให้ตัวอักษรที่มีเครื่องหมายเน้นเสียงเพี้ยน)
+
+# mods.c:963
+en Room below the last list item
+tr เว้นที่ใต้รายการสุดท้าย
+
+# mods.c:964
+en Lists scroll one empty row further, so the last item is no longer at the bottom edge of the screen. Picker wheels are unchanged.
+tr รายการเลื่อนลงได้อีกหนึ่งแถวว่าง ดังนั้นรายการสุดท้าย จะไม่อยู่ที่ขอบล่างของหน้าจออีกต่อไป วงล้อตัวเลือกไม่เปลี่ยนแปลง
+
+# mods.c:967
+en Letter bar follows the finger
+tr แถบตัวอักษรตามนิ้ว
+
+# mods.c:968
+en Dragging on the letter bar at the right edge of the lists jumps to the letter under the finger, not one letter per 10 px of movement.
+tr การลากบนแถบตัวอักษรที่ขอบขวาของรายการ จะกระโดดไปยังตัวอักษรที่อยู่ใต้นิ้ว ไม่ใช่ทีละหนึ่งตัวอักษรต่อการเลื่อน 10 px
+
+# mods.c:971
+en Letter bar: highlight and slider
+tr แถบตัวอักษร: ไฮไลต์และแถบเลื่อน
+
+# mods.c:972
+en The letters of the items on screen are highlighted on the letter bar, and a green slider at the edge shows the position and size of the view in the list.
+tr ตัวอักษรของรายการที่อยู่บนหน้าจอ จะถูกไฮไลต์บนแถบตัวอักษร และแถบเลื่อนสีเขียวที่ขอบ จะแสดงตำแหน่งและขนาดของส่วนที่มองเห็นในรายการ
+
+# mods.c:975
+en Letters for folders
+tr ตัวอักษรสำหรับโฟลเดอร์
+
+# mods.c:976
+en In the file browser, folders use their first letter for the letter bar and its big letter, instead of always '#'.
+tr ใน "ค้นหาไฟล์เพลง" โฟลเดอร์จะใช้ตัวอักษรแรกของชื่อ สำหรับแถบตัวอักษรและตัวอักษรขนาดใหญ่ แทนที่จะเป็น '#' เสมอ
+
+# mods.c:979
+en SD card: wait and retry longer
+tr การ์ด SD: รอและลองใหม่นานขึ้น
+
+# mods.c:980
+en After a card insert the player waits 1 s instead of 0.2 s, and after waking it retries the mount for about 3 s instead of 0.25 s.
+tr หลังใส่การ์ด เครื่องเล่นจะรอ 1 s แทน 0.2 s และหลังตื่นจากโหมดหลับ จะลองเมานต์ใหม่ประมาณ 3 s แทน 0.25 s
+
+# mods.c:983
+en Resume: read the saved song once
+tr เล่นต่อ: อ่านเพลงที่บันทึกไว้ครั้งเดียว
+
+# mods.c:984
+en The resume point is deleted right after it is read at power-on, so a song that hangs on resume cannot hang every start. A normal power-off saves a new one.
+tr จุดเล่นต่อจะถูกลบทันทีหลังอ่านตอนเปิดเครื่อง เพลงที่ค้างขณะเล่นต่อ จึงไม่ทำให้ค้างทุกครั้งที่เริ่มเครื่อง การปิดเครื่องตามปกติจะบันทึกจุดใหม่
+
+# mods.c:987
+en Seek: stop waiting after 10 s
+tr การกรอ: หยุดรอหลัง 10 s
+
+# mods.c:988
+en A seek (resume position or seek bar) waited forever for the decoder; now it gives up after 10 s, so a file whose seek never ends cannot freeze playback.
+tr การกรอ (ตำแหน่งเล่นต่อหรือแถบกรอ) เคยรอตัวถอดรหัสไม่สิ้นสุด ตอนนี้จะเลิกรอหลัง 10 s ไฟล์ที่กรอไม่มีวันเสร็จ จึงไม่ทำให้การเล่นค้าง
+
+# mods.c:991
+en Stop after 5 unplayable files
+tr หยุดหลังไฟล์ที่เล่นไม่ได้ 5 ไฟล์
+
+# mods.c:992
+en Five unplayable files in a row stop playback also while the play screen is open; before, it kept skipping through the whole list.
+tr ไฟล์ที่เล่นไม่ได้ 5 ไฟล์ติดกัน จะหยุดการเล่นแม้ขณะที่หน้าจอเล่นเพลงเปิดอยู่ ก่อนหน้านี้จะข้ามไปเรื่อย ๆ จนหมดทั้งรายการ
+
+# mods.c:995
+en USB during a scan: no endless wait
+tr USB ระหว่างสแกน: ไม่รอไม่สิ้นสุด
+
+# mods.c:996
+en Plugging in USB while the library is scanned can no longer freeze the player: the wait for the scanner checks every second whether the scan has ended.
+tr การเสียบ USB ขณะสแกนสารบัญเพลง จะไม่ทำให้เครื่องเล่นค้างอีกต่อไป: การรอตัวสแกนจะตรวจสอบทุกวินาที ว่าการสแกนสิ้นสุดแล้วหรือยัง
+
+# mods.c:999
+en Touch turns the screen on
+tr แตะเพื่อเปิดหน้าจอ
+
+# mods.c:1000
+en Screen off while playing: a touch turns it on like the power key (not from deep sleep); the rest of that swipe is ignored, so it cannot change the volume or the song.
+tr หน้าจอปิดขณะเล่นเพลง: การแตะจะเปิดหน้าจอเหมือนปุ่มเปิด/ปิด (ไม่ใช่จากโหมดหลับลึก) ส่วนที่เหลือของการปัดครั้งนั้นจะถูกละเว้น จึงไม่เปลี่ยนระดับเสียงหรือเพลง
+
+# mods.c:1003
+en Tap to cancel a library update
+tr แตะเพื่อยกเลิกการอัปเดตสารบัญเพลง
+
+# mods.c:1004
+en While the media library is updated, a tap on the 'Updating' box stops the update; the songs found so far are kept, and 'Update now' scans again.
+tr ขณะอัปเดตสารบัญเพลง การแตะที่กล่อง 'อัปเดต' จะหยุดการอัปเดต เพลงที่พบแล้วจะยังคงอยู่ และ 'อัปเดตทันที' จะสแกนอีกครั้ง
+
+# mods.c:1007
+en Custom EQ: no fixed 12 dB cut
+tr EQ "ปรับแต่ง": ไม่ลดคงที่ 12 dB
+
+# mods.c:1008
+en A Custom EQ lowered the sound by 12 dB even with flat bands; now it lowers it only by the largest boost, so a curve without boosts keeps the full level and boosts still cannot clip.
+tr EQ "ปรับแต่ง" เคยลดเสียงลง 12 dB แม้ทุกย่านความถี่จะแบนราบ ตอนนี้จะลดเพียงเท่ากับการเพิ่มที่มากที่สุด เส้นโค้งที่ไม่มีการเพิ่ม จึงคงระดับเสียงเต็ม และการเพิ่มก็ยังไม่ทำให้เสียงแตก (clip)
+
+# mods.c:1010
+en Gapless: no pause between tracks
+tr การเล่นไร้รอยต่อ: ไม่มีช่วงหยุดระหว่างเพลง
+
+# mods.c:1011
+en With Gapless on (Play settings), the next track starts right after the last sample of the current one when both have the same format (another sample rate starts the normal way, with the DAC set up for it), and no track loses its last moment. Also from the last entry of a cue sheet to the next file, and MP3 (LAME/Xing header) and AAC M4A files (iTunSMPB or edit list) lose the encoder's silence at their start and end. A sample-rate change and DSD still pause briefly.
+tr เมื่อเปิด "การเล่นไร้รอยต่อ" ("ตั้งค่าการเล่น") เพลงถัดไปจะเริ่มทันทีหลังแซมเปิลสุดท้ายของเพลงปัจจุบัน เมื่อทั้งสองมีรูปแบบเดียวกัน (อัตราสุ่มตัวอย่างอื่น จะเริ่มตามปกติ โดยตั้งค่า DAC ให้เหมาะสม) และไม่มีเพลงใดสูญเสียช่วงท้ายสุด รวมถึงจากรายการสุดท้ายของ cue sheet ไปยังไฟล์ถัดไป และไฟล์ MP3 (ส่วนหัว LAME/Xing) และ AAC M4A (iTunSMPB หรือ edit list) จะตัดความเงียบของตัวเข้ารหัส ที่ต้นและท้ายเพลงออก การเปลี่ยนอัตราสุ่มตัวอย่างและ DSD ยังคงหยุดชั่วครู่
+
+# mods.c:1013
+en Cue sheets: every EAC layout
+tr Cue sheet: ทุกรูปแบบของ EAC
+
+# mods.c:1014
+en Cue sheets with one file per track (EAC 'Multiple WAV Files With Gaps (Noncompliant)', 'With Corrected Gaps', 'With Left Out Gaps') play as their tracks, like 'Single WAV File' sheets. A file named with another extension (.wav for .flac) is found too. Files a sheet covers are not played twice; a sheet with a missing file is ignored and its files play as plain files.
+tr Cue sheet ที่มีหนึ่งไฟล์ต่อหนึ่งแทร็ก (EAC 'Multiple WAV Files With Gaps (Noncompliant)', 'With Corrected Gaps', 'With Left Out Gaps') จะเล่นเป็นแทร็กของตัวเอง เหมือน sheet แบบ 'Single WAV File' ไฟล์ที่ตั้งชื่อด้วยนามสกุลอื่น (.wav แทน .flac) ก็จะถูกพบด้วย ไฟล์ที่ sheet ครอบคลุมจะไม่ถูกเล่นซ้ำ sheet ที่มีไฟล์หายไปจะถูกละเว้น และไฟล์ของ sheet นั้นจะเล่นเป็นไฟล์ธรรมดา
+
+# mods.c:1016
+en Cue sheets as folders
+tr Cue sheet เป็นโฟลเดอร์
+
+# mods.c:1017
+en In the file browser a cue sheet is one folder row beside the audio files, instead of its tracks at the end of the list. Tapping it lists its tracks, and a track plays on through the sheet only; tapping an audio file plays the folder's files as they are, so nothing plays twice. Marked sheet rows add their tracks to favourites and play lists.
+tr ใน "ค้นหาไฟล์เพลง" cue sheet จะเป็นแถวโฟลเดอร์หนึ่งแถว ข้างไฟล์เสียง แทนที่จะแสดงแทร็กไว้ท้ายรายการ การแตะจะแสดงรายการแทร็ก และแทร็กจะเล่นต่อเนื่องภายใน sheet นั้นเท่านั้น การแตะไฟล์เสียงจะเล่นไฟล์ในโฟลเดอร์ตามที่เป็น จึงไม่มีอะไรเล่นซ้ำ แถว sheet ที่ทำเครื่องหมายไว้ จะเพิ่มแทร็กของ sheet ลงใน "รายการโปรด" และ "รายการเพลง"
+
+# mods.c:1019
+en Save every setting without a power-off
+tr บันทึกทุกการตั้งค่าโดยไม่ต้องปิดเครื่อง
+
+# mods.c:1020
+en Changed settings (play and system settings, volume, play mode, Bluetooth) are saved 5 to 10 seconds after the last change, so a restart or a flat battery does not lose them; before, many were saved only when leaving the menu or at a normal power-off. Auto update (media library) is saved at the tap.
+tr การตั้งค่าที่เปลี่ยน ("ตั้งค่าการเล่น" และ "ตั้งค่าระบบ" ระดับเสียง "โหมดการเล่น" Bluetooth) จะถูกบันทึก 5 ถึง 10 วินาทีหลังการเปลี่ยนครั้งล่าสุด การรีสตาร์ทหรือแบตเตอรี่หมด จึงไม่ทำให้สูญหาย ก่อนหน้านี้หลายค่าจะถูกบันทึกเฉพาะเมื่อออกจากเมนู หรือเมื่อปิดเครื่องตามปกติ "อัปเดตอัติโนมัติ" (สารบัญเพลง) จะถูกบันทึกทันทีที่แตะ
+
+# mods.c:1022
+en Track numbers in cue sheets
+tr หมายเลขแทร็กใน cue sheet
+
+# mods.c:1023
+en The file browser shows each cue sheet track with its track number before the title ("01 Title"). Only the list row changes, not the title on the Now Playing screen.
+tr "ค้นหาไฟล์เพลง" จะแสดงแต่ละแทร็กของ cue sheet พร้อมหมายเลขแทร็กหน้าชื่อ ("01 ชื่อเพลง") เปลี่ยนเฉพาะแถวในรายการ ไม่ใช่ชื่อบนหน้าจอ "กำลังเล่น"
+
+# mods.c:1025
+en No delete on the player
+tr ไม่มีการลบบนเครื่องเล่น
+
+# mods.c:1026
+en The player cannot delete files: the Delete buttons of the file browser, M3U lists and the Now Playing screen are gone. Removing songs from favourites, play lists and the library, and formatting the card in Settings, still work.
+tr เครื่องเล่นไม่สามารถลบไฟล์ได้: ปุ่ม "ลบ" ใน "ค้นหาไฟล์เพลง" รายการ M3U และหน้าจอ "กำลังเล่น" ถูกนำออก การนำเพลงออกจาก "รายการโปรด" "รายการเพลง" และสารบัญเพลง และการล้างข้อมูลการ์ดใน "ตั้งค่า" ยังใช้งานได้
+
+# mods.c:1028
+en Taps at the bottom edge
+tr การแตะที่ขอบล่าง
+
+# mods.c:1029
+en A touch in the bottom 17 pixels of the screen started the 'swipe up to Home' and never reached a button, so the buttons of the bulk management bar took many taps. Now every tap there reaches its button, and a swipe up from the bottom edge still goes Home.
+tr การสัมผัสในช่วง 17 พิกเซลล่างสุดของหน้าจอ จะเริ่ม 'ปัดขึ้นเพื่อไปหน้าจอหลัก' และไม่ถึงปุ่มเลย ปุ่มของแถบจัดการหลายรายการ จึงต้องแตะหลายครั้ง ตอนนี้ทุกการแตะตรงนั้นจะถึงปุ่มของมัน และการปัดขึ้นจากขอบล่าง ยังคงไปหน้าจอหลัก
+
+# mods.c:1031
+en No swipe up to Home
+tr ไม่มีการปัดขึ้นไปหน้าจอหลัก
+
+# mods.c:1032
+en Swiping up from the bottom edge of the screen no longer goes to the Home screen (the Now Playing screen keeps its own swipes). Without B12 this also lets every tap at the bottom edge reach its button.
+tr การปัดขึ้นจากขอบล่างของหน้าจอ จะไม่ไปหน้าจอหลักอีกต่อไป (หน้าจอ "กำลังเล่น" ยังคงการปัดของตัวเอง) หากไม่มี B12 การเปลี่ยนนี้ยังทำให้ทุกการแตะที่ขอบล่าง ถึงปุ่มของมันด้วย
+
+# mods.c:1034
+en Player log: written at once, kept
+tr บันทึกของเครื่องเล่น: เขียนทันที เก็บไว้
+
+# mods.c:1035
+en The player's log (/data/userfs/app.log) reaches the file within 5 seconds instead of in 4 KB chunks, and when it passes 1 MB it is renamed to app.log.1 instead of deleted, so the last megabyte before it is kept.
+tr บันทึกของเครื่องเล่น (/data/userfs/app.log) จะถูกเขียนลงไฟล์ภายใน 5 วินาที แทนที่จะเป็นก้อนละ 4 KB และเมื่อเกิน 1 MB จะถูกเปลี่ยนชื่อเป็น app.log.1 แทนที่จะถูกลบ จึงเก็บเมกะไบต์สุดท้ายก่อนหน้านั้นไว้
+
+# mods.c:1037
+en Say when a cover is too large
+tr แจ้งเมื่อภาพปกใหญ่เกินไป
+
+# mods.c:1038
+en The player skips a cover embedded in an M4A file when it is larger than 1.5 MB, and showed the default cover (or nothing better, when the folder's picture is too large to load) as if the song had none. Now it shows a picture that says 'Embedded cover too large'.
+tr เครื่องเล่นจะข้ามภาพปกที่ฝังในไฟล์ M4A เมื่อใหญ่กว่า 1.5 MB และเคยแสดงภาพปกเริ่มต้น (หรือไม่มีอะไรดีกว่า เมื่อภาพของโฟลเดอร์ใหญ่เกินกว่าจะโหลดได้) ราวกับว่าเพลงไม่มีภาพปก ตอนนี้จะแสดงภาพที่เขียนว่า 'Embedded cover too large'
+
+# mods.c:1040
+en Keep the clock at a restart
+tr คงนาฬิกาไว้เมื่อรีสตาร์ท
+
+# mods.c:1041
+en During every restart or power-off FiiO's start script launches the player again; when it no longer finds its settings it set the clock to 2020-01-01, so the time was sometimes lost. Now the clock is kept.
+tr ระหว่างการรีสตาร์ทหรือปิดเครื่องทุกครั้ง สคริปต์เริ่มต้นของ FiiO จะเปิดโปรแกรมเครื่องเล่นอีกครั้ง เมื่อไม่พบการตั้งค่าของตน โปรแกรมเคยตั้งนาฬิกาเป็น 2020-01-01 เวลาจึงหายไปเป็นบางครั้ง ตอนนี้นาฬิกาจะถูกคงไว้
+
+# mods.c:1043
+en Bitrate in Track Info
+tr บิตเรตใน "ข้อมูลเพลง"
+
+# mods.c:1044
+en Track Info shows the average bitrate next to the file size ("26.3MB  1411kbps"): file size by duration, so embedded pictures count too. A cue sheet track keeps only the size.
+tr "ข้อมูลเพลง" แสดงบิตเรตเฉลี่ยถัดจากขนาดไฟล์ ("26.3MB  1411kbps"): ขนาดไฟล์หารด้วยความยาว ภาพที่ฝังไว้จึงนับรวมด้วย แทร็กของ cue sheet จะแสดงเฉพาะขนาด
+
+# mods.c:1046
+en Cover pictures: cover, folder, front first
+tr ภาพปก: cover, folder, front ก่อน
+
+# mods.c:1047
+en When a song has no embedded cover, the player looked for folder and cover pictures by a name that never matched, and showed whichever picture of the folder came first. Now a picture named folder, cover or front (any case, JPG, PNG or BMP) is preferred, after one named like the song.
+tr เมื่อเพลงไม่มีภาพปกที่ฝังไว้ เครื่องเล่นเคยค้นหาภาพ folder และ cover ด้วยชื่อที่ไม่เคยตรงกันเลย และแสดงภาพใดก็ได้ในโฟลเดอร์ที่มาก่อน ตอนนี้ภาพชื่อ folder, cover หรือ front (ตัวพิมพ์ใดก็ได้, JPG, PNG หรือ BMP) จะได้รับเลือกก่อน ถัดจากภาพที่ชื่อเหมือนเพลง
+
+# mods.c:1049
+en ReplayGain
+tr ReplayGain
+
+# mods.c:1050
+en Plays every song at the level its ReplayGain tags ask for. The player reads such tags but never used them and has no setting for it; this adds a "ReplayGain" row at the end of Play settings: OFF (the start value), Album or Track. Works with the EQ and on every output; DSD is never changed.
+tr เล่นทุกเพลงที่ระดับเสียงตามที่แท็ก ReplayGain กำหนด เครื่องเล่นอ่านแท็กเหล่านี้แต่ไม่เคยใช้ และไม่มีการตั้งค่าสำหรับแท็กนี้ ฟีเจอร์นี้เพิ่มแถว "ควบคุมความดังเสียง" ที่ท้าย "ตั้งค่าการเล่น": OFF (ค่าเริ่มต้น), อัลบั้ม หรือ เพลง ทำงานร่วมกับ EQ และกับทุกเอาต์พุต DSD จะไม่ถูกเปลี่ยนแปลงเลย
+
+# mods.c:1052
+en Shuffle: no skipped songs
+tr เล่นแบบสุ่ม: ไม่ข้ามเพลง
+
+# mods.c:1053
+en In shuffle play with Gapless on, every gapless track change skipped a song of the shuffled order, and Previous on the first song made it play twice. Now every song of a round plays once, in order; the first song of a new round starts the normal way.
+tr ใน "เล่นแบบสุ่ม" ที่เปิด "การเล่นไร้รอยต่อ" การเปลี่ยนเพลงแบบไร้รอยต่อทุกครั้ง เคยข้ามเพลงหนึ่งเพลงในลำดับสุ่ม และการกดย้อนกลับที่เพลงแรก ทำให้เพลงนั้นเล่นสองครั้ง ตอนนี้ทุกเพลงในรอบจะเล่นครั้งเดียวตามลำดับ เพลงแรกของรอบใหม่จะเริ่มตามปกติ
+
+# mods.c:1055
+en Seek: the right place in MP3 and FLAC
+tr การกรอ: ตำแหน่งที่ถูกต้องใน MP3 และ FLAC
+
+# mods.c:1056
+en Seeking in an MP3 with a LAME/Xing header, or in a FLAC with a picture, landed too early (by almost a minute with a large cover, or inside the picture), so the clock ran past the end of the song. Now the seek lands where the bar says.
+tr การกรอใน MP3 ที่มีส่วนหัว LAME/Xing หรือใน FLAC ที่มีภาพ เคยไปตกเร็วเกินไป (เกือบหนึ่งนาทีเมื่อมีภาพปกขนาดใหญ่ หรือตกอยู่ในภาพ) นาฬิกาจึงเดินเลยท้ายเพลง ตอนนี้การกรอจะไปตกตรงตำแหน่งที่แถบระบุ
+
+# mods.c:1058
+en Seek: no click in MP3
+tr การกรอ: ไม่มีเสียงคลิกใน MP3
+
+# mods.c:1059
+en After every seek in an MP3 the decoder made its first one or two frames from missing data, a burst of noise up to full volume. Now these frames are silent and the music fades in within 6 ms.
+tr หลังการกรอใน MP3 ทุกครั้ง ตัวถอดรหัสสร้างเฟรมแรกหนึ่งหรือสองเฟรมจากข้อมูลที่ขาดหาย เป็นเสียงรบกวนช่วงสั้น ๆ ที่ดังได้ถึงระดับเสียงเต็ม ตอนนี้เฟรมเหล่านี้จะเงียบ และเพลงจะค่อย ๆ ดังขึ้นภายใน 6 ms
+
+# mods.c:1061
+en Covers: fast, never the old one
+tr ภาพปก: เร็ว ไม่แสดงภาพเก่า
+
+# mods.c:1062
+en After a track change the previous cover stayed on screen while the new one was decoded at full size. Now JPEG covers are decoded at a reduced size (2-10 times faster), the cover area turns black at once while a new cover loads (the default cover at once when there is none), a track from the same folder with the same picture keeps the cover on screen, and a track change stops a slow load at once.
+tr หลังเปลี่ยนเพลง ภาพปกก่อนหน้าค้างอยู่บนหน้าจอ ขณะถอดรหัสภาพใหม่ที่ขนาดเต็ม ตอนนี้ภาพปก JPEG จะถูกถอดรหัสที่ขนาดลดลง (เร็วขึ้น 2-10 เท่า) พื้นที่ภาพปกจะเป็นสีดำทันทีขณะโหลดภาพปกใหม่ (หรือแสดงภาพปกเริ่มต้นทันทีเมื่อไม่มีภาพปก) เพลงจากโฟลเดอร์เดียวกันที่มีภาพเดียวกัน จะคงภาพปกไว้บนหน้าจอ และการเปลี่ยนเพลงจะหยุดการโหลดที่ช้าทันที
+
+# mods.c:1064
+en Settings: Lock screen row
+tr ตั้งค่า: แถว "หน้าจอล็อก"
+
+# mods.c:1065
+en A fourth row in the Settings menu, under System settings, goes to the lock screen at once (as the power key does with Lockscreen clock on).
+tr แถวที่สี่ในเมนู "ตั้งค่า" ใต้ "ตั้งค่าระบบ" จะไปที่หน้าจอล็อกทันที (เหมือนปุ่มเปิด/ปิดเมื่อเปิด "นาฬิกาหน้าจอ")
+
+# mods.c:1067
+en Resume paused
+tr เล่นต่อแบบหยุดชั่วคราว
+
+# mods.c:1068
+en After a restart, with Resume mode (Play settings) on Song or Position, the interrupted song comes back at its place but paused: nothing plays until the play key.
+tr หลังรีสตาร์ท เมื่อ "การเล่นเพลงล่าสุด" ("ตั้งค่าการเล่น") ตั้งเป็น "เพลง" หรือ "ตำแหน่งที่ค้าง" เพลงที่ถูกขัดจังหวะจะกลับมาที่ตำแหน่งเดิมแต่หยุดชั่วคราว: จะไม่มีเสียงเล่นจนกว่าจะกดปุ่มเล่น
+
+# mods.c:1070
+en Wake to Now Playing
+tr ปลุกหน้าจอที่ "กำลังเล่น"
+
+# mods.c:1071
+en While music plays, the screen comes back on Now Playing after the power key or the screen timeout turned it off (after the unlock swipe when the lock screen is on). Paused or stopped: as before.
+tr ขณะเล่นเพลง หน้าจอที่ดับด้วยปุ่มเปิด/ปิดหรือการหมดเวลาหน้าจอจะกลับมาที่หน้า "กำลังเล่น" (หลังปัดปลดล็อกเมื่อเปิดหน้าจอล็อก) เมื่อหยุดชั่วคราวหรือหยุด: เหมือนเดิม
+
+# mods.c:1087
+en Tap: most views
+tr แตะ: มุมมองส่วนใหญ่
+
+# mods.c:1087
+en List rows, icons, text, sliders: most movement still a tap.
+tr แถวรายการ ไอคอน ข้อความ แถบเลื่อน: การเคลื่อนที่สูงสุดที่ยังนับเป็นการแตะ
+
+# mods.c:1088
+en Tap: settings, buttons
+tr แตะ: การตั้งค่า ปุ่ม
+
+# mods.c:1088
+en Settings rows and buttons: most movement still a tap.
+tr แถวการตั้งค่าและปุ่ม: การเคลื่อนที่สูงสุดที่ยังนับเป็นการแตะ
+
+# mods.c:1089
+en List scroll start
+tr เริ่มเลื่อนรายการ
+
+# mods.c:1089
+en Scrolls when up/down movement beats sideways by this much.
+tr เลื่อนเมื่อการเคลื่อนขึ้น/ลง มากกว่าการเคลื่อนด้านข้างเท่านี้
+
+# mods.c:1090
+en Tap: file browser rows
+tr แตะ: แถวใน "ค้นหาไฟล์เพลง"
+
+# mods.c:1090
+en File browser rows, scrolling titles, pictures, e-book: finger speed at release still a tap (0 = only a perfectly still finger).
+tr แถวใน "ค้นหาไฟล์เพลง" ชื่อที่เลื่อน รูปภาพ E - Book: ความเร็วนิ้วสูงสุดขณะยกนิ้ว ที่ยังนับเป็นการแตะ (0 = เฉพาะนิ้วที่นิ่งสนิทเท่านั้น)
+
+# mods.c:1215
+en (empty)
+tr (ว่าง)
+
+# mods.c:1215
+en Library
+tr หมวดหมู่
+
+# mods.c:1215
+en Now playing
+tr กำลังเล่น
+
+# mods.c:1215
+en File browser
+tr ค้นหาไฟล์เพลง
+
+# mods.c:1215
+en Recorder
+tr กำลังอัด
+
+# mods.c:1215
+en Settings
+tr ตั้งค่า
+
+# mods.c:1215
+en E-book
+tr E - Book
+
+# mods.c:1215
+en Calculator
+tr เครื่องคิดเลข
+
+# mods.c:1215
+en Gallery
+tr แกลอรี่
+
+# mods.c:2015
+en Now Playing: title, artist, album
+tr "กำลังเล่น": ชื่อเพลง ศิลปิน อัลบั้ม
+
+# mods.c:2015
+en The title and the artist above the cover, the album under it; the screen also gets a 12 px margin at both edges.
+tr ชื่อเพลงและศิลปินอยู่เหนือภาพปก อัลบั้มอยู่ด้านล่าง และหน้าจอยังมีขอบ 12 px ทั้งสองด้าน
+
+# mods.c:2017
+en Track Info: title, artist, album, genre
+tr "ข้อมูลเพลง": ชื่อเพลง ศิลปิน อัลบั้ม ประเภท
+
+# mods.c:2017
+en The rows of the Track Info screen (from the Now Playing menu).
+tr แถวต่าง ๆ ของหน้าจอ "ข้อมูลเพลง" (จากเมนูของหน้าจอ "กำลังเล่น")
+
+# mods.c:2019
+en File browser: file and folder names
+tr "ค้นหาไฟล์เพลง": ชื่อไฟล์และโฟลเดอร์
+
+# mods.c:2019
+en The names in the file browser rows.
+tr ชื่อในแถวของ "ค้นหาไฟล์เพลง"
+
+# mods.c:2020
+en Everywhere else
+tr ที่อื่นทั้งหมด
+
+# mods.c:2020
+en Every other single-line text field: menus, settings, picture and e-book titles.
+tr ช่องข้อความบรรทัดเดียวอื่น ๆ ทั้งหมด: เมนู การตั้งค่า ชื่อรูปภาพและ E - Book

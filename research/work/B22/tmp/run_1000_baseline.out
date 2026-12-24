@@ -1,0 +1,2 @@
+1000 baseline       0.25 MB -> 314: stock ok    135.0 M instr, B22 ok     42.8 M instr ( 3.2x); size (314, 314) / (314, 314); PSNR vs reference 25.8 / 27.5 dB
+1000 baseline       0.25 MB ->  68: stock ok    124.7 M instr, B22 ok     14.8 M instr ( 8.4x); size (68, 68) / (68, 68); PSNR vs reference 23.2 / 27.5 dB

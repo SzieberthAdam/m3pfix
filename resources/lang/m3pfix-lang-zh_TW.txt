@@ -1,0 +1,1755 @@
+# m3pfix window texts: Chinese (Traditional) (zh_TW). Format: src/i18n.h; updated by research/tools/dev/i18n_catalog.py.
+# "en" is the English text (do not change it), "tr" its translation; \n is a line break.
+# Keep every %s, %d, %02d, ... in the same order; keep m3pfix, M3 Pro, ADB, FW1.1.1 and file names.
+
+# charsets.c:18
+en Factory setting (Chinese first)
+tr 原廠設定（中文優先）
+
+# charsets.c:19
+en As shipped by FiiO. Old tags in Chinese (GBK) show correctly; accented European letters usually do not.
+tr FiiO出廠時的設定。中文（GBK）的舊標籤可正確顯示；歐洲語言的重音字母通常無法正確顯示。
+
+# charsets.c:21
+en Central European
+tr 中歐
+
+# charsets.c:22
+en Hungarian, Polish, Czech, Slovak, Slovenian, Croatian, Bosnian, Serbian (Latin), Romanian, Albanian.
+tr 匈牙利語、波蘭語、捷克語、斯洛伐克語、斯洛維尼亞語、克羅埃西亞語、波士尼亞語、塞爾維亞語（拉丁字母）、羅馬尼亞語、阿爾巴尼亞語。
+
+# charsets.c:24
+en Western European and Americas
+tr 西歐與美洲
+
+# charsets.c:25
+en English, German, French, Spanish, Portuguese, Italian, Dutch, Danish, Norwegian, Swedish, Finnish, Icelandic, Catalan, Irish, Indonesian, Malay, Swahili.
+tr 英語、德語、法語、西班牙語、葡萄牙語、義大利語、荷蘭語、丹麥語、挪威語、瑞典語、芬蘭語、冰島語、加泰隆尼亞語、愛爾蘭語、印尼語、馬來語、斯瓦希里語。
+
+# charsets.c:28
+en Cyrillic
+tr 西里爾字母
+
+# charsets.c:29
+en Russian, Ukrainian, Belarusian, Bulgarian, Serbian (Cyrillic), Macedonian, Kazakh, Kyrgyz, Mongolian.
+tr 俄語、烏克蘭語、白俄羅斯語、保加利亞語、塞爾維亞語（西里爾字母）、馬其頓語、哈薩克語、吉爾吉斯語、蒙古語。
+
+# charsets.c:31, language.c:442
+en Greek
+tr 希臘語
+
+# charsets.c:31
+en Greek.
+tr 希臘語。
+
+# charsets.c:32, language.c:457
+en Turkish
+tr 土耳其語
+
+# charsets.c:32
+en Turkish, Azerbaijani (Latin).
+tr 土耳其語、亞塞拜然語（拉丁字母）。
+
+# charsets.c:33
+en Baltic
+tr 波羅的海語系
+
+# charsets.c:33
+en Estonian, Latvian, Lithuanian.
+tr 愛沙尼亞語、拉脫維亞語、立陶宛語。
+
+# charsets.c:34
+en Hebrew
+tr 希伯來語
+
+# charsets.c:34
+en Hebrew, Yiddish.
+tr 希伯來語、意第緒語。
+
+# charsets.c:35
+en Arabic
+tr 阿拉伯語
+
+# charsets.c:35
+en Arabic, Persian (Farsi), Urdu.
+tr 阿拉伯語、波斯語（法爾西語）、烏爾都語。
+
+# charsets.c:36
+en Vietnamese
+tr 越南語
+
+# charsets.c:36
+en Vietnamese.
+tr 越南語。
+
+# charsets.c:37, language.c:17, language.c:427
+en Thai
+tr 泰語
+
+# charsets.c:37
+en Thai.
+tr 泰語。
+
+# charsets.c:38, language.c:16, language.c:422
+en Japanese
+tr 日語
+
+# charsets.c:38
+en Japanese.
+tr 日語。
+
+# charsets.c:39, language.c:16, language.c:423
+en Korean
+tr 韓語
+
+# charsets.c:39
+en Korean.
+tr 韓語。
+
+# charsets.c:40, language.c:15, language.c:420
+en Chinese (Traditional)
+tr 中文（繁體）
+
+# charsets.c:40
+en Taiwan, Hong Kong, Macau.
+tr 台灣、香港、澳門。
+
+# charsets.c:41, language.c:15, language.c:419
+en Chinese (Simplified)
+tr 中文（簡體）
+
+# charsets.c:41
+en Mainland China, Singapore. Same as the factory setting.
+tr 中國大陸、新加坡。與原廠設定相同。
+
+# charsets.c:46
+en Windows Central European
+tr Windows中歐
+
+# charsets.c:47
+en ISO Central European (Latin-2)
+tr ISO中歐（Latin-2）
+
+# charsets.c:48
+en Windows Western European
+tr Windows西歐
+
+# charsets.c:49
+en ISO Western European (Latin-1)
+tr ISO西歐（Latin-1）
+
+# charsets.c:50
+en ISO Western European with euro (Latin-9)
+tr ISO西歐含歐元符號（Latin-9）
+
+# charsets.c:51
+en Windows Cyrillic
+tr Windows西里爾字母
+
+# charsets.c:52
+en Russian KOI8-R
+tr 俄語KOI8-R
+
+# charsets.c:53
+en Ukrainian KOI8-U
+tr 烏克蘭語KOI8-U
+
+# charsets.c:54
+en DOS Cyrillic
+tr DOS西里爾字母
+
+# charsets.c:55
+en Windows Greek
+tr Windows希臘語
+
+# charsets.c:56
+en ISO Greek
+tr ISO希臘語
+
+# charsets.c:57
+en Windows Turkish
+tr Windows土耳其語
+
+# charsets.c:58
+en ISO Turkish (Latin-5)
+tr ISO土耳其語（Latin-5）
+
+# charsets.c:59
+en Windows Baltic
+tr Windows波羅的海語系
+
+# charsets.c:60
+en ISO Baltic (Latin-7)
+tr ISO波羅的海語系（Latin-7）
+
+# charsets.c:61
+en Windows Hebrew
+tr Windows希伯來語
+
+# charsets.c:62
+en ISO Hebrew
+tr ISO希伯來語
+
+# charsets.c:63
+en Windows Arabic
+tr Windows阿拉伯語
+
+# charsets.c:64
+en ISO Arabic
+tr ISO阿拉伯語
+
+# charsets.c:65
+en Windows Vietnamese
+tr Windows越南語
+
+# charsets.c:66
+en Windows Thai
+tr Windows泰語
+
+# charsets.c:67
+en Thai TIS-620
+tr 泰語TIS-620
+
+# charsets.c:68
+en ISO South-Eastern European (Romanian, Latin-10)
+tr ISO東南歐（羅馬尼亞語，Latin-10）
+
+# charsets.c:69
+en ISO South European (Maltese, Esperanto)
+tr ISO南歐（馬爾他語、世界語）
+
+# charsets.c:70
+en ISO North European (Latin-4)
+tr ISO北歐（Latin-4）
+
+# charsets.c:71
+en ISO Nordic (Latin-6)
+tr ISO北歐語言（Latin-6）
+
+# charsets.c:72
+en ISO Celtic (Latin-8)
+tr ISO塞爾特語（Latin-8）
+
+# charsets.c:73
+en Armenian
+tr 亞美尼亞語
+
+# charsets.c:74
+en Georgian
+tr 喬治亞語
+
+# charsets.c:75
+en Mac Roman (old Mac files)
+tr Mac Roman（舊版Mac檔案）
+
+# charsets.c:76
+en Mac Central European
+tr Mac中歐
+
+# charsets.c:77
+en DOS Western European
+tr DOS西歐
+
+# charsets.c:78
+en Chinese Simplified (GBK)
+tr 簡體中文（GBK）
+
+# charsets.c:79
+en Chinese Simplified (GB18030)
+tr 簡體中文（GB18030）
+
+# charsets.c:80
+en Chinese Simplified (GB2312)
+tr 簡體中文（GB2312）
+
+# charsets.c:81
+en Chinese Simplified (Windows)
+tr 簡體中文（Windows）
+
+# charsets.c:82
+en Chinese Simplified (EUC-CN)
+tr 簡體中文（EUC-CN）
+
+# charsets.c:83
+en Chinese Simplified (HZ)
+tr 簡體中文（HZ）
+
+# charsets.c:84
+en Chinese (ISO-2022-CN)
+tr 中文（ISO-2022-CN）
+
+# charsets.c:85
+en Chinese (ISO-2022-CN-EXT)
+tr 中文（ISO-2022-CN-EXT）
+
+# charsets.c:86
+en Chinese Traditional (Big5)
+tr 繁體中文（Big5）
+
+# charsets.c:87
+en Chinese Traditional (Windows)
+tr 繁體中文（Windows）
+
+# charsets.c:88
+en Chinese Traditional, Hong Kong
+tr 繁體中文，香港
+
+# charsets.c:89
+en Chinese Traditional, Hong Kong 2004
+tr 繁體中文，香港2004
+
+# charsets.c:90
+en Chinese Traditional, Hong Kong 2001
+tr 繁體中文，香港2001
+
+# charsets.c:91
+en Chinese Traditional, Hong Kong 1999
+tr 繁體中文，香港1999
+
+# charsets.c:92
+en Japanese (Windows)
+tr 日語（Windows）
+
+# charsets.c:93
+en Japanese (Shift JIS)
+tr 日語（Shift JIS）
+
+# charsets.c:94
+en Japanese (EUC-JP)
+tr 日語（EUC-JP）
+
+# charsets.c:95
+en Korean (Windows)
+tr 韓語（Windows）
+
+# charsets.c:96
+en Korean (EUC-KR)
+tr 韓語（EUC-KR）
+
+# charsets.c:97
+en Korean (Johab)
+tr 韓語（Johab）
+
+# charsets.c:98
+en Korean (ISO-2022-KR)
+tr 韓語（ISO-2022-KR）
+
+# eq.c:12
+en Rock
+tr 搖滾
+
+# eq.c:12
+en Classical
+tr 古典
+
+# eq.c:12
+en Jazz
+tr 爵士
+
+# eq.c:12
+en Pop
+tr 流行
+
+# eq.c:12
+en Dance
+tr 舞曲
+
+# eq.c:13
+en Vocal
+tr 人聲
+
+# eq.c:13
+en Metal
+tr 金屬
+
+# language.c:15, language.c:421
+en English
+tr 英語
+
+# language.c:16, language.c:424
+en French
+tr 法語
+
+# language.c:16, language.c:425
+en German
+tr 德語
+
+# language.c:17, language.c:426
+en Spanish
+tr 西班牙語
+
+# language.c:17, language.c:428
+en Russian
+tr 俄語
+
+# language.c:17, language.c:429
+en Italian
+tr 義大利語
+
+# language.c:431
+en Albanian
+tr 阿爾巴尼亞語
+
+# language.c:432
+en Belarusian
+tr 白俄羅斯語
+
+# language.c:433
+en Bulgarian
+tr 保加利亞語
+
+# language.c:434
+en Catalan
+tr 加泰隆尼亞語
+
+# language.c:435
+en Croatian
+tr 克羅埃西亞語
+
+# language.c:436
+en Czech
+tr 捷克語
+
+# language.c:437
+en Danish
+tr 丹麥語
+
+# language.c:438
+en Dutch
+tr 荷蘭語
+
+# language.c:439
+en Estonian
+tr 愛沙尼亞語
+
+# language.c:440
+en Finnish
+tr 芬蘭語
+
+# language.c:441
+en Galician
+tr 加利西亞語
+
+# language.c:443
+en Hungarian
+tr 匈牙利語
+
+# language.c:444
+en Icelandic
+tr 冰島語
+
+# language.c:445
+en Indonesian
+tr 印尼語
+
+# language.c:446
+en Latvian
+tr 拉脫維亞語
+
+# language.c:447
+en Lithuanian
+tr 立陶宛語
+
+# language.c:448
+en Macedonian
+tr 馬其頓語
+
+# language.c:449
+en Norwegian
+tr 挪威語
+
+# language.c:450
+en Polish
+tr 波蘭語
+
+# language.c:451
+en Portuguese
+tr 葡萄牙語
+
+# language.c:452
+en Romanian
+tr 羅馬尼亞語
+
+# language.c:453
+en Serbian
+tr 塞爾維亞語
+
+# language.c:454
+en Slovak
+tr 斯洛伐克語
+
+# language.c:455
+en Slovenian
+tr 斯洛維尼亞語
+
+# language.c:456
+en Swedish
+tr 瑞典語
+
+# language.c:458
+en Ukrainian
+tr 烏克蘭語
+
+# main.c:78
+en Player
+tr 播放器
+
+# main.c:78
+en Maintenance
+tr 維護
+
+# main.c:79
+en Bug fixes
+tr 錯誤修正
+
+# main.c:79
+en Equalizer
+tr 等化器
+
+# main.c:80
+en Features
+tr 功能
+
+# main.c:80
+en Language
+tr 語言
+
+# main.c:81
+en Log
+tr 紀錄
+
+# main.c:148
+en Unsupported firmware
+tr 不支援的韌體
+
+# main.c:148
+en Not read yet
+tr 尚未讀取
+
+# main.c:263
+en USB connection
+tr USB連線
+
+# main.c:267
+en Connect by USB with ADB enabled.
+tr 請以USB連接並啟用ADB。
+
+# main.c:269
+en FW1.1.1  /  Factory code pages
+tr FW1.1.1  /  原廠字碼頁
+
+# main.c:269
+en FW1.1.1  /  Modified code pages
+tr FW1.1.1  /  已修改的字碼頁
+
+# main.c:274, main.c:318
+en Read player
+tr 讀取播放器
+
+# main.c:275
+en Full backup (zip)
+tr 完整備份（zip）
+
+# main.c:277
+en Full backup and player copies are in m3pfix-data\\backups.
+tr 完整備份與播放器副本位於m3pfix-data\\backups。
+
+# main.c:278
+en Full backup required: press "Full backup (zip)". Until it exists, m3pfix changes nothing on the player and the other controls stay locked.
+tr 需要完整備份：請按「完整備份（zip）」。在備份完成之前，m3pfix不會變更播放器上的任何內容，其他控制項也會保持鎖定。
+
+# main.c:282
+en Copy FW1.1.1 update to SD card
+tr 將FW1.1.1更新檔複製到SD卡
+
+# main.c:283
+en Drop FiiO's M3Pro.zip here, then copy the update and install it on the player.
+tr 將FiiO的M3Pro.zip拖放到這裡，然後複製更新檔並在播放器上安裝。
+
+# main.c:291
+en Connect the player to this PC with a USB data cable and switch it on.
+tr 以USB資料線將播放器連接到這台電腦，並開啟播放器。
+
+# main.c:292
+en On the player open Settings, then System settings.
+tr 在播放器上開啟「設定」，再開啟「系統設定」。
+
+# main.c:293
+en Scroll to the end of the list and open About M3 Pro (the last row).
+tr 捲動到清單底部，開啟「本機與儲存資訊」（最後一列）。
+
+# main.c:294
+en Tap the 3rd row - the SD card size, right under the firmware version (FW1.1.1) - 10 times quickly, less than half a second apart.
+tr 快速點按第3列（SD卡容量，位於韌體版本FW1.1.1正下方）10次，每次間隔不到半秒。
+
+# main.c:296
+en The player shows ADB MODE. m3pfix then finds and reads the player by itself.
+tr 播放器會顯示ADB MODE，接著m3pfix會自動找到並讀取播放器。
+
+# main.c:298
+en Player found, reading...
+tr 已找到播放器，正在讀取...
+
+# main.c:298
+en Connect the player
+tr 連接播放器
+
+# main.c:311
+en ADB switched on this way stays on until the player restarts. With Permanent ADB (Maintenance page) it is on after every start, and steps 2 to 4 are not needed.
+tr 以此方式開啟的ADB會持續到播放器重新啟動為止。使用「永久ADB」（「維護」頁面）時，每次開機後ADB都會開啟，不需要步驟2到4。
+
+# main.c:314
+en The first time, m3pfix asks you to make a full backup of the player before anything else; it takes about a minute and a half.
+tr 第一次使用時，m3pfix會先請你為播放器建立完整備份；約需一分半鐘。
+
+# main.c:326
+en System settings
+tr 系統設定
+
+# main.c:330, main.c:334
+en Keep USB debugging available after a restart.
+tr 重新啟動後仍保留USB偵錯功能。
+
+# main.c:332
+en %s Boot script MD5: %s%s.
+tr %s開機指令碼MD5：%s%s。
+
+# main.c:333
+en On, with a different boot script: switch it off and on to replace it.
+tr 已開啟，但開機指令碼不同：請先關閉再開啟以取代它。
+
+# main.c:335
+en unknown
+tr 未知
+
+# main.c:336
+en  (different)
+tr （不同）
+
+# main.c:336
+en  (current)
+tr （目前）
+
+# main.c:337
+en Permanent ADB
+tr 永久ADB
+
+# main.c:344
+en File transfer (mass storage) keeps ADB on, so m3pfix reaches the player in that mode too. Takes effect with 'Write to player'.
+tr 檔案傳輸（大容量儲存）模式下ADB保持開啟，因此m3pfix在此模式下也能連上播放器。按「寫入播放器」後生效。
+
+# main.c:355
+en Use this computer's local date and time.
+tr 使用這台電腦的本地日期與時間。
+
+# main.c:362
+en Use this computer's local date and time. The M3 Pro's clock: %s.
+tr 使用這台電腦的本地日期與時間。M3 Pro的時鐘：%s。
+
+# main.c:364
+en Set clock from PC
+tr 從電腦設定時鐘
+
+# main.c:368, main.c:2026
+en Restart player
+tr 重新啟動播放器
+
+# main.c:386, main.c:1217
+en Saved as %s in %s
+tr 已儲存為%s，位於%s
+
+# main.c:390, main.c:1245
+en Loaded %s from %s. Press 'Write to player' to use it.
+tr 已載入%s（來自%s）。請按「寫入播放器」以套用。
+
+# main.c:394, main.c:1248
+en %s failed: %s
+tr %s失敗：%s
+
+# main.c:394, main.c:1248
+en Saving
+tr 儲存
+
+# main.c:394, main.c:1248
+en Loading
+tr 載入
+
+# main.c:405
+en Factory reset (everything)
+tr 恢復原廠（全部）
+
+# main.c:406
+en Reset fixes, features, scrolling text, touch limits, home order, EQ and code pages, then review the write. Permanent ADB is kept.
+tr 將修正、功能、捲動文字、觸控門檻、主畫面順序、EQ與字碼頁恢復為原廠值，然後檢查寫入內容。永久ADB會保留。
+
+# main.c:415
+en My settings
+tr 我的設定
+
+# main.c:416
+en Code pages, switches, touch limits and home order in a small text file. After loading, 'Write to player' puts them on the player.
+tr 將字碼頁、開關、觸控門檻與主畫面順序存成一個小型文字檔。載入後，按「寫入播放器」即可寫入播放器。
+
+# main.c:419, main.c:1321
+en Save as...
+tr 另存新檔...
+
+# main.c:420, main.c:1322
+en Load...
+tr 載入...
+
+# main.c:444
+en Activity log
+tr 活動紀錄
+
+# main.c:444
+en Latest activity
+tr 最近活動
+
+# main.c:455
+en An older version is on the player; 'Write to player' updates it. 
+tr 播放器上是舊版本；按「寫入播放器」即可更新。
+
+# main.c:466
+en Feature switches
+tr 功能開關
+
+# main.c:466
+en Bug fix switches
+tr 錯誤修正開關
+
+# main.c:469, main.c:540
+en Switch all on
+tr 全部開啟
+
+# main.c:488
+en Letter bar and slider
+tr 字母列與滑塊
+
+# main.c:494
+en Letter bar
+tr 字母列
+
+# main.c:495
+en The strip of letters at the right edge of the album, artist, genre and song lists and of the file browser while they scroll; a drag on it jumps to a letter. Off: no strip, the right edge scrolls the list like the rest of it, and the file names reach closer to the right edge.
+tr 專輯、演出者、類型和歌曲清單以及檔案瀏覽器捲動時出現在右邊緣的字母列；在上面拖曳可跳到某個字母。關閉：沒有字母列，右邊緣也像其他部分一樣捲動清單，檔名可以顯示到更靠近右邊緣的位置。
+
+# main.c:502
+en Highlight the letters on screen
+tr 醒目提示螢幕上的字母
+
+# main.c:503
+en On the letter bar, a green box from the letter of the first item on screen to the letter of the last.
+tr 在字母列上，以綠色方框標出從螢幕上第一個項目的字母到最後一個項目的字母。
+
+# main.c:508
+en Position slider
+tr 位置滑塊
+
+# main.c:509
+en A thin green bar at the very right edge while a list scrolls: where it sits shows where the view is in the list, its length how much of the list is on the screen.
+tr 清單捲動時出現在最右邊緣的細綠條：它的位置表示目前檢視在清單中的位置，它的長度表示清單有多少顯示在螢幕上。
+
+# main.c:521, main.c:659
+en The player's setting
+tr 播放器的設定
+
+# main.c:522
+en Always
+tr 永遠
+
+# main.c:523
+en %d.%d s
+tr %d.%d 秒
+
+# main.c:524, main.c:661
+en %d s
+tr %d 秒
+
+# main.c:526
+en Stays after scrolling
+tr 捲動後保留
+
+# main.c:529
+en How long the letter bar and the slider stay on the screen after the list stops. The player's setting: they go at the end of a swipe and at every new touch. Always: they are always there.
+tr 清單停止後字母列和滑塊在螢幕上保留多久。播放器的設定：在滑動結束時以及每次新的觸碰時消失。永遠：一直顯示。
+
+# main.c:537
+en Scrolling text
+tr 捲動文字
+
+# main.c:538
+en A line that does not fit shows its start for 3 s, then slides slowly to its end, waits a moment there and slides back. Choose where.
+tr 放不下的一行文字會先顯示開頭3秒，接著慢慢滑到結尾，在那裡稍停片刻，再滑回來。選擇要在哪裡捲動。
+
+# main.c:584, mods.c:1216
+en Lock screen
+tr 鎖屏
+
+# main.c:587
+en The playing song
+tr 正在播放的歌曲
+
+# main.c:587
+en The song's title and artist on the lock screen while music plays.
+tr 播放音樂時在鎖屏畫面上顯示歌曲的標題與演出者。
+
+# main.c:591
+en Play/pause and skip buttons
+tr 播放/暫停與切歌按鈕
+
+# main.c:591
+en Under the song on the lock screen. Off: the panel shows only the song, and the swipe that unlocks works anywhere.
+tr 位於鎖屏畫面上的歌曲下方。關閉時：面板只顯示歌曲，解鎖滑動在任何位置都有效。
+
+# main.c:596
+en The home screen editor can also place a Lock screen icon.
+tr 主畫面編輯器也可以放置「鎖屏」圖示。
+
+# main.c:602
+en Date and time
+tr 日期與時間
+
+# main.c:603
+en The status bar clock and the clock faces of the lock screen; the date shows on the lock screen.
+tr 狀態列時鐘與鎖屏畫面的錶盤；日期顯示在鎖屏畫面上。
+
+# main.c:608
+en Own date and time format
+tr 自訂日期與時間格式
+
+# main.c:608
+en Off: the player's own formats.
+tr 關閉：使用播放器本身的格式。
+
+# main.c:615
+en Match the player's language (%s)
+tr 與播放器語言相符（%s）
+
+# main.c:619
+en Each clock face's own
+tr 各錶盤本身的格式
+
+# main.c:620
+en Date
+tr 日期
+
+# main.c:622
+en The player's 24-hour setting
+tr 播放器的「24小時制」設定
+
+# main.c:622
+en 24 h
+tr 24小時制
+
+# main.c:622
+en 12 h
+tr 12小時制
+
+# main.c:623
+en Clock
+tr 時鐘
+
+# main.c:626
+en Day of the week
+tr 星期
+
+# main.c:626
+en The player's own weekday name after the date.
+tr 在日期後顯示播放器本身的星期名稱。
+
+# main.c:630
+en AM/PM
+tr 上午/下午
+
+# main.c:630
+en In 12 h mode; on the lock screen it moves to the date line when the time has seconds.
+tr 僅限12小時制；時間含秒時，在鎖屏畫面上會移到日期列。
+
+# main.c:636
+en Seconds on the lock screen
+tr 鎖屏顯示秒
+
+# main.c:636
+en The lock screen's clock shows the seconds.
+tr 鎖屏畫面的時鐘會顯示秒。
+
+# main.c:639
+en Seconds in the status bar
+tr 狀態列顯示秒
+
+# main.c:640
+en Uses more battery: the status bar is redrawn every second while the screen is on (the player's own clock is redrawn every 5 seconds).
+tr 較耗電：螢幕開啟時狀態列每秒重繪一次（播放器本身的時鐘每5秒重繪一次）。
+
+# main.c:650
+en Status bar: %s. Lock screen: %s, %s.
+tr 狀態列：%s。鎖屏畫面：%s，%s。
+
+# main.c:651
+en each clock face's own date
+tr 各錶盤本身的日期
+
+# main.c:660
+en Never
+tr 永不
+
+# main.c:662
+en %d min
+tr %d 分鐘
+
+# main.c:663
+en %d h
+tr %d 小時
+
+# main.c:669
+en Screen off
+tr 螢幕關閉
+
+# main.c:670
+en How long the screen stays on without a touch or a key. "The player's setting" is the Backlight time of the player's own settings (30 s to 2 min); the player checks every 5 seconds. On the charger: while a charger or a computer powers the player.
+tr 沒有觸控或按鍵時螢幕保持亮起的時間。「播放器的設定」是播放器本身設定中的背光時間（30 秒至 2 分鐘）；播放器每 5 秒檢查一次。充電時：充電器或電腦為播放器供電期間。
+
+# main.c:673
+en On battery
+tr 使用電池時
+
+# main.c:673
+en On the charger
+tr 充電時
+
+# main.c:684
+en Never on battery: the screen stays on until the power key turns it off, which drains the battery.
+tr 使用電池時永不關閉：螢幕會一直亮著，直到以電源鍵關閉，這會耗電。
+
+# main.c:691
+en Not recommended features
+tr 不建議的功能
+
+# main.c:692
+en These change how the player works in ways most owners do not want. They are not recommended for general use: switch one on only if you know you need it.
+tr 這些功能會以大多數使用者不希望的方式改變播放器的運作。不建議一般使用時開啟：只有在確定需要時才開啟。
+
+# main.c:700
+en Touch limits
+tr 觸控門檻
+
+# main.c:703
+en %s Factory %d%s%s.
+tr %s原廠值：%d%s%s。
+
+# main.c:725
+en Factory values
+tr 原廠值
+
+# main.c:730
+en Player font
+tr 播放器字型
+
+# main.c:731
+en Read the player to see its font.
+tr 讀取播放器以查看其字型。
+
+# main.c:732
+en Factory font (Microsoft YaHei, all languages).
+tr 原廠字型（Microsoft YaHei，所有語言）。
+
+# main.c:733
+en Custom font on trial, confirmed after a minute of use.
+tr 自訂字型試用中，使用一分鐘後確認。
+
+# main.c:733
+en Custom font installed.
+tr 已安裝自訂字型。
+
+# main.c:735
+en Drop a .ttf or .otf file onto the window to use it for all text on the player.
+tr 將.ttf或.otf檔案拖放到視窗上，即可將其用於播放器上的所有文字。
+
+# main.c:736
+en Factory reset
+tr 恢復原廠
+
+# main.c:744
+en Home screen
+tr 主畫面
+
+# main.c:745
+en Drag icons to swap places. Empty slots stay where you leave them. Settings always stays on the home screen.
+tr 拖曳圖示可交換位置。空位會留在你放置的位置。「設定」一律保留在主畫面上。
+
+# main.c:757
+en Empty
+tr 空白
+
+# main.c:761
+en Hide
+tr 隱藏
+
+# main.c:769
+en Hidden icons. Drag onto a slot, or click to fill the first empty slot.
+tr 隱藏的圖示。拖曳到某個位置，或按一下以填入第一個空位。
+
+# main.c:769
+en No hidden icons.
+tr 沒有隱藏的圖示。
+
+# main.c:799, main.c:925
+en Factory order
+tr 原廠順序
+
+# main.c:836
+en Unknown encoding
+tr 未知的編碼
+
+# main.c:896
+en Code page editor
+tr 字碼頁編輯器
+
+# main.c:897
+en Drag an encoding from the left onto a row to replace it, or select a row and click an arrow. Drag a row on the right to reorder.
+tr 將左側的編碼拖曳到某一列以取代該列，或選取一列後按一下箭頭。拖曳右側的列可調整順序。
+
+# main.c:902
+en Fallback order  /  Row %02d
+tr 備援順序  /  第%02d列
+
+# main.c:903
+en Available encodings
+tr 可用的編碼
+
+# main.c:917, main.c:1104, main.c:1316
+en Move up
+tr 上移
+
+# main.c:919, main.c:1106, main.c:1318
+en Move down
+tr 下移
+
+# main.c:922
+en Undo my changes
+tr 復原我的變更
+
+# main.c:927
+en Old ID3v1 and ANSI ID3v2 tags need a code page to display their letters. Unicode tags always show correctly.
+tr 舊的ID3v1和ANSI ID3v2標籤需要字碼頁才能顯示其中的文字。Unicode標籤一律能正確顯示。
+
+# main.c:928
+en The player uses the first encoding that reads the whole title. The factory list starts with Chinese and contains only Asian encodings.
+tr 播放器會使用第一個能讀取完整標題的編碼。原廠清單以中文開頭，且只包含亞洲語言的編碼。
+
+# main.c:929
+en Put the encodings of your language first, then write to the player. European encodings accept almost any text, so old Chinese, Japanese or Korean tags may then display incorrectly. 'Factory order' restores the original order.
+tr 將您語言的編碼放在最前，然後寫入播放器。歐洲編碼幾乎接受任何文字，因此舊的中文、日文或韓文標籤可能會顯示錯誤。「原廠順序」可恢復原始順序。
+
+# main.c:1003
+en Player language
+tr 播放器語言
+
+# main.c:1011
+en The player's Language menu always has 11 languages. Drag a language from the left onto a row to put it there, or select a row and click an arrow; the language it replaces leaves the list. Drag a row, or use the buttons, to change the order. English, Chinese, Japanese and Korean stay in their rows, because the player treats those rows differently. Click a circle to choose the language the player starts in. The player program does not change.
+tr 播放器的語言選單始終有11種語言。將左側的語言拖到某一列即可放入該列，或選取一列後點擊箭頭；被取代的語言會移出清單。拖動列或使用按鈕可調整順序。英語、中文、日語和韓語保持在原列，因為播放器對這些列有不同處理。點擊圓圈可選擇播放器啟動時使用的語言。播放器程式不會改變。
+
+# main.c:1021
+en Language list  /  Row %02d
+tr 語言清單  /  第%02d列
+
+# main.c:1022
+en Available languages
+tr 可用語言
+
+# main.c:1071, main.c:1075
+en fixed
+tr 固定
+
+# main.c:1112
+en Set on the player
+tr 在播放器上設定
+
+# main.c:1114
+en Factory list
+tr 原廠清單
+
+# main.c:1258
+en EQ presets
+tr EQ預設
+
+# main.c:1261
+en The player's EQ menu: seven presets and Custom 1-3. Select one to edit it on the right. Drag a preset, or use the buttons, to change their order; Custom 1-3 stay at the end. 'Write to player' puts the changes on the player.
+tr 播放器的EQ選單：七個預設與自訂 1-3。選取一個即可在右側編輯。拖曳預設或使用按鈕可變更順序；自訂 1-3 一律在最後。按「寫入播放器」即可將變更寫入播放器。
+
+# main.c:1265
+en The preset names could not be read from the player: names and order cannot be changed now.
+tr 無法從播放器讀取預設名稱：目前無法變更名稱與順序。
+
+# main.c:1275, main.c:1385
+en Custom %d
+tr 自訂 %d
+
+# main.c:1324
+en Factory EQ
+tr 原廠EQ
+
+# main.c:1393
+en Name (empty: the factory name, in every language of the player):
+tr 名稱（留空：播放器所有語言中的原廠名稱）：
+
+# main.c:1480
+en A preset gets no headroom: a band above 0 dB can clip loud music. Prefer cuts.
+tr 預設沒有餘裕：高於0 dB的頻段可能使大聲的音樂削波。建議使用衰減。
+
+# main.c:1482
+en Custom curves use the player's fixed bands; the player's own EQ editor changes them too.
+tr 自訂曲線使用播放器的固定頻段；播放器本身的EQ編輯器也會變更它們。
+
+# main.c:1651
+en %s  /  %s
+tr %s  /  %s
+
+# main.c:1651
+en Replace row
+tr 取代列
+
+# main.c:1651
+en Move row
+tr 移動列
+
+# main.c:1677
+en Player found
+tr 已找到播放器
+
+# main.c:1678, main.c:1682
+en Reading over USB
+tr 正在透過USB讀取
+
+# main.c:1678
+en USB detected
+tr 已偵測到USB
+
+# main.c:1681
+en Working
+tr 處理中
+
+# main.c:1682
+en Job in progress
+tr 工作進行中
+
+# main.c:1685
+en M3 Pro connected
+tr M3 Pro已連接
+
+# main.c:1689
+en Not connected
+tr 未連接
+
+# main.c:1690
+en Waiting for USB
+tr 等待USB連線
+
+# main.c:1736, main.c:1740, main.c:1747
+en Pages
+tr 頁面
+
+# main.c:1741
+en Language & code pages
+tr 語言與字碼頁
+
+# main.c:1747
+en Close
+tr 關閉
+
+# main.c:1763
+en Row %d is empty. Every row needs an encoding name.
+tr 第%d列是空的。每一列都需要編碼名稱。
+
+# main.c:1764
+en Row %d: "%s" is not an encoding the player knows.
+tr 第%d列：「%s」不是播放器認得的編碼。
+
+# main.c:1768
+en Changes not yet written
+tr 變更尚未寫入
+
+# main.c:1768
+en Full backup required
+tr 需要完整備份
+
+# main.c:1769
+en Language changes not yet set: 'Set on the player' on the Language page
+tr 語言變更尚未寫入：在「語言」頁點擊「在播放器上設定」
+
+# main.c:1770
+en No pending changes
+tr 沒有待寫入的變更
+
+# main.c:1770
+en Read the player to compare settings
+tr 讀取播放器以比較設定
+
+# main.c:1777, main.c:1793
+en Undo all changes
+tr 復原所有變更
+
+# main.c:1777, main.c:1796, main.c:2014
+en Write to player
+tr 寫入播放器
+
+# main.c:1830
+en Language of m3pfix
+tr m3pfix的語言
+
+# main.c:1830
+en The player's own menu language is set on the Language page.
+tr 播放器本身的選單語言在「語言」頁面設定。
+
+# main.c:1923
+en Before anything else, m3pfix makes a full backup of your player.
+tr m3pfix會先為你的播放器建立完整備份。
+
+# main.c:1924
+en It copies the whole memory of the player (every NAND partition and /data) into a zip file on this PC, in m3pfix-data\\backups. It only reads: nothing on the player changes. It takes about a minute and a half; keep the player connected until it is done.
+tr 它會將播放器的全部記憶體（每個NAND分割區及/data）複製到這台電腦上m3pfix-data\\backups中的zip檔案。它只會讀取：播放器上的內容不會有任何變更。約需一分半鐘；在完成之前請保持播放器連接。
+
+# main.c:1927
+en Until this backup exists, m3pfix changes nothing on the player. With it, the player can always be brought back to the state it is in now.
+tr 在此備份存在之前，m3pfix不會變更播放器上的任何內容。有了此備份，隨時都能將播放器恢復到目前的狀態。
+
+# main.c:1939
+en Your M3 Pro is connected
+tr 你的M3 Pro已連接
+
+# main.c:1946
+en Start the full backup
+tr 開始完整備份
+
+# main.c:1947
+en Not now
+tr 稍後再說
+
+# main.c:1952
+en Full backup in progress
+tr 正在進行完整備份
+
+# main.c:1953
+en Full backup complete
+tr 完整備份已完成
+
+# main.c:1953
+en Full backup failed
+tr 完整備份失敗
+
+# main.c:1956
+en m3pfix is copying the whole memory of the player (every NAND partition and /data) into a zip file on this PC. It only reads: nothing on the player changes.
+tr m3pfix正在將播放器的全部記憶體（每個NAND分割區及/data）複製到這台電腦上的zip檔案。它只會讀取：播放器上的內容不會有任何變更。
+
+# main.c:1958
+en Do not unplug the player and do not close m3pfix until it is done. It takes about a minute and a half.
+tr 在完成之前，請勿拔除播放器，也不要關閉m3pfix。約需一分半鐘。
+
+# main.c:1962
+en The whole player is saved in m3pfix-data\\backups\\%s on this PC. The other controls are unlocked now.
+tr 整個播放器已儲存至這台電腦上的m3pfix-data\\backups\\%s。其他控制項現已解鎖。
+
+# main.c:1964
+en Keep this file: with it the player can be brought back to this state.
+tr 請保留此檔案：有了它，就能將播放器恢復到此狀態。
+
+# main.c:1967
+en The backup did not finish and its file was deleted. The player was not changed. Check the cable and ADB, then press "Full backup (zip)" on the Player page.
+tr 備份未完成，其檔案已刪除。播放器未被變更。請檢查連接線與ADB，然後在「播放器」頁面按「完整備份（zip）」。
+
+# main.c:1996
+en %d %%  -  partition %d of %d (%s)  -  %llu of %llu MB  -  %d:%02d
+tr %d %%  -  分割區%d/%d（%s）  -  %llu/%llu MB  -  %d:%02d
+
+# main.c:1999
+en %d %%  -  %s  -  %d:%02d
+tr %d %%  -  %s  -  %d:%02d
+
+# main.c:2003
+en OK
+tr 確定
+
+# main.c:2014, main.c:2047
+en Write and restart
+tr 寫入並重新啟動
+
+# main.c:2015
+en The player will stop. The code pages, fixes, touch limits and home order are written and checked. If the check fails, the old bytes are put back automatically.\n\nDo not unplug the cable until the log says it is done.\n\nThe player saves settings only when switched off normally. Changes since the last power-off will be lost. If you changed any settings, switch the player off and on first.
+tr 播放器將會停止。字碼頁、修正、觸控門檻與主畫面順序會被寫入並檢查。若檢查失敗，會自動還原舊的位元組。\n\n在紀錄顯示完成之前，請勿拔除連接線。\n\n播放器只有在正常關機時才會儲存設定。上次關機後的變更將會遺失。如果你變更過任何設定，請先將播放器關機再開機。
+
+# main.c:2020
+en Turn permanent ADB off
+tr 關閉永久ADB
+
+# main.c:2020
+en Turn permanent ADB on
+tr 開啟永久ADB
+
+# main.c:2021
+en Turn off
+tr 關閉
+
+# main.c:2021
+en Turn on
+tr 開啟
+
+# main.c:2022
+en The boot script is removed. After the next restart, ADB needs the 10-tap trick again.
+tr 開機指令碼會被移除。下次重新啟動後，需要再次以點按10次的技巧開啟ADB。
+
+# main.c:2023
+en A small boot script switches USB ADB on at every start, as the 10-tap trick does. Factory scripts are unchanged. Turning it off removes the script.
+tr 一個小型開機指令碼會在每次開機時開啟USB ADB，效果與點按10次的技巧相同。原廠指令碼不會變更。關閉此功能會移除該指令碼。
+
+# main.c:2026
+en Restart
+tr 重新啟動
+
+# main.c:2027
+en The player reboots. Without permanent ADB, enable ADB again afterwards to make further changes.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr 播放器將重新開機。若未使用永久ADB，之後需再次啟用ADB才能進行更多變更。\n\n上次正常關機後變更的設定將會遺失。播放器只有在關機時才會儲存設定。
+
+# main.c:2031
+en Factory font reset
+tr 恢復原廠字型
+
+# main.c:2031
+en Restore
+tr 還原
+
+# main.c:2032
+en The configuration is pointed at the factory font again, any custom font is deleted and the player reboots.\n\nSettings changed since the last normal power-off are lost.
+tr 設定會重新指向原廠字型，所有自訂字型都會被刪除，然後播放器重新開機。\n\n上次正常關機後變更的設定將會遺失。
+
+# main.c:2036
+en Use this font on the player
+tr 在播放器上使用此字型
+
+# main.c:2036
+en Install
+tr 安裝
+
+# main.c:2037
+en %s, %.1f MB\nAccented Latin %d/%d, Cyrillic %d/%d, Greek %d/%d, Chinese/Japanese/Korean %d/%d.\n\nMissing letters appear empty in song titles and menus. The font goes to the data partition and the player reboots. If the player does not start with the font, the boot script restores the factory font.\n\nSettings changed since the last normal power-off are lost.
+tr %s，%.1f MB\n帶重音的拉丁字母%d/%d，西里爾字母%d/%d，希臘字母%d/%d，中文/日文/韓文%d/%d。\n\n缺少的字元在歌曲標題和選單中會顯示為空白。字型會寫入資料分割區，然後播放器重新開機。若播放器無法以此字型啟動，開機指令碼會還原原廠字型。\n\n上次正常關機後變更的設定將會遺失。
+
+# main.c:2047
+en Write the language list
+tr 寫入語言清單
+
+# main.c:2048
+en The player stops, the language texts are put into their places in its list, and it restarts. The first time, the factory language folders are copied on the player (about 1 MB), so that the factory list can always be put back.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr 播放器停止，各語言文字放入清單中的對應位置，然後重新啟動。第一次會在播放器上複製原廠語言資料夾（約1 MB），以便隨時恢復原廠清單。\n\n自上次正常關機以來變更的設定將遺失。播放器僅在關機時儲存設定。
+
+# main.c:2056
+en It starts in %s.
+tr 啟動語言：%s。
+
+# main.c:2059
+en Change the player's language
+tr 變更播放器的語言
+
+# main.c:2059
+en Change and restart
+tr 變更並重新啟動
+
+# main.c:2060
+en The player stops, its menu language is set to %s, and it restarts in it.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr 播放器會停止，選單語言將設為%s，並以該語言重新啟動。\n\n上次正常關機後變更的設定將會遺失。播放器只有在關機時才會儲存設定。
+
+# main.c:2100
+en Write only
+tr 僅寫入
+
+# main.c:2101
+en Cancel
+tr 取消
+
+# mods.c:951
+en Keep ADB in file transfer mode
+tr 檔案傳輸模式下保持ADB
+
+# mods.c:952
+en File transfer (mass storage) keeps ADB on. The player then shows up with the ADB USB id 18d1:d002 in this mode too.
+tr 檔案傳輸（大容量儲存）模式下ADB保持開啟。播放器在此模式下也會以ADB USB ID 18d1:d002出現。
+
+# mods.c:955
+en Keep the lock-screen picture
+tr 保留鎖屏圖片
+
+# mods.c:956
+en A custom lock-screen picture is no longer reset to the theme default when the SD card is unmounted (around sleep).
+tr 自訂的鎖屏圖片不會再於SD卡卸載時（睡眠前後）被重設為主題預設圖片。
+
+# mods.c:959
+en Recognise UTF-8 tags
+tr 識別UTF-8標籤
+
+# mods.c:960
+en Tags already in UTF-8 (M4A, FLAC, ID3v2.4) are shown as they are, not converted again as old code page tags (which garbled accented letters).
+tr 已是UTF-8的標籤（M4A、FLAC、ID3v2.4）會原樣顯示，不再被當作舊字碼頁標籤重新轉換（那樣會使重音字母變成亂碼）。
+
+# mods.c:963
+en Room below the last list item
+tr 清單最後一項下方留白
+
+# mods.c:964
+en Lists scroll one empty row further, so the last item is no longer at the bottom edge of the screen. Picker wheels are unchanged.
+tr 清單可再多捲動一列空白，因此最後一項不再緊貼螢幕底部邊緣。選擇滾輪不變。
+
+# mods.c:967
+en Letter bar follows the finger
+tr 字母列跟隨手指
+
+# mods.c:968
+en Dragging on the letter bar at the right edge of the lists jumps to the letter under the finger, not one letter per 10 px of movement.
+tr 在清單右側邊緣的字母列上拖曳時，會跳到手指下方的字母，而不是每移動10 px才前進一個字母。
+
+# mods.c:971
+en Letter bar: highlight and slider
+tr 字母列：醒目提示與滑塊
+
+# mods.c:972
+en The letters of the items on screen are highlighted on the letter bar, and a green slider at the edge shows the position and size of the view in the list.
+tr 螢幕上項目的字母會在字母列上醒目提示，邊緣的綠色滑塊顯示目前畫面在清單中的位置與範圍大小。
+
+# mods.c:975
+en Letters for folders
+tr 資料夾的字母
+
+# mods.c:976
+en In the file browser, folders use their first letter for the letter bar and its big letter, instead of always '#'.
+tr 在「瀏覽檔案」中，資料夾會以其首字母對應字母列及其大字母，而不是一律使用「#」。
+
+# mods.c:979
+en SD card: wait and retry longer
+tr SD卡：等待與重試更久
+
+# mods.c:980
+en After a card insert the player waits 1 s instead of 0.2 s, and after waking it retries the mount for about 3 s instead of 0.25 s.
+tr 插入記憶卡後，播放器會等待1 s而非0.2 s；喚醒後會重試掛載約3 s，而非0.25 s。
+
+# mods.c:983
+en Resume: read the saved song once
+tr 記憶播放：已儲存的歌曲只讀取一次
+
+# mods.c:984
+en The resume point is deleted right after it is read at power-on, so a song that hangs on resume cannot hang every start. A normal power-off saves a new one.
+tr 記憶播放的位置在開機讀取後會立即刪除，因此在恢復播放時卡住的歌曲不會導致每次開機都卡住。正常關機時會儲存新的位置。
+
+# mods.c:987
+en Seek: stop waiting after 10 s
+tr 跳轉：10 s後停止等待
+
+# mods.c:988
+en A seek (resume position or seek bar) waited forever for the decoder; now it gives up after 10 s, so a file whose seek never ends cannot freeze playback.
+tr 跳轉（記憶播放位置或進度列）原本會無限等待解碼器；現在10 s後會放棄，因此跳轉永遠無法完成的檔案不會讓播放卡住。
+
+# mods.c:991
+en Stop after 5 unplayable files
+tr 連續5個無法播放的檔案後停止
+
+# mods.c:992
+en Five unplayable files in a row stop playback also while the play screen is open; before, it kept skipping through the whole list.
+tr 即使播放畫面開啟中，連續5個無法播放的檔案也會停止播放；以前會一路跳過整個清單。
+
+# mods.c:995
+en USB during a scan: no endless wait
+tr 掃描時插入USB：不再無限等待
+
+# mods.c:996
+en Plugging in USB while the library is scanned can no longer freeze the player: the wait for the scanner checks every second whether the scan has ended.
+tr 在掃描歌曲庫時插入USB不會再使播放器當機：等待掃描程式時會每秒檢查掃描是否已結束。
+
+# mods.c:999
+en Touch turns the screen on
+tr 觸控開啟螢幕
+
+# mods.c:1000
+en Screen off while playing: a touch turns it on like the power key (not from deep sleep); the rest of that swipe is ignored, so it cannot change the volume or the song.
+tr 播放時螢幕關閉：觸控會像電源鍵一樣開啟螢幕（深度睡眠時除外）；該次滑動的其餘部分會被忽略，因此不會改變音量或歌曲。
+
+# mods.c:1003
+en Tap to cancel a library update
+tr 點按以取消歌曲庫更新
+
+# mods.c:1004
+en While the media library is updated, a tap on the 'Updating' box stops the update; the songs found so far are kept, and 'Update now' scans again.
+tr 更新歌曲庫時，點按「正在更新」方框即可停止更新；已找到的歌曲會保留，按「立即更新」會重新掃描。
+
+# mods.c:1007
+en Custom EQ: no fixed 12 dB cut
+tr 自訂EQ：不再固定降低12 dB
+
+# mods.c:1008
+en A Custom EQ lowered the sound by 12 dB even with flat bands; now it lowers it only by the largest boost, so a curve without boosts keeps the full level and boosts still cannot clip.
+tr 自訂EQ即使各頻段皆平直，也會將音量降低12 dB；現在只會降低最大提升量，因此沒有提升的曲線可保持完整音量，而提升仍不會造成削波。
+
+# mods.c:1010
+en Gapless: no pause between tracks
+tr 無縫：音軌之間不停頓
+
+# mods.c:1011
+en With Gapless on (Play settings), the next track starts right after the last sample of the current one when both have the same format (another sample rate starts the normal way, with the DAC set up for it), and no track loses its last moment. Also from the last entry of a cue sheet to the next file, and MP3 (LAME/Xing header) and AAC M4A files (iTunSMPB or edit list) lose the encoder's silence at their start and end. A sample-rate change and DSD still pause briefly.
+tr 在「播放設定」中開啟「無縫」時，若兩首音軌格式相同，下一首會在目前音軌最後一個取樣之後立即開始（不同取樣率則以一般方式開始，並為其設定DAC），且沒有音軌會遺失最後一刻。從CUE檔的最後一個項目到下一個檔案也是如此；MP3（LAME/Xing標頭）及AAC M4A檔案（iTunSMPB或edit list）開頭和結尾的編碼器靜音會被移除。取樣率變更和DSD仍會短暫停頓。
+
+# mods.c:1013
+en Cue sheets: every EAC layout
+tr CUE檔：支援所有EAC版面配置
+
+# mods.c:1014
+en Cue sheets with one file per track (EAC 'Multiple WAV Files With Gaps (Noncompliant)', 'With Corrected Gaps', 'With Left Out Gaps') play as their tracks, like 'Single WAV File' sheets. A file named with another extension (.wav for .flac) is found too. Files a sheet covers are not played twice; a sheet with a missing file is ignored and its files play as plain files.
+tr 每首音軌一個檔案的CUE檔（EAC的「Multiple WAV Files With Gaps (Noncompliant)」、「With Corrected Gaps」、「With Left Out Gaps」）會像「Single WAV File」CUE檔一樣以其音軌播放。以其他副檔名命名的檔案（例如CUE檔寫.wav而實際為.flac）也能找到。CUE檔涵蓋的檔案不會重複播放；缺少檔案的CUE檔會被忽略，其檔案以一般檔案播放。
+
+# mods.c:1016
+en Cue sheets as folders
+tr CUE檔顯示為資料夾
+
+# mods.c:1017
+en In the file browser a cue sheet is one folder row beside the audio files, instead of its tracks at the end of the list. Tapping it lists its tracks, and a track plays on through the sheet only; tapping an audio file plays the folder's files as they are, so nothing plays twice. Marked sheet rows add their tracks to favourites and play lists.
+tr 在「瀏覽檔案」中，CUE檔會在音訊檔案旁顯示為一個資料夾列，而不是將其音軌列在清單末尾。點按它會列出其音軌，音軌只會在該CUE檔內接續播放；點按音訊檔案則會按原樣播放資料夾中的檔案，因此不會重複播放。已標記的CUE檔列會將其音軌加入「我的最愛」和播放清單。
+
+# mods.c:1019
+en Save every setting without a power-off
+tr 無須關機即可儲存所有設定
+
+# mods.c:1020
+en Changed settings (play and system settings, volume, play mode, Bluetooth) are saved 5 to 10 seconds after the last change, so a restart or a flat battery does not lose them; before, many were saved only when leaving the menu or at a normal power-off. Auto update (media library) is saved at the tap.
+tr 變更的設定（播放設定與系統設定、音量、播放模式、藍牙）會在最後一次變更後5到10秒內儲存，因此重新啟動或電池耗盡都不會遺失；以前許多設定只在離開選單或正常關機時才會儲存。「自動更新」（歌曲庫）在點按時即儲存。
+
+# mods.c:1022
+en Track numbers in cue sheets
+tr CUE檔中的音軌編號
+
+# mods.c:1023
+en The file browser shows each cue sheet track with its track number before the title ("01 Title"). Only the list row changes, not the title on the Now Playing screen.
+tr 「瀏覽檔案」會在每個CUE檔音軌的標題前顯示其音軌編號（「01 標題」）。只有清單列會改變，「正在播放」畫面上的標題不變。
+
+# mods.c:1025
+en No delete on the player
+tr 禁止在播放器上刪除
+
+# mods.c:1026
+en The player cannot delete files: the Delete buttons of the file browser, M3U lists and the Now Playing screen are gone. Removing songs from favourites, play lists and the library, and formatting the card in Settings, still work.
+tr 播放器無法刪除檔案：「瀏覽檔案」、M3U清單及「正在播放」畫面中的「刪除」按鈕都會移除。從「我的最愛」、播放清單和歌曲庫中移除歌曲，以及在「設定」中格式化記憶卡，仍可使用。
+
+# mods.c:1028
+en Taps at the bottom edge
+tr 底部邊緣的點按
+
+# mods.c:1029
+en A touch in the bottom 17 pixels of the screen started the 'swipe up to Home' and never reached a button, so the buttons of the bulk management bar took many taps. Now every tap there reaches its button, and a swipe up from the bottom edge still goes Home.
+tr 在螢幕底部17像素內的觸控會啟動「向上滑動回到主畫面」，而無法觸及按鈕，因此批次管理列的按鈕需要點按很多次。現在那裡的每次點按都能觸及其按鈕，從底部邊緣向上滑動仍可回到主畫面。
+
+# mods.c:1031
+en No swipe up to Home
+tr 停用向上滑動回到主畫面
+
+# mods.c:1032
+en Swiping up from the bottom edge of the screen no longer goes to the Home screen (the Now Playing screen keeps its own swipes). Without B12 this also lets every tap at the bottom edge reach its button.
+tr 從螢幕底部邊緣向上滑動不再回到主畫面（「正在播放」畫面保留其自身的滑動操作）。在沒有B12的情況下，這也能讓底部邊緣的每次點按都觸及其按鈕。
+
+# mods.c:1034
+en Player log: written at once, kept
+tr 播放器紀錄：立即寫入並保留
+
+# mods.c:1035
+en The player's log (/data/userfs/app.log) reaches the file within 5 seconds instead of in 4 KB chunks, and when it passes 1 MB it is renamed to app.log.1 instead of deleted, so the last megabyte before it is kept.
+tr 播放器的紀錄（/data/userfs/app.log）會在5秒內寫入檔案，而不是以4 KB區塊寫入；超過1 MB時會重新命名為app.log.1而非刪除，因此會保留之前的最後1 MB。
+
+# mods.c:1037
+en Say when a cover is too large
+tr 封面過大時顯示提示
+
+# mods.c:1038
+en The player skips a cover embedded in an M4A file when it is larger than 1.5 MB, and showed the default cover (or nothing better, when the folder's picture is too large to load) as if the song had none. Now it shows a picture that says 'Embedded cover too large'.
+tr 播放器會略過M4A檔案中大於1.5 MB的內嵌封面，並像歌曲沒有封面一樣顯示預設封面（若資料夾的圖片太大無法載入，也不會有更好的結果）。現在會顯示一張寫著「Embedded cover too large」的圖片。
+
+# mods.c:1040
+en Keep the clock at a restart
+tr 重新啟動時保留時鐘
+
+# mods.c:1041
+en During every restart or power-off FiiO's start script launches the player again; when it no longer finds its settings it set the clock to 2020-01-01, so the time was sometimes lost. Now the clock is kept.
+tr 每次重新啟動或關機時，FiiO的啟動指令碼都會再次啟動播放程式；當它找不到其設定時，會將時鐘設為2020-01-01，因此時間有時會遺失。現在時鐘會被保留。
+
+# mods.c:1043
+en Bitrate in Track Info
+tr 「歌曲資訊」中的位元率
+
+# mods.c:1044
+en Track Info shows the average bitrate next to the file size ("26.3MB  1411kbps"): file size by duration, so embedded pictures count too. A cue sheet track keeps only the size.
+tr 「歌曲資訊」會在檔案大小旁顯示平均位元率（「26.3MB  1411kbps」）：以檔案大小除以時長計算，因此內嵌圖片也會計入。CUE檔音軌只顯示大小。
+
+# mods.c:1046
+en Cover pictures: cover, folder, front first
+tr 封面圖片：優先使用cover、folder、front
+
+# mods.c:1047
+en When a song has no embedded cover, the player looked for folder and cover pictures by a name that never matched, and showed whichever picture of the folder came first. Now a picture named folder, cover or front (any case, JPG, PNG or BMP) is preferred, after one named like the song.
+tr 當歌曲沒有內嵌封面時，播放器會以永遠不會符合的名稱尋找folder和cover圖片，並顯示資料夾中排在最前面的任一圖片。現在會優先使用名為folder、cover或front的圖片（不分大小寫，JPG、PNG或BMP），僅次於與歌曲同名的圖片。
+
+# mods.c:1049
+en ReplayGain
+tr 回放增益
+
+# mods.c:1050
+en Plays every song at the level its ReplayGain tags ask for. The player reads such tags but never used them and has no setting for it; this adds a "ReplayGain" row at the end of Play settings: OFF (the start value), Album or Track. Works with the EQ and on every output; DSD is never changed.
+tr 以ReplayGain標籤指定的音量播放每首歌曲。播放器會讀取這類標籤，但從未使用，也沒有相關設定；此功能會在「播放設定」末尾加入「回放增益」列：「OFF」（初始值）、「專輯」或「音軌」。可搭配EQ使用，且適用於所有輸出；DSD永遠不會被改變。
+
+# mods.c:1052
+en Shuffle: no skipped songs
+tr 隨機播放：不再跳過歌曲
+
+# mods.c:1053
+en In shuffle play with Gapless on, every gapless track change skipped a song of the shuffled order, and Previous on the first song made it play twice. Now every song of a round plays once, in order; the first song of a new round starts the normal way.
+tr 在開啟「無縫」的隨機播放中，每次無縫切換音軌都會跳過隨機順序中的一首歌，而在第一首歌按「上一首」會使其播放兩次。現在每一輪的每首歌都會依序播放一次；新一輪的第一首歌以一般方式開始。
+
+# mods.c:1055
+en Seek: the right place in MP3 and FLAC
+tr 跳轉：MP3與FLAC跳到正確位置
+
+# mods.c:1056
+en Seeking in an MP3 with a LAME/Xing header, or in a FLAC with a picture, landed too early (by almost a minute with a large cover, or inside the picture), so the clock ran past the end of the song. Now the seek lands where the bar says.
+tr 在含LAME/Xing標頭的MP3或含圖片的FLAC中跳轉時，會落在過早的位置（封面很大時提早將近一分鐘，或落在圖片內），因此時間會超過歌曲結尾。現在跳轉會落在進度列所指的位置。
+
+# mods.c:1058
+en Seek: no click in MP3
+tr 跳轉：MP3不再有爆音
+
+# mods.c:1059
+en After every seek in an MP3 the decoder made its first one or two frames from missing data, a burst of noise up to full volume. Now these frames are silent and the music fades in within 6 ms.
+tr 在MP3中每次跳轉後，解碼器會以缺失的資料產生最初一到兩個訊框，造成最高達滿音量的雜訊爆音。現在這些訊框為靜音，音樂會在6 ms內淡入。
+
+# mods.c:1061
+en Covers: fast, never the old one
+tr 封面：快速，不再顯示舊封面
+
+# mods.c:1062
+en After a track change the previous cover stayed on screen while the new one was decoded at full size. Now JPEG covers are decoded at a reduced size (2-10 times faster), the cover area turns black at once while a new cover loads (the default cover at once when there is none), a track from the same folder with the same picture keeps the cover on screen, and a track change stops a slow load at once.
+tr 切換音軌後，舊封面會留在畫面上，直到新封面以完整尺寸解碼完成。現在JPEG封面會以縮小的尺寸解碼（快2-10倍），載入新封面時封面區域會立即變黑（若沒有封面則立即顯示預設封面），來自同一資料夾且圖片相同的音軌會保留畫面上的封面，切換音軌也會立即停止緩慢的載入。
+
+# mods.c:1064
+en Settings: Lock screen row
+tr 設定：鎖屏列
+
+# mods.c:1065
+en A fourth row in the Settings menu, under System settings, goes to the lock screen at once (as the power key does with Lockscreen clock on).
+tr 「設定」選單中「系統設定」下方的第四列，可立即進入鎖屏畫面（就像開啟「鎖屏時鐘」時電源鍵的作用）。
+
+# mods.c:1067
+en Resume paused
+tr 暫停續播
+
+# mods.c:1068
+en After a restart, with Resume mode (Play settings) on Song or Position, the interrupted song comes back at its place but paused: nothing plays until the play key.
+tr 重新啟動後，若「記憶播放」（「播放設定」）設為「曲目」或「位置」，被中斷的曲目會回到原處，但處於暫停狀態：按下播放鍵之前不會播放任何聲音。
+
+# mods.c:1070
+en Wake to Now Playing
+tr 喚醒時顯示「正在播放」
+
+# mods.c:1071
+en While music plays, the screen comes back on Now Playing after the power key or the screen timeout turned it off (after the unlock swipe when the lock screen is on). Paused or stopped: as before.
+tr 播放音樂時，被電源鍵或螢幕逾時關閉的螢幕會以「正在播放」畫面重新亮起（開啟鎖屏時在解鎖滑動之後）。暫停或停止時：與以前相同。
+
+# mods.c:1087
+en Tap: most views
+tr 點按：大多數畫面
+
+# mods.c:1087
+en List rows, icons, text, sliders: most movement still a tap.
+tr 清單列、圖示、文字、滑桿：仍視為點按的最大移動量。
+
+# mods.c:1088
+en Tap: settings, buttons
+tr 點按：設定、按鈕
+
+# mods.c:1088
+en Settings rows and buttons: most movement still a tap.
+tr 設定列與按鈕：仍視為點按的最大移動量。
+
+# mods.c:1089
+en List scroll start
+tr 清單開始捲動
+
+# mods.c:1089
+en Scrolls when up/down movement beats sideways by this much.
+tr 上下移動量比左右移動量多出此值時開始捲動。
+
+# mods.c:1090
+en Tap: file browser rows
+tr 點按：瀏覽檔案的列
+
+# mods.c:1090
+en File browser rows, scrolling titles, pictures, e-book: finger speed at release still a tap (0 = only a perfectly still finger).
+tr 瀏覽檔案的列、捲動標題、圖片、電子書：放開時仍視為點按的最大手指速度（0 = 僅限完全靜止的手指）。
+
+# mods.c:1215
+en (empty)
+tr （空白）
+
+# mods.c:1215
+en Library
+tr 歌曲分類
+
+# mods.c:1215
+en Now playing
+tr 正在播放
+
+# mods.c:1215
+en File browser
+tr 瀏覽檔案
+
+# mods.c:1215
+en Recorder
+tr 錄音
+
+# mods.c:1215
+en Settings
+tr 設定
+
+# mods.c:1215
+en E-book
+tr 電子書
+
+# mods.c:1215
+en Calculator
+tr 計算器
+
+# mods.c:1215
+en Gallery
+tr 圖庫
+
+# mods.c:2015
+en Now Playing: title, artist, album
+tr 「正在播放」：標題、演出者、專輯
+
+# mods.c:2015
+en The title and the artist above the cover, the album under it; the screen also gets a 12 px margin at both edges.
+tr 標題和演出者在封面上方，專輯在封面下方；螢幕兩側也各留出12像素的邊界。
+
+# mods.c:2017
+en Track Info: title, artist, album, genre
+tr 「歌曲資訊」：標題、歌手、專輯、風格
+
+# mods.c:2017
+en The rows of the Track Info screen (from the Now Playing menu).
+tr 「歌曲資訊」畫面的各列（從「正在播放」畫面的選單開啟）。
+
+# mods.c:2019
+en File browser: file and folder names
+tr 「瀏覽檔案」：檔案與資料夾名稱
+
+# mods.c:2019
+en The names in the file browser rows.
+tr 「瀏覽檔案」各列中的名稱。
+
+# mods.c:2020
+en Everywhere else
+tr 其他所有地方
+
+# mods.c:2020
+en Every other single-line text field: menus, settings, picture and e-book titles.
+tr 其他所有單行文字欄位：選單、設定、圖片與電子書標題。

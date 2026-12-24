@@ -1,0 +1,42 @@
+== FLAC with a 0-byte picture after the SEEKTABLE: 31522527 bytes, frames from 442; open=0, ms=217040
+   seek    0 s -> returns 0, offset 0: audio at in the metadata
+   seek   30 s -> returns 30000, offset 4410339: audio at between frames, after 30.00 s
+   seek  100 s -> returns 100000, offset 14530755: audio at between frames, after 100.00 s
+   seek  150 s -> returns 150000, offset 21823955: audio at between frames, after 150.00 s
+   seek  194 s -> returns 194000, offset 28216010: audio at between frames, after 193.99 s
+   seek  212 s -> returns 212000, offset 30589652: audio at between frames, after 210.00 s
+== FLAC with a 30000-byte picture after the SEEKTABLE: 31552573 bytes, frames from 30488; open=0, ms=217040
+   seek    0 s -> returns 0, offset 0: audio at in the metadata
+   seek   30 s -> returns 30000, offset 4410339: audio at between frames, after 29.79 s
+   seek  100 s -> returns 100000, offset 14530755: audio at between frames, after 99.77 s
+   seek  150 s -> returns 150000, offset 21823955: audio at between frames, after 149.80 s
+   seek  194 s -> returns 194000, offset 28216010: audio at between frames, after 193.79 s
+   seek  212 s -> returns 212000, offset 30589652: audio at between frames, after 209.79 s
+== FLAC with a 7900000-byte picture after the SEEKTABLE: 39422573 bytes, frames from 7900488; open=0, ms=217040
+   seek    0 s -> returns 0, offset 0: audio at in the metadata
+   seek   30 s -> returns 30000, offset 4410339: audio at in the metadata
+   seek  100 s -> returns 100000, offset 14530755: audio at between frames, after 45.50 s
+   seek  150 s -> returns 150000, offset 21823955: audio at between frames, after 95.52 s
+   seek  194 s -> returns 194000, offset 28216010: audio at between frames, after 139.87 s
+   seek  212 s -> returns 212000, offset 30589652: audio at between frames, after 155.92 s
+== FLAC with a 7900000-byte picture before the SEEKTABLE: 39422573 bytes, frames from 7900488; open=0, ms=217040
+   seek    0 s -> returns 0, offset 0: audio at in the metadata
+   seek   30 s -> returns 30000, offset 4410339: audio at in the metadata
+   seek  100 s -> returns 100000, offset 14530755: audio at between frames, after 45.50 s
+   seek  150 s -> returns 150000, offset 21823955: audio at between frames, after 95.52 s
+   seek  194 s -> returns 194000, offset 28216010: audio at between frames, after 139.87 s
+   seek  212 s -> returns 212000, offset 30589652: audio at between frames, after 155.92 s
+== FLAC with a 0-byte picture after the SEEKTABLE (no SEEKTABLE): 31522127 bytes, frames from 42; open=0, ms=217040
+   seek    0 s -> returns 0, offset 42: audio at 0.00 s
+   seek   30 s -> returns 29999, offset 4357122: audio at between frames, after 29.64 s
+   seek  100 s -> returns 99999, offset 14523642: audio at between frames, after 99.95 s
+   seek  150 s -> returns 149999, offset 21785442: audio at between frames, after 149.74 s
+   seek  194 s -> returns 193999, offset 28175826: audio at between frames, after 193.72 s
+   seek  212 s -> returns 211999, offset 30790074: audio at between frames, after 211.51 s
+== FLAC with a 7900000-byte picture after the SEEKTABLE (no SEEKTABLE): 39422173 bytes, frames from 7900088; open=0, ms=217040
+   seek    0 s -> returns 0, offset 7900088: audio at 0.00 s
+   seek   30 s -> returns 29896, offset 12295269: audio at 29.90 s
+   seek  100 s -> returns 100210, offset 22461863: audio at 100.21 s
+   seek  150 s -> returns 149997, offset 29723576: audio at 150.00 s
+   seek  194 s -> returns 248393, offset 43975904: audio at between frames, after 217.04 s
+   seek  212 s -> returns 266393, offset 46590152: audio at between frames, after 217.04 s

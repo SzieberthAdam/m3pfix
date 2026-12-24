@@ -2,10 +2,10 @@
 
 | | |
 | --- | --- |
-| m3pfix controls | The "Language" page: the preset list "Code pages for your language" with "Use this preset" and "Factory setting", and the "Code page editor" with the pool "Available encodings", the 21-row "Fallback order", "Move up", "Move down" and "Undo my changes"; the factory reset on the Presets page also restores the factory table |
+| m3pfix controls | The "Language" page: the "Code page editor" with the pool "Available encodings", the 21-row "Fallback order", "Move up", "Move down", "Undo my changes" and "Factory order"; the factory reset on the Presets page also restores the factory table |
 | Changes | In `/usr/project/bin/player`: the `charsets` table (504 bytes, VA 0xade538, file offset 0x6ce538) and, together with any non-factory table, a 4-byte code patch (VA 0x53a21c, file offset 0x13a21c) |
 | Takes effect | After "Restart player": the write stops the player, which starts again only with the reboot |
-| Undo | "Factory setting" (or "Factory reset (everything)") and "Write to player": the factory table and the factory code bytes are written back |
+| Undo | "Factory order" (or "Factory reset (everything)") and "Write to player": the factory table and the factory code bytes are written back |
 | Device status | Confirmed on the owner's device (2026-12-08) with the Central European table: ID3v2.3 and ID3v1 tags with CP1250 bytes, an ID3v2.4 UTF-8 tag and an ID3v2.3 Western Latin-1 tag all showed in the normal font |
 | Sources | [`research/investigations/B11.md`](../research/investigations/B11.md), [`research/investigations/B11b.md`](../research/investigations/B11b.md), [`src/charsets.h`](../src/charsets.h), [`src/charsets.c`](../src/charsets.c), [`src/iconv_names.h`](../src/iconv_names.h), [`src/player_patch.c`](../src/player_patch.c) (`pp_apply`, `pp_connect`), [`tests/test_charsets.c`](../tests/test_charsets.c), [`research/tools/gen/gen_iconv_names.py`](../research/tools/gen/gen_iconv_names.py), [`research/tools/gen/make_tag_tests.py`](../research/tools/gen/make_tag_tests.py) |
 
@@ -125,12 +125,12 @@ With the patch, every text that `IsUtf8` rejects goes through the table, pure AS
 The code patch is tied to the table: m3pfix writes the patched bytes whenever the table differs from the factory bytes, and the factory bytes whenever the table is the factory table (`pp_apply` in `src/player_patch.c`).
 The table alone, without the code patch, did not help on the device: European titles still failed the "more than half" test.
 
-## Presets
+## Suggested orders
 
-"Use this preset" fills the table in the window; nothing is written until "Write to player".
-A preset puts its own code pages on top in the given order and then fills the rest with the factory list, skipping names already present (case-insensitive) and the duplicate `SHIFT_JIS`; whatever does not fit falls off the end, and if fewer than 21 names remain, the last name is repeated (`cs_apply_preset`).
+The window had a preset list until 2026-12-23; now the editor alone sets the order.
+The suggestions below are what those presets put on top (`CS_PRESETS` and `cs_apply_preset` in `src/charsets.c`, still used by the tests): put these code pages first in the given order, and leave the factory list after them.
 
-| Preset | On top | Languages (as shown in m3pfix) |
+| Suggestion | On top | Languages |
 | --- | --- | --- |
 | Factory setting (Chinese first) | — | As shipped by FiiO |
 | Central European | CP1250, ISO-8859-2 | Hungarian, Polish, Czech, Slovak, Slovenian, Croatian, Bosnian, Serbian (Latin), Romanian, Albanian |
@@ -163,7 +163,7 @@ The "Code page editor" shows two columns whose entries look the same: the name a
 On the left is the pool of encodings ("Available encodings"), on the right the 21 numbered rows of the fallback order.
 Dragging an encoding from the left onto a row replaces that row; the arrow beside an encoding puts it into the selected row.
 Dragging a row on the right, or "Move up" and "Move down", changes the order; "Undo my changes" reloads the table read from the player.
-The names themselves cannot be edited: a row can only get a name from the pool, a preset or a settings file.
+The names themselves cannot be edited: a row can only get a name from the pool or a settings file.
 A row that differs from the player has an orange mark.
 
 A name is accepted only if all of these hold (`cs_name_valid`, `cs_validate`):
@@ -232,8 +232,8 @@ B11b changes `IsUtf8` (0x539098–0x539167), which runs before this code.
 
 ## How to verify on the device
 
-1. Pick the preset for your language, "Use this preset", "Write to player", then "Restart player".
+1. In the code page editor put the code pages of your language first (for example CP1250, then ISO-8859-2), "Write to player", then "Restart player".
 2. Make test files with `research/tools/gen/make_tag_tests.py` (ID3v2.3 with CP1250 bytes, ID3v1 with CP1250 bytes, ID3v2.4 UTF-8, ID3v2.3 Latin-1), copy them to the card and update the media library.
 3. Play each file: the titles show the accented letters in the normal font.
 4. In `/data/userfs/app.log` an old-style tag shows `ansi --------------` followed by `charset CP1250:<title>` (for the Central European preset); a UTF-8 tag shows `is utf 8 ---------`.
-5. m3pfix: "Read player" reports "FW1.1.1, modified code pages"; after "Factory setting", "Write to player" and "Restart player" it reports "factory code pages" again, and the 4 bytes at file offset 0x13a21c read `48 00 c3 8f`.
+5. m3pfix: "Read player" reports "FW1.1.1, modified code pages"; after "Factory order", "Write to player" and "Restart player" it reports "factory code pages" again, and the 4 bytes at file offset 0x13a21c read `48 00 c3 8f`.

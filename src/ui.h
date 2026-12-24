@@ -14,11 +14,17 @@ typedef struct {
 extern const Palette ui_color;
 typedef enum { SECONDARY, PRIMARY, DANGER, DIALOG_ACTION, DIALOG_PRIMARY, DIALOG_DANGER } ButtonStyle;
 typedef enum { GLYPH_PLAYER, GLYPH_FIX, GLYPH_FEATURE, GLYPH_LANGUAGE, GLYPH_LOG,
-               GLYPH_CLOCK, GLYPH_SLIDERS, GLYPH_FONT, GLYPH_HOME } Icon;
+               GLYPH_CLOCK, GLYPH_SLIDERS, GLYPH_FONT, GLYPH_HOME, GLYPH_GLOBE } Icon;
 typedef struct { float x, y, w; } Flow;
 typedef struct { float offset, grip; bool dragging; } Scroll;
 
-void ui_init(void);
+/* Load the window's fonts for a language of i18n.h (its code), with the characters of text. */
+void ui_fonts(const char *code, const char *text);
+/* A language's own name in its own language's font (BODY, or the given size); code is the language's code (it picks
+ * the Windows font). The name is drawn on painted frames only. */
+void ui_name_text(const char *code, const char *s, float x, float y, Color color);
+void ui_name_text_size(const char *code, const char *s, float x, float y, int size, Color color);
+float ui_name_width(const char *code, const char *s);
 void ui_close(void);
 void ui_frame(void);
 /* Measurement calls reuse the drawing functions with paint=false and never accept input. */

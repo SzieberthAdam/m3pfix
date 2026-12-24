@@ -1,0 +1,23 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "B18",
+  "description": "Shuffle no longer skips a song at a gapless switch",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "949a423012cf5b67305545b2b20d9184",
+  "edits": [
+    {
+      "va": "0x463fec",
+      "file_offset": "0x63fec",
+      "orig": "e0ffbd271c00bfaf1800beaf21f0a0032290110c000000000400401000000000211000001700001000000000af00023c6011428c01004324af00023c601143acaf00023c6011438caf00023c6411428c1a006200f401400010100000",
+      "new": "af00083c6011028d5c11048d6411058d090044145011068dffffa7240d00e0143011098d04002011000000000c00299108002015000000000600c0102b3845000400e010801002002110c2000800e0030000428c0800e00321100000",
+      "note": "get_gpl_rn rewritten in place (92 of 156 bytes; the rest is unreachable): return rarray[next_idx] without advancing it (the song get_random_next returns next); 0 when next_idx == start_idx (a new round is drawn there; a one-song round without through folders keeps the stock pre-open of that song), when rarray is 0 or next_idx is out of range"
+    },
+    {
+      "va": "0x462fb0",
+      "file_offset": "0x62fb0",
+      "orig": "3800c0af",
+      "new": "00000000",
+      "note": "get_random_pre: sw $zero,0x38($fp) -> nop: Previous on the first song of a new list advances next_idx like any other Previous (it was played again at the end)"
+    }
+  ]
+}

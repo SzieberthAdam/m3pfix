@@ -1,0 +1,100 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "F27",
+  "description": "Lock screen: without the playing song (flag 0x10), or with it but without its buttons (0x20); the flags word is the first word of the cave (both on here)",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "90834d0bd5741e7f2f9cd5e7ea75f813",
+  "edits": [
+    {
+      "va": "0x667494",
+      "file_offset": "0x267494",
+      "orig": "d409130c",
+      "new": "c2da110c",
+      "note": "show_lock_screen: the song view hidden at creation when \"stopped\": jal get_play_status -> jal ls_status"
+    },
+    {
+      "va": "0x668bd8",
+      "file_offset": "0x268bd8",
+      "orig": "d409130c",
+      "new": "c2da110c",
+      "note": "lock_screen_on_create: face 0 panel background only while playing: jal get_play_status -> jal ls_status"
+    },
+    {
+      "va": "0x6690b8",
+      "file_offset": "0x2690b8",
+      "orig": "d409130c",
+      "new": "c2da110c",
+      "note": "ls_msg_handler: the 5 s tick: jal get_play_status -> jal ls_status"
+    },
+    {
+      "va": "0x66919c",
+      "file_offset": "0x26919c",
+      "orig": "d409130c",
+      "new": "c2da110c",
+      "note": "ls_msg_handler: play status change: jal get_play_status -> jal ls_status"
+    },
+    {
+      "va": "0x669320",
+      "file_offset": "0x269320",
+      "orig": "d409130c",
+      "new": "c2da110c",
+      "note": "ls_msg_handler: screen on: jal get_play_status -> jal ls_status"
+    },
+    {
+      "va": "0x66a4d4",
+      "file_offset": "0x26a4d4",
+      "orig": "d409130c",
+      "new": "c2da110c",
+      "note": "draw_dial0: title/artist: jal get_play_status -> jal ls_status"
+    },
+    {
+      "va": "0x66aa40",
+      "file_offset": "0x26aa40",
+      "orig": "d409130c",
+      "new": "c2da110c",
+      "note": "draw_dial0: title/artist: jal get_play_status -> jal ls_status"
+    },
+    {
+      "va": "0x66be48",
+      "file_offset": "0x26be48",
+      "orig": "d409130c",
+      "new": "c2da110c",
+      "note": "draw_dial1: title/artist: jal get_play_status -> jal ls_status"
+    },
+    {
+      "va": "0x66bf58",
+      "file_offset": "0x26bf58",
+      "orig": "d409130c",
+      "new": "c2da110c",
+      "note": "draw_dial1: title/artist: jal get_play_status -> jal ls_status"
+    },
+    {
+      "va": "0x66c02c",
+      "file_offset": "0x26c02c",
+      "orig": "d409130c",
+      "new": "c2da110c",
+      "note": "draw_dial1: title/artist: jal get_play_status -> jal ls_status"
+    },
+    {
+      "va": "0x667e94",
+      "file_offset": "0x267e94",
+      "orig": "d409130c",
+      "new": "c0da110c",
+      "note": "lock screen on_resume: the unlock swipe limited to y < 317 only while playing: -> jal ls_any"
+    },
+    {
+      "va": "0x670680",
+      "file_offset": "0x270680",
+      "orig": "1bbc130c",
+      "new": "ccda110c",
+      "note": "lock_screen_song_info_view: jal destroy_theme_lock_screen -> jal ls_ctrl"
+    },
+    {
+      "va": "0x476afc",
+      "file_offset": "0x76afc",
+      "orig": "88ffbd277400bfaf7000beaf6c00b6af6800b5af6400b4af6000b3af5c00b2af5800b1af5400b0af21f0a00301c7140c000000003800c2afaf00023cb00f528c3800c28f1400428c6c0751243800c28f1000428c010050243800c28f1800568c3800c28f0800558c",
+      "new": "300000000200001030000924100009244700083cfc6a088d2440090103000011000000000800e00303000224d4091308000000004700083cfc6a088d2000083107000011000000002400c88f9c0000ad2800c88f9c0000ad1800c88f9c0000ad1bbc130800000000",
+      "note": "cave (query_all_table, dead): the flags word and ls_any/ls_status/ls_ctrl, 104 bytes"
+    }
+  ]
+}

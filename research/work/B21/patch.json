@@ -1,0 +1,37 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "B21",
+  "description": "No burst of noise after an MP3 seek: the frames decoded without their bit reservoir are silenced, then the sound fades in",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "ed5822610f6e2138f23f91634e063625",
+  "edits": [
+    {
+      "va": "0x91c2b0",
+      "file_offset": "0x51c2b0",
+      "orig": "3136023c50534224",
+      "new": "e220220c21380000",
+      "note": "dec_proc, output of the call that empties hip's buffer: lui/addiu $v0 = PS16 -> jal b21_out ($a3 = 0; silences or fades this output after a seek; returns $v0 = PS16)"
+    },
+    {
+      "va": "0x91c330",
+      "file_offset": "0x51c330",
+      "orig": "5412238e3136023c5053422408006010",
+      "new": "e220220c01000724090000100c0042ad",
+      "note": "dec_proc, after the call that takes the input (stock first-frame mute) -> jal b21_out ($a3 = 1: stock mute for 1, counts the bytes taken in the seek state), then the stock format store and on to 0x91c360 (the old mute words 0x91c340-0x91c35c are no longer reached)"
+    },
+    {
+      "va": "0x91c670",
+      "file_offset": "0x51c670",
+      "orig": "01000224541202ae",
+      "new": "122122083800088e",
+      "note": "dec_set (codec set 0/1, sent after every seek): 0x1254 = 1 -> j b21_mark (0x80000000 when the stream header is already parsed, else 1 as stock)"
+    },
+    {
+      "va": "0x888388",
+      "file_offset": "0x488388",
+      "orig": "27001c3cf8ed9c2721e09903d0ffbd271000bcaf2c00bfaf2800b3af2400b2af2000b1af1c00b0af430080102800b38f2001938c06006012259000000500a0102c00bf8f0000a280090040140884998f2c00bf8f251040022800b38f2400b28f2000b18f1c00b08f0800e0033000bd27258880002520a00009f820032580a000ffff4324ff00632c240060101000bc8f0100033c21186302c04e648cd84e62ac01008234c04e62ac0c84998f2f00052409f8200325200002090040101000bc8f00004280070040108083998f0100023c21986202c04e628e03004234c04e62ae8083998f",
+      "new": "5412288e3c00498e2a0000110c004d8e070000052158a9012600e01000000000240020110000000011000010541220ae0300e0100000000021401501541228ae1c0020110062080002620c0000068c2d027608007f00ce310200ce2d25608e010900801100010f3c21400f01541228ae0000a0a50200ad25fdffab15000000000c00001000000000541220ae2170000000020f240700ab110000b88502c00e7343c218000000b8a50100ce25f9ffcf150200ad253136023c0800e0035053422405000011010002240000088d02000011000000000080023c541202ae9e71240800000000",
+      "note": "cave in the dead id3tag_set_track (LAME tag writer): b21_out, b21_mark"
+    }
+  ]
+}

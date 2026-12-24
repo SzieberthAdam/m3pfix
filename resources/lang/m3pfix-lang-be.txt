@@ -1,0 +1,1755 @@
+# m3pfix window texts: Belarusian (be). Format: src/i18n.h; updated by research/tools/dev/i18n_catalog.py.
+# "en" is the English text (do not change it), "tr" its translation; \n is a line break.
+# Keep every %s, %d, %02d, ... in the same order; keep m3pfix, M3 Pro, ADB, FW1.1.1 and file names.
+
+# charsets.c:18
+en Factory setting (Chinese first)
+tr Заводская налада (спачатку кітайская)
+
+# charsets.c:19
+en As shipped by FiiO. Old tags in Chinese (GBK) show correctly; accented European letters usually do not.
+tr Як пастаўляе FiiO. Старыя тэгі па-кітайску (GBK) паказваюцца правільна; еўрапейскія літары з дыякрытыкай звычайна не.
+
+# charsets.c:21
+en Central European
+tr Цэнтральнаеўрапейская
+
+# charsets.c:22
+en Hungarian, Polish, Czech, Slovak, Slovenian, Croatian, Bosnian, Serbian (Latin), Romanian, Albanian.
+tr Венгерская, польская, чэшская, славацкая, славенская, харвацкая, баснійская, сербская (лацініца), румынская, албанская.
+
+# charsets.c:24
+en Western European and Americas
+tr Заходнееўрапейская і амерыканская
+
+# charsets.c:25
+en English, German, French, Spanish, Portuguese, Italian, Dutch, Danish, Norwegian, Swedish, Finnish, Icelandic, Catalan, Irish, Indonesian, Malay, Swahili.
+tr Англійская, нямецкая, французская, іспанская, партугальская, італьянская, нідэрландская, дацкая, нарвежская, шведская, фінская, ісландская, каталонская, ірландская, інданезійская, малайская, суахілі.
+
+# charsets.c:28
+en Cyrillic
+tr Кірыліца
+
+# charsets.c:29
+en Russian, Ukrainian, Belarusian, Bulgarian, Serbian (Cyrillic), Macedonian, Kazakh, Kyrgyz, Mongolian.
+tr Руская, украінская, беларуская, балгарская, сербская (кірыліца), македонская, казахская, кіргізская, мангольская.
+
+# charsets.c:31, language.c:442
+en Greek
+tr Грэчаская
+
+# charsets.c:31
+en Greek.
+tr Грэчаская.
+
+# charsets.c:32, language.c:457
+en Turkish
+tr Турэцкая
+
+# charsets.c:32
+en Turkish, Azerbaijani (Latin).
+tr Турэцкая, азербайджанская (лацініца).
+
+# charsets.c:33
+en Baltic
+tr Балтыйская
+
+# charsets.c:33
+en Estonian, Latvian, Lithuanian.
+tr Эстонская, латышская, літоўская.
+
+# charsets.c:34
+en Hebrew
+tr Іўрыт
+
+# charsets.c:34
+en Hebrew, Yiddish.
+tr Іўрыт, ідыш.
+
+# charsets.c:35
+en Arabic
+tr Арабская
+
+# charsets.c:35
+en Arabic, Persian (Farsi), Urdu.
+tr Арабская, персідская (фарсі), урду.
+
+# charsets.c:36
+en Vietnamese
+tr В'етнамская
+
+# charsets.c:36
+en Vietnamese.
+tr В'етнамская.
+
+# charsets.c:37, language.c:17, language.c:427
+en Thai
+tr Тайская
+
+# charsets.c:37
+en Thai.
+tr Тайская.
+
+# charsets.c:38, language.c:16, language.c:422
+en Japanese
+tr Японская
+
+# charsets.c:38
+en Japanese.
+tr Японская.
+
+# charsets.c:39, language.c:16, language.c:423
+en Korean
+tr Карэйская
+
+# charsets.c:39
+en Korean.
+tr Карэйская.
+
+# charsets.c:40, language.c:15, language.c:420
+en Chinese (Traditional)
+tr Кітайская (традыцыйная)
+
+# charsets.c:40
+en Taiwan, Hong Kong, Macau.
+tr Тайвань, Ганконг, Макаа.
+
+# charsets.c:41, language.c:15, language.c:419
+en Chinese (Simplified)
+tr Кітайская (спрошчаная)
+
+# charsets.c:41
+en Mainland China, Singapore. Same as the factory setting.
+tr Мацерыковы Кітай, Сінгапур. Тое ж, што і заводская налада.
+
+# charsets.c:46
+en Windows Central European
+tr Windows, цэнтральнаеўрапейская
+
+# charsets.c:47
+en ISO Central European (Latin-2)
+tr ISO, цэнтральнаеўрапейская (Latin-2)
+
+# charsets.c:48
+en Windows Western European
+tr Windows, заходнееўрапейская
+
+# charsets.c:49
+en ISO Western European (Latin-1)
+tr ISO, заходнееўрапейская (Latin-1)
+
+# charsets.c:50
+en ISO Western European with euro (Latin-9)
+tr ISO, заходнееўрапейская з еўра (Latin-9)
+
+# charsets.c:51
+en Windows Cyrillic
+tr Windows, кірыліца
+
+# charsets.c:52
+en Russian KOI8-R
+tr Руская KOI8-R
+
+# charsets.c:53
+en Ukrainian KOI8-U
+tr Украінская KOI8-U
+
+# charsets.c:54
+en DOS Cyrillic
+tr DOS, кірыліца
+
+# charsets.c:55
+en Windows Greek
+tr Windows, грэчаская
+
+# charsets.c:56
+en ISO Greek
+tr ISO, грэчаская
+
+# charsets.c:57
+en Windows Turkish
+tr Windows, турэцкая
+
+# charsets.c:58
+en ISO Turkish (Latin-5)
+tr ISO, турэцкая (Latin-5)
+
+# charsets.c:59
+en Windows Baltic
+tr Windows, балтыйская
+
+# charsets.c:60
+en ISO Baltic (Latin-7)
+tr ISO, балтыйская (Latin-7)
+
+# charsets.c:61
+en Windows Hebrew
+tr Windows, іўрыт
+
+# charsets.c:62
+en ISO Hebrew
+tr ISO, іўрыт
+
+# charsets.c:63
+en Windows Arabic
+tr Windows, арабская
+
+# charsets.c:64
+en ISO Arabic
+tr ISO, арабская
+
+# charsets.c:65
+en Windows Vietnamese
+tr Windows, в'етнамская
+
+# charsets.c:66
+en Windows Thai
+tr Windows, тайская
+
+# charsets.c:67
+en Thai TIS-620
+tr Тайская TIS-620
+
+# charsets.c:68
+en ISO South-Eastern European (Romanian, Latin-10)
+tr ISO, паўднёва-ўсходнееўрапейская (румынская, Latin-10)
+
+# charsets.c:69
+en ISO South European (Maltese, Esperanto)
+tr ISO, паўднёваеўрапейская (мальтыйская, эсперанта)
+
+# charsets.c:70
+en ISO North European (Latin-4)
+tr ISO, паўночнаеўрапейская (Latin-4)
+
+# charsets.c:71
+en ISO Nordic (Latin-6)
+tr ISO, скандынаўская (Latin-6)
+
+# charsets.c:72
+en ISO Celtic (Latin-8)
+tr ISO, кельцкая (Latin-8)
+
+# charsets.c:73
+en Armenian
+tr Армянская
+
+# charsets.c:74
+en Georgian
+tr Грузінская
+
+# charsets.c:75
+en Mac Roman (old Mac files)
+tr Mac Roman (старыя файлы Mac)
+
+# charsets.c:76
+en Mac Central European
+tr Mac, цэнтральнаеўрапейская
+
+# charsets.c:77
+en DOS Western European
+tr DOS, заходнееўрапейская
+
+# charsets.c:78
+en Chinese Simplified (GBK)
+tr Кітайская спрошчаная (GBK)
+
+# charsets.c:79
+en Chinese Simplified (GB18030)
+tr Кітайская спрошчаная (GB18030)
+
+# charsets.c:80
+en Chinese Simplified (GB2312)
+tr Кітайская спрошчаная (GB2312)
+
+# charsets.c:81
+en Chinese Simplified (Windows)
+tr Кітайская спрошчаная (Windows)
+
+# charsets.c:82
+en Chinese Simplified (EUC-CN)
+tr Кітайская спрошчаная (EUC-CN)
+
+# charsets.c:83
+en Chinese Simplified (HZ)
+tr Кітайская спрошчаная (HZ)
+
+# charsets.c:84
+en Chinese (ISO-2022-CN)
+tr Кітайская (ISO-2022-CN)
+
+# charsets.c:85
+en Chinese (ISO-2022-CN-EXT)
+tr Кітайская (ISO-2022-CN-EXT)
+
+# charsets.c:86
+en Chinese Traditional (Big5)
+tr Кітайская традыцыйная (Big5)
+
+# charsets.c:87
+en Chinese Traditional (Windows)
+tr Кітайская традыцыйная (Windows)
+
+# charsets.c:88
+en Chinese Traditional, Hong Kong
+tr Кітайская традыцыйная, Ганконг
+
+# charsets.c:89
+en Chinese Traditional, Hong Kong 2004
+tr Кітайская традыцыйная, Ганконг 2004
+
+# charsets.c:90
+en Chinese Traditional, Hong Kong 2001
+tr Кітайская традыцыйная, Ганконг 2001
+
+# charsets.c:91
+en Chinese Traditional, Hong Kong 1999
+tr Кітайская традыцыйная, Ганконг 1999
+
+# charsets.c:92
+en Japanese (Windows)
+tr Японская (Windows)
+
+# charsets.c:93
+en Japanese (Shift JIS)
+tr Японская (Shift JIS)
+
+# charsets.c:94
+en Japanese (EUC-JP)
+tr Японская (EUC-JP)
+
+# charsets.c:95
+en Korean (Windows)
+tr Карэйская (Windows)
+
+# charsets.c:96
+en Korean (EUC-KR)
+tr Карэйская (EUC-KR)
+
+# charsets.c:97
+en Korean (Johab)
+tr Карэйская (Johab)
+
+# charsets.c:98
+en Korean (ISO-2022-KR)
+tr Карэйская (ISO-2022-KR)
+
+# eq.c:12
+en Rock
+tr Рок
+
+# eq.c:12
+en Classical
+tr Класіка
+
+# eq.c:12
+en Jazz
+tr Джаз
+
+# eq.c:12
+en Pop
+tr Поп
+
+# eq.c:12
+en Dance
+tr Дэнс
+
+# eq.c:13
+en Vocal
+tr Вакал
+
+# eq.c:13
+en Metal
+tr Метал
+
+# language.c:15, language.c:421
+en English
+tr Англійская
+
+# language.c:16, language.c:424
+en French
+tr Французская
+
+# language.c:16, language.c:425
+en German
+tr Нямецкая
+
+# language.c:17, language.c:426
+en Spanish
+tr Іспанская
+
+# language.c:17, language.c:428
+en Russian
+tr Руская
+
+# language.c:17, language.c:429
+en Italian
+tr Італьянская
+
+# language.c:431
+en Albanian
+tr Албанская
+
+# language.c:432
+en Belarusian
+tr Беларуская
+
+# language.c:433
+en Bulgarian
+tr Балгарская
+
+# language.c:434
+en Catalan
+tr Каталонская
+
+# language.c:435
+en Croatian
+tr Харвацкая
+
+# language.c:436
+en Czech
+tr Чэшская
+
+# language.c:437
+en Danish
+tr Дацкая
+
+# language.c:438
+en Dutch
+tr Нідэрландская
+
+# language.c:439
+en Estonian
+tr Эстонская
+
+# language.c:440
+en Finnish
+tr Фінская
+
+# language.c:441
+en Galician
+tr Галісійская
+
+# language.c:443
+en Hungarian
+tr Венгерская
+
+# language.c:444
+en Icelandic
+tr Ісландская
+
+# language.c:445
+en Indonesian
+tr Інданезійская
+
+# language.c:446
+en Latvian
+tr Латышская
+
+# language.c:447
+en Lithuanian
+tr Літоўская
+
+# language.c:448
+en Macedonian
+tr Македонская
+
+# language.c:449
+en Norwegian
+tr Нарвежская
+
+# language.c:450
+en Polish
+tr Польская
+
+# language.c:451
+en Portuguese
+tr Партугальская
+
+# language.c:452
+en Romanian
+tr Румынская
+
+# language.c:453
+en Serbian
+tr Сербская
+
+# language.c:454
+en Slovak
+tr Славацкая
+
+# language.c:455
+en Slovenian
+tr Славенская
+
+# language.c:456
+en Swedish
+tr Шведская
+
+# language.c:458
+en Ukrainian
+tr Украінская
+
+# main.c:78
+en Player
+tr Плэер
+
+# main.c:78
+en Maintenance
+tr Абслугоўванне
+
+# main.c:79
+en Bug fixes
+tr Выпраўленні
+
+# main.c:79
+en Equalizer
+tr Эквалайзер
+
+# main.c:80
+en Features
+tr Функцыі
+
+# main.c:80
+en Language
+tr Мова
+
+# main.c:81
+en Log
+tr Журнал
+
+# main.c:148
+en Unsupported firmware
+tr Непадтрымліваемая прашыўка
+
+# main.c:148
+en Not read yet
+tr Яшчэ не прачытана
+
+# main.c:263
+en USB connection
+tr Падключэнне па USB
+
+# main.c:267
+en Connect by USB with ADB enabled.
+tr Падключыце праз USB з уключаным ADB.
+
+# main.c:269
+en FW1.1.1  /  Factory code pages
+tr FW1.1.1  /  Заводскія кодавыя старонкі
+
+# main.c:269
+en FW1.1.1  /  Modified code pages
+tr FW1.1.1  /  Змененыя кодавыя старонкі
+
+# main.c:274, main.c:318
+en Read player
+tr Прачытаць плэер
+
+# main.c:275
+en Full backup (zip)
+tr Поўная копія (zip)
+
+# main.c:277
+en Full backup and player copies are in m3pfix-data\\backups.
+tr Поўная копія і копіі з плэера захоўваюцца ў m3pfix-data\\backups.
+
+# main.c:278
+en Full backup required: press "Full backup (zip)". Until it exists, m3pfix changes nothing on the player and the other controls stay locked.
+tr Патрэбна поўная копія: націсніце «Поўная копія (zip)». Пакуль яе няма, m3pfix нічога не змяняе на плэеры, а астатнія элементы кіравання заблакаваныя.
+
+# main.c:282
+en Copy FW1.1.1 update to SD card
+tr Скапіраваць абнаўленне FW1.1.1 на SD-карту
+
+# main.c:283
+en Drop FiiO's M3Pro.zip here, then copy the update and install it on the player.
+tr Перацягніце сюды M3Pro.zip ад FiiO, потым скапіруйце абнаўленне і ўсталюйце яго на плэеры.
+
+# main.c:291
+en Connect the player to this PC with a USB data cable and switch it on.
+tr Падключыце плэер да гэтага ПК кабелем USB для перадачы даных і ўключыце яго.
+
+# main.c:292
+en On the player open Settings, then System settings.
+tr На плэеры адкрыйце «Налады» (Settings), потым «Сістэма» (System settings).
+
+# main.c:293
+en Scroll to the end of the list and open About M3 Pro (the last row).
+tr Пракруціце спіс да канца і адкрыйце «Пра M3 Pro» (About M3 Pro), апошні радок.
+
+# main.c:294
+en Tap the 3rd row - the SD card size, right under the firmware version (FW1.1.1) - 10 times quickly, less than half a second apart.
+tr Націсніце на 3-ці радок – «Ёмістасць microSD» (Capacity of micro SD), адразу пад версіяй прашыўкі (FW1.1.1) – 10 разоў хутка, з інтэрвалам менш за паўсекунды.
+
+# main.c:296
+en The player shows ADB MODE. m3pfix then finds and reads the player by itself.
+tr Плэер пакажа ADB MODE. Пасля гэтага m3pfix сам знойдзе і прачытае плэер.
+
+# main.c:298
+en Player found, reading...
+tr Плэер знойдзены, чытанне...
+
+# main.c:298
+en Connect the player
+tr Падключыце плэер
+
+# main.c:311
+en ADB switched on this way stays on until the player restarts. With Permanent ADB (Maintenance page) it is on after every start, and steps 2 to 4 are not needed.
+tr Уключаны такім чынам ADB застаецца ўключаным да перазапуску плэера. З «Пастаянны ADB» (старонка «Абслугоўванне») ён уключаны пасля кожнага запуску, і крокі 2–4 не патрэбныя.
+
+# main.c:314
+en The first time, m3pfix asks you to make a full backup of the player before anything else; it takes about a minute and a half.
+tr Першы раз m3pfix перш за ўсё папросіць зрабіць поўную рэзервовую копію плэера; гэта займае каля паўтары хвіліны.
+
+# main.c:326
+en System settings
+tr Сістэмныя налады
+
+# main.c:330, main.c:334
+en Keep USB debugging available after a restart.
+tr Адладка па USB застаецца даступнай пасля перазапуску.
+
+# main.c:332
+en %s Boot script MD5: %s%s.
+tr %s MD5 загрузнага скрыпту: %s%s.
+
+# main.c:333
+en On, with a different boot script: switch it off and on to replace it.
+tr Уключана, але з іншым загрузным скрыптам: выключыце і ўключыце, каб замяніць яго.
+
+# main.c:335
+en unknown
+tr невядома
+
+# main.c:336
+en  (different)
+tr  (іншы)
+
+# main.c:336
+en  (current)
+tr  (бягучы)
+
+# main.c:337
+en Permanent ADB
+tr Пастаянны ADB
+
+# main.c:344
+en File transfer (mass storage) keeps ADB on, so m3pfix reaches the player in that mode too. Takes effect with 'Write to player'.
+tr Рэжым перадачы файлаў (USB-назапашвальнік) пакідае ADB уключаным, таму m3pfix дасягае плэер і ў гэтым рэжыме. Дзейнічае пасля «Запісаць у плэер».
+
+# main.c:355
+en Use this computer's local date and time.
+tr Выкарыстоўваць мясцовыя дату і час гэтага камп'ютара.
+
+# main.c:362
+en Use this computer's local date and time. The M3 Pro's clock: %s.
+tr Выкарыстоўваць мясцовыя дату і час гэтага камп'ютара. Гадзіннік M3 Pro: %s.
+
+# main.c:364
+en Set clock from PC
+tr Наладзіць гадзіннік з ПК
+
+# main.c:368, main.c:2026
+en Restart player
+tr Перазапусціць плэер
+
+# main.c:386, main.c:1217
+en Saved as %s in %s
+tr Захавана як %s у %s
+
+# main.c:390, main.c:1245
+en Loaded %s from %s. Press 'Write to player' to use it.
+tr Загружана %s з %s. Націсніце «Запісаць у плэер», каб ужыць.
+
+# main.c:394, main.c:1248
+en %s failed: %s
+tr %s не ўдалося: %s
+
+# main.c:394, main.c:1248
+en Saving
+tr Захаванне
+
+# main.c:394, main.c:1248
+en Loading
+tr Загрузка
+
+# main.c:405
+en Factory reset (everything)
+tr Заводскі стан (усё)
+
+# main.c:406
+en Reset fixes, features, scrolling text, touch limits, home order, EQ and code pages, then review the write. Permanent ADB is kept.
+tr Выпраўленні, функцыі, бягучы радок, парогі дотыку, парадак галоўнага экрана, EQ і кодавыя старонкі вяртаюцца да заводскіх, потым можна праверыць запіс. Пастаянны ADB захоўваецца.
+
+# main.c:415
+en My settings
+tr Мае налады
+
+# main.c:416
+en Code pages, switches, touch limits and home order in a small text file. After loading, 'Write to player' puts them on the player.
+tr Кодавыя старонкі, перамыкачы, парогі дотыку і парадак галоўнага экрана ў невялікім тэкставым файле. Пасля загрузкі «Запісаць у плэер» пераносіць іх на плэер.
+
+# main.c:419, main.c:1321
+en Save as...
+tr Захаваць як...
+
+# main.c:420, main.c:1322
+en Load...
+tr Загрузіць...
+
+# main.c:444
+en Activity log
+tr Журнал дзеянняў
+
+# main.c:444
+en Latest activity
+tr Апошнія дзеянні
+
+# main.c:455
+en An older version is on the player; 'Write to player' updates it. 
+tr На плэеры старэйшая версія; «Запісаць у плэер» абнаўляе яе. 
+
+# main.c:466
+en Feature switches
+tr Перамыкачы функцый
+
+# main.c:466
+en Bug fix switches
+tr Перамыкачы выпраўленняў
+
+# main.c:469, main.c:540
+en Switch all on
+tr Уключыць усё
+
+# main.c:488
+en Letter bar and slider
+tr Літарная паласа і паўзунок
+
+# main.c:494
+en Letter bar
+tr Літарная паласа
+
+# main.c:495
+en The strip of letters at the right edge of the album, artist, genre and song lists and of the file browser while they scroll; a drag on it jumps to a letter. Off: no strip, the right edge scrolls the list like the rest of it, and the file names reach closer to the right edge.
+tr Паласа літар каля правага краю спісаў альбомаў, выканаўцаў, жанраў і песень і файлавага браўзера падчас пракруткі; перацягванне па ёй пераходзіць да літары. Выкл.: паласы няма, правы край пракручвае спіс, як і астатняя частка, а назвы файлаў даходзяць бліжэй да правага краю.
+
+# main.c:502
+en Highlight the letters on screen
+tr Падсвятляць літары на экране
+
+# main.c:503
+en On the letter bar, a green box from the letter of the first item on screen to the letter of the last.
+tr На літарнай паласе зялёная рамка ад літары першага элемента на экране да літары апошняга.
+
+# main.c:508
+en Position slider
+tr Паўзунок становішча
+
+# main.c:509
+en A thin green bar at the very right edge while a list scrolls: where it sits shows where the view is in the list, its length how much of the list is on the screen.
+tr Тонкая зялёная палоска ля самага правага краю, пакуль спіс пракручваецца: яе месца паказвае, дзе ў спісе знаходзіцца выгляд, а даўжыня — якая частка спіса на экране.
+
+# main.c:521, main.c:659
+en The player's setting
+tr Налада плэера
+
+# main.c:522
+en Always
+tr Заўсёды
+
+# main.c:523
+en %d.%d s
+tr %d,%d с
+
+# main.c:524, main.c:661
+en %d s
+tr %d с
+
+# main.c:526
+en Stays after scrolling
+tr Застаецца пасля пракруткі
+
+# main.c:529
+en How long the letter bar and the slider stay on the screen after the list stops. The player's setting: they go at the end of a swipe and at every new touch. Always: they are always there.
+tr Як доўга літарная паласа і паўзунок застаюцца на экране пасля спынення спіса. Налада плэера: яны знікаюць у канцы гартання і пры кожным новым дотыку. Заўсёды: яны заўсёды на экране.
+
+# main.c:537
+en Scrolling text
+tr Бягучы радок
+
+# main.c:538
+en A line that does not fit shows its start for 3 s, then slides slowly to its end, waits a moment there and slides back. Choose where.
+tr Радок, які не змяшчаецца, 3 с паказвае свой пачатак, потым павольна ссоўваецца да канца, крыху чакае там і вяртаецца. Выберыце, дзе.
+
+# main.c:584, mods.c:1216
+en Lock screen
+tr Экран блакіроўкі
+
+# main.c:587
+en The playing song
+tr Песня, якая грае
+
+# main.c:587
+en The song's title and artist on the lock screen while music plays.
+tr Назва і выканаўца песні на экране блакіроўкі, пакуль грае музыка.
+
+# main.c:591
+en Play/pause and skip buttons
+tr Кнопкі прайгравання/паўзы і пераходу
+
+# main.c:591
+en Under the song on the lock screen. Off: the panel shows only the song, and the swipe that unlocks works anywhere.
+tr Пад песняй на экране блакіроўкі. Выключана: панэль паказвае толькі песню, а правядзенне для разблакіроўкі працуе ў любым месцы.
+
+# main.c:596
+en The home screen editor can also place a Lock screen icon.
+tr Рэдактар галоўнага экрана можа таксама змясціць значок «Экран блакіроўкі».
+
+# main.c:602
+en Date and time
+tr Дата і час
+
+# main.c:603
+en The status bar clock and the clock faces of the lock screen; the date shows on the lock screen.
+tr Гадзіннік радка стану і цыферблаты экрана блакіроўкі; дата паказваецца на экране блакіроўкі.
+
+# main.c:608
+en Own date and time format
+tr Уласны фармат даты і часу
+
+# main.c:608
+en Off: the player's own formats.
+tr Выкл.: уласныя фарматы плэера.
+
+# main.c:615
+en Match the player's language (%s)
+tr Як мова плэера (%s)
+
+# main.c:619
+en Each clock face's own
+tr Свой у кожнага цыферблата
+
+# main.c:620
+en Date
+tr Дата
+
+# main.c:622
+en The player's 24-hour setting
+tr Налада «24-гадзінны фармат» плэера
+
+# main.c:622
+en 24 h
+tr 24 г
+
+# main.c:622
+en 12 h
+tr 12 г
+
+# main.c:623
+en Clock
+tr Гадзіннік
+
+# main.c:626
+en Day of the week
+tr Дзень тыдня
+
+# main.c:626
+en The player's own weekday name after the date.
+tr Назва дня тыдня з самога плэера пасля даты.
+
+# main.c:630
+en AM/PM
+tr AM/PM
+
+# main.c:630
+en In 12 h mode; on the lock screen it moves to the date line when the time has seconds.
+tr У 12-гадзінным рэжыме; на экране блакіроўкі пераходзіць у радок даты, калі час паказвае секунды.
+
+# main.c:636
+en Seconds on the lock screen
+tr Секунды на экране блакіроўкі
+
+# main.c:636
+en The lock screen's clock shows the seconds.
+tr Гадзіннік экрана блакіроўкі паказвае секунды.
+
+# main.c:639
+en Seconds in the status bar
+tr Секунды ў радку стану
+
+# main.c:640
+en Uses more battery: the status bar is redrawn every second while the screen is on (the player's own clock is redrawn every 5 seconds).
+tr Больш расход батарэі: пры ўключаным экране радок стану перамалёўваецца кожную секунду (уласны гадзіннік плэера — кожныя 5 секунд).
+
+# main.c:650
+en Status bar: %s. Lock screen: %s, %s.
+tr Радок стану: %s. Экран блакіроўкі: %s, %s.
+
+# main.c:651
+en each clock face's own date
+tr свая дата кожнага цыферблата
+
+# main.c:660
+en Never
+tr Ніколі
+
+# main.c:662
+en %d min
+tr %d хв
+
+# main.c:663
+en %d h
+tr %d гадз
+
+# main.c:669
+en Screen off
+tr Выключэнне экрана
+
+# main.c:670
+en How long the screen stays on without a touch or a key. "The player's setting" is the Backlight time of the player's own settings (30 s to 2 min); the player checks every 5 seconds. On the charger: while a charger or a computer powers the player.
+tr Колькі часу экран застаецца ўключаным без дотыку ці кнопкі. «Налада плэера» — час падсвятлення з уласных налад плэера (ад 30 с да 2 хв); плэер правярае кожныя 5 секунд. На зарадцы: пакуль плэер жывіцца ад зараднай прылады або камп'ютара.
+
+# main.c:673
+en On battery
+tr Ад батарэі
+
+# main.c:673
+en On the charger
+tr На зарадцы
+
+# main.c:684
+en Never on battery: the screen stays on until the power key turns it off, which drains the battery.
+tr Ніколі ад батарэі: экран свеціцца, пакуль яго не выключыць кнопка сілкавання, і батарэя разраджаецца.
+
+# main.c:691
+en Not recommended features
+tr Нерэкамендаваныя функцыі
+
+# main.c:692
+en These change how the player works in ways most owners do not want. They are not recommended for general use: switch one on only if you know you need it.
+tr Яны змяняюць працу плэера так, як большасць уладальнікаў не хоча. Яны не рэкамендуюцца для звычайнага выкарыстання: уключайце іх, толькі калі ведаеце, што вам гэта патрэбна.
+
+# main.c:700
+en Touch limits
+tr Парогі дотыку
+
+# main.c:703
+en %s Factory %d%s%s.
+tr %s Заводскае значэнне: %d%s%s.
+
+# main.c:725
+en Factory values
+tr Заводскія значэнні
+
+# main.c:730
+en Player font
+tr Шрыфт плэера
+
+# main.c:731
+en Read the player to see its font.
+tr Прачытайце плэер, каб убачыць яго шрыфт.
+
+# main.c:732
+en Factory font (Microsoft YaHei, all languages).
+tr Заводскі шрыфт (Microsoft YaHei, усе мовы).
+
+# main.c:733
+en Custom font on trial, confirmed after a minute of use.
+tr Свой шрыфт на выпрабаванні; пацвярджаецца пасля хвіліны выкарыстання.
+
+# main.c:733
+en Custom font installed.
+tr Свой шрыфт усталяваны.
+
+# main.c:735
+en Drop a .ttf or .otf file onto the window to use it for all text on the player.
+tr Перацягніце файл .ttf або .otf на акно, каб выкарыстоўваць яго для ўсяго тэксту на плэеры.
+
+# main.c:736
+en Factory reset
+tr Заводскі стан
+
+# main.c:744
+en Home screen
+tr Галоўны экран
+
+# main.c:745
+en Drag icons to swap places. Empty slots stay where you leave them. Settings always stays on the home screen.
+tr Перацягвайце значкі, каб памяняць іх месцамі. Пустыя месцы застаюцца там, дзе вы іх пакінулі. «Налады» заўсёды застаюцца на галоўным экране.
+
+# main.c:757
+en Empty
+tr Пуста
+
+# main.c:761
+en Hide
+tr Схаваць
+
+# main.c:769
+en Hidden icons. Drag onto a slot, or click to fill the first empty slot.
+tr Схаваныя значкі. Перацягніце на месца або націсніце, каб запоўніць першае пустое месца.
+
+# main.c:769
+en No hidden icons.
+tr Схаваных значкоў няма.
+
+# main.c:799, main.c:925
+en Factory order
+tr Заводскі парадак
+
+# main.c:836
+en Unknown encoding
+tr Невядомая кадзіроўка
+
+# main.c:896
+en Code page editor
+tr Рэдактар кодавых старонак
+
+# main.c:897
+en Drag an encoding from the left onto a row to replace it, or select a row and click an arrow. Drag a row on the right to reorder.
+tr Перацягніце кадзіроўку злева на радок, каб замяніць яго, або вылучыце радок і націсніце стрэлку. Перацягніце радок справа, каб змяніць парадак.
+
+# main.c:902
+en Fallback order  /  Row %02d
+tr Парадак спроб  /  Радок %02d
+
+# main.c:903
+en Available encodings
+tr Даступныя кадзіроўкі
+
+# main.c:917, main.c:1104, main.c:1316
+en Move up
+tr Вышэй
+
+# main.c:919, main.c:1106, main.c:1318
+en Move down
+tr Ніжэй
+
+# main.c:922
+en Undo my changes
+tr Адрабіць мае змены
+
+# main.c:927
+en Old ID3v1 and ANSI ID3v2 tags need a code page to display their letters. Unicode tags always show correctly.
+tr Старым тэгам ID3v1 і ANSI ID3v2 патрэбна кодавая старонка, каб паказаць іх літары. Тэгі Unicode заўсёды паказваюцца правільна.
+
+# main.c:928
+en The player uses the first encoding that reads the whole title. The factory list starts with Chinese and contains only Asian encodings.
+tr Плэер выкарыстоўвае першую кадзіроўку, якая чытае ўсю назву. Заводскі спіс пачынаецца з кітайскай і змяшчае толькі азіяцкія кадзіроўкі.
+
+# main.c:929
+en Put the encodings of your language first, then write to the player. European encodings accept almost any text, so old Chinese, Japanese or Korean tags may then display incorrectly. 'Factory order' restores the original order.
+tr Пастаўце кадзіроўкі сваёй мовы першымі, потым запішыце ў плэер. Еўрапейскія кадзіроўкі прымаюць амаль любы тэкст, таму старыя кітайскія, японскія або карэйскія тэгі тады могуць паказвацца няправільна. «Заводскі парадак» аднаўляе зыходны парадак.
+
+# main.c:1003
+en Player language
+tr Мова плэера
+
+# main.c:1011
+en The player's Language menu always has 11 languages. Drag a language from the left onto a row to put it there, or select a row and click an arrow; the language it replaces leaves the list. Drag a row, or use the buttons, to change the order. English, Chinese, Japanese and Korean stay in their rows, because the player treats those rows differently. Click a circle to choose the language the player starts in. The player program does not change.
+tr Меню «Мова» плэера заўсёды мае 11 моў. Перацягніце мову злева на радок, каб паставіць яе туды, або вылучыце радок і націсніце стрэлку; мова, якую яна замяняе, выходзіць са спіса. Перацягніце радок або карыстайцеся кнопкамі, каб змяніць парадак. Англійская, кітайская, японская і карэйская застаюцца ў сваіх радках, бо плэер апрацоўвае гэтыя радкі інакш. Націсніце на кружок, каб выбраць мову, з якой плэер запускаецца. Праграма плэера не змяняецца.
+
+# main.c:1021
+en Language list  /  Row %02d
+tr Спіс моў  /  Радок %02d
+
+# main.c:1022
+en Available languages
+tr Даступныя мовы
+
+# main.c:1071, main.c:1075
+en fixed
+tr замацавана
+
+# main.c:1112
+en Set on the player
+tr Усталяваць на плэеры
+
+# main.c:1114
+en Factory list
+tr Заводскі спіс
+
+# main.c:1258
+en EQ presets
+tr Перадналады EQ
+
+# main.c:1261
+en The player's EQ menu: seven presets and Custom 1-3. Select one to edit it on the right. Drag a preset, or use the buttons, to change their order; Custom 1-3 stay at the end. 'Write to player' puts the changes on the player.
+tr Меню EQ плэера: сем перадналад і «Свой» 1-3. Вылучыце адну, каб рэдагаваць яе справа. Перацягніце перадналаду або карыстайцеся кнопкамі, каб змяніць іх парадак; «Свой» 1-3 застаюцца ў канцы. «Запісаць у плэер» пераносіць змены на плэер.
+
+# main.c:1265
+en The preset names could not be read from the player: names and order cannot be changed now.
+tr Не ўдалося прачытаць назвы перадналад з плэера: назвы і парадак зараз змяніць нельга.
+
+# main.c:1275, main.c:1385
+en Custom %d
+tr Свой %d
+
+# main.c:1324
+en Factory EQ
+tr Заводскі EQ
+
+# main.c:1393
+en Name (empty: the factory name, in every language of the player):
+tr Назва (пуста: заводская назва на ўсіх мовах плэера):
+
+# main.c:1480
+en A preset gets no headroom: a band above 0 dB can clip loud music. Prefer cuts.
+tr Перадналада не мае запасу: паласа вышэй за 0 dB можа выклікаць перагрузку гучнай музыкі. Лепш зніжайце.
+
+# main.c:1482
+en Custom curves use the player's fixed bands; the player's own EQ editor changes them too.
+tr Свае крывыя выкарыстоўваюць фіксаваныя паласы плэера; уласны рэдактар EQ плэера таксама іх змяняе.
+
+# main.c:1651
+en %s  /  %s
+tr %s  /  %s
+
+# main.c:1651
+en Replace row
+tr Замяніць радок
+
+# main.c:1651
+en Move row
+tr Перамясціць радок
+
+# main.c:1677
+en Player found
+tr Плэер знойдзены
+
+# main.c:1678, main.c:1682
+en Reading over USB
+tr Чытанне праз USB
+
+# main.c:1678
+en USB detected
+tr Выяўлена USB
+
+# main.c:1681
+en Working
+tr Выконваецца
+
+# main.c:1682
+en Job in progress
+tr Ідзе аперацыя
+
+# main.c:1685
+en M3 Pro connected
+tr M3 Pro падключаны
+
+# main.c:1689
+en Not connected
+tr Не падключана
+
+# main.c:1690
+en Waiting for USB
+tr Чаканне USB
+
+# main.c:1736, main.c:1740, main.c:1747
+en Pages
+tr Старонкі
+
+# main.c:1741
+en Language & code pages
+tr Мова і кодавыя старонкі
+
+# main.c:1747
+en Close
+tr Закрыць
+
+# main.c:1763
+en Row %d is empty. Every row needs an encoding name.
+tr Радок %d пусты. Кожнаму радку патрэбна назва кадзіроўкі.
+
+# main.c:1764
+en Row %d: "%s" is not an encoding the player knows.
+tr Радок %d: «%s» – не кадзіроўка, вядомая плэеру.
+
+# main.c:1768
+en Changes not yet written
+tr Змены яшчэ не запісаныя
+
+# main.c:1768
+en Full backup required
+tr Патрэбна поўная копія
+
+# main.c:1769
+en Language changes not yet set: 'Set on the player' on the Language page
+tr Змены мовы яшчэ не ўсталяваныя: «Усталяваць на плэеры» на старонцы «Мова»
+
+# main.c:1770
+en No pending changes
+tr Няма незапісаных змен
+
+# main.c:1770
+en Read the player to compare settings
+tr Прачытайце плэер, каб параўнаць налады
+
+# main.c:1777, main.c:1793
+en Undo all changes
+tr Адрабіць усе змены
+
+# main.c:1777, main.c:1796, main.c:2014
+en Write to player
+tr Запісаць у плэер
+
+# main.c:1830
+en Language of m3pfix
+tr Мова m3pfix
+
+# main.c:1830
+en The player's own menu language is set on the Language page.
+tr Мова меню самога плэера задаецца на старонцы «Мова».
+
+# main.c:1923
+en Before anything else, m3pfix makes a full backup of your player.
+tr Перш за ўсё m3pfix робіць поўную рэзервовую копію вашага плэера.
+
+# main.c:1924
+en It copies the whole memory of the player (every NAND partition and /data) into a zip file on this PC, in m3pfix-data\\backups. It only reads: nothing on the player changes. It takes about a minute and a half; keep the player connected until it is done.
+tr Ён капіруе ўсю памяць плэера (усе раздзелы NAND і /data) у zip-файл на гэтым ПК, у m3pfix-data\\backups. Толькі чытанне: на плэеры нічога не змяняецца. Гэта займае каля паўтары хвіліны; не адключайце плэер, пакуль не скончыцца.
+
+# main.c:1927
+en Until this backup exists, m3pfix changes nothing on the player. With it, the player can always be brought back to the state it is in now.
+tr Пакуль гэтай копіі няма, m3pfix нічога не змяняе на плэеры. З ёй плэер заўсёды можна вярнуць у цяперашні стан.
+
+# main.c:1939
+en Your M3 Pro is connected
+tr Ваш M3 Pro падключаны
+
+# main.c:1946
+en Start the full backup
+tr Зрабіць поўную копію
+
+# main.c:1947
+en Not now
+tr Не зараз
+
+# main.c:1952
+en Full backup in progress
+tr Ствараецца поўная копія
+
+# main.c:1953
+en Full backup complete
+tr Поўная копія гатовая
+
+# main.c:1953
+en Full backup failed
+tr Не ўдалося зрабіць поўную копію
+
+# main.c:1956
+en m3pfix is copying the whole memory of the player (every NAND partition and /data) into a zip file on this PC. It only reads: nothing on the player changes.
+tr m3pfix капіруе ўсю памяць плэера (усе раздзелы NAND і /data) у zip-файл на гэтым ПК. Толькі чытанне: на плэеры нічога не змяняецца.
+
+# main.c:1958
+en Do not unplug the player and do not close m3pfix until it is done. It takes about a minute and a half.
+tr Не адключайце плэер і не закрывайце m3pfix, пакуль не скончыцца. Гэта займае каля паўтары хвіліны.
+
+# main.c:1962
+en The whole player is saved in m3pfix-data\\backups\\%s on this PC. The other controls are unlocked now.
+tr Увесь плэер захаваны ў m3pfix-data\\backups\\%s на гэтым ПК. Астатнія элементы кіравання цяпер разблакаваныя.
+
+# main.c:1964
+en Keep this file: with it the player can be brought back to this state.
+tr Захоўвайце гэты файл: з ім плэер можна вярнуць у гэты стан.
+
+# main.c:1967
+en The backup did not finish and its file was deleted. The player was not changed. Check the cable and ADB, then press "Full backup (zip)" on the Player page.
+tr Рэзервовае капіраванне не завяршылася, і яго файл выдалены. Плэер не змяняўся. Праверце кабель і ADB, потым націсніце «Поўная копія (zip)» на старонцы «Плэер».
+
+# main.c:1996
+en %d %%  -  partition %d of %d (%s)  -  %llu of %llu MB  -  %d:%02d
+tr %d %%  -  раздзел %d з %d (%s)  -  %llu з %llu MB  -  %d:%02d
+
+# main.c:1999
+en %d %%  -  %s  -  %d:%02d
+tr %d %%  -  %s  -  %d:%02d
+
+# main.c:2003
+en OK
+tr OK
+
+# main.c:2014, main.c:2047
+en Write and restart
+tr Запісаць і перазапусціць
+
+# main.c:2015
+en The player will stop. The code pages, fixes, touch limits and home order are written and checked. If the check fails, the old bytes are put back automatically.\n\nDo not unplug the cable until the log says it is done.\n\nThe player saves settings only when switched off normally. Changes since the last power-off will be lost. If you changed any settings, switch the player off and on first.
+tr Плэер спыніцца. Кодавыя старонкі, выпраўленні, парогі дотыку і парадак галоўнага экрана запісваюцца і правяраюцца. Калі праверка не пройдзе, старыя байты аўтаматычна вяртаюцца на месца.\n\nНе адключайце кабель, пакуль журнал не паведаміць, што ўсё гатова.\n\nПлэер захоўвае налады толькі пры звычайным выключэнні. Змены пасля апошняга выключэння будуць страчаныя. Калі вы мянялі налады, спачатку выключыце і ўключыце плэер.
+
+# main.c:2020
+en Turn permanent ADB off
+tr Выключыць пастаянны ADB
+
+# main.c:2020
+en Turn permanent ADB on
+tr Уключыць пастаянны ADB
+
+# main.c:2021
+en Turn off
+tr Выключыць
+
+# main.c:2021
+en Turn on
+tr Уключыць
+
+# main.c:2022
+en The boot script is removed. After the next restart, ADB needs the 10-tap trick again.
+tr Загрузны скрыпт выдаляецца. Пасля наступнага перазапуску для ADB зноў спатрэбяцца 10 націсканняў.
+
+# main.c:2023
+en A small boot script switches USB ADB on at every start, as the 10-tap trick does. Factory scripts are unchanged. Turning it off removes the script.
+tr Невялікі загрузны скрыпт уключае USB ADB пры кожным запуску, як і 10 націсканняў. Заводскія скрыпты не змяняюцца. Выключэнне выдаляе скрыпт.
+
+# main.c:2026
+en Restart
+tr Перазапусціць
+
+# main.c:2027
+en The player reboots. Without permanent ADB, enable ADB again afterwards to make further changes.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Плэер перазагрузіцца. Без пастаяннага ADB пасля гэтага зноў уключыце ADB, каб уносіць далейшыя змены.\n\nНалады, змененыя пасля апошняга звычайнага выключэння, будуць страчаныя. Плэер захоўвае іх толькі пры выключэнні.
+
+# main.c:2031
+en Factory font reset
+tr Скід да заводскага шрыфту
+
+# main.c:2031
+en Restore
+tr Аднавіць
+
+# main.c:2032
+en The configuration is pointed at the factory font again, any custom font is deleted and the player reboots.\n\nSettings changed since the last normal power-off are lost.
+tr Канфігурацыя зноў указвае на заводскі шрыфт, свой шрыфт, калі ён ёсць, выдаляецца, і плэер перазагружаецца.\n\nНалады, змененыя пасля апошняга звычайнага выключэння, будуць страчаныя.
+
+# main.c:2036
+en Use this font on the player
+tr Выкарыстоўваць гэты шрыфт на плэеры
+
+# main.c:2036
+en Install
+tr Усталяваць
+
+# main.c:2037
+en %s, %.1f MB\nAccented Latin %d/%d, Cyrillic %d/%d, Greek %d/%d, Chinese/Japanese/Korean %d/%d.\n\nMissing letters appear empty in song titles and menus. The font goes to the data partition and the player reboots. If the player does not start with the font, the boot script restores the factory font.\n\nSettings changed since the last normal power-off are lost.
+tr %s, %.1f MB\nЛацініца з дыякрытыкай %d/%d, кірыліца %d/%d, грэчаская %d/%d, кітайская/японская/карэйская %d/%d.\n\nАдсутныя літары паказваюцца пустымі ў назвах песень і ў меню. Шрыфт запісваецца ў раздзел даных, і плэер перазагружаецца. Калі плэер не запусціцца з гэтым шрыфтам, загрузны скрыпт адновіць заводскі шрыфт.\n\nНалады, змененыя пасля апошняга звычайнага выключэння, будуць страчаныя.
+
+# main.c:2047
+en Write the language list
+tr Запісаць спіс моў
+
+# main.c:2048
+en The player stops, the language texts are put into their places in its list, and it restarts. The first time, the factory language folders are copied on the player (about 1 MB), so that the factory list can always be put back.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Плэер спыняецца, тэксты моў ставяцца на свае месцы ў яго спісе, і ён перазапускаецца. Першы раз заводскія папкі моў капіруюцца на плэеры (каля 1 MB), каб заводскі спіс заўсёды можна было вярнуць.\n\nНалады, змененыя пасля апошняга звычайнага выключэння, будуць страчаныя. Плэер захоўвае іх толькі пры выключэнні.
+
+# main.c:2056
+en It starts in %s.
+tr Мова пры запуску: %s.
+
+# main.c:2059
+en Change the player's language
+tr Змяніць мову плэера
+
+# main.c:2059
+en Change and restart
+tr Змяніць і перазапусціць
+
+# main.c:2060
+en The player stops, its menu language is set to %s, and it restarts in it.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Плэер спыняецца, мовай яго меню становіцца «%s», і ён перазапускаецца з ёй.\n\nНалады, змененыя пасля апошняга звычайнага выключэння, будуць страчаныя. Плэер захоўвае іх толькі пры выключэнні.
+
+# main.c:2100
+en Write only
+tr Толькі запісаць
+
+# main.c:2101
+en Cancel
+tr Скасаваць
+
+# mods.c:951
+en Keep ADB in file transfer mode
+tr ADB у рэжыме перадачы файлаў
+
+# mods.c:952
+en File transfer (mass storage) keeps ADB on. The player then shows up with the ADB USB id 18d1:d002 in this mode too.
+tr Рэжым перадачы файлаў (USB-назапашвальнік) пакідае ADB уключаным. Тады плэер і ў гэтым рэжыме бачны з ADB USB id 18d1:d002.
+
+# mods.c:955
+en Keep the lock-screen picture
+tr Захоўваць малюнак экрана блакіроўкі
+
+# mods.c:956
+en A custom lock-screen picture is no longer reset to the theme default when the SD card is unmounted (around sleep).
+tr Свой малюнак экрана блакіроўкі больш не скідаецца на стандартны малюнак тэмы, калі SD-карта адмантоўваецца (каля пераходу ў сон).
+
+# mods.c:959
+en Recognise UTF-8 tags
+tr Распазнаваць тэгі UTF-8
+
+# mods.c:960
+en Tags already in UTF-8 (M4A, FLAC, ID3v2.4) are shown as they are, not converted again as old code page tags (which garbled accented letters).
+tr Тэгі, ужо запісаныя ў UTF-8 (M4A, FLAC, ID3v2.4), паказваюцца як ёсць, а не пераўтвараюцца паўторна як старыя тэгі з кодавай старонкай (што псавала літары з дыякрытыкай).
+
+# mods.c:963
+en Room below the last list item
+tr Месца пад апошнім элементам спіса
+
+# mods.c:964
+en Lists scroll one empty row further, so the last item is no longer at the bottom edge of the screen. Picker wheels are unchanged.
+tr Спісы пракручваюцца на адзін пусты радок далей, таму апошні элемент больш не ляжыць на ніжнім краі экрана. Колы выбару не змяняюцца.
+
+# mods.c:967
+en Letter bar follows the finger
+tr Літарная паласа ідзе за пальцам
+
+# mods.c:968
+en Dragging on the letter bar at the right edge of the lists jumps to the letter under the finger, not one letter per 10 px of movement.
+tr Перацягванне па літарнай паласе ля правага краю спісаў пераходзіць да літары пад пальцам, а не на адну літару за кожныя 10 px руху.
+
+# mods.c:971
+en Letter bar: highlight and slider
+tr Літарная паласа: падсвятленне і паўзунок
+
+# mods.c:972
+en The letters of the items on screen are highlighted on the letter bar, and a green slider at the edge shows the position and size of the view in the list.
+tr Літары элементаў на экране падсвечваюцца на літарнай паласе, а зялёны паўзунок ля краю паказвае становішча і памер бачнай часткі ў спісе.
+
+# mods.c:975
+en Letters for folders
+tr Літары для папак
+
+# mods.c:976
+en In the file browser, folders use their first letter for the letter bar and its big letter, instead of always '#'.
+tr У «Файлы» папкі выкарыстоўваюць сваю першую літару для літарнай паласы і яе вялікай літары, а не заўсёды «#».
+
+# mods.c:979
+en SD card: wait and retry longer
+tr SD-карта: даўжэйшае чаканне і паўторы
+
+# mods.c:980
+en After a card insert the player waits 1 s instead of 0.2 s, and after waking it retries the mount for about 3 s instead of 0.25 s.
+tr Пасля ўстаўкі карты плэер чакае 1 с замест 0,2 с, а пасля абуджэння паўтарае мантаванне каля 3 с замест 0,25 с.
+
+# mods.c:983
+en Resume: read the saved song once
+tr Працяг: захаваная песня чытаецца адзін раз
+
+# mods.c:984
+en The resume point is deleted right after it is read at power-on, so a song that hangs on resume cannot hang every start. A normal power-off saves a new one.
+tr Пункт працягу выдаляецца адразу пасля чытання пры ўключэнні, таму песня, якая завісае пры працягу, не можа завесіць кожны запуск. Звычайнае выключэнне захоўвае новы.
+
+# mods.c:987
+en Seek: stop waiting after 10 s
+tr Перамотка: не чакаць больш за 10 с
+
+# mods.c:988
+en A seek (resume position or seek bar) waited forever for the decoder; now it gives up after 10 s, so a file whose seek never ends cannot freeze playback.
+tr Перамотка (пазіцыя працягу або паласа перамоткі) бясконца чакала дэкодэр; цяпер яна спыняецца праз 10 с, таму файл, перамотка ў якім ніколі не завяршаецца, не можа замарозіць прайграванне.
+
+# mods.c:991
+en Stop after 5 unplayable files
+tr Спыненне пасля 5 непрайгравальных файлаў
+
+# mods.c:992
+en Five unplayable files in a row stop playback also while the play screen is open; before, it kept skipping through the whole list.
+tr Пяць непрайгравальных файлаў запар спыняюць прайграванне і тады, калі адкрыты экран прайгравання; раней плэер праскокваў увесь спіс.
+
+# mods.c:995
+en USB during a scan: no endless wait
+tr USB падчас сканавання: без бясконцага чакання
+
+# mods.c:996
+en Plugging in USB while the library is scanned can no longer freeze the player: the wait for the scanner checks every second whether the scan has ended.
+tr Падключэнне USB падчас сканавання медыятэкі больш не можа завесіць плэер: чаканне сканера кожную секунду правярае, ці скончылася сканаванне.
+
+# mods.c:999
+en Touch turns the screen on
+tr Дотык уключае экран
+
+# mods.c:1000
+en Screen off while playing: a touch turns it on like the power key (not from deep sleep); the rest of that swipe is ignored, so it cannot change the volume or the song.
+tr Экран выключаны падчас прайгравання: дотык уключае яго, як кнопка сілкавання (не з глыбокага сну); астатняя частка гэтага правядзення ігнаруецца, таму яно не можа змяніць гучнасць або песню.
+
+# mods.c:1003
+en Tap to cancel a library update
+tr Скасаванне абнаўлення медыятэкі націсканнем
+
+# mods.c:1004
+en While the media library is updated, a tap on the 'Updating' box stops the update; the songs found so far are kept, and 'Update now' scans again.
+tr Пакуль медыятэка абнаўляецца, націсканне на акно «Абнаўленне медыятэкі…» спыняе абнаўленне; знойдзеныя да гэтага песні захоўваюцца, а «Абнавіць зараз» сканіруе зноў.
+
+# mods.c:1007
+en Custom EQ: no fixed 12 dB cut
+tr EQ «Свой»: без фіксаванага зніжэння на 12 dB
+
+# mods.c:1008
+en A Custom EQ lowered the sound by 12 dB even with flat bands; now it lowers it only by the largest boost, so a curve without boosts keeps the full level and boosts still cannot clip.
+tr EQ «Свой» зніжаў гук на 12 dB нават з роўнымі паласамі; цяпер ён зніжае яго толькі на велічыню найбольшага ўзмацнення, таму крывая без узмацненняў захоўвае поўны ўзровень, а ўзмацненні ўсё роўна не могуць выклікаць перагрузку.
+
+# mods.c:1010
+en Gapless: no pause between tracks
+tr «Без паўз»: няма паўзы паміж трэкамі
+
+# mods.c:1011
+en With Gapless on (Play settings), the next track starts right after the last sample of the current one when both have the same format (another sample rate starts the normal way, with the DAC set up for it), and no track loses its last moment. Also from the last entry of a cue sheet to the next file, and MP3 (LAME/Xing header) and AAC M4A files (iTunSMPB or edit list) lose the encoder's silence at their start and end. A sample-rate change and DSD still pause briefly.
+tr Калі ўключана «Без паўз» (налады «Прайграванне»), наступны трэк пачынаецца адразу пасля апошняга сэмпла бягучага, калі ў абодвух аднолькавы фармат (пры іншай частаце дыскрэтызацыі ён пачынаецца звычайным спосабам, з наладай DAC пад яе), і ні адзін трэк не губляе свой апошні момант. Гэтак жа ад апошняга запісу cue sheet да наступнага файла, а ў файлаў MP3 (загаловак LAME/Xing) і AAC M4A (iTunSMPB або edit list) выдаляецца цішыня энкодара на пачатку і ў канцы. Змена частаты дыскрэтызацыі і DSD па-ранейшаму даюць кароткую паўзу.
+
+# mods.c:1013
+en Cue sheets: every EAC layout
+tr Cue sheet: любая схема EAC
+
+# mods.c:1014
+en Cue sheets with one file per track (EAC 'Multiple WAV Files With Gaps (Noncompliant)', 'With Corrected Gaps', 'With Left Out Gaps') play as their tracks, like 'Single WAV File' sheets. A file named with another extension (.wav for .flac) is found too. Files a sheet covers are not played twice; a sheet with a missing file is ignored and its files play as plain files.
+tr Cue sheet з адным файлам на трэк (EAC «Multiple WAV Files With Gaps (Noncompliant)», «With Corrected Gaps», «With Left Out Gaps») прайграюцца па трэках, як і cue sheet «Single WAV File». Файл, указаны з іншым пашырэннем (.wav замест .flac), таксама знаходзіцца. Файлы, ахопленыя cue sheet, не прайграюцца двойчы; cue sheet з адсутным файлам ігнаруецца, і яго файлы прайграюцца як звычайныя.
+
+# mods.c:1016
+en Cue sheets as folders
+tr Cue sheet як папкі
+
+# mods.c:1017
+en In the file browser a cue sheet is one folder row beside the audio files, instead of its tracks at the end of the list. Tapping it lists its tracks, and a track plays on through the sheet only; tapping an audio file plays the folder's files as they are, so nothing plays twice. Marked sheet rows add their tracks to favourites and play lists.
+tr У «Файлы» cue sheet – адзін радок-папка побач з аўдыяфайламі, а не яго трэкі ў канцы спіса. Націсканне на яго паказвае яго трэкі, і трэк прайграецца далей толькі ў межах гэтага cue sheet; націсканне на аўдыяфайл прайграе файлы папкі як ёсць, таму нічога не гучыць двойчы. Пазначаныя радкі cue sheet дадаюць свае трэкі ў абранае і плэйлісты.
+
+# mods.c:1019
+en Save every setting without a power-off
+tr Захаванне ўсіх налад без выключэння
+
+# mods.c:1020
+en Changed settings (play and system settings, volume, play mode, Bluetooth) are saved 5 to 10 seconds after the last change, so a restart or a flat battery does not lose them; before, many were saved only when leaving the menu or at a normal power-off. Auto update (media library) is saved at the tap.
+tr Змененыя налады (налады прайгравання і сістэмы, гучнасць, рэжым прайгравання, Bluetooth) захоўваюцца праз 5–10 секунд пасля апошняй змены, таму перазапуск або разраджаная батарэя іх не губляюць; раней многія захоўваліся толькі пры выхадзе з меню або пры звычайным выключэнні. «Аўтаабнаўленне» (медыятэка) захоўваецца адразу пры націсканні.
+
+# mods.c:1022
+en Track numbers in cue sheets
+tr Нумары трэкаў у cue sheet
+
+# mods.c:1023
+en The file browser shows each cue sheet track with its track number before the title ("01 Title"). Only the list row changes, not the title on the Now Playing screen.
+tr «Файлы» паказвае кожны трэк cue sheet з нумарам перад назвай («01 Назва»). Змяняецца толькі радок спіса, а не назва на экране «Зараз іграе».
+
+# mods.c:1025
+en No delete on the player
+tr Без выдалення на плэеры
+
+# mods.c:1026
+en The player cannot delete files: the Delete buttons of the file browser, M3U lists and the Now Playing screen are gone. Removing songs from favourites, play lists and the library, and formatting the card in Settings, still work.
+tr Плэер не можа выдаляць файлы: кнопкі «Выдаліць» у «Файлы», спісах M3U і на экране «Зараз іграе» прыбраныя. Выдаленне песень з абранага, плэйлістоў і медыятэкі, а таксама фарматаванне карты ў «Налады» па-ранейшаму працуюць.
+
+# mods.c:1028
+en Taps at the bottom edge
+tr Націсканні ля ніжняга краю
+
+# mods.c:1029
+en A touch in the bottom 17 pixels of the screen started the 'swipe up to Home' and never reached a button, so the buttons of the bulk management bar took many taps. Now every tap there reaches its button, and a swipe up from the bottom edge still goes Home.
+tr Дотык у ніжніх 17 пікселях экрана запускаў «правядзенне ўверх на галоўны экран» і не даходзіў да кнопкі, таму кнопкі панэлі групавых дзеянняў патрабавалі шмат націсканняў. Цяпер кожнае націсканне там даходзіць да сваёй кнопкі, а правядзенне ўверх ад ніжняга краю па-ранейшаму вядзе на галоўны экран.
+
+# mods.c:1031
+en No swipe up to Home
+tr Без правядзення ўверх на галоўны экран
+
+# mods.c:1032
+en Swiping up from the bottom edge of the screen no longer goes to the Home screen (the Now Playing screen keeps its own swipes). Without B12 this also lets every tap at the bottom edge reach its button.
+tr Правядзенне ўверх ад ніжняга краю экрана больш не вядзе на галоўны экран (экран «Зараз іграе» захоўвае свае жэсты). Без B12 гэта таксама дазваляе кожнаму націсканню ля ніжняга краю дайсці да сваёй кнопкі.
+
+# mods.c:1034
+en Player log: written at once, kept
+tr Журнал плэера: запіс адразу, захаванне
+
+# mods.c:1035
+en The player's log (/data/userfs/app.log) reaches the file within 5 seconds instead of in 4 KB chunks, and when it passes 1 MB it is renamed to app.log.1 instead of deleted, so the last megabyte before it is kept.
+tr Журнал плэера (/data/userfs/app.log) трапляе ў файл на працягу 5 секунд, а не кавалкамі па 4 KB, а калі перавышае 1 MB, перайменоўваецца ў app.log.1 замест выдалення, таму апошні мегабайт перад гэтым захоўваецца.
+
+# mods.c:1037
+en Say when a cover is too large
+tr Паведамляць, калі вокладка завялікая
+
+# mods.c:1038
+en The player skips a cover embedded in an M4A file when it is larger than 1.5 MB, and showed the default cover (or nothing better, when the folder's picture is too large to load) as if the song had none. Now it shows a picture that says 'Embedded cover too large'.
+tr Плэер прапускае вокладку, убудаваную ў файл M4A, калі яна большая за 1,5 MB, і паказваў стандартную вокладку (або нічога лепшага, калі малюнак папкі завялікі для загрузкі), быццам у песні яе няма. Цяпер ён паказвае малюнак з надпісам «Embedded cover too large».
+
+# mods.c:1040
+en Keep the clock at a restart
+tr Захаванне часу пры перазапуску
+
+# mods.c:1041
+en During every restart or power-off FiiO's start script launches the player again; when it no longer finds its settings it set the clock to 2020-01-01, so the time was sometimes lost. Now the clock is kept.
+tr Пры кожным перазапуску або выключэнні стартавы скрыпт FiiO зноў запускае праграму плэера; калі тая не знаходзіла сваіх налад, яна ставіла гадзіннік на 2020-01-01, таму час часам губляўся. Цяпер гадзіннік захоўваецца.
+
+# mods.c:1043
+en Bitrate in Track Info
+tr Бітрэйт у «Звесткі пра трэк»
+
+# mods.c:1044
+en Track Info shows the average bitrate next to the file size ("26.3MB  1411kbps"): file size by duration, so embedded pictures count too. A cue sheet track keeps only the size.
+tr «Звесткі пра трэк» паказвае сярэдні бітрэйт побач з памерам файла («26.3MB  1411kbps»): памер файла, падзелены на працягласць, таму ўбудаваныя малюнкі таксама ўлічваюцца. Для трэка cue sheet застаецца толькі памер.
+
+# mods.c:1046
+en Cover pictures: cover, folder, front first
+tr Вокладкі: спачатку cover, folder, front
+
+# mods.c:1047
+en When a song has no embedded cover, the player looked for folder and cover pictures by a name that never matched, and showed whichever picture of the folder came first. Now a picture named folder, cover or front (any case, JPG, PNG or BMP) is preferred, after one named like the song.
+tr Калі ў песні няма ўбудаванай вокладкі, плэер шукаў малюнкі folder і cover па імені, якое ніколі не супадала, і паказваў той малюнак папкі, які трапляўся першым. Цяпер перавага аддаецца малюнку з імем folder, cover або front (любы рэгістр, JPG, PNG або BMP), пасля малюнка з тым жа імем, што і песня.
+
+# mods.c:1049
+en ReplayGain
+tr ReplayGain
+
+# mods.c:1050
+en Plays every song at the level its ReplayGain tags ask for. The player reads such tags but never used them and has no setting for it; this adds a "ReplayGain" row at the end of Play settings: OFF (the start value), Album or Track. Works with the EQ and on every output; DSD is never changed.
+tr Прайграе кожную песню з узроўнем, які задаюць яе тэгі ReplayGain. Плэер чытае такія тэгі, але ніколі іх не выкарыстоўваў і не мае для гэтага налады; гэтая функцыя дадае радок «ReplayGain» у канцы налад «Прайграванне»: ВЫКЛ (пачатковае значэнне), Альбом або Трэк. Працуе з EQ і на кожным выхадзе; DSD ніколі не змяняецца.
+
+# mods.c:1052
+en Shuffle: no skipped songs
+tr Выпадкова: без прапушчаных песень
+
+# mods.c:1053
+en In shuffle play with Gapless on, every gapless track change skipped a song of the shuffled order, and Previous on the first song made it play twice. Now every song of a round plays once, in order; the first song of a new round starts the normal way.
+tr Пры прайграванні «Выпадкова» з уключаным «Без паўз» кожная бесперапынная змена трэка прапускала песню з перамяшанага парадку, а «Папярэдні» на першай песні прайграваў яе двойчы. Цяпер кожная песня кола гучыць адзін раз, па парадку; першая песня новага кола пачынаецца звычайным спосабам.
+
+# mods.c:1055
+en Seek: the right place in MP3 and FLAC
+tr Перамотка: правільнае месца ў MP3 і FLAC
+
+# mods.c:1056
+en Seeking in an MP3 with a LAME/Xing header, or in a FLAC with a picture, landed too early (by almost a minute with a large cover, or inside the picture), so the clock ran past the end of the song. Now the seek lands where the bar says.
+tr Перамотка ў MP3 з загалоўкам LAME/Xing або ў FLAC з малюнкам трапляла занадта рана (амаль на хвіліну пры вялікай вокладцы або ўнутр малюнка), таму гадзіннік ішоў далей за канец песні. Цяпер перамотка трапляе туды, куды паказвае паласа.
+
+# mods.c:1058
+en Seek: no click in MP3
+tr Перамотка: без шчаўчка ў MP3
+
+# mods.c:1059
+en After every seek in an MP3 the decoder made its first one or two frames from missing data, a burst of noise up to full volume. Now these frames are silent and the music fades in within 6 ms.
+tr Пасля кожнай перамоткі ў MP3 дэкодэр ствараў першыя адзін-два фрэймы з адсутных даных – выбух шуму аж да поўнай гучнасці. Цяпер гэтыя фрэймы ціхія, а музыка плаўна нарастае на працягу 6 мс.
+
+# mods.c:1061
+en Covers: fast, never the old one
+tr Вокладкі: хутка, ніколі старая
+
+# mods.c:1062
+en After a track change the previous cover stayed on screen while the new one was decoded at full size. Now JPEG covers are decoded at a reduced size (2-10 times faster), the cover area turns black at once while a new cover loads (the default cover at once when there is none), a track from the same folder with the same picture keeps the cover on screen, and a track change stops a slow load at once.
+tr Пасля змены трэка папярэдняя вокладка заставалася на экране, пакуль новая дэкадавалася ў поўным памеры. Цяпер вокладкі JPEG дэкадуюцца ў паменшаным памеры (у 2–10 разоў хутчэй), вобласць вокладкі адразу становіцца чорнай, пакуль загружаецца новая вокладка (адразу стандартная вокладка, калі яе няма), трэк з той жа папкі з тым жа малюнкам пакідае вокладку на экране, а змена трэка адразу спыняе павольную загрузку.
+
+# mods.c:1064
+en Settings: Lock screen row
+tr Налады: радок «Экран блакіроўкі»
+
+# mods.c:1065
+en A fourth row in the Settings menu, under System settings, goes to the lock screen at once (as the power key does with Lockscreen clock on).
+tr Чацвёрты радок у меню «Налады», пад «Сістэма», адразу вядзе на экран блакіроўкі (як кнопка сілкавання пры ўключаным «Гадзіннік на экране блакіроўкі»).
+
+# mods.c:1067
+en Resume paused
+tr Працяг на паўзе
+
+# mods.c:1068
+en After a restart, with Resume mode (Play settings) on Song or Position, the interrupted song comes back at its place but paused: nothing plays until the play key.
+tr Пасля перазапуску, калі «Працяг» (налады «Прайграванне») стаіць на «Песня» або «Пазіцыя», перапыненая песня вяртаецца на сваё месца, але на паўзе: нічога не грае да націску кнопкі прайгравання.
+
+# mods.c:1070
+en Wake to Now Playing
+tr Абуджэнне на «Зараз іграе»
+
+# mods.c:1071
+en While music plays, the screen comes back on Now Playing after the power key or the screen timeout turned it off (after the unlock swipe when the lock screen is on). Paused or stopped: as before.
+tr Пакуль грае музыка, экран, выключаны кнопкай сілкавання або па тайм-аўце экрана, уключаецца зноў на «Зараз іграе» (пасля свайпу разблакіроўкі, калі ўключаны экран блакіроўкі). На паўзе або спынена: як раней.
+
+# mods.c:1087
+en Tap: most views
+tr Націсканне: большасць экранаў
+
+# mods.c:1087
+en List rows, icons, text, sliders: most movement still a tap.
+tr Радкі спісаў, значкі, тэкст, паўзункі: найбольшы рух, які яшчэ лічыцца націсканнем.
+
+# mods.c:1088
+en Tap: settings, buttons
+tr Націсканне: налады, кнопкі
+
+# mods.c:1088
+en Settings rows and buttons: most movement still a tap.
+tr Радкі налад і кнопкі: найбольшы рух, які яшчэ лічыцца націсканнем.
+
+# mods.c:1089
+en List scroll start
+tr Пачатак пракруткі спіса
+
+# mods.c:1089
+en Scrolls when up/down movement beats sideways by this much.
+tr Пракручвае, калі рух уверх/уніз перавышае бакавы на гэтую велічыню.
+
+# mods.c:1090
+en Tap: file browser rows
+tr Націсканне: радкі «Файлы»
+
+# mods.c:1090
+en File browser rows, scrolling titles, pictures, e-book: finger speed at release still a tap (0 = only a perfectly still finger).
+tr Радкі «Файлы», бягучыя назвы, малюнкі, кнігі: хуткасць пальца пры адпусканні, якая яшчэ лічыцца націсканнем (0 = толькі зусім нерухомы палец).
+
+# mods.c:1215
+en (empty)
+tr (пуста)
+
+# mods.c:1215
+en Library
+tr Катэгорыі
+
+# mods.c:1215
+en Now playing
+tr Зараз іграе
+
+# mods.c:1215
+en File browser
+tr Файлы
+
+# mods.c:1215
+en Recorder
+tr Запіс
+
+# mods.c:1215
+en Settings
+tr Налады
+
+# mods.c:1215
+en E-book
+tr Кнігі
+
+# mods.c:1215
+en Calculator
+tr Калькулятар
+
+# mods.c:1215
+en Gallery
+tr Галерэя
+
+# mods.c:2015
+en Now Playing: title, artist, album
+tr «Зараз іграе»: назва, выканаўца, альбом
+
+# mods.c:2015
+en The title and the artist above the cover, the album under it; the screen also gets a 12 px margin at both edges.
+tr Назва і выканаўца над вокладкай, альбом пад ёй; акрамя таго, экран атрымлівае палі 12 px з абодвух бакоў.
+
+# mods.c:2017
+en Track Info: title, artist, album, genre
+tr «Звесткі пра трэк»: назва, выканаўца, альбом, жанр
+
+# mods.c:2017
+en The rows of the Track Info screen (from the Now Playing menu).
+tr Радкі экрана «Звесткі пра трэк» (з меню экрана «Зараз іграе»).
+
+# mods.c:2019
+en File browser: file and folder names
+tr «Файлы»: назвы файлаў і папак
+
+# mods.c:2019
+en The names in the file browser rows.
+tr Назвы ў радках «Файлы».
+
+# mods.c:2020
+en Everywhere else
+tr Усюды ў іншых месцах
+
+# mods.c:2020
+en Every other single-line text field: menus, settings, picture and e-book titles.
+tr Усе іншыя аднарадковыя тэкставыя палі: меню, налады, назвы малюнкаў і кніг.

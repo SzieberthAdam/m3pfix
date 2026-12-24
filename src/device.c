@@ -1,5 +1,6 @@
 /* Chooses the transport: the built-in WinUSB client first, adb.exe only as a fallback
  * (for example when a running adb server already holds the USB interface). */
+#include <string.h>
 #include <stdio.h>
 #include "device.h"
 #include "device_backends.h"
@@ -28,8 +29,15 @@ const char *dev_backend_name(void)
 
 bool dev_shell(const char *cmd, char *out, int out_size, int *rc, char *err, int err_size)
 {
-    if (g_bk == BK_ADBEXE) return ax_shell(cmd, out, out_size, rc, err, err_size);
-    return wu_shell(cmd, out, out_size, rc, err, err_size);
+    /* both backends append "; echo <exit status>": a command that ends in ";" would give ";;", a syntax error */
+    static char trimmed[8192];
+    size_t n = strlen(cmd);
+    while (n && (cmd[n - 1] == ' ' || cmd[n - 1] == ';' || cmd[n - 1] == '\n')) n--;
+    if (n >= sizeof trimmed) { snprintf(err, err_size, "shell command too long"); return false; }
+    memcpy(trimmed, cmd, n);
+    trimmed[n] = 0;
+    if (g_bk == BK_ADBEXE) return ax_shell(trimmed, out, out_size, rc, err, err_size);
+    return wu_shell(trimmed, out, out_size, rc, err, err_size);
 }
 
 bool dev_pull(const char *remote, unsigned char **data, size_t *len, char *err, int err_size)

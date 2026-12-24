@@ -1,0 +1,23 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "F28",
+  "description": "Resume paused: after a restart the resumed song is loaded at its place but does not start (the play key starts it); with resume mode off nothing changes",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "78741579783c7faf62fb408a390d7497",
+  "edits": [
+    {
+      "va": "0x4b8acc",
+      "file_offset": "0xb8acc",
+      "orig": "4863100c",
+      "new": "dada110c",
+      "note": "loop: jal .pic.av_ioctl(handle, 0x203) -> jal f28_start: at the power-on resume the song stays paused"
+    },
+    {
+      "va": "0x476b68",
+      "file_offset": "0x76b68",
+      "orig": "0400548c3800c28f0000538c48212b0c000000001000b6af1400b5af1800b4af1c00b3af2000a2afa000023cdfc042242400a2afa000023cfcc242242800a2af240102242c00a2af21204002a000023c94c045242130200221380002f81e2b0c00000000",
+      "new": "af00083c2414088da507099101000a2412002a15c806098d10002015a807098d50070b8d04006c8d0300801108006c8d0400001030006d8d020080112168000038006d8d21482d01180009add0060aad02000a240800e003c8060aad4863100800000000",
+      "note": "f28_start in the free rest of query_all_table (dead), 100 bytes"
+    }
+  ]
+}

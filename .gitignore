@@ -3,6 +3,7 @@
 /build/
 /m3pfix.exe
 /m3pfix-data/
+/m3pfix.settings
 
 # FiiO's firmware and everything extracted from it: copyrighted, not ours to publish.
 # Put your own copy here to run the mod test and the research scripts (see README.md, "Building").
@@ -37,3 +38,4 @@ research/work/clock/kallsyms.txt
 
 # ESS datasheets: their copyright, kept local only
 research/work/F6/datasheet/
+research/work/B1/aac/t/

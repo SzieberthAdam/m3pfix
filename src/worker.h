@@ -5,9 +5,11 @@
 #include "player_patch.h"
 
 /* Runs device jobs on a background thread so the window stays responsive. */
-typedef enum { JOB_CONNECT, JOB_APPLY, JOB_APPLY_REBOOT, JOB_REBOOT, JOB_BACKUP, JOB_ADB_ON, JOB_ADB_OFF, JOB_SET_CLOCK, JOB_COPY_FW, JOB_FONT_INSTALL, JOB_FONT_FACTORY, JOB_LANGUAGE } JobKind;
+typedef enum { JOB_CONNECT, JOB_APPLY, JOB_APPLY_REBOOT, JOB_REBOOT, JOB_BACKUP, JOB_ADB_ON, JOB_ADB_OFF, JOB_SET_CLOCK, JOB_COPY_FW, JOB_FONT_INSTALL, JOB_FONT_FACTORY, JOB_LANGUAGE, JOB_LANG_SLOTS } JobKind;
 
 void worker_init(void);
+/* The log only, with no USB polling (the screenshot mode of main.c). */
+void worker_init_offline(void);
 bool worker_busy(void);
 /* The running job (or the last one, when idle). */
 JobKind worker_job(void);
@@ -19,6 +21,9 @@ bool worker_present(void);
 bool worker_start(JobKind kind, const PatchWanted *want);
 /* JOB_LANGUAGE: store the player's menu language (a value of language.h) and restart the player. */
 bool worker_start_language(int value);
+/* JOB_LANG_SLOTS: write the player's language list (NULL: unchanged) and the language it starts in (-1: unchanged)
+ * (language.h, slots_set), and restart the player. */
+bool worker_start_slots(const char slots[11][8], int value);
 
 /* Snapshot of the player state after the last finished job. Returns true once per change. */
 bool worker_take_state(PlayerState *out);

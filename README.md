@@ -9,7 +9,9 @@ The player is still good hardware, and its owner wanted to keep using it, so the
 The goal is to fix those bugs and to add the features users asked for, on the player as it is: without a new firmware, without opening the device, and in a way that can always be checked and undone.
 m3pfix is the result: a program that makes these changes for anyone with an M3 Pro, safely and verifiably.
 
-![m3pfix connected to an M3 Pro: the Bug fixes page](docs/images/m3pfix.png)
+![m3pfix 2.0 connected to an M3 Pro: the Maintenance page](docs/images/m3pfix.png)
+
+The current version is 2.0; what changed in each version is in the [changelog](CHANGELOG.md).
 
 ## What m3pfix is
 
@@ -24,7 +26,7 @@ It is the result of reverse-engineering the M3 Pro firmware; the research is in 
 
 ## What it can do
 
-Bug fixes and features of the player program, each with its own switch on the Bug fixes or Features page:
+Bug fixes and features of the player program, each with its own switch or block on the Bug fixes or Features page:
 
 | Id | Switch | Kind |
 | --- | --- | --- |
@@ -33,9 +35,9 @@ Bug fixes and features of the player program, each with its own switch on the Bu
 | [B2](docs/mods/B2.md) | Keep the lock-screen picture | Fix |
 | [B11b](docs/mods/B11b.md) | Recognise UTF-8 tags | Fix |
 | [F7](docs/mods/F7.md) | Room below the last list item | Feature |
-| [F8](docs/mods/F8.md) | Letter bar follows the finger | Feature |
-| [F9](docs/mods/F9.md) | Letter bar: highlight and slider | Feature |
-| [F10](docs/mods/F10.md) | Letters for folders | Feature |
+| [F8](docs/mods/F8.md) | Letter bar follows the finger ("Letter bar and slider" block) | Feature |
+| [F9](docs/mods/F9.md) | "Letter bar and slider" block: the letter bar, its highlight, the position slider, how long they stay | Feature |
+| [F10](docs/mods/F10.md) | Letters for folders ("Letter bar and slider" block) | Feature |
 | [B7](docs/mods/B7.md) | SD card: wait and retry longer | Fix |
 | [B8](docs/mods/B8.md) | Resume: read the saved song once | Fix |
 | [B8b](docs/mods/B8b.md) | Seek: stop waiting after 10 s | Fix |
@@ -57,10 +59,21 @@ Bug fixes and features of the player program, each with its own switch on the Bu
 | [F5](docs/mods/F5.md) | Bitrate in Track Info | Feature |
 | [F1](docs/mods/F1.md) | ReplayGain | Feature |
 | [B17](docs/mods/B17.md) | Cover pictures: cover, folder, front first | Fix |
+| [B18](docs/mods/B18.md) | Shuffle: no skipped songs | Fix |
+| [B19](docs/mods/B19.md) | Seek: the right place in MP3 and FLAC | Fix |
+| [B21](docs/mods/B21.md) | Seek: no click in MP3 | Fix |
+| [B22](docs/mods/B22.md) | Covers: fast, never the old one | Fix |
+| [F24](docs/mods/F24.md) | "Scrolling text" block: long lines scroll to their end and back | Feature |
+| [F25](docs/mods/F25.md) | "Date and time" block: date, weekday, 12/24 h and seconds | Feature |
+| [F26](docs/mods/F26.md) | Instant lock screen (a home screen icon and a Settings row) | Feature |
+| [F27](docs/mods/F27.md) | "Lock screen" block: with or without the song and its buttons | Feature |
+| [F28](docs/mods/F28.md) | Resume paused | Feature |
+| [F29](docs/mods/F29.md) | Wake to Now Playing | Feature |
+| [F30](docs/mods/F30.md) | "Screen off" block: separate times on battery and on the charger, or never | Feature |
 
 Settings of the player program:
 
-- [Code pages for old song tags](docs/code-pages.md): which encodings the player tries for non-Unicode tags (for example CP1250 for Central European ID3v1 tags), with presets by region.
+- [Code pages for old song tags](docs/code-pages.md): which encodings the player tries for non-Unicode tags (for example CP1250 for Central European ID3v1 tags), with suggested orders by region.
 - [Touch limits](docs/touch-limits.md): how far a finger may move and still tap.
 - [Home screen](docs/home-screen.md): arrange, hide and show the home icons freely.
 
@@ -71,7 +84,7 @@ Other changes on the device:
 - [Set clock from PC](docs/clock.md), with the player's own clock shown next to it.
 - [Copy the FW1.1.1 update](docs/firmware-copy.md) to a player on other firmware.
 
-Convenience: "Bug fixes only" and "Recommended" presets, a one-button factory reset, and saved settings applied in one click ([Presets and settings](docs/presets-and-settings.md)); a [full NAND backup](docs/full-backup.md) into a zip.
+Convenience: "Switch all on" for the fixes and the features, a one-button factory reset, and saved settings applied in one click ([Switch all on and settings](docs/presets-and-settings.md)); an [EQ editor](docs/eq.md) for the player's presets (order, names, curves) and Custom 1-3; a [full NAND backup](docs/full-backup.md) into a zip.
 
 Every function that changes the device has a technical page in [`docs/`](docs/README.md): what is written where, why, how it is checked and undone.
 
@@ -82,9 +95,30 @@ Download `m3pfix.exe` from the [releases](https://github.com/SzieberthAdam/m3pfi
 1. Switch ADB on on the player: Settings → About, tap the SD card row 10 times until "ADB MODE" appears.
 2. Connect the player by USB and start `m3pfix.exe`; it reads the player by itself.
 3. The first time, m3pfix explains that it will make a full backup and waits for you to press "Start the full backup"; it changes nothing on the player until that backup is done.
-4. Switch on the changes you want (or choose one on the Presets page), then "Write to player"; "Write and restart" (the default) also restarts the player, "Write only" leaves that to "Restart player".
+4. Switch on the changes you want ("Switch all on" on the Bug fixes and Features pages), then "Write to player"; "Write and restart" (the default) also restarts the player, "Write only" leaves that to "Restart player".
 
-Use Pages to switch sections in a narrow window. Wider windows show the page list on the left. Player contains connection and full backup. Maintenance contains permanent ADB, the clock and restart. Presets, Bug fixes, Features, Language and Log each have their own page. Write and undo stay at the bottom while the page scrolls.
+Use Pages to switch sections in a narrow window.
+Wider windows show the page list on the left.
+Player contains connection and full backup.
+Maintenance contains permanent ADB, the clock and restart.
+Maintenance also holds the factory reset and My settings (save and load).
+Bug fixes, Features, Equalizer, Language and Log each have their own page; the bottom of Features is the group "Not recommended features" (F2, F21, F22), which "Switch all on" leaves alone.
+Features also has blocks of their own:
+
+- "Letter bar and slider" ([F9](docs/mods/F9.md)): the letter bar at the right edge of the lists on or off, with its highlight of the letters on screen, F8 and F10 under it; the green position slider on or off; and how long both stay after scrolling (the player's own, 0.5 to 5 s, or always).
+- "Scrolling text" ([F24](docs/mods/F24.md)): a line that does not fit scrolls slowly to its end and back, with its own switches for Now Playing, Track Info, the file browser and everywhere else, and its own "Switch all on".
+- "Lock screen" ([F27](docs/mods/F27.md)), "Date and time" ([F25](docs/mods/F25.md)) and "Screen off" ([F30](docs/mods/F30.md)).
+Write and undo stay at the bottom while the page scrolls.
+
+m3pfix speaks every language the player can be set to, 39 in all.
+These are the 11 of the player's own Language menu (English, Chinese Simplified and Traditional, Japanese, Korean, French, German, Spanish, Thai, Russian, Italian) and the 28 the Language page can put into one of the player's 11 language places ([Menu language](docs/menu-language.md)).
+The 28 are Albanian, Belarusian, Bulgarian, Catalan, Croatian, Czech, Danish, Dutch, Estonian, Finnish, Galician, Greek, Hungarian, Icelandic, Indonesian, Latvian, Lithuanian, Macedonian, Norwegian, Polish, Portuguese, Romanian, Serbian, Slovak, Slovenian, Swedish, Turkish and Ukrainian.
+The language button is at the top of the window, next to the name m3pfix: a globe with the name of the language in use, and beside it the word "Language" in English, so it can be found in any language.
+It opens the list of languages, each in its own name and script.
+The first start uses the language of Windows when m3pfix has it, otherwise English.
+The choice is saved in `m3pfix.settings` next to `m3pfix.exe`; everything else stays in the one `m3pfix.exe`.
+The activity log stays in English.
+The language of the player's own menus is set separately, on the Language page.
 
 No driver and no `adb.exe` are needed: m3pfix has its own ADB client over WinUSB, and Windows binds its inbox WinUSB driver to the player's ADB interface by itself.
 Close other ADB tools first (`adb kill-server`); if an adb server holds the interface, m3pfix falls back to `adb.exe` when one is next to it or on `PATH`.
@@ -136,7 +170,7 @@ Console programs in `tests/` exercise the device paths:
 | `src/` | m3pfix (C, raylib) |
 | `tests/` | Self-tests and console drivers |
 | `build.bat` | Build script |
-| `resources/` | Default files built into `m3pfix.exe` (a file of the same name next to the exe wins) |
+| `resources/` | Default files built into `m3pfix.exe` (a file of the same name next to the exe wins), among them the window's translations in `resources/lang/` (`research/tools/dev/i18n_catalog.py`) |
 | `docs/` | Technical documentation of every device change |
 | `research/` | The reverse-engineering: findings, bug and feature reports, investigations, patch generators, tools |
 | `firmware/` | Your local copy of FiiO's firmware and what is extracted from it (not in git) |

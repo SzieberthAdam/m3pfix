@@ -1,0 +1,60 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "F9 hold (Slider block)",
+  "description": "The letter bar and the slider stay for HOLD_TICKS x 100 ms after the list stops (here 15); 0 = stock",
+  "ticks_va": "0x476ec0",
+  "ticks_file_offset": "0x76ec0",
+  "tick_ms": 100,
+  "data": "0xb29f10",
+  "always": {
+    "va": "0x693530",
+    "file_offset": "0x293530",
+    "orig": "06004014",
+    "new": "06000010",
+    "note": "slv_draw: bnez v0 -> b: right_bar_draw on every draw (\"Always\"; the hold stays factory)"
+  },
+  "edits": [
+    {
+      "va": "0x694674",
+      "file_offset": "0x294674",
+      "orig": "900040ac",
+      "new": "8bdb110c",
+      "note": "stopping_timer: sw zero, 0x90(v0) -> jal sl_stop (keeps the strip and the slider and arms the hold)"
+    },
+    {
+      "va": "0x694e30",
+      "file_offset": "0x294e30",
+      "orig": "1c00c28f",
+      "new": "93db110c",
+      "note": "on_list_view_touch_event, touch up without a fling: lw v0, 0x1c(fp) -> jal sl_up (arms the hold)"
+    },
+    {
+      "va": "0x69365c",
+      "file_offset": "0x29365c",
+      "orig": "3c00428c",
+      "new": "a5db110c",
+      "note": "slv_destroy: lw v0, 0x3c(v0) -> jal sl_forget (forgets the held list)"
+    },
+    {
+      "va": "0x476e2c",
+      "file_offset": "0x76e2c",
+      "orig": "0000528c48212b0c000000001000b5af1400b4af1800b3af1c00b2af2000a2afa000023cdfc042242400a2afa000023cfcc242242800a2af270102242c00a2af4800c48fa000023c94c045242130200221380002f81e2b0c00000000a000023ce0c2442401000524140006244800c78fe81e2b0c000000000a0004244800c58f641f2b0c0000000021e8c0037400bf8f7000be8f6c00b68f",
+      "new": "4700083cc06e098d03002015000000000800e003900040ac51fe1908212840004700083cc06e098d0c00201100000000e0ffbd271c00bfaf1800a4af1400a5af3800c48f51fe190c1c00c58f1c00bf8f1800a48f1400a58f2000bd271c00c28f0800e00301000324b300083c109f08250800098d0400221500000000040000ad080000ad0c0000ad3c00428c0800e003212040000f000000",
+      "note": "cave (rest of query_all_table): sl_stop, sl_up, sl_forget, then HOLD_TICKS (100 ms ticks, 0 = stock), 152 bytes"
+    },
+    {
+      "va": "0x4b0008",
+      "file_offset": "0xb0008",
+      "orig": "00000000af00023cc013428ca401428c2120400021280000401b2b0c00000000af00023cc013428c34014224212040001c1e2b0c00000000af00023cc013428c4c014224212040001c1e2b0c00000000af00023cc013428c68014224212040001c1b2b0c00000000af00023cc013428ca801428c21204000141d2b0c00000000af00023cc013428ca001428c21204000141d2b0c00000000af00023cc013428c21204000141d2b0c00000000af00023cc01340ac21e8c0031c00bf8f1800be8f2000bd27",
+      "new": "e0ffbd271c00bfaf1800b0af1400b1afb300113c109f31260c00298e160020190400308e1400001208002b8e38006a8d1900401534006a8d17004011ffff29251800201d0c0029ae900060ad6a43180c21200002030040102120400098c4110c0100052421200002723e180c05000524d891100c000000000c0020ae0000248e0b00801000000000cdad110c00000000070000100000000047000a3cc06e4a8d0c002aae0000248e39b0110c000000001c00bf8f1800b08f1400b18f0800e0032000bd27",
+      "note": "cave (rest of the gapless_thread group): hold_tick, 196 bytes"
+    },
+    {
+      "va": "0x67f944",
+      "file_offset": "0x27f944",
+      "orig": "880002ae4000c28f6800033c3cfd6324500043ac4000c28f6800033c98fd63241c0043ac4000c28f6800033cccfd6324240043ac4000c48f8cba110c000000002110000021e8c0036c00bf8f6800be8f6400b68f6000b58f5c00b48f5800b38f5400b28f5000b18f4c00b08f7000bd270800e003",
+      "new": "e0ffbd271c00bfaf1800a4af9000aa8c14004011b300083c109f0825040004ad080005ad0c0009ad0000048d0b008014000000006400042421280000213000004b00073cc4ac110c0800e724b300083c109f02ad030040102120400039b0110c000000001c00bf8f1800a48f0800e0032000bd27",
+      "note": "cave (rest of show_draw_test, after F9): arm, 116 bytes"
+    }
+  ]
+}

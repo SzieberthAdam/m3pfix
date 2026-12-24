@@ -33,6 +33,19 @@ The device changes that m3pfix makes are documented for users in [`docs/`](../do
 - [B15](investigations/B15.md): Embedded covers over 1.5 MB are skipped without a word
 - [B16](investigations/B16.md): The clock is sometimes reset to 2020-01-01 at a restart
 - [B17](investigations/B17.md): The named folder pictures are never used
+- [B18](investigations/B18.md): Shuffle skips a song at every gapless switch
+- [B19](investigations/B19.md): MP3 and FLAC seeks land too early after a large tag or picture
+- [B20](investigations/B20.md): A seek near the end of a DJ-mix track seems to play the next song early (no fault)
+- [B21](investigations/B21.md): A click after every MP3 seek
+- [B22](investigations/B22.md): The new track's cover comes quickly, with a black cover while it loads
+- [F25](investigations/F25.md): Date and time formats on the status bar and the lock screen
+- [F26](investigations/F26.md): Instant lock screen from a home icon and a Settings row
+- [F29](investigations/F29.md): While music plays, the screen wakes on Now Playing
+- [F30](investigations/F30.md): The screen-off time on the charger and on battery, with "never"
+- [F28](investigations/F28.md): After a restart the interrupted song comes back paused
+- [F27](investigations/F27.md): Lock screen without the playing song or its buttons
+- [F24](investigations/F24.md): Texts that do not fit scroll ping-pong (Now Playing, Track Info, file browser, everywhere else)
+- [F23](investigations/F23.md): Hungarian menu language
 
 ## Features (F)
 

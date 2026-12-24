@@ -1,0 +1,1755 @@
+# m3pfix window texts: Greek (el). Format: src/i18n.h; updated by research/tools/dev/i18n_catalog.py.
+# "en" is the English text (do not change it), "tr" its translation; \n is a line break.
+# Keep every %s, %d, %02d, ... in the same order; keep m3pfix, M3 Pro, ADB, FW1.1.1 and file names.
+
+# charsets.c:18
+en Factory setting (Chinese first)
+tr Εργοστασιακή ρύθμιση (πρώτα κινεζικά)
+
+# charsets.c:19
+en As shipped by FiiO. Old tags in Chinese (GBK) show correctly; accented European letters usually do not.
+tr Όπως την παραδίδει η FiiO. Οι παλιές ετικέτες στα κινεζικά (GBK) εμφανίζονται σωστά· τα ευρωπαϊκά γράμματα με διακριτικά συνήθως όχι.
+
+# charsets.c:21
+en Central European
+tr Κεντρικής Ευρώπης
+
+# charsets.c:22
+en Hungarian, Polish, Czech, Slovak, Slovenian, Croatian, Bosnian, Serbian (Latin), Romanian, Albanian.
+tr Ουγγρικά, πολωνικά, τσεχικά, σλοβακικά, σλοβενικά, κροατικά, βοσνιακά, σερβικά (λατινικά), ρουμανικά, αλβανικά.
+
+# charsets.c:24
+en Western European and Americas
+tr Δυτικής Ευρώπης και Αμερικής
+
+# charsets.c:25
+en English, German, French, Spanish, Portuguese, Italian, Dutch, Danish, Norwegian, Swedish, Finnish, Icelandic, Catalan, Irish, Indonesian, Malay, Swahili.
+tr Αγγλικά, γερμανικά, γαλλικά, ισπανικά, πορτογαλικά, ιταλικά, ολλανδικά, δανικά, νορβηγικά, σουηδικά, φινλανδικά, ισλανδικά, καταλανικά, ιρλανδικά, ινδονησιακά, μαλαϊκά, σουαχίλι.
+
+# charsets.c:28
+en Cyrillic
+tr Κυριλλικά
+
+# charsets.c:29
+en Russian, Ukrainian, Belarusian, Bulgarian, Serbian (Cyrillic), Macedonian, Kazakh, Kyrgyz, Mongolian.
+tr Ρωσικά, ουκρανικά, λευκορωσικά, βουλγαρικά, σερβικά (κυριλλικά), μακεδονικά, καζακικά, κιργιζικά, μογγολικά.
+
+# charsets.c:31, language.c:442
+en Greek
+tr Ελληνικά
+
+# charsets.c:31
+en Greek.
+tr Ελληνικά.
+
+# charsets.c:32, language.c:457
+en Turkish
+tr Τουρκικά
+
+# charsets.c:32
+en Turkish, Azerbaijani (Latin).
+tr Τουρκικά, αζερικά (λατινικά).
+
+# charsets.c:33
+en Baltic
+tr Βαλτικής
+
+# charsets.c:33
+en Estonian, Latvian, Lithuanian.
+tr Εσθονικά, λετονικά, λιθουανικά.
+
+# charsets.c:34
+en Hebrew
+tr Εβραϊκά
+
+# charsets.c:34
+en Hebrew, Yiddish.
+tr Εβραϊκά, γίντις.
+
+# charsets.c:35
+en Arabic
+tr Αραβικά
+
+# charsets.c:35
+en Arabic, Persian (Farsi), Urdu.
+tr Αραβικά, περσικά (φαρσί), ούρντου.
+
+# charsets.c:36
+en Vietnamese
+tr Βιετναμικά
+
+# charsets.c:36
+en Vietnamese.
+tr Βιετναμικά.
+
+# charsets.c:37, language.c:17, language.c:427
+en Thai
+tr Ταϊλανδικά
+
+# charsets.c:37
+en Thai.
+tr Ταϊλανδικά.
+
+# charsets.c:38, language.c:16, language.c:422
+en Japanese
+tr Ιαπωνικά
+
+# charsets.c:38
+en Japanese.
+tr Ιαπωνικά.
+
+# charsets.c:39, language.c:16, language.c:423
+en Korean
+tr Κορεατικά
+
+# charsets.c:39
+en Korean.
+tr Κορεατικά.
+
+# charsets.c:40, language.c:15, language.c:420
+en Chinese (Traditional)
+tr Κινεζικά (παραδοσιακά)
+
+# charsets.c:40
+en Taiwan, Hong Kong, Macau.
+tr Ταϊβάν, Χονγκ Κονγκ, Μακάο.
+
+# charsets.c:41, language.c:15, language.c:419
+en Chinese (Simplified)
+tr Κινεζικά (απλοποιημένα)
+
+# charsets.c:41
+en Mainland China, Singapore. Same as the factory setting.
+tr Ηπειρωτική Κίνα, Σιγκαπούρη. Ίδιο με την εργοστασιακή ρύθμιση.
+
+# charsets.c:46
+en Windows Central European
+tr Windows Κεντρικής Ευρώπης
+
+# charsets.c:47
+en ISO Central European (Latin-2)
+tr ISO Κεντρικής Ευρώπης (Latin-2)
+
+# charsets.c:48
+en Windows Western European
+tr Windows Δυτικής Ευρώπης
+
+# charsets.c:49
+en ISO Western European (Latin-1)
+tr ISO Δυτικής Ευρώπης (Latin-1)
+
+# charsets.c:50
+en ISO Western European with euro (Latin-9)
+tr ISO Δυτικής Ευρώπης με ευρώ (Latin-9)
+
+# charsets.c:51
+en Windows Cyrillic
+tr Windows Κυριλλικά
+
+# charsets.c:52
+en Russian KOI8-R
+tr Ρωσικά KOI8-R
+
+# charsets.c:53
+en Ukrainian KOI8-U
+tr Ουκρανικά KOI8-U
+
+# charsets.c:54
+en DOS Cyrillic
+tr DOS Κυριλλικά
+
+# charsets.c:55
+en Windows Greek
+tr Windows Ελληνικά
+
+# charsets.c:56
+en ISO Greek
+tr ISO Ελληνικά
+
+# charsets.c:57
+en Windows Turkish
+tr Windows Τουρκικά
+
+# charsets.c:58
+en ISO Turkish (Latin-5)
+tr ISO Τουρκικά (Latin-5)
+
+# charsets.c:59
+en Windows Baltic
+tr Windows Βαλτικής
+
+# charsets.c:60
+en ISO Baltic (Latin-7)
+tr ISO Βαλτικής (Latin-7)
+
+# charsets.c:61
+en Windows Hebrew
+tr Windows Εβραϊκά
+
+# charsets.c:62
+en ISO Hebrew
+tr ISO Εβραϊκά
+
+# charsets.c:63
+en Windows Arabic
+tr Windows Αραβικά
+
+# charsets.c:64
+en ISO Arabic
+tr ISO Αραβικά
+
+# charsets.c:65
+en Windows Vietnamese
+tr Windows Βιετναμικά
+
+# charsets.c:66
+en Windows Thai
+tr Windows Ταϊλανδικά
+
+# charsets.c:67
+en Thai TIS-620
+tr Ταϊλανδικά TIS-620
+
+# charsets.c:68
+en ISO South-Eastern European (Romanian, Latin-10)
+tr ISO Νοτιοανατολικής Ευρώπης (ρουμανικά, Latin-10)
+
+# charsets.c:69
+en ISO South European (Maltese, Esperanto)
+tr ISO Νότιας Ευρώπης (μαλτεζικά, εσπεράντο)
+
+# charsets.c:70
+en ISO North European (Latin-4)
+tr ISO Βόρειας Ευρώπης (Latin-4)
+
+# charsets.c:71
+en ISO Nordic (Latin-6)
+tr ISO Σκανδιναβικά (Latin-6)
+
+# charsets.c:72
+en ISO Celtic (Latin-8)
+tr ISO Κελτικά (Latin-8)
+
+# charsets.c:73
+en Armenian
+tr Αρμενικά
+
+# charsets.c:74
+en Georgian
+tr Γεωργιανά
+
+# charsets.c:75
+en Mac Roman (old Mac files)
+tr Mac Roman (παλιά αρχεία Mac)
+
+# charsets.c:76
+en Mac Central European
+tr Mac Κεντρικής Ευρώπης
+
+# charsets.c:77
+en DOS Western European
+tr DOS Δυτικής Ευρώπης
+
+# charsets.c:78
+en Chinese Simplified (GBK)
+tr Κινεζικά απλοποιημένα (GBK)
+
+# charsets.c:79
+en Chinese Simplified (GB18030)
+tr Κινεζικά απλοποιημένα (GB18030)
+
+# charsets.c:80
+en Chinese Simplified (GB2312)
+tr Κινεζικά απλοποιημένα (GB2312)
+
+# charsets.c:81
+en Chinese Simplified (Windows)
+tr Κινεζικά απλοποιημένα (Windows)
+
+# charsets.c:82
+en Chinese Simplified (EUC-CN)
+tr Κινεζικά απλοποιημένα (EUC-CN)
+
+# charsets.c:83
+en Chinese Simplified (HZ)
+tr Κινεζικά απλοποιημένα (HZ)
+
+# charsets.c:84
+en Chinese (ISO-2022-CN)
+tr Κινεζικά (ISO-2022-CN)
+
+# charsets.c:85
+en Chinese (ISO-2022-CN-EXT)
+tr Κινεζικά (ISO-2022-CN-EXT)
+
+# charsets.c:86
+en Chinese Traditional (Big5)
+tr Κινεζικά παραδοσιακά (Big5)
+
+# charsets.c:87
+en Chinese Traditional (Windows)
+tr Κινεζικά παραδοσιακά (Windows)
+
+# charsets.c:88
+en Chinese Traditional, Hong Kong
+tr Κινεζικά παραδοσιακά, Χονγκ Κονγκ
+
+# charsets.c:89
+en Chinese Traditional, Hong Kong 2004
+tr Κινεζικά παραδοσιακά, Χονγκ Κονγκ 2004
+
+# charsets.c:90
+en Chinese Traditional, Hong Kong 2001
+tr Κινεζικά παραδοσιακά, Χονγκ Κονγκ 2001
+
+# charsets.c:91
+en Chinese Traditional, Hong Kong 1999
+tr Κινεζικά παραδοσιακά, Χονγκ Κονγκ 1999
+
+# charsets.c:92
+en Japanese (Windows)
+tr Ιαπωνικά (Windows)
+
+# charsets.c:93
+en Japanese (Shift JIS)
+tr Ιαπωνικά (Shift JIS)
+
+# charsets.c:94
+en Japanese (EUC-JP)
+tr Ιαπωνικά (EUC-JP)
+
+# charsets.c:95
+en Korean (Windows)
+tr Κορεατικά (Windows)
+
+# charsets.c:96
+en Korean (EUC-KR)
+tr Κορεατικά (EUC-KR)
+
+# charsets.c:97
+en Korean (Johab)
+tr Κορεατικά (Johab)
+
+# charsets.c:98
+en Korean (ISO-2022-KR)
+tr Κορεατικά (ISO-2022-KR)
+
+# eq.c:12
+en Rock
+tr Ροκ
+
+# eq.c:12
+en Classical
+tr Κλασική
+
+# eq.c:12
+en Jazz
+tr Τζαζ
+
+# eq.c:12
+en Pop
+tr Ποπ
+
+# eq.c:12
+en Dance
+tr Χορευτική
+
+# eq.c:13
+en Vocal
+tr Φωνητική
+
+# eq.c:13
+en Metal
+tr Μέταλ
+
+# language.c:15, language.c:421
+en English
+tr Αγγλικά
+
+# language.c:16, language.c:424
+en French
+tr Γαλλικά
+
+# language.c:16, language.c:425
+en German
+tr Γερμανικά
+
+# language.c:17, language.c:426
+en Spanish
+tr Ισπανικά
+
+# language.c:17, language.c:428
+en Russian
+tr Ρωσικά
+
+# language.c:17, language.c:429
+en Italian
+tr Ιταλικά
+
+# language.c:431
+en Albanian
+tr Αλβανικά
+
+# language.c:432
+en Belarusian
+tr Λευκορωσικά
+
+# language.c:433
+en Bulgarian
+tr Βουλγαρικά
+
+# language.c:434
+en Catalan
+tr Καταλανικά
+
+# language.c:435
+en Croatian
+tr Κροατικά
+
+# language.c:436
+en Czech
+tr Τσεχικά
+
+# language.c:437
+en Danish
+tr Δανικά
+
+# language.c:438
+en Dutch
+tr Ολλανδικά
+
+# language.c:439
+en Estonian
+tr Εσθονικά
+
+# language.c:440
+en Finnish
+tr Φινλανδικά
+
+# language.c:441
+en Galician
+tr Γαλικιανά
+
+# language.c:443
+en Hungarian
+tr Ουγγρικά
+
+# language.c:444
+en Icelandic
+tr Ισλανδικά
+
+# language.c:445
+en Indonesian
+tr Ινδονησιακά
+
+# language.c:446
+en Latvian
+tr Λετονικά
+
+# language.c:447
+en Lithuanian
+tr Λιθουανικά
+
+# language.c:448
+en Macedonian
+tr Μακεδονικά
+
+# language.c:449
+en Norwegian
+tr Νορβηγικά
+
+# language.c:450
+en Polish
+tr Πολωνικά
+
+# language.c:451
+en Portuguese
+tr Πορτογαλικά
+
+# language.c:452
+en Romanian
+tr Ρουμανικά
+
+# language.c:453
+en Serbian
+tr Σερβικά
+
+# language.c:454
+en Slovak
+tr Σλοβακικά
+
+# language.c:455
+en Slovenian
+tr Σλοβενικά
+
+# language.c:456
+en Swedish
+tr Σουηδικά
+
+# language.c:458
+en Ukrainian
+tr Ουκρανικά
+
+# main.c:78
+en Player
+tr Συσκευή
+
+# main.c:78
+en Maintenance
+tr Συντήρηση
+
+# main.c:79
+en Bug fixes
+tr Διορθώσεις
+
+# main.c:79
+en Equalizer
+tr Ισοσταθμιστής
+
+# main.c:80
+en Features
+tr Λειτουργίες
+
+# main.c:80
+en Language
+tr Γλώσσα
+
+# main.c:81
+en Log
+tr Καταγραφή
+
+# main.c:148
+en Unsupported firmware
+tr Μη υποστηριζόμενο υλικολογισμικό
+
+# main.c:148
+en Not read yet
+tr Δεν έχει διαβαστεί ακόμη
+
+# main.c:263
+en USB connection
+tr Σύνδεση USB
+
+# main.c:267
+en Connect by USB with ADB enabled.
+tr Συνδέστε μέσω USB με ενεργό ADB.
+
+# main.c:269
+en FW1.1.1  /  Factory code pages
+tr FW1.1.1  /  Εργοστασιακές κωδικοσελίδες
+
+# main.c:269
+en FW1.1.1  /  Modified code pages
+tr FW1.1.1  /  Τροποποιημένες κωδικοσελίδες
+
+# main.c:274, main.c:318
+en Read player
+tr Ανάγνωση συσκευής
+
+# main.c:275
+en Full backup (zip)
+tr Πλήρες αντίγραφο (zip)
+
+# main.c:277
+en Full backup and player copies are in m3pfix-data\\backups.
+tr Το πλήρες αντίγραφο και τα αντίγραφα από τη συσκευή βρίσκονται στο m3pfix-data\\backups.
+
+# main.c:278
+en Full backup required: press "Full backup (zip)". Until it exists, m3pfix changes nothing on the player and the other controls stay locked.
+tr Απαιτείται πλήρες αντίγραφο: πατήστε «Πλήρες αντίγραφο (zip)». Μέχρι να υπάρξει, το m3pfix δεν αλλάζει τίποτα στη συσκευή και τα άλλα στοιχεία ελέγχου μένουν κλειδωμένα.
+
+# main.c:282
+en Copy FW1.1.1 update to SD card
+tr Αντιγραφή ενημέρωσης FW1.1.1 στην κάρτα SD
+
+# main.c:283
+en Drop FiiO's M3Pro.zip here, then copy the update and install it on the player.
+tr Σύρετε εδώ το M3Pro.zip της FiiO, έπειτα αντιγράψτε την ενημέρωση και εγκαταστήστε την στη συσκευή.
+
+# main.c:291
+en Connect the player to this PC with a USB data cable and switch it on.
+tr Συνδέστε τη συσκευή σε αυτόν τον υπολογιστή με καλώδιο δεδομένων USB και ενεργοποιήστε την.
+
+# main.c:292
+en On the player open Settings, then System settings.
+tr Στη συσκευή ανοίξτε «Ρυθμίσεις» (Settings) και μετά «Σύστημα» (System settings).
+
+# main.c:293
+en Scroll to the end of the list and open About M3 Pro (the last row).
+tr Κυλήστε στο τέλος της λίστας και ανοίξτε «Σχετικά με το M3 Pro» (About M3 Pro), την τελευταία γραμμή.
+
+# main.c:294
+en Tap the 3rd row - the SD card size, right under the firmware version (FW1.1.1) - 10 times quickly, less than half a second apart.
+tr Πατήστε την 3η γραμμή – «Χωρητικότητα microSD» (Capacity of micro SD), ακριβώς κάτω από την έκδοση υλικολογισμικού (FW1.1.1) – 10 φορές γρήγορα, με λιγότερο από μισό δευτερόλεπτο ανάμεσα.
+
+# main.c:296
+en The player shows ADB MODE. m3pfix then finds and reads the player by itself.
+tr Η συσκευή εμφανίζει ADB MODE. Έπειτα το m3pfix βρίσκει και διαβάζει τη συσκευή μόνο του.
+
+# main.c:298
+en Player found, reading...
+tr Η συσκευή βρέθηκε, ανάγνωση...
+
+# main.c:298
+en Connect the player
+tr Συνδέστε τη συσκευή
+
+# main.c:311
+en ADB switched on this way stays on until the player restarts. With Permanent ADB (Maintenance page) it is on after every start, and steps 2 to 4 are not needed.
+tr Το ADB που ενεργοποιείται έτσι μένει ενεργό μέχρι την επανεκκίνηση της συσκευής. Με το «Μόνιμο ADB» (σελίδα «Συντήρηση») είναι ενεργό μετά από κάθε εκκίνηση και τα βήματα 2 έως 4 δεν χρειάζονται.
+
+# main.c:314
+en The first time, m3pfix asks you to make a full backup of the player before anything else; it takes about a minute and a half.
+tr Την πρώτη φορά, το m3pfix σας ζητά πριν από οτιδήποτε άλλο να κάνετε πλήρες αντίγραφο ασφαλείας της συσκευής· διαρκεί περίπου ενάμισι λεπτό.
+
+# main.c:326
+en System settings
+tr Ρυθμίσεις συστήματος
+
+# main.c:330, main.c:334
+en Keep USB debugging available after a restart.
+tr Ο εντοπισμός σφαλμάτων USB μένει διαθέσιμος μετά από επανεκκίνηση.
+
+# main.c:332
+en %s Boot script MD5: %s%s.
+tr %s MD5 σεναρίου εκκίνησης: %s%s.
+
+# main.c:333
+en On, with a different boot script: switch it off and on to replace it.
+tr Ενεργό, με διαφορετικό σενάριο εκκίνησης: απενεργοποιήστε το και ενεργοποιήστε το ξανά για να αντικατασταθεί.
+
+# main.c:335
+en unknown
+tr άγνωστο
+
+# main.c:336
+en  (different)
+tr  (διαφορετικό)
+
+# main.c:336
+en  (current)
+tr  (τρέχον)
+
+# main.c:337
+en Permanent ADB
+tr Μόνιμο ADB
+
+# main.c:344
+en File transfer (mass storage) keeps ADB on, so m3pfix reaches the player in that mode too. Takes effect with 'Write to player'.
+tr Η μεταφορά αρχείων (μαζική αποθήκευση) διατηρεί το ADB ενεργό, ώστε το m3pfix να φτάνει τη συσκευή και σε αυτή τη λειτουργία. Ισχύει με την «Εγγραφή στη συσκευή».
+
+# main.c:355
+en Use this computer's local date and time.
+tr Χρήση της τοπικής ημερομηνίας και ώρας αυτού του υπολογιστή.
+
+# main.c:362
+en Use this computer's local date and time. The M3 Pro's clock: %s.
+tr Χρήση της τοπικής ημερομηνίας και ώρας αυτού του υπολογιστή. Ρολόι του M3 Pro: %s.
+
+# main.c:364
+en Set clock from PC
+tr Ρύθμιση ρολογιού από τον Η/Υ
+
+# main.c:368, main.c:2026
+en Restart player
+tr Επανεκκίνηση συσκευής
+
+# main.c:386, main.c:1217
+en Saved as %s in %s
+tr Αποθηκεύτηκε ως %s στο %s
+
+# main.c:390, main.c:1245
+en Loaded %s from %s. Press 'Write to player' to use it.
+tr Φορτώθηκε το %s από το %s. Πατήστε «Εγγραφή στη συσκευή» για να εφαρμοστεί.
+
+# main.c:394, main.c:1248
+en %s failed: %s
+tr %s απέτυχε: %s
+
+# main.c:394, main.c:1248
+en Saving
+tr Η αποθήκευση
+
+# main.c:394, main.c:1248
+en Loading
+tr Η φόρτωση
+
+# main.c:405
+en Factory reset (everything)
+tr Εργοστασιακή επαναφορά (όλα)
+
+# main.c:406
+en Reset fixes, features, scrolling text, touch limits, home order, EQ and code pages, then review the write. Permanent ADB is kept.
+tr Επαναφέρει τις διορθώσεις, τις λειτουργίες, το κυλιόμενο κείμενο, τα όρια αφής, τη σειρά της αρχικής οθόνης, το EQ και τις κωδικοσελίδες και μετά ελέγξτε την εγγραφή. Το μόνιμο ADB διατηρείται.
+
+# main.c:415
+en My settings
+tr Οι ρυθμίσεις μου
+
+# main.c:416
+en Code pages, switches, touch limits and home order in a small text file. After loading, 'Write to player' puts them on the player.
+tr Κωδικοσελίδες, διακόπτες, όρια αφής και σειρά αρχικής οθόνης σε ένα μικρό αρχείο κειμένου. Μετά τη φόρτωση, η «Εγγραφή στη συσκευή» τα περνά στη συσκευή.
+
+# main.c:419, main.c:1321
+en Save as...
+tr Αποθήκευση ως...
+
+# main.c:420, main.c:1322
+en Load...
+tr Φόρτωση...
+
+# main.c:444
+en Activity log
+tr Αρχείο δραστηριότητας
+
+# main.c:444
+en Latest activity
+tr Πρόσφατη δραστηριότητα
+
+# main.c:455
+en An older version is on the player; 'Write to player' updates it. 
+tr Στη συσκευή υπάρχει παλαιότερη έκδοση· η «Εγγραφή στη συσκευή» την ενημερώνει. 
+
+# main.c:466
+en Feature switches
+tr Διακόπτες λειτουργιών
+
+# main.c:466
+en Bug fix switches
+tr Διακόπτες διορθώσεων
+
+# main.c:469, main.c:540
+en Switch all on
+tr Ενεργοποίηση όλων
+
+# main.c:488
+en Letter bar and slider
+tr Μπάρα γραμμάτων και ρυθμιστικό
+
+# main.c:494
+en Letter bar
+tr Μπάρα γραμμάτων
+
+# main.c:495
+en The strip of letters at the right edge of the album, artist, genre and song lists and of the file browser while they scroll; a drag on it jumps to a letter. Off: no strip, the right edge scrolls the list like the rest of it, and the file names reach closer to the right edge.
+tr Η λωρίδα γραμμάτων στη δεξιά άκρη των λιστών άλμπουμ, καλλιτεχνών, ειδών και τραγουδιών και του προγράμματος περιήγησης αρχείων κατά την κύλιση· ένα σύρσιμο πάνω της πηγαίνει σε ένα γράμμα. Ανενεργό: χωρίς λωρίδα, η δεξιά άκρη κυλά τη λίστα όπως και το υπόλοιπο, και τα ονόματα αρχείων φτάνουν πιο κοντά στη δεξιά άκρη.
+
+# main.c:502
+en Highlight the letters on screen
+tr Επισήμανση των γραμμάτων της οθόνης
+
+# main.c:503
+en On the letter bar, a green box from the letter of the first item on screen to the letter of the last.
+tr Στη μπάρα γραμμάτων ένα πράσινο πλαίσιο από το γράμμα του πρώτου στοιχείου της οθόνης ως το γράμμα του τελευταίου.
+
+# main.c:508
+en Position slider
+tr Ρυθμιστικό θέσης
+
+# main.c:509
+en A thin green bar at the very right edge while a list scrolls: where it sits shows where the view is in the list, its length how much of the list is on the screen.
+tr Μια λεπτή πράσινη μπάρα ακριβώς στη δεξιά άκρη όσο κυλά μια λίστα: η θέση της δείχνει πού βρίσκεται η προβολή στη λίστα και το μήκος της πόσο από τη λίστα είναι στην οθόνη.
+
+# main.c:521, main.c:659
+en The player's setting
+tr Ρύθμιση της συσκευής
+
+# main.c:522
+en Always
+tr Πάντα
+
+# main.c:523
+en %d.%d s
+tr %d,%d δ
+
+# main.c:524, main.c:661
+en %d s
+tr %d δ
+
+# main.c:526
+en Stays after scrolling
+tr Μένει μετά την κύλιση
+
+# main.c:529
+en How long the letter bar and the slider stay on the screen after the list stops. The player's setting: they go at the end of a swipe and at every new touch. Always: they are always there.
+tr Πόσο μένουν στην οθόνη η μπάρα γραμμάτων και το ρυθμιστικό αφού σταματήσει η λίστα. Ρύθμιση της συσκευής: χάνονται στο τέλος ενός σαρώματος και σε κάθε νέο άγγιγμα. Πάντα: είναι πάντα εκεί.
+
+# main.c:537
+en Scrolling text
+tr Κυλιόμενο κείμενο
+
+# main.c:538
+en A line that does not fit shows its start for 3 s, then slides slowly to its end, waits a moment there and slides back. Choose where.
+tr Μια γραμμή που δεν χωράει δείχνει την αρχή της για 3 δευτερόλεπτα, μετά γλιστρά αργά ως το τέλος της, περιμένει λίγο εκεί και γλιστρά πίσω. Επιλέξτε πού.
+
+# main.c:584, mods.c:1216
+en Lock screen
+tr Κλείδωμα οθόνης
+
+# main.c:587
+en The playing song
+tr Το τραγούδι που παίζει
+
+# main.c:587
+en The song's title and artist on the lock screen while music plays.
+tr Ο τίτλος και ο καλλιτέχνης του τραγουδιού στην οθόνη κλειδώματος όσο παίζει μουσική.
+
+# main.c:591
+en Play/pause and skip buttons
+tr Κουμπιά αναπαραγωγής/παύσης και μεταπήδησης
+
+# main.c:591
+en Under the song on the lock screen. Off: the panel shows only the song, and the swipe that unlocks works anywhere.
+tr Κάτω από το τραγούδι στην οθόνη κλειδώματος. Ανενεργό: το πλαίσιο δείχνει μόνο το τραγούδι, και το σύρσιμο που ξεκλειδώνει λειτουργεί οπουδήποτε.
+
+# main.c:596
+en The home screen editor can also place a Lock screen icon.
+tr Ο επεξεργαστής της αρχικής οθόνης μπορεί επίσης να τοποθετήσει ένα εικονίδιο «Κλείδωμα οθόνης».
+
+# main.c:602
+en Date and time
+tr Ημερομηνία και ώρα
+
+# main.c:603
+en The status bar clock and the clock faces of the lock screen; the date shows on the lock screen.
+tr Το ρολόι της γραμμής κατάστασης και οι όψεις ρολογιού της οθόνης κλειδώματος· η ημερομηνία εμφανίζεται στην οθόνη κλειδώματος.
+
+# main.c:608
+en Own date and time format
+tr Προσαρμοσμένη μορφή ημερομηνίας και ώρας
+
+# main.c:608
+en Off: the player's own formats.
+tr Ανενεργό: οι μορφές της ίδιας της συσκευής.
+
+# main.c:615
+en Match the player's language (%s)
+tr Σύμφωνα με τη γλώσσα της συσκευής (%s)
+
+# main.c:619
+en Each clock face's own
+tr Η δική της για κάθε όψη
+
+# main.c:620
+en Date
+tr Ημερομηνία
+
+# main.c:622
+en The player's 24-hour setting
+tr «24ωρη μορφή» της συσκευής
+
+# main.c:622
+en 24 h
+tr 24ωρο
+
+# main.c:622
+en 12 h
+tr 12ωρο
+
+# main.c:623
+en Clock
+tr Ρολόι
+
+# main.c:626
+en Day of the week
+tr Ημέρα της εβδομάδας
+
+# main.c:626
+en The player's own weekday name after the date.
+tr Το όνομα της ημέρας της ίδιας της συσκευής μετά την ημερομηνία.
+
+# main.c:630
+en AM/PM
+tr ΠΜ/ΜΜ
+
+# main.c:630
+en In 12 h mode; on the lock screen it moves to the date line when the time has seconds.
+tr Σε 12ωρη λειτουργία· στην οθόνη κλειδώματος μετακινείται στη γραμμή της ημερομηνίας όταν η ώρα έχει δευτερόλεπτα.
+
+# main.c:636
+en Seconds on the lock screen
+tr Δευτερόλεπτα στην οθόνη κλειδώματος
+
+# main.c:636
+en The lock screen's clock shows the seconds.
+tr Το ρολόι της οθόνης κλειδώματος δείχνει τα δευτερόλεπτα.
+
+# main.c:639
+en Seconds in the status bar
+tr Δευτερόλεπτα στη γραμμή κατάστασης
+
+# main.c:640
+en Uses more battery: the status bar is redrawn every second while the screen is on (the player's own clock is redrawn every 5 seconds).
+tr Καταναλώνει περισσότερη μπαταρία: η γραμμή κατάστασης ξανασχεδιάζεται κάθε δευτερόλεπτο όσο η οθόνη είναι αναμμένη (το ρολόι της ίδιας της συσκευής κάθε 5 δευτερόλεπτα).
+
+# main.c:650
+en Status bar: %s. Lock screen: %s, %s.
+tr Γραμμή κατάστασης: %s. Οθόνη κλειδώματος: %s, %s.
+
+# main.c:651
+en each clock face's own date
+tr η δική της ημερομηνία κάθε όψης
+
+# main.c:660
+en Never
+tr Ποτέ
+
+# main.c:662
+en %d min
+tr %d λ
+
+# main.c:663
+en %d h
+tr %d ώ
+
+# main.c:669
+en Screen off
+tr Σβήσιμο οθόνης
+
+# main.c:670
+en How long the screen stays on without a touch or a key. "The player's setting" is the Backlight time of the player's own settings (30 s to 2 min); the player checks every 5 seconds. On the charger: while a charger or a computer powers the player.
+tr Πόση ώρα μένει αναμμένη η οθόνη χωρίς άγγιγμα ή πλήκτρο. «Ρύθμιση της συσκευής» είναι ο χρόνος οπισθοφωτισμού στις ρυθμίσεις της συσκευής (30 δ έως 2 λ)· η συσκευή ελέγχει κάθε 5 δευτερόλεπτα. Στον φορτιστή: όσο ένας φορτιστής ή ένας υπολογιστής τροφοδοτεί τη συσκευή.
+
+# main.c:673
+en On battery
+tr Με μπαταρία
+
+# main.c:673
+en On the charger
+tr Στον φορτιστή
+
+# main.c:684
+en Never on battery: the screen stays on until the power key turns it off, which drains the battery.
+tr Ποτέ με μπαταρία: η οθόνη μένει αναμμένη μέχρι να τη σβήσει το πλήκτρο λειτουργίας, και η μπαταρία αδειάζει.
+
+# main.c:691
+en Not recommended features
+tr Μη συνιστώμενες λειτουργίες
+
+# main.c:692
+en These change how the player works in ways most owners do not want. They are not recommended for general use: switch one on only if you know you need it.
+tr Αυτές αλλάζουν τη λειτουργία της συσκευής με τρόπους που οι περισσότεροι κάτοχοι δεν θέλουν. Δεν συνιστώνται για γενική χρήση: ενεργοποιήστε μία μόνο αν ξέρετε ότι τη χρειάζεστε.
+
+# main.c:700
+en Touch limits
+tr Όρια αφής
+
+# main.c:703
+en %s Factory %d%s%s.
+tr %s Εργοστασιακή τιμή: %d%s%s.
+
+# main.c:725
+en Factory values
+tr Εργοστασιακές τιμές
+
+# main.c:730
+en Player font
+tr Γραμματοσειρά συσκευής
+
+# main.c:731
+en Read the player to see its font.
+tr Διαβάστε τη συσκευή για να δείτε τη γραμματοσειρά της.
+
+# main.c:732
+en Factory font (Microsoft YaHei, all languages).
+tr Εργοστασιακή γραμματοσειρά (Microsoft YaHei, όλες οι γλώσσες).
+
+# main.c:733
+en Custom font on trial, confirmed after a minute of use.
+tr Προσαρμοσμένη γραμματοσειρά σε δοκιμή· επιβεβαιώνεται μετά από ένα λεπτό χρήσης.
+
+# main.c:733
+en Custom font installed.
+tr Η προσαρμοσμένη γραμματοσειρά εγκαταστάθηκε.
+
+# main.c:735
+en Drop a .ttf or .otf file onto the window to use it for all text on the player.
+tr Σύρετε ένα αρχείο .ttf ή .otf στο παράθυρο για να χρησιμοποιηθεί σε όλο το κείμενο της συσκευής.
+
+# main.c:736
+en Factory reset
+tr Εργοστασιακή επαναφορά
+
+# main.c:744
+en Home screen
+tr Αρχική οθόνη
+
+# main.c:745
+en Drag icons to swap places. Empty slots stay where you leave them. Settings always stays on the home screen.
+tr Σύρετε τα εικονίδια για να αλλάξουν θέση. Οι κενές θέσεις μένουν εκεί που τις αφήνετε. Οι «Ρυθμίσεις» μένουν πάντα στην αρχική οθόνη.
+
+# main.c:757
+en Empty
+tr Κενό
+
+# main.c:761
+en Hide
+tr Απόκρυψη
+
+# main.c:769
+en Hidden icons. Drag onto a slot, or click to fill the first empty slot.
+tr Κρυφά εικονίδια. Σύρετε σε μια θέση ή κάντε κλικ για να μπουν στην πρώτη κενή θέση.
+
+# main.c:769
+en No hidden icons.
+tr Δεν υπάρχουν κρυφά εικονίδια.
+
+# main.c:799, main.c:925
+en Factory order
+tr Εργοστασιακή σειρά
+
+# main.c:836
+en Unknown encoding
+tr Άγνωστη κωδικοποίηση
+
+# main.c:896
+en Code page editor
+tr Επεξεργασία κωδικοσελίδων
+
+# main.c:897
+en Drag an encoding from the left onto a row to replace it, or select a row and click an arrow. Drag a row on the right to reorder.
+tr Σύρετε μια κωδικοποίηση από αριστερά σε μια γραμμή για να την αντικαταστήσετε ή επιλέξτε μια γραμμή και κάντε κλικ σε ένα βέλος. Σύρετε μια γραμμή στα δεξιά για να αλλάξετε τη σειρά.
+
+# main.c:902
+en Fallback order  /  Row %02d
+tr Σειρά δοκιμής  /  Γραμμή %02d
+
+# main.c:903
+en Available encodings
+tr Διαθέσιμες κωδικοποιήσεις
+
+# main.c:917, main.c:1104, main.c:1316
+en Move up
+tr Πάνω
+
+# main.c:919, main.c:1106, main.c:1318
+en Move down
+tr Κάτω
+
+# main.c:922
+en Undo my changes
+tr Αναίρεση των αλλαγών μου
+
+# main.c:927
+en Old ID3v1 and ANSI ID3v2 tags need a code page to display their letters. Unicode tags always show correctly.
+tr Οι παλιές ετικέτες ID3v1 και ANSI ID3v2 χρειάζονται κωδικοσελίδα για να εμφανίσουν τα γράμματά τους. Οι ετικέτες Unicode εμφανίζονται πάντα σωστά.
+
+# main.c:928
+en The player uses the first encoding that reads the whole title. The factory list starts with Chinese and contains only Asian encodings.
+tr Η συσκευή χρησιμοποιεί την πρώτη κωδικοποίηση που διαβάζει ολόκληρο τον τίτλο. Η εργοστασιακή λίστα αρχίζει με τα κινεζικά και περιέχει μόνο ασιατικές κωδικοποιήσεις.
+
+# main.c:929
+en Put the encodings of your language first, then write to the player. European encodings accept almost any text, so old Chinese, Japanese or Korean tags may then display incorrectly. 'Factory order' restores the original order.
+tr Βάλτε πρώτες τις κωδικοποιήσεις της γλώσσας σας και μετά γράψτε στη συσκευή. Οι ευρωπαϊκές κωδικοποιήσεις δέχονται σχεδόν οποιοδήποτε κείμενο, οπότε οι παλιές κινεζικές, ιαπωνικές ή κορεατικές ετικέτες μπορεί τότε να εμφανίζονται λάθος. Η «Εργοστασιακή σειρά» επαναφέρει την αρχική σειρά.
+
+# main.c:1003
+en Player language
+tr Γλώσσα συσκευής
+
+# main.c:1011
+en The player's Language menu always has 11 languages. Drag a language from the left onto a row to put it there, or select a row and click an arrow; the language it replaces leaves the list. Drag a row, or use the buttons, to change the order. English, Chinese, Japanese and Korean stay in their rows, because the player treats those rows differently. Click a circle to choose the language the player starts in. The player program does not change.
+tr Το μενού «Γλώσσα» της συσκευής έχει πάντα 11 γλώσσες. Σύρετε μια γλώσσα από αριστερά σε μια γραμμή για να μπει εκεί ή επιλέξτε μια γραμμή και κάντε κλικ σε ένα βέλος· η γλώσσα που αντικαθίσταται βγαίνει από τη λίστα. Σύρετε μια γραμμή ή χρησιμοποιήστε τα κουμπιά για να αλλάξετε τη σειρά. Τα αγγλικά, τα κινεζικά, τα ιαπωνικά και τα κορεατικά μένουν στις γραμμές τους, επειδή η συσκευή χειρίζεται αυτές τις γραμμές διαφορετικά. Κάντε κλικ σε έναν κύκλο για να επιλέξετε τη γλώσσα με την οποία ξεκινά η συσκευή. Το πρόγραμμα της συσκευής δεν αλλάζει.
+
+# main.c:1021
+en Language list  /  Row %02d
+tr Λίστα γλωσσών  /  Γραμμή %02d
+
+# main.c:1022
+en Available languages
+tr Διαθέσιμες γλώσσες
+
+# main.c:1071, main.c:1075
+en fixed
+tr σταθερή
+
+# main.c:1112
+en Set on the player
+tr Ορισμός στη συσκευή
+
+# main.c:1114
+en Factory list
+tr Εργοστασιακή λίστα
+
+# main.c:1258
+en EQ presets
+tr Προρρυθμίσεις EQ
+
+# main.c:1261
+en The player's EQ menu: seven presets and Custom 1-3. Select one to edit it on the right. Drag a preset, or use the buttons, to change their order; Custom 1-3 stay at the end. 'Write to player' puts the changes on the player.
+tr Το μενού EQ της συσκευής: επτά προρρυθμίσεις και «Προσαρμογή» 1-3. Επιλέξτε μία για να την επεξεργαστείτε στα δεξιά. Σύρετε μια προρρύθμιση ή χρησιμοποιήστε τα κουμπιά για να αλλάξετε τη σειρά τους· οι «Προσαρμογή» 1-3 μένουν στο τέλος. Η «Εγγραφή στη συσκευή» περνά τις αλλαγές στη συσκευή.
+
+# main.c:1265
+en The preset names could not be read from the player: names and order cannot be changed now.
+tr Δεν ήταν δυνατή η ανάγνωση των ονομάτων των προρρυθμίσεων από τη συσκευή: ονόματα και σειρά δεν μπορούν να αλλάξουν τώρα.
+
+# main.c:1275, main.c:1385
+en Custom %d
+tr Προσαρμογή %d
+
+# main.c:1324
+en Factory EQ
+tr Εργοστασιακό EQ
+
+# main.c:1393
+en Name (empty: the factory name, in every language of the player):
+tr Όνομα (κενό: το εργοστασιακό όνομα, σε κάθε γλώσσα της συσκευής):
+
+# main.c:1480
+en A preset gets no headroom: a band above 0 dB can clip loud music. Prefer cuts.
+tr Μια προρρύθμιση δεν έχει περιθώριο: μια ζώνη πάνω από 0 dB μπορεί να προκαλέσει ψαλιδισμό σε δυνατή μουσική. Προτιμήστε τις μειώσεις.
+
+# main.c:1482
+en Custom curves use the player's fixed bands; the player's own EQ editor changes them too.
+tr Οι προσαρμοσμένες καμπύλες χρησιμοποιούν τις σταθερές ζώνες της συσκευής· τις αλλάζει και ο επεξεργαστής EQ της ίδιας της συσκευής.
+
+# main.c:1651
+en %s  /  %s
+tr %s  /  %s
+
+# main.c:1651
+en Replace row
+tr Αντικατάσταση γραμμής
+
+# main.c:1651
+en Move row
+tr Μετακίνηση γραμμής
+
+# main.c:1677
+en Player found
+tr Η συσκευή βρέθηκε
+
+# main.c:1678, main.c:1682
+en Reading over USB
+tr Ανάγνωση μέσω USB
+
+# main.c:1678
+en USB detected
+tr Εντοπίστηκε USB
+
+# main.c:1681
+en Working
+tr Σε εξέλιξη
+
+# main.c:1682
+en Job in progress
+tr Εργασία σε εξέλιξη
+
+# main.c:1685
+en M3 Pro connected
+tr Το M3 Pro συνδέθηκε
+
+# main.c:1689
+en Not connected
+tr Δεν είναι συνδεδεμένο
+
+# main.c:1690
+en Waiting for USB
+tr Αναμονή για USB
+
+# main.c:1736, main.c:1740, main.c:1747
+en Pages
+tr Σελίδες
+
+# main.c:1741
+en Language & code pages
+tr Γλώσσα και κωδικοσελίδες
+
+# main.c:1747
+en Close
+tr Κλείσιμο
+
+# main.c:1763
+en Row %d is empty. Every row needs an encoding name.
+tr Η γραμμή %d είναι κενή. Κάθε γραμμή χρειάζεται όνομα κωδικοποίησης.
+
+# main.c:1764
+en Row %d: "%s" is not an encoding the player knows.
+tr Γραμμή %d: το «%s» δεν είναι κωδικοποίηση που γνωρίζει η συσκευή.
+
+# main.c:1768
+en Changes not yet written
+tr Αλλαγές που δεν έχουν γραφτεί ακόμη
+
+# main.c:1768
+en Full backup required
+tr Απαιτείται πλήρες αντίγραφο
+
+# main.c:1769
+en Language changes not yet set: 'Set on the player' on the Language page
+tr Οι αλλαγές γλώσσας δεν έχουν οριστεί ακόμη: «Ορισμός στη συσκευή» στη σελίδα «Γλώσσα»
+
+# main.c:1770
+en No pending changes
+tr Καμία εκκρεμής αλλαγή
+
+# main.c:1770
+en Read the player to compare settings
+tr Διαβάστε τη συσκευή για σύγκριση ρυθμίσεων
+
+# main.c:1777, main.c:1793
+en Undo all changes
+tr Αναίρεση όλων των αλλαγών
+
+# main.c:1777, main.c:1796, main.c:2014
+en Write to player
+tr Εγγραφή στη συσκευή
+
+# main.c:1830
+en Language of m3pfix
+tr Γλώσσα του m3pfix
+
+# main.c:1830
+en The player's own menu language is set on the Language page.
+tr Η γλώσσα των μενού της ίδιας της συσκευής ορίζεται στη σελίδα «Γλώσσα».
+
+# main.c:1923
+en Before anything else, m3pfix makes a full backup of your player.
+tr Πριν από οτιδήποτε άλλο, το m3pfix κάνει πλήρες αντίγραφο ασφαλείας της συσκευής σας.
+
+# main.c:1924
+en It copies the whole memory of the player (every NAND partition and /data) into a zip file on this PC, in m3pfix-data\\backups. It only reads: nothing on the player changes. It takes about a minute and a half; keep the player connected until it is done.
+tr Αντιγράφει όλη τη μνήμη της συσκευής (κάθε διαμέρισμα NAND και το /data) σε ένα αρχείο zip σε αυτόν τον υπολογιστή, στο m3pfix-data\\backups. Μόνο διαβάζει: τίποτα δεν αλλάζει στη συσκευή. Διαρκεί περίπου ενάμισι λεπτό· κρατήστε τη συσκευή συνδεδεμένη μέχρι να τελειώσει.
+
+# main.c:1927
+en Until this backup exists, m3pfix changes nothing on the player. With it, the player can always be brought back to the state it is in now.
+tr Μέχρι να υπάρξει αυτό το αντίγραφο, το m3pfix δεν αλλάζει τίποτα στη συσκευή. Με αυτό, η συσκευή μπορεί πάντα να επανέλθει στην τωρινή της κατάσταση.
+
+# main.c:1939
+en Your M3 Pro is connected
+tr Το M3 Pro σας είναι συνδεδεμένο
+
+# main.c:1946
+en Start the full backup
+tr Έναρξη πλήρους αντιγράφου
+
+# main.c:1947
+en Not now
+tr Όχι τώρα
+
+# main.c:1952
+en Full backup in progress
+tr Πλήρες αντίγραφο σε εξέλιξη
+
+# main.c:1953
+en Full backup complete
+tr Το πλήρες αντίγραφο ολοκληρώθηκε
+
+# main.c:1953
+en Full backup failed
+tr Το πλήρες αντίγραφο απέτυχε
+
+# main.c:1956
+en m3pfix is copying the whole memory of the player (every NAND partition and /data) into a zip file on this PC. It only reads: nothing on the player changes.
+tr Το m3pfix αντιγράφει όλη τη μνήμη της συσκευής (κάθε διαμέρισμα NAND και το /data) σε ένα αρχείο zip σε αυτόν τον υπολογιστή. Μόνο διαβάζει: τίποτα δεν αλλάζει στη συσκευή.
+
+# main.c:1958
+en Do not unplug the player and do not close m3pfix until it is done. It takes about a minute and a half.
+tr Μην αποσυνδέσετε τη συσκευή και μην κλείσετε το m3pfix μέχρι να τελειώσει. Διαρκεί περίπου ενάμισι λεπτό.
+
+# main.c:1962
+en The whole player is saved in m3pfix-data\\backups\\%s on this PC. The other controls are unlocked now.
+tr Ολόκληρη η συσκευή αποθηκεύτηκε στο m3pfix-data\\backups\\%s σε αυτόν τον υπολογιστή. Τα άλλα στοιχεία ελέγχου ξεκλειδώθηκαν.
+
+# main.c:1964
+en Keep this file: with it the player can be brought back to this state.
+tr Κρατήστε αυτό το αρχείο: με αυτό η συσκευή μπορεί να επανέλθει σε αυτή την κατάσταση.
+
+# main.c:1967
+en The backup did not finish and its file was deleted. The player was not changed. Check the cable and ADB, then press "Full backup (zip)" on the Player page.
+tr Το αντίγραφο δεν ολοκληρώθηκε και το αρχείο του διαγράφηκε. Η συσκευή δεν άλλαξε. Ελέγξτε το καλώδιο και το ADB και μετά πατήστε «Πλήρες αντίγραφο (zip)» στη σελίδα «Συσκευή».
+
+# main.c:1996
+en %d %%  -  partition %d of %d (%s)  -  %llu of %llu MB  -  %d:%02d
+tr %d %%  -  διαμέρισμα %d από %d (%s)  -  %llu από %llu MB  -  %d:%02d
+
+# main.c:1999
+en %d %%  -  %s  -  %d:%02d
+tr %d %%  -  %s  -  %d:%02d
+
+# main.c:2003
+en OK
+tr OK
+
+# main.c:2014, main.c:2047
+en Write and restart
+tr Εγγραφή και επανεκκίνηση
+
+# main.c:2015
+en The player will stop. The code pages, fixes, touch limits and home order are written and checked. If the check fails, the old bytes are put back automatically.\n\nDo not unplug the cable until the log says it is done.\n\nThe player saves settings only when switched off normally. Changes since the last power-off will be lost. If you changed any settings, switch the player off and on first.
+tr Η συσκευή θα σταματήσει. Οι κωδικοσελίδες, οι διορθώσεις, τα όρια αφής και η σειρά της αρχικής οθόνης γράφονται και ελέγχονται. Αν ο έλεγχος αποτύχει, τα παλιά byte επαναφέρονται αυτόματα.\n\nΜην αποσυνδέσετε το καλώδιο μέχρι η καταγραφή να δείξει ότι τελείωσε.\n\nΗ συσκευή αποθηκεύει τις ρυθμίσεις μόνο όταν απενεργοποιείται κανονικά. Οι αλλαγές από την τελευταία απενεργοποίηση θα χαθούν. Αν αλλάξατε ρυθμίσεις, απενεργοποιήστε και ενεργοποιήστε πρώτα τη συσκευή.
+
+# main.c:2020
+en Turn permanent ADB off
+tr Απενεργοποίηση μόνιμου ADB
+
+# main.c:2020
+en Turn permanent ADB on
+tr Ενεργοποίηση μόνιμου ADB
+
+# main.c:2021
+en Turn off
+tr Απενεργοποίηση
+
+# main.c:2021
+en Turn on
+tr Ενεργοποίηση
+
+# main.c:2022
+en The boot script is removed. After the next restart, ADB needs the 10-tap trick again.
+tr Το σενάριο εκκίνησης αφαιρείται. Μετά την επόμενη επανεκκίνηση, για το ADB θα χρειαστεί ξανά το κόλπο των 10 πατημάτων.
+
+# main.c:2023
+en A small boot script switches USB ADB on at every start, as the 10-tap trick does. Factory scripts are unchanged. Turning it off removes the script.
+tr Ένα μικρό σενάριο εκκίνησης ενεργοποιεί το USB ADB σε κάθε εκκίνηση, όπως το κόλπο των 10 πατημάτων. Τα εργοστασιακά σενάρια δεν αλλάζουν. Η απενεργοποίηση αφαιρεί το σενάριο.
+
+# main.c:2026
+en Restart
+tr Επανεκκίνηση
+
+# main.c:2027
+en The player reboots. Without permanent ADB, enable ADB again afterwards to make further changes.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Η συσκευή επανεκκινείται. Χωρίς μόνιμο ADB, ενεργοποιήστε ξανά το ADB μετά για να κάνετε περαιτέρω αλλαγές.\n\nΟι ρυθμίσεις που άλλαξαν από την τελευταία κανονική απενεργοποίηση χάνονται. Η συσκευή τις αποθηκεύει μόνο κατά την απενεργοποίηση.
+
+# main.c:2031
+en Factory font reset
+tr Επαναφορά εργοστασιακής γραμματοσειράς
+
+# main.c:2031
+en Restore
+tr Επαναφορά
+
+# main.c:2032
+en The configuration is pointed at the factory font again, any custom font is deleted and the player reboots.\n\nSettings changed since the last normal power-off are lost.
+tr Η διαμόρφωση δείχνει ξανά την εργοστασιακή γραμματοσειρά, τυχόν προσαρμοσμένη γραμματοσειρά διαγράφεται και η συσκευή επανεκκινείται.\n\nΟι ρυθμίσεις που άλλαξαν από την τελευταία κανονική απενεργοποίηση χάνονται.
+
+# main.c:2036
+en Use this font on the player
+tr Χρήση αυτής της γραμματοσειράς στη συσκευή
+
+# main.c:2036
+en Install
+tr Εγκατάσταση
+
+# main.c:2037
+en %s, %.1f MB\nAccented Latin %d/%d, Cyrillic %d/%d, Greek %d/%d, Chinese/Japanese/Korean %d/%d.\n\nMissing letters appear empty in song titles and menus. The font goes to the data partition and the player reboots. If the player does not start with the font, the boot script restores the factory font.\n\nSettings changed since the last normal power-off are lost.
+tr %s, %.1f MB\nΛατινικά με διακριτικά %d/%d, κυριλλικά %d/%d, ελληνικά %d/%d, κινεζικά/ιαπωνικά/κορεατικά %d/%d.\n\nΤα γράμματα που λείπουν εμφανίζονται κενά στους τίτλους τραγουδιών και στα μενού. Η γραμματοσειρά πηγαίνει στο διαμέρισμα δεδομένων και η συσκευή επανεκκινείται. Αν η συσκευή δεν ξεκινήσει με τη γραμματοσειρά, το σενάριο εκκίνησης επαναφέρει την εργοστασιακή γραμματοσειρά.\n\nΟι ρυθμίσεις που άλλαξαν από την τελευταία κανονική απενεργοποίηση χάνονται.
+
+# main.c:2047
+en Write the language list
+tr Εγγραφή λίστας γλωσσών
+
+# main.c:2048
+en The player stops, the language texts are put into their places in its list, and it restarts. The first time, the factory language folders are copied on the player (about 1 MB), so that the factory list can always be put back.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Η συσκευή σταματά, τα κείμενα των γλωσσών μπαίνουν στις θέσεις τους στη λίστα της και επανεκκινείται. Την πρώτη φορά, οι εργοστασιακοί φάκελοι γλωσσών αντιγράφονται στη συσκευή (περίπου 1 MB), ώστε η εργοστασιακή λίστα να μπορεί πάντα να επανέλθει.\n\nΟι ρυθμίσεις που άλλαξαν από την τελευταία κανονική απενεργοποίηση χάνονται. Η συσκευή τις αποθηκεύει μόνο κατά την απενεργοποίηση.
+
+# main.c:2056
+en It starts in %s.
+tr Γλώσσα εκκίνησης: %s.
+
+# main.c:2059
+en Change the player's language
+tr Αλλαγή γλώσσας συσκευής
+
+# main.c:2059
+en Change and restart
+tr Αλλαγή και επανεκκίνηση
+
+# main.c:2060
+en The player stops, its menu language is set to %s, and it restarts in it.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Η συσκευή σταματά, η γλώσσα των μενού της ορίζεται σε «%s» και επανεκκινείται σε αυτήν.\n\nΟι ρυθμίσεις που άλλαξαν από την τελευταία κανονική απενεργοποίηση χάνονται. Η συσκευή τις αποθηκεύει μόνο κατά την απενεργοποίηση.
+
+# main.c:2100
+en Write only
+tr Μόνο εγγραφή
+
+# main.c:2101
+en Cancel
+tr Άκυρο
+
+# mods.c:951
+en Keep ADB in file transfer mode
+tr ADB σε λειτουργία μεταφοράς αρχείων
+
+# mods.c:952
+en File transfer (mass storage) keeps ADB on. The player then shows up with the ADB USB id 18d1:d002 in this mode too.
+tr Η μεταφορά αρχείων (μαζική αποθήκευση) διατηρεί το ADB ενεργό. Η συσκευή εμφανίζεται τότε και σε αυτή τη λειτουργία με το ADB USB id 18d1:d002.
+
+# mods.c:955
+en Keep the lock-screen picture
+tr Διατήρηση εικόνας οθόνης κλειδώματος
+
+# mods.c:956
+en A custom lock-screen picture is no longer reset to the theme default when the SD card is unmounted (around sleep).
+tr Μια προσαρμοσμένη εικόνα οθόνης κλειδώματος δεν επανέρχεται πλέον στην προεπιλογή του θέματος όταν αποπροσαρτάται η κάρτα SD (γύρω από την αναστολή).
+
+# mods.c:959
+en Recognise UTF-8 tags
+tr Αναγνώριση ετικετών UTF-8
+
+# mods.c:960
+en Tags already in UTF-8 (M4A, FLAC, ID3v2.4) are shown as they are, not converted again as old code page tags (which garbled accented letters).
+tr Οι ετικέτες που είναι ήδη σε UTF-8 (M4A, FLAC, ID3v2.4) εμφανίζονται όπως είναι και δεν μετατρέπονται ξανά ως παλιές ετικέτες κωδικοσελίδας (κάτι που αλλοίωνε τα γράμματα με διακριτικά).
+
+# mods.c:963
+en Room below the last list item
+tr Χώρος κάτω από το τελευταίο στοιχείο
+
+# mods.c:964
+en Lists scroll one empty row further, so the last item is no longer at the bottom edge of the screen. Picker wheels are unchanged.
+tr Οι λίστες κυλούν μία κενή γραμμή παραπέρα, έτσι το τελευταίο στοιχείο δεν βρίσκεται πλέον στο κάτω άκρο της οθόνης. Οι τροχοί επιλογής δεν αλλάζουν.
+
+# mods.c:967
+en Letter bar follows the finger
+tr Η μπάρα γραμμάτων ακολουθεί το δάχτυλο
+
+# mods.c:968
+en Dragging on the letter bar at the right edge of the lists jumps to the letter under the finger, not one letter per 10 px of movement.
+tr Το σύρσιμο στη μπάρα γραμμάτων στη δεξιά άκρη των λιστών πηγαίνει στο γράμμα κάτω από το δάχτυλο, όχι ένα γράμμα ανά 10 px κίνησης.
+
+# mods.c:971
+en Letter bar: highlight and slider
+tr Μπάρα γραμμάτων: επισήμανση και ρυθμιστικό
+
+# mods.c:972
+en The letters of the items on screen are highlighted on the letter bar, and a green slider at the edge shows the position and size of the view in the list.
+tr Τα γράμματα των στοιχείων της οθόνης επισημαίνονται στη μπάρα γραμμάτων και ένα πράσινο ρυθμιστικό στην άκρη δείχνει τη θέση και το μέγεθος της προβολής μέσα στη λίστα.
+
+# mods.c:975
+en Letters for folders
+tr Γράμματα για φακέλους
+
+# mods.c:976
+en In the file browser, folders use their first letter for the letter bar and its big letter, instead of always '#'.
+tr Στα «Αρχεία» οι φάκελοι χρησιμοποιούν το πρώτο τους γράμμα για τη μπάρα γραμμάτων και το μεγάλο γράμμα της, αντί για πάντα «#».
+
+# mods.c:979
+en SD card: wait and retry longer
+tr Κάρτα SD: μεγαλύτερη αναμονή και επαναλήψεις
+
+# mods.c:980
+en After a card insert the player waits 1 s instead of 0.2 s, and after waking it retries the mount for about 3 s instead of 0.25 s.
+tr Μετά την τοποθέτηση κάρτας η συσκευή περιμένει 1 s αντί για 0,2 s και μετά την αφύπνιση επαναλαμβάνει την προσάρτηση για περίπου 3 s αντί για 0,25 s.
+
+# mods.c:983
+en Resume: read the saved song once
+tr Συνέχιση: το αποθηκευμένο τραγούδι διαβάζεται μία φορά
+
+# mods.c:984
+en The resume point is deleted right after it is read at power-on, so a song that hangs on resume cannot hang every start. A normal power-off saves a new one.
+tr Το σημείο συνέχισης διαγράφεται αμέσως μόλις διαβαστεί κατά την ενεργοποίηση, ώστε ένα τραγούδι που κολλάει στη συνέχιση να μην μπορεί να κολλήσει κάθε εκκίνηση. Μια κανονική απενεργοποίηση αποθηκεύει νέο.
+
+# mods.c:987
+en Seek: stop waiting after 10 s
+tr Μετάβαση: τέλος αναμονής μετά από 10 s
+
+# mods.c:988
+en A seek (resume position or seek bar) waited forever for the decoder; now it gives up after 10 s, so a file whose seek never ends cannot freeze playback.
+tr Μια μετάβαση (θέση συνέχισης ή μπάρα προόδου) περίμενε τον αποκωδικοποιητή για πάντα· τώρα σταματά μετά από 10 s, ώστε ένα αρχείο του οποίου η μετάβαση δεν τελειώνει ποτέ να μην μπορεί να παγώσει την αναπαραγωγή.
+
+# mods.c:991
+en Stop after 5 unplayable files
+tr Διακοπή μετά από 5 μη αναπαραγώγιμα αρχεία
+
+# mods.c:992
+en Five unplayable files in a row stop playback also while the play screen is open; before, it kept skipping through the whole list.
+tr Πέντε διαδοχικά μη αναπαραγώγιμα αρχεία σταματούν την αναπαραγωγή και όταν είναι ανοιχτή η οθόνη αναπαραγωγής· πριν, η συσκευή συνέχιζε να προσπερνά όλη τη λίστα.
+
+# mods.c:995
+en USB during a scan: no endless wait
+tr USB κατά τη σάρωση: όχι ατελείωτη αναμονή
+
+# mods.c:996
+en Plugging in USB while the library is scanned can no longer freeze the player: the wait for the scanner checks every second whether the scan has ended.
+tr Η σύνδεση USB ενώ σαρώνεται η βιβλιοθήκη δεν μπορεί πλέον να παγώσει τη συσκευή: η αναμονή για τη σάρωση ελέγχει κάθε δευτερόλεπτο αν η σάρωση έχει τελειώσει.
+
+# mods.c:999
+en Touch turns the screen on
+tr Η αφή ανάβει την οθόνη
+
+# mods.c:1000
+en Screen off while playing: a touch turns it on like the power key (not from deep sleep); the rest of that swipe is ignored, so it cannot change the volume or the song.
+tr Οθόνη σβηστή κατά την αναπαραγωγή: μια αφή την ανάβει όπως το πλήκτρο λειτουργίας (όχι από βαθιά αναστολή)· το υπόλοιπο αυτού του συρσίματος αγνοείται, ώστε να μην μπορεί να αλλάξει την ένταση ή το τραγούδι.
+
+# mods.c:1003
+en Tap to cancel a library update
+tr Ακύρωση ενημέρωσης βιβλιοθήκης με πάτημα
+
+# mods.c:1004
+en While the media library is updated, a tap on the 'Updating' box stops the update; the songs found so far are kept, and 'Update now' scans again.
+tr Ενώ ενημερώνεται η βιβλιοθήκη πολυμέσων, ένα πάτημα στο πλαίσιο «Ενημέρωση βιβλιοθήκης…» σταματά την ενημέρωση· τα τραγούδια που βρέθηκαν μέχρι τότε διατηρούνται και η «Ενημέρωση τώρα» σαρώνει ξανά.
+
+# mods.c:1007
+en Custom EQ: no fixed 12 dB cut
+tr EQ «Προσαρμογή»: χωρίς σταθερή μείωση 12 dB
+
+# mods.c:1008
+en A Custom EQ lowered the sound by 12 dB even with flat bands; now it lowers it only by the largest boost, so a curve without boosts keeps the full level and boosts still cannot clip.
+tr Το EQ «Προσαρμογή» χαμήλωνε τον ήχο κατά 12 dB ακόμη και με επίπεδες ζώνες· τώρα τον χαμηλώνει μόνο κατά τη μεγαλύτερη ενίσχυση, ώστε μια καμπύλη χωρίς ενισχύσεις να κρατά την πλήρη στάθμη και οι ενισχύσεις να μην μπορούν και πάλι να προκαλέσουν ψαλιδισμό.
+
+# mods.c:1010
+en Gapless: no pause between tracks
+tr «Χωρίς κενά»: καμία παύση μεταξύ κομματιών
+
+# mods.c:1011
+en With Gapless on (Play settings), the next track starts right after the last sample of the current one when both have the same format (another sample rate starts the normal way, with the DAC set up for it), and no track loses its last moment. Also from the last entry of a cue sheet to the next file, and MP3 (LAME/Xing header) and AAC M4A files (iTunSMPB or edit list) lose the encoder's silence at their start and end. A sample-rate change and DSD still pause briefly.
+tr Με ενεργό το «Χωρίς κενά» (ρυθμίσεις «Αναπαραγωγή»), το επόμενο κομμάτι ξεκινά αμέσως μετά το τελευταίο δείγμα του τρέχοντος όταν και τα δύο έχουν την ίδια μορφή (με άλλον ρυθμό δειγματοληψίας ξεκινά με τον κανονικό τρόπο, με το DAC ρυθμισμένο γι' αυτόν) και κανένα κομμάτι δεν χάνει την τελευταία του στιγμή. Το ίδιο ισχύει από την τελευταία εγγραφή ενός cue sheet στο επόμενο αρχείο, ενώ τα αρχεία MP3 (κεφαλίδα LAME/Xing) και AAC M4A (iTunSMPB ή edit list) χάνουν τη σιωπή του κωδικοποιητή στην αρχή και στο τέλος τους. Η αλλαγή ρυθμού δειγματοληψίας και το DSD εξακολουθούν να κάνουν μια σύντομη παύση.
+
+# mods.c:1013
+en Cue sheets: every EAC layout
+tr Cue sheet: κάθε διάταξη του EAC
+
+# mods.c:1014
+en Cue sheets with one file per track (EAC 'Multiple WAV Files With Gaps (Noncompliant)', 'With Corrected Gaps', 'With Left Out Gaps') play as their tracks, like 'Single WAV File' sheets. A file named with another extension (.wav for .flac) is found too. Files a sheet covers are not played twice; a sheet with a missing file is ignored and its files play as plain files.
+tr Τα cue sheet με ένα αρχείο ανά κομμάτι (EAC «Multiple WAV Files With Gaps (Noncompliant)», «With Corrected Gaps», «With Left Out Gaps») παίζουν ως κομμάτια τους, όπως τα cue sheet «Single WAV File». Βρίσκεται και αρχείο που αναφέρεται με άλλη επέκταση (.wav για .flac). Τα αρχεία που καλύπτει ένα cue sheet δεν παίζουν δύο φορές· ένα cue sheet με αρχείο που λείπει αγνοείται και τα αρχεία του παίζουν ως απλά αρχεία.
+
+# mods.c:1016
+en Cue sheets as folders
+tr Cue sheet ως φάκελοι
+
+# mods.c:1017
+en In the file browser a cue sheet is one folder row beside the audio files, instead of its tracks at the end of the list. Tapping it lists its tracks, and a track plays on through the sheet only; tapping an audio file plays the folder's files as they are, so nothing plays twice. Marked sheet rows add their tracks to favourites and play lists.
+tr Στα «Αρχεία» ένα cue sheet είναι μία γραμμή φακέλου δίπλα στα αρχεία ήχου, αντί για τα κομμάτια του στο τέλος της λίστας. Ένα πάτημα πάνω του εμφανίζει τα κομμάτια του και ένα κομμάτι συνεχίζει να παίζει μόνο μέσα στο cue sheet· ένα πάτημα σε αρχείο ήχου παίζει τα αρχεία του φακέλου όπως είναι, ώστε τίποτα να μην παίζει δύο φορές. Οι επιλεγμένες γραμμές cue sheet προσθέτουν τα κομμάτια τους στα αγαπημένα και στις λίστες αναπαραγωγής.
+
+# mods.c:1019
+en Save every setting without a power-off
+tr Αποθήκευση κάθε ρύθμισης χωρίς απενεργοποίηση
+
+# mods.c:1020
+en Changed settings (play and system settings, volume, play mode, Bluetooth) are saved 5 to 10 seconds after the last change, so a restart or a flat battery does not lose them; before, many were saved only when leaving the menu or at a normal power-off. Auto update (media library) is saved at the tap.
+tr Οι ρυθμίσεις που αλλάζουν (ρυθμίσεις αναπαραγωγής και συστήματος, ένταση, λειτουργία αναπαραγωγής, Bluetooth) αποθηκεύονται 5 έως 10 δευτερόλεπτα μετά την τελευταία αλλαγή, ώστε μια επανεκκίνηση ή μια άδεια μπαταρία να μην τις χάνει· πριν, πολλές αποθηκεύονταν μόνο κατά την έξοδο από το μενού ή σε κανονική απενεργοποίηση. Η «Αυτόματη ενημέρωση» (βιβλιοθήκη) αποθηκεύεται με το πάτημα.
+
+# mods.c:1022
+en Track numbers in cue sheets
+tr Αριθμοί κομματιών στα cue sheet
+
+# mods.c:1023
+en The file browser shows each cue sheet track with its track number before the title ("01 Title"). Only the list row changes, not the title on the Now Playing screen.
+tr Τα «Αρχεία» δείχνουν κάθε κομμάτι cue sheet με τον αριθμό του πριν από τον τίτλο («01 Τίτλος»). Αλλάζει μόνο η γραμμή της λίστας, όχι ο τίτλος στην οθόνη «Τώρα παίζει».
+
+# mods.c:1025
+en No delete on the player
+tr Χωρίς διαγραφή στη συσκευή
+
+# mods.c:1026
+en The player cannot delete files: the Delete buttons of the file browser, M3U lists and the Now Playing screen are gone. Removing songs from favourites, play lists and the library, and formatting the card in Settings, still work.
+tr Η συσκευή δεν μπορεί να διαγράψει αρχεία: τα κουμπιά «Διαγραφή» στα «Αρχεία», στις λίστες M3U και στην οθόνη «Τώρα παίζει» αφαιρέθηκαν. Η αφαίρεση τραγουδιών από τα αγαπημένα, τις λίστες αναπαραγωγής και τη βιβλιοθήκη, καθώς και η μορφοποίηση της κάρτας στις «Ρυθμίσεις», εξακολουθούν να λειτουργούν.
+
+# mods.c:1028
+en Taps at the bottom edge
+tr Πατήματα στο κάτω άκρο
+
+# mods.c:1029
+en A touch in the bottom 17 pixels of the screen started the 'swipe up to Home' and never reached a button, so the buttons of the bulk management bar took many taps. Now every tap there reaches its button, and a swipe up from the bottom edge still goes Home.
+tr Μια αφή στα κάτω 17 pixel της οθόνης ξεκινούσε το «σύρσιμο προς τα πάνω για την αρχική οθόνη» και δεν έφτανε ποτέ σε κουμπί, οπότε τα κουμπιά της μπάρας μαζικής διαχείρισης χρειάζονταν πολλά πατήματα. Τώρα κάθε πάτημα εκεί φτάνει στο κουμπί του και το σύρσιμο προς τα πάνω από το κάτω άκρο εξακολουθεί να οδηγεί στην αρχική οθόνη.
+
+# mods.c:1031
+en No swipe up to Home
+tr Χωρίς σύρσιμο προς τα πάνω για αρχική οθόνη
+
+# mods.c:1032
+en Swiping up from the bottom edge of the screen no longer goes to the Home screen (the Now Playing screen keeps its own swipes). Without B12 this also lets every tap at the bottom edge reach its button.
+tr Το σύρσιμο προς τα πάνω από το κάτω άκρο της οθόνης δεν οδηγεί πλέον στην αρχική οθόνη (η οθόνη «Τώρα παίζει» κρατά τις δικές της κινήσεις). Χωρίς το B12 αυτό επιτρέπει επίσης σε κάθε πάτημα στο κάτω άκρο να φτάσει στο κουμπί του.
+
+# mods.c:1034
+en Player log: written at once, kept
+tr Αρχείο καταγραφής συσκευής: άμεση εγγραφή, διατήρηση
+
+# mods.c:1035
+en The player's log (/data/userfs/app.log) reaches the file within 5 seconds instead of in 4 KB chunks, and when it passes 1 MB it is renamed to app.log.1 instead of deleted, so the last megabyte before it is kept.
+tr Το αρχείο καταγραφής της συσκευής (/data/userfs/app.log) γράφεται στο αρχείο μέσα σε 5 δευτερόλεπτα αντί για κομμάτια των 4 KB και, όταν ξεπεράσει το 1 MB, μετονομάζεται σε app.log.1 αντί να διαγραφεί, ώστε να διατηρείται το τελευταίο megabyte πριν από αυτό.
+
+# mods.c:1037
+en Say when a cover is too large
+tr Ένδειξη όταν ένα εξώφυλλο είναι πολύ μεγάλο
+
+# mods.c:1038
+en The player skips a cover embedded in an M4A file when it is larger than 1.5 MB, and showed the default cover (or nothing better, when the folder's picture is too large to load) as if the song had none. Now it shows a picture that says 'Embedded cover too large'.
+tr Η συσκευή παραλείπει ένα εξώφυλλο ενσωματωμένο σε αρχείο M4A όταν είναι μεγαλύτερο από 1,5 MB και έδειχνε το προεπιλεγμένο εξώφυλλο (ή τίποτα καλύτερο, όταν η εικόνα του φακέλου είναι πολύ μεγάλη για φόρτωση) σαν να μην είχε εξώφυλλο το τραγούδι. Τώρα δείχνει μια εικόνα που γράφει «Embedded cover too large».
+
+# mods.c:1040
+en Keep the clock at a restart
+tr Διατήρηση ρολογιού στην επανεκκίνηση
+
+# mods.c:1041
+en During every restart or power-off FiiO's start script launches the player again; when it no longer finds its settings it set the clock to 2020-01-01, so the time was sometimes lost. Now the clock is kept.
+tr Σε κάθε επανεκκίνηση ή απενεργοποίηση το σενάριο εκκίνησης της FiiO ξεκινά ξανά το πρόγραμμα αναπαραγωγής· όταν αυτό δεν έβρισκε πια τις ρυθμίσεις του, έθετε το ρολόι στο 2020-01-01, οπότε η ώρα χανόταν μερικές φορές. Τώρα το ρολόι διατηρείται.
+
+# mods.c:1043
+en Bitrate in Track Info
+tr Ρυθμός bit στις «Πληροφορίες κομματιού»
+
+# mods.c:1044
+en Track Info shows the average bitrate next to the file size ("26.3MB  1411kbps"): file size by duration, so embedded pictures count too. A cue sheet track keeps only the size.
+tr Οι «Πληροφορίες κομματιού» δείχνουν τον μέσο ρυθμό bit δίπλα στο μέγεθος του αρχείου («26.3MB  1411kbps»): μέγεθος αρχείου διά διάρκεια, οπότε μετρούν και οι ενσωματωμένες εικόνες. Ένα κομμάτι cue sheet κρατά μόνο το μέγεθος.
+
+# mods.c:1046
+en Cover pictures: cover, folder, front first
+tr Εξώφυλλα: πρώτα cover, folder, front
+
+# mods.c:1047
+en When a song has no embedded cover, the player looked for folder and cover pictures by a name that never matched, and showed whichever picture of the folder came first. Now a picture named folder, cover or front (any case, JPG, PNG or BMP) is preferred, after one named like the song.
+tr Όταν ένα τραγούδι δεν έχει ενσωματωμένο εξώφυλλο, η συσκευή αναζητούσε εικόνες folder και cover με ένα όνομα που δεν ταίριαζε ποτέ και έδειχνε όποια εικόνα του φακέλου ερχόταν πρώτη. Τώρα προτιμάται μια εικόνα με όνομα folder, cover ή front (με οποιαδήποτε πεζά/κεφαλαία, JPG, PNG ή BMP), μετά από μία με το ίδιο όνομα με το τραγούδι.
+
+# mods.c:1049
+en ReplayGain
+tr ReplayGain
+
+# mods.c:1050
+en Plays every song at the level its ReplayGain tags ask for. The player reads such tags but never used them and has no setting for it; this adds a "ReplayGain" row at the end of Play settings: OFF (the start value), Album or Track. Works with the EQ and on every output; DSD is never changed.
+tr Παίζει κάθε τραγούδι στη στάθμη που ζητούν οι ετικέτες ReplayGain του. Η συσκευή διαβάζει τέτοιες ετικέτες αλλά δεν τις χρησιμοποιούσε ποτέ και δεν έχει ρύθμιση γι' αυτό· αυτή η λειτουργία προσθέτει μια γραμμή «ReplayGain» στο τέλος των ρυθμίσεων «Αναπαραγωγή»: ΑΝΕΝΕΡΓΟ (η αρχική τιμή), Άλμπουμ ή Κομμάτι. Λειτουργεί με το EQ και σε κάθε έξοδο· το DSD δεν αλλάζει ποτέ.
+
+# mods.c:1052
+en Shuffle: no skipped songs
+tr Τυχαία σειρά: κανένα τραγούδι δεν παραλείπεται
+
+# mods.c:1053
+en In shuffle play with Gapless on, every gapless track change skipped a song of the shuffled order, and Previous on the first song made it play twice. Now every song of a round plays once, in order; the first song of a new round starts the normal way.
+tr Στην αναπαραγωγή «Τυχαία σειρά» με ενεργό το «Χωρίς κενά», κάθε αλλαγή κομματιού χωρίς κενό παρέλειπε ένα τραγούδι της ανακατεμένης σειράς και το «Προηγούμενο» στο πρώτο τραγούδι το έπαιζε δύο φορές. Τώρα κάθε τραγούδι ενός γύρου παίζει μία φορά, με τη σειρά· το πρώτο τραγούδι ενός νέου γύρου ξεκινά με τον κανονικό τρόπο.
+
+# mods.c:1055
+en Seek: the right place in MP3 and FLAC
+tr Μετάβαση: η σωστή θέση σε MP3 και FLAC
+
+# mods.c:1056
+en Seeking in an MP3 with a LAME/Xing header, or in a FLAC with a picture, landed too early (by almost a minute with a large cover, or inside the picture), so the clock ran past the end of the song. Now the seek lands where the bar says.
+tr Η μετάβαση σε MP3 με κεφαλίδα LAME/Xing ή σε FLAC με εικόνα έπεφτε πολύ νωρίς (σχεδόν ένα λεπτό με μεγάλο εξώφυλλο ή μέσα στην εικόνα), οπότε το ρολόι έτρεχε πέρα από το τέλος του τραγουδιού. Τώρα η μετάβαση πέφτει εκεί που δείχνει η μπάρα.
+
+# mods.c:1058
+en Seek: no click in MP3
+tr Μετάβαση: χωρίς κλικ σε MP3
+
+# mods.c:1059
+en After every seek in an MP3 the decoder made its first one or two frames from missing data, a burst of noise up to full volume. Now these frames are silent and the music fades in within 6 ms.
+tr Μετά από κάθε μετάβαση σε MP3 ο αποκωδικοποιητής έφτιαχνε τα πρώτα ένα ή δύο πλαίσιά του από δεδομένα που έλειπαν, ένα ξέσπασμα θορύβου έως και σε πλήρη ένταση. Τώρα αυτά τα πλαίσια είναι σιωπηλά και η μουσική ανεβαίνει σταδιακά μέσα σε 6 ms.
+
+# mods.c:1061
+en Covers: fast, never the old one
+tr Εξώφυλλα: γρήγορα, ποτέ το παλιό
+
+# mods.c:1062
+en After a track change the previous cover stayed on screen while the new one was decoded at full size. Now JPEG covers are decoded at a reduced size (2-10 times faster), the cover area turns black at once while a new cover loads (the default cover at once when there is none), a track from the same folder with the same picture keeps the cover on screen, and a track change stops a slow load at once.
+tr Μετά από αλλαγή κομματιού το προηγούμενο εξώφυλλο έμενε στην οθόνη όσο το νέο αποκωδικοποιούνταν σε πλήρες μέγεθος. Τώρα τα εξώφυλλα JPEG αποκωδικοποιούνται σε μειωμένο μέγεθος (2-10 φορές γρηγορότερα), η περιοχή του εξωφύλλου γίνεται αμέσως μαύρη όσο φορτώνει νέο εξώφυλλο (αμέσως το προεπιλεγμένο όταν δεν υπάρχει), ένα κομμάτι από τον ίδιο φάκελο με την ίδια εικόνα κρατά το εξώφυλλο στην οθόνη και η αλλαγή κομματιού σταματά αμέσως μια αργή φόρτωση.
+
+# mods.c:1064
+en Settings: Lock screen row
+tr «Ρυθμίσεις»: γραμμή «Κλείδωμα οθόνης»
+
+# mods.c:1065
+en A fourth row in the Settings menu, under System settings, goes to the lock screen at once (as the power key does with Lockscreen clock on).
+tr Μια τέταρτη γραμμή στο μενού «Ρυθμίσεις», κάτω από το «Σύστημα», οδηγεί αμέσως στην οθόνη κλειδώματος (όπως το πλήκτρο λειτουργίας με ενεργό το «Ρολόι οθόνης κλειδώματος»).
+
+# mods.c:1067
+en Resume paused
+tr Συνέχιση σε παύση
+
+# mods.c:1068
+en After a restart, with Resume mode (Play settings) on Song or Position, the interrupted song comes back at its place but paused: nothing plays until the play key.
+tr Μετά από επανεκκίνηση, με τη «Συνέχιση» (ρυθμίσεις «Αναπαραγωγή») σε «Τραγούδι» ή «Θέση», το τραγούδι που διακόπηκε επιστρέφει στη θέση του αλλά σε παύση: τίποτα δεν παίζει μέχρι το πλήκτρο αναπαραγωγής.
+
+# mods.c:1070
+en Wake to Now Playing
+tr Αφύπνιση στο «Τώρα παίζει»
+
+# mods.c:1071
+en While music plays, the screen comes back on Now Playing after the power key or the screen timeout turned it off (after the unlock swipe when the lock screen is on). Paused or stopped: as before.
+tr Όσο παίζει μουσική, η οθόνη που έσβησε με το πλήκτρο λειτουργίας ή με το χρονικό όριο οθόνης επανέρχεται στο «Τώρα παίζει» (μετά το σύρσιμο ξεκλειδώματος, όταν το κλείδωμα οθόνης είναι ενεργό). Σε παύση ή διακοπή: όπως πριν.
+
+# mods.c:1087
+en Tap: most views
+tr Πάτημα: οι περισσότερες προβολές
+
+# mods.c:1087
+en List rows, icons, text, sliders: most movement still a tap.
+tr Γραμμές λιστών, εικονίδια, κείμενο, ρυθμιστικά: η μέγιστη κίνηση που μετρά ακόμη ως πάτημα.
+
+# mods.c:1088
+en Tap: settings, buttons
+tr Πάτημα: ρυθμίσεις, κουμπιά
+
+# mods.c:1088
+en Settings rows and buttons: most movement still a tap.
+tr Γραμμές ρυθμίσεων και κουμπιά: η μέγιστη κίνηση που μετρά ακόμη ως πάτημα.
+
+# mods.c:1089
+en List scroll start
+tr Έναρξη κύλισης λίστας
+
+# mods.c:1089
+en Scrolls when up/down movement beats sideways by this much.
+tr Κυλά όταν η κίνηση πάνω/κάτω ξεπερνά την πλάγια κατά τόσο.
+
+# mods.c:1090
+en Tap: file browser rows
+tr Πάτημα: γραμμές «Αρχεία»
+
+# mods.c:1090
+en File browser rows, scrolling titles, pictures, e-book: finger speed at release still a tap (0 = only a perfectly still finger).
+tr Γραμμές «Αρχεία», κυλιόμενοι τίτλοι, εικόνες, e-book: η ταχύτητα του δαχτύλου στο άφημα που μετρά ακόμη ως πάτημα (0 = μόνο εντελώς ακίνητο δάχτυλο).
+
+# mods.c:1215
+en (empty)
+tr (κενό)
+
+# mods.c:1215
+en Library
+tr Κατηγορίες
+
+# mods.c:1215
+en Now playing
+tr Τώρα παίζει
+
+# mods.c:1215
+en File browser
+tr Αρχεία
+
+# mods.c:1215
+en Recorder
+tr Εγγραφή
+
+# mods.c:1215
+en Settings
+tr Ρυθμίσεις
+
+# mods.c:1215
+en E-book
+tr E-book
+
+# mods.c:1215
+en Calculator
+tr Αριθμομηχανή
+
+# mods.c:1215
+en Gallery
+tr Συλλογή
+
+# mods.c:2015
+en Now Playing: title, artist, album
+tr «Τώρα παίζει»: τίτλος, καλλιτέχνης, άλμπουμ
+
+# mods.c:2015
+en The title and the artist above the cover, the album under it; the screen also gets a 12 px margin at both edges.
+tr Ο τίτλος και ο καλλιτέχνης πάνω από το εξώφυλλο, το άλμπουμ από κάτω· η οθόνη παίρνει επίσης περιθώριο 12 px και στις δύο άκρες.
+
+# mods.c:2017
+en Track Info: title, artist, album, genre
+tr «Πληροφορίες κομματιού»: τίτλος, καλλιτέχνης, άλμπουμ, είδος
+
+# mods.c:2017
+en The rows of the Track Info screen (from the Now Playing menu).
+tr Οι γραμμές της οθόνης «Πληροφορίες κομματιού» (από το μενού της οθόνης «Τώρα παίζει»).
+
+# mods.c:2019
+en File browser: file and folder names
+tr «Αρχεία»: ονόματα αρχείων και φακέλων
+
+# mods.c:2019
+en The names in the file browser rows.
+tr Τα ονόματα στις γραμμές των «Αρχείων».
+
+# mods.c:2020
+en Everywhere else
+tr Οπουδήποτε αλλού
+
+# mods.c:2020
+en Every other single-line text field: menus, settings, picture and e-book titles.
+tr Κάθε άλλο πεδίο κειμένου μίας γραμμής: μενού, ρυθμίσεις, τίτλοι εικόνων και ηλεκτρονικών βιβλίων.

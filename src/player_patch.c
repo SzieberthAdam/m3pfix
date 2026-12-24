@@ -9,6 +9,8 @@
 #include "md5.h"
 #include "player_patch.h"
 #include "resources.h"
+#include "i18n.h"
+#include "language.h"
 
 #define ADB_SCRIPT "/etc/init.d/S89m3pfix_adb"
 /* the same script under the name used before m3pfix got its name; replaced on install */
@@ -158,17 +160,58 @@ static void player_md5_masked(char out[33])
 }
 
 /* Read the code patch, the mods and the home order out of g_player; false on unknown bytes. */
+static void read_customs(PlayerState *st);
+
+/* g_player with the Slider block's words as F9 and F24 write them (mod_state and marquee_read know those); free it */
+static unsigned char *player_normalized(void)
+{
+    unsigned char *n = malloc(g_player_len);
+    memcpy(n, g_player, g_player_len);
+    slider_normalize(n);
+    return n;
+}
+
 static bool state_from_image(PlayerState *st)
 {
     const unsigned char *code = g_player + CODE_FILE_OFFSET;
     if (memcmp(code, CODE_ORIG, CODE_BYTES) != 0 && memcmp(code, CODE_NEW, CODE_BYTES) != 0) return false;
     st->code_patched = memcmp(code, CODE_NEW, CODE_BYTES) == 0;
+    int sl = slider_read(g_player);
+    if (sl < 0) return false;
+    unsigned char *norm = player_normalized();
     for (int m = 0; m < MOD_COUNT; m++) {
-        int s = mod_state(g_player, m);
-        if (s < 0) return false;
-        st->mod_on[m] = s == 1;
+        int s = mod_state(norm, m);
+        if (s < 0) { free(norm); return false; }
+        st->mod_on[m] = s >= 1;
+        st->mod_old[m] = s == 2;
     }
-    return home_read(g_player, st->home_order) && touch_read(g_player, st->touch);
+    /* the presets' curves come from the program; their names and Custom 1-3 are read apart (they stay) */
+    EqSet keep = st->eq;
+    eq_factory(&st->eq);
+    if (st->eq_names_known)
+        for (int p = 0; p < EQ_PRESETS; p++) {
+            memcpy(st->eq.preset[p].key, keep.preset[p].key, sizeof keep.preset[p].key);
+            memcpy(st->eq.preset[p].name, keep.preset[p].name, sizeof keep.preset[p].name);
+        }
+    memcpy(st->eq.custom, keep.custom, sizeof keep.custom);
+    eq_read(g_player, &st->eq);
+    bool f9 = st->mod_on[MOD_BARMARKS];
+    st->barhl_off = f9 && (sl & SL_NOHL);
+    st->bar_off = f9 && (sl & SL_NOBAR);
+    st->slider_off = f9 && (sl & SL_NOSLIDER);
+    st->slider_old = f9 && (sl & SL_OLD);
+    st->marquee = marquee_read(norm);
+    free(norm);
+    st->marquee_old = st->marquee >= 0 && (st->marquee & MARQUEE_OLD);
+    if (st->marquee >= 0) st->marquee &= MARQUEE_ALL;
+    bool hold_old;
+    st->hold = hold_read(g_player, &hold_old);
+    st->slider_old |= hold_old;
+    if (st->hold > 0 && !f9) st->hold = -1;
+    int scroff = scroff_read(g_player, st->scroff);
+    st->scroff_old = scroff == 2;
+    return home_read(g_player, st->home_order) && touch_read(g_player, st->touch) && st->marquee >= 0 &&
+           dt_read(g_player, &st->dt) && (st->lockui = lockui_read(g_player)) >= 0 && scroff >= 0 && st->hold >= 0;
 }
 
 void pp_wanted_from_state(const PlayerState *st, PatchWanted *w)
@@ -177,6 +220,15 @@ void pp_wanted_from_state(const PlayerState *st, PatchWanted *w)
     memcpy(w->mod_on, st->mod_on, sizeof w->mod_on);
     memcpy(w->home_order, st->home_order, sizeof w->home_order);
     memcpy(w->touch, st->touch, sizeof w->touch);
+    w->marquee = st->marquee;
+    w->dt = st->dt;
+    w->lockui = st->lockui;
+    w->barhl_off = st->barhl_off;
+    w->bar_off = st->bar_off;
+    w->slider_off = st->slider_off;
+    w->hold = st->hold;
+    memcpy(w->scroff, st->scroff, sizeof w->scroff);
+    w->eq = st->eq;
 }
 
 bool pp_connect(PlayerState *st, LogFn log)
@@ -195,6 +247,7 @@ bool pp_connect(PlayerState *st, LogFn log)
     }
     if (!strstr(out, "uid=0")) { logf_(log, "ERROR: the ADB shell is not root: %s", out); return false; }
     st->connected = true;
+    st->firmware_unknown = false;
     logf_(log, "Device connected (%s), root shell OK.", dev_backend_name());
     pp_read_clock(st);
     if (dev_shell("test -f " ADB_SCRIPT " && echo PERM",
@@ -225,8 +278,29 @@ bool pp_connect(PlayerState *st, LogFn log)
         return false;
     }
     player_md5_masked(masked);
-    if (strcmp(masked, PLAYER_MD5_MASKED) != 0 || !state_from_image(st)) {
+    if (strcmp(masked, PLAYER_MD5_MASKED) != 0) {
         logf_(log, "ERROR: the player program is not the known FW1.1.1 build (md5 %s). Nothing will be changed.", full);
+        st->firmware_unknown = true;
+        return false;
+    }
+    if (!state_from_image(st)) {
+        /* the FW1.1.1 build, but a change m3pfix wrote is in a form this m3pfix does not know */
+        unsigned char o[HOME_SLOTS];
+        int t[TOUCH_COUNT];
+        DtFormat d;
+        unsigned char *norm = player_normalized();
+        bool hold_old;
+        const char *what = slider_read(g_player) < 0 || hold_read(g_player, &hold_old) < 0 ? "letter bar and slider (F9)"
+                         : !home_read(g_player, o) ? "home screen order (F3, F26)" : !touch_read(g_player, t) ? "touch limits"
+                         : marquee_read(norm) < 0 ? "scrolling text (F24)" : !dt_read(g_player, &d) ? "date and time (F25)"
+                         : lockui_read(g_player) < 0 ? "lock screen (F27)"
+                         : scroff_read(g_player, t) < 0 ? "screen-off time (F30)" : "a switch";
+        for (int m = 0; m < MOD_COUNT && !strcmp(what, "a switch"); m++)
+            if (mod_state(norm, m) < 0) what = MODS[m].id;
+        free(norm);
+        logf_(log, "ERROR: the player program is FW1.1.1, but its %s is in a form this m3pfix does not know (md5 %s). "
+                   "Nothing will be changed.", what, full);
+        st->firmware_unknown = true;
         return false;
     }
     st->firmware_ok = true;
@@ -240,11 +314,21 @@ bool pp_connect(PlayerState *st, LogFn log)
     logf_(log, "Firmware FW1.1.1 recognised; code page table is %s.", st->table_factory ? "the factory one" : "modified");
     for (int m = 0; m < MOD_COUNT; m++)
         logf_(log, "%s, %s: %s.", MODS[m].id, MODS[m].title,
-              st->mod_on[m] ? "ON" : "off");
+              st->mod_old[m] ? "ON, an older version (the next write updates it)" : st->mod_on[m] ? "ON" : "off");
     logf_(log, "Home screen order: %s.", home_is_factory(st->home_order) ? "factory" : "changed");
     logf_(log, "Touch limits: tap %d px, buttons %d px, list scroll %d px, file browser rows %d (%s).", st->touch[TOUCH_TAP],
           st->touch[TOUCH_BUTTON], st->touch[TOUCH_LIST], st->touch[TOUCH_FLING],
           touch_is_factory(st->touch) ? "factory" : "changed");
+    logf_(log, "F24 scrolling texts: %s%s%s%s%s.", st->marquee ? "" : "off",
+          st->marquee & MARQUEE_NOWPLAYING ? " Now Playing" : "", st->marquee & MARQUEE_SONGINFO ? " Song info" : "",
+          st->marquee & MARQUEE_FILES ? " file browser" : "", st->marquee & MARQUEE_OTHER ? " everywhere else" : "");
+    read_customs(st);
+    {
+        EqSet f;
+        eq_factory(&f);
+        logf_(log, "EQ presets: %s; Custom 1-3: %s.", eq_curves_equal(&st->eq, &f) ? "factory" : "changed",
+              eq_customs_equal(&st->eq, &f) ? "flat" : "set");
+    }
 
     char dir[MAX_PATH];
     pp_data_dir(dir, sizeof dir, "backups");
@@ -333,36 +417,106 @@ static void append_writes(char *buf, size_t size, const char *blob, const Region
 #define COVER_NOTE_PATH "/usr/project/res/m3pfix_cover_too_large.png"
 #define COVER_NOTE_RES "m3pfix-cover-too-large.png"
 
-static bool sync_cover_note(bool on, LogFn log)
+/* A picture of m3pfix's on the player: put it there (unless the same file is there) when on, remove it when off. */
+static bool sync_res_file(bool on, const char *path, const char *res, const char *what, LogFn log)
 {
-    char err[512], out[1024], cmd[1024], h[33];
+    char err[512], out[1024], cmd[1400], h[33];
     int rc;
     if (!on) {
-        if (!dev_shell("[ -e " COVER_NOTE_PATH " ] && rm -f " COVER_NOTE_PATH " && sync && echo REMOVED; true",
-                       out, sizeof out, &rc, err, sizeof err)) { logf_(log, "WARNING: %s", err); return true; }
-        if (strstr(out, "REMOVED")) log("B15's placeholder cover removed from the player.");
+        snprintf(cmd, sizeof cmd, "[ -e %s ] && rm -f %s && sync && echo REMOVED; true", path, path);
+        if (!dev_shell(cmd, out, sizeof out, &rc, err, sizeof err)) { logf_(log, "WARNING: %s", err); return true; }
+        if (strstr(out, "REMOVED")) logf_(log, "%s removed from the player.", what);
         return true;
     }
     size_t n = 0;
-    unsigned char *png = res_load(COVER_NOTE_RES, &n, NULL);
-    if (!png) { log("ERROR: the placeholder cover " COVER_NOTE_RES " is missing from m3pfix (nothing was written)."); return false; }
+    unsigned char *png = res_load(res, &n, NULL);
+    if (!png) { logf_(log, "ERROR: %s (%s) is missing from m3pfix (nothing was written).", what, res); return false; }
     md5_hex(png, n, h);
-    snprintf(cmd, sizeof cmd, "[ \"$(md5sum " COVER_NOTE_PATH " 2>/dev/null | cut -d' ' -f1)\" = %s ] && echo SAME", h);
+    snprintf(cmd, sizeof cmd, "[ \"$(md5sum %s 2>/dev/null | cut -d' ' -f1)\" = %s ] && echo SAME", path, h);
     if (dev_shell(cmd, out, sizeof out, &rc, err, sizeof err) && strstr(out, "SAME")) { free(png); return true; }
-    bool pushed = dev_push(png, n, "/tmp/m3pfix_cover.png", err, sizeof err);
+    bool pushed = dev_push(png, n, "/tmp/m3pfix_res.png", err, sizeof err);
     free(png);
     if (!pushed) { logf_(log, "ERROR: %s (nothing was written)", err); return false; }
     snprintf(cmd, sizeof cmd,
-             "[ \"$(md5sum /tmp/m3pfix_cover.png | cut -d' ' -f1)\" = %s ] || { echo 'ERR upload damaged'; exit 1; }; "
-             "cp /tmp/m3pfix_cover.png " COVER_NOTE_PATH ".new && sync && mv " COVER_NOTE_PATH ".new " COVER_NOTE_PATH
-             " && sync && [ \"$(md5sum " COVER_NOTE_PATH " | cut -d' ' -f1)\" = %s ] && echo DONE; "
-             "rm -f /tmp/m3pfix_cover.png " COVER_NOTE_PATH ".new",
-             h, h);
+             "[ \"$(md5sum /tmp/m3pfix_res.png | cut -d' ' -f1)\" = %s ] || { echo 'ERR upload damaged'; exit 1; }; "
+             "cp /tmp/m3pfix_res.png %s.new && sync && mv %s.new %s && sync && "
+             "[ \"$(md5sum %s | cut -d' ' -f1)\" = %s ] && echo DONE; rm -f /tmp/m3pfix_res.png %s.new",
+             h, path, path, path, path, h, path);
     if (!dev_shell(cmd, out, sizeof out, &rc, err, sizeof err) || !strstr(out, "DONE")) {
-        logf_(log, "ERROR: could not put the placeholder cover on the player: %s%s (nothing else was written)", out, err);
+        logf_(log, "ERROR: could not put %s on the player: %s%s (nothing else was written)", what, out, err);
         return false;
     }
-    log("B15's placeholder cover is on the player (" COVER_NOTE_PATH ").");
+    logf_(log, "%s is on the player (%s).", what, path);
+    return true;
+}
+
+static bool sync_cover_note(bool on, LogFn log)
+{
+    return sync_res_file(on, COVER_NOTE_PATH, COVER_NOTE_RES, "B15's placeholder cover", log);
+}
+
+/* F26: the title of the instant lock screen in each of the player's 11 language places, from m3pfix's own
+ * translations of "Lock screen" (resources/lang/m3pfix-lang-<code>.txt; English for a language without one) */
+static void lock_titles(const PlayerState *st, char titles[LOCK_PLACES][LOCK_TITLE_BYTES])
+{
+    LangSlots fac;
+    slots_factory(fac);
+    for (int k = 0; k < LOCK_PLACES; k++) {
+        const char *code = st->lang_slots_known ? st->lang_slots[k] : fac[k];
+        snprintf(titles[k], LOCK_TITLE_BYTES, "%s", "Lock screen");
+        char name[128];
+        snprintf(name, sizeof name, "m3pfix-lang-%s.txt", code);
+        size_t n = 0;
+        char *t = (char *)res_load(name, &n, NULL); /* with a NUL after it */
+        if (!t) continue;
+        int count = 0;
+        char err[200];
+        I18nPair *p = i18n_parse(t, &count, err, sizeof err);
+        for (int i = 0; p && i < count; i++)
+            if (!strcmp(p[i].en, "Lock screen") && p[i].tr && p[i].tr[0] && strlen(p[i].tr) < LOCK_TITLE_BYTES)
+                snprintf(titles[k], LOCK_TITLE_BYTES, "%s", p[i].tr);
+        if (p) i18n_free_pairs(p, count);
+        free(t);
+    }
+}
+
+/* F4: Custom 1-3, the files the player's own EQ editor writes (cwd /); a missing file is a flat curve */
+static void read_customs(PlayerState *st)
+{
+    char err[300], path[32];
+    for (int c = 0; c < EQ_CUSTOMS; c++) {
+        unsigned char *d = NULL;
+        size_t n = 0;
+        snprintf(path, sizeof path, "/eq_custom_%d.txt", c + 1);
+        if (dev_pull(path, &d, &n, err, sizeof err)) eq_custom_from_bytes(&st->eq, c, d, (int)n);
+        else eq_custom_from_bytes(&st->eq, c, NULL, 0);
+        free(d);
+    }
+}
+
+bool pp_write_customs(PlayerState *st, const EqSet *eq, LogFn log)
+{
+    char err[512], cmd[512], h[33], path[40];
+    static char out[1024];
+    int rc;
+    for (int c = 0; c < EQ_CUSTOMS; c++) {
+        if (!memcmp(eq->custom[c], st->eq.custom[c], sizeof eq->custom[c])) continue;
+        unsigned char b[40];
+        eq_custom_bytes(eq, c, b);
+        md5_hex(b, sizeof b, h);
+        snprintf(path, sizeof path, "/eq_custom_%d.txt", c + 1);
+        if (!dev_push(b, sizeof b, "/tmp/m3pfix_eq.bin", err, sizeof err)) { logf_(log, "ERROR: %s", err); return false; }
+        snprintf(cmd, sizeof cmd,
+                 "[ \"$(md5sum /tmp/m3pfix_eq.bin | cut -d' ' -f1)\" = %s ] && cp /tmp/m3pfix_eq.bin %s.new && sync && "
+                 "mv %s.new %s && sync && [ \"$(md5sum %s | cut -d' ' -f1)\" = %s ] && echo DONE; rm -f /tmp/m3pfix_eq.bin",
+                 h, path, path, path, path, h);
+        if (!dev_shell(cmd, out, sizeof out, &rc, err, sizeof err) || !strstr(out, "DONE")) {
+            logf_(log, "ERROR: Custom %d was not written: %s%s", c + 1, out, err);
+            return false;
+        }
+        memcpy(st->eq.custom[c], eq->custom[c], sizeof eq->custom[c]);
+        logf_(log, "Custom %d written.", c + 1);
+    }
     return true;
 }
 
@@ -375,6 +529,8 @@ bool pp_apply(PlayerState *st, const PatchWanted *w, LogFn log)
     if (cs_validate(w->table, why, sizeof why) >= 0) { logf_(log, "ERROR: %s", why); return false; }
     if (!home_valid(w->home_order)) { log("ERROR: the home screen order is not valid."); return false; }
     if (!touch_valid(w->touch)) { log("ERROR: a touch limit is out of range."); return false; }
+    if (w->marquee < 0 || w->marquee > MARQUEE_ALL) { log("ERROR: the scrolling text setting is out of range."); return false; }
+    if (!eq_valid(&w->eq, why, sizeof why)) { logf_(log, "ERROR: %s.", why); return false; }
 
     /* second safety net: ask the device's own libiconv about every name */
     char cmd[4096] = "for n in";
@@ -389,6 +545,9 @@ bool pp_apply(PlayerState *st, const PatchWanted *w, LogFn log)
     if (strstr(out, "BAD:")) { logf_(log, "ERROR: the device rejected an encoding name: %s", out); return false; }
     log("All encoding names accepted by the device.");
     if (!sync_cover_note(w->mod_on[MOD_COVERNOTE], log)) return false;
+    bool lock_home = home_has_lock(w->home_order), lock_row = w->mod_on[MOD_LOCKROW];
+    if (!sync_res_file(lock_home, "/usr/project/res/m3pfix_lock96.png", "m3pfix-lock96.png", "F26's home icon", log)) return false;
+    if (!sync_res_file(lock_row, "/usr/project/res/m3pfix_lock52.png", "m3pfix-lock52.png", "F26's Settings icon", log)) return false;
 
     /* the wanted file: the factory table goes with the factory code; any other table needs the
      * 'always convert' patch */
@@ -399,7 +558,21 @@ bool pp_apply(PlayerState *st, const PatchWanted *w, LogFn log)
     memcpy(want + CODE_FILE_OFFSET, want_code ? CODE_NEW : CODE_ORIG, CODE_BYTES);
     for (int m = 0; m < MOD_COUNT; m++) mod_write(want, m, w->mod_on[m]);
     home_write(want, w->home_order);
+    {
+        static char titles[LOCK_PLACES][LOCK_TITLE_BYTES];
+        lock_titles(st, titles);
+        lock_common_write(want, lock_home || lock_row, titles);
+    }
     touch_write(want, w->touch);
+    marquee_write(want, w->marquee);
+    if (w->mod_on[MOD_BARMARKS])
+        slider_write(want, (w->bar_off ? SL_NOBAR : w->barhl_off ? SL_NOHL : 0) | (w->slider_off ? SL_NOSLIDER : 0));
+    else slider_write(want, 0);
+    hold_write(want, w->mod_on[MOD_BARMARKS] ? w->hold : 0);
+    dt_write(want, &w->dt);
+    lockui_write(want, w->lockui);
+    scroff_write(want, w->scroff);
+    eq_write(want, &w->eq);
 
     Region r[MAX_REGIONS];
     int k = diff_regions(g_player, want, g_player_len, r);
@@ -480,8 +653,24 @@ bool pp_apply(PlayerState *st, const PatchWanted *w, LogFn log)
     st->table_factory = !want_code;
     st->code_patched = want_code;
     memcpy(st->mod_on, w->mod_on, sizeof st->mod_on);
+    memset(st->mod_old, 0, sizeof st->mod_old); /* every switch now holds the current version */
     memcpy(st->home_order, w->home_order, sizeof st->home_order);
     memcpy(st->touch, w->touch, sizeof st->touch);
+    st->marquee = w->marquee;
+    st->marquee_old = false;
+    st->dt = w->dt;
+    st->lockui = w->lockui;
+    st->barhl_off = w->barhl_off && w->mod_on[MOD_BARMARKS];
+    st->bar_off = w->bar_off && w->mod_on[MOD_BARMARKS];
+    st->slider_off = w->slider_off && w->mod_on[MOD_BARMARKS];
+    st->slider_old = false;
+    st->hold = w->mod_on[MOD_BARMARKS] ? w->hold : 0;
+    memcpy(st->scroff, w->scroff, sizeof st->scroff);
+    st->scroff_old = false;
+    for (int p = 0; p < EQ_PRESETS; p++) {
+        memcpy(st->eq.preset[p].freq, w->eq.preset[p].freq, sizeof st->eq.preset[p].freq);
+        memcpy(st->eq.preset[p].gain, w->eq.preset[p].gain, sizeof st->eq.preset[p].gain);
+    }
     log("Written and verified. Reboot the player to start it again.");
     return true;
 }

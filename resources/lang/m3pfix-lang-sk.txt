@@ -1,0 +1,1755 @@
+# m3pfix window texts: Slovak (sk). Format: src/i18n.h; updated by research/tools/dev/i18n_catalog.py.
+# "en" is the English text (do not change it), "tr" its translation; \n is a line break.
+# Keep every %s, %d, %02d, ... in the same order; keep m3pfix, M3 Pro, ADB, FW1.1.1 and file names.
+
+# charsets.c:18
+en Factory setting (Chinese first)
+tr Výrobné nastavenie (najprv čínština)
+
+# charsets.c:19
+en As shipped by FiiO. Old tags in Chinese (GBK) show correctly; accented European letters usually do not.
+tr Ako ho dodáva FiiO. Staré tagy v čínštine (GBK) sa zobrazia správne, európske písmená s diakritikou väčšinou nie.
+
+# charsets.c:21
+en Central European
+tr Stredoeurópske
+
+# charsets.c:22
+en Hungarian, Polish, Czech, Slovak, Slovenian, Croatian, Bosnian, Serbian (Latin), Romanian, Albanian.
+tr Maďarčina, poľština, čeština, slovenčina, slovinčina, chorvátčina, bosniačtina, srbčina (latinka), rumunčina, albánčina.
+
+# charsets.c:24
+en Western European and Americas
+tr Západoeurópske a Amerika
+
+# charsets.c:25
+en English, German, French, Spanish, Portuguese, Italian, Dutch, Danish, Norwegian, Swedish, Finnish, Icelandic, Catalan, Irish, Indonesian, Malay, Swahili.
+tr Angličtina, nemčina, francúzština, španielčina, portugalčina, taliančina, holandčina, dánčina, nórčina, švédčina, fínčina, islandčina, katalánčina, írčina, indonézština, malajčina, swahilčina.
+
+# charsets.c:28
+en Cyrillic
+tr Cyrilika
+
+# charsets.c:29
+en Russian, Ukrainian, Belarusian, Bulgarian, Serbian (Cyrillic), Macedonian, Kazakh, Kyrgyz, Mongolian.
+tr Ruština, ukrajinčina, bieloruština, bulharčina, srbčina (cyrilika), macedónčina, kazaština, kirgizština, mongolčina.
+
+# charsets.c:31, language.c:442
+en Greek
+tr Gréčtina
+
+# charsets.c:31
+en Greek.
+tr Gréčtina.
+
+# charsets.c:32, language.c:457
+en Turkish
+tr Turečtina
+
+# charsets.c:32
+en Turkish, Azerbaijani (Latin).
+tr Turečtina, azerbajdžančina (latinka).
+
+# charsets.c:33
+en Baltic
+tr Baltské
+
+# charsets.c:33
+en Estonian, Latvian, Lithuanian.
+tr Estónčina, lotyština, litovčina.
+
+# charsets.c:34
+en Hebrew
+tr Hebrejčina
+
+# charsets.c:34
+en Hebrew, Yiddish.
+tr Hebrejčina, jidiš.
+
+# charsets.c:35
+en Arabic
+tr Arabčina
+
+# charsets.c:35
+en Arabic, Persian (Farsi), Urdu.
+tr Arabčina, perzština (fársí), urdčina.
+
+# charsets.c:36
+en Vietnamese
+tr Vietnamčina
+
+# charsets.c:36
+en Vietnamese.
+tr Vietnamčina.
+
+# charsets.c:37, language.c:17, language.c:427
+en Thai
+tr Thajčina
+
+# charsets.c:37
+en Thai.
+tr Thajčina.
+
+# charsets.c:38, language.c:16, language.c:422
+en Japanese
+tr Japončina
+
+# charsets.c:38
+en Japanese.
+tr Japončina.
+
+# charsets.c:39, language.c:16, language.c:423
+en Korean
+tr Kórejčina
+
+# charsets.c:39
+en Korean.
+tr Kórejčina.
+
+# charsets.c:40, language.c:15, language.c:420
+en Chinese (Traditional)
+tr Čínština (tradičná)
+
+# charsets.c:40
+en Taiwan, Hong Kong, Macau.
+tr Taiwan, Hongkong, Macao.
+
+# charsets.c:41, language.c:15, language.c:419
+en Chinese (Simplified)
+tr Čínština (zjednodušená)
+
+# charsets.c:41
+en Mainland China, Singapore. Same as the factory setting.
+tr Pevninská Čína, Singapur. Rovnaké ako výrobné nastavenie.
+
+# charsets.c:46
+en Windows Central European
+tr Windows stredoeurópske
+
+# charsets.c:47
+en ISO Central European (Latin-2)
+tr ISO stredoeurópske (Latin-2)
+
+# charsets.c:48
+en Windows Western European
+tr Windows západoeurópske
+
+# charsets.c:49
+en ISO Western European (Latin-1)
+tr ISO západoeurópske (Latin-1)
+
+# charsets.c:50
+en ISO Western European with euro (Latin-9)
+tr ISO západoeurópske s eurom (Latin-9)
+
+# charsets.c:51
+en Windows Cyrillic
+tr Windows cyrilika
+
+# charsets.c:52
+en Russian KOI8-R
+tr Ruské KOI8-R
+
+# charsets.c:53
+en Ukrainian KOI8-U
+tr Ukrajinské KOI8-U
+
+# charsets.c:54
+en DOS Cyrillic
+tr DOS cyrilika
+
+# charsets.c:55
+en Windows Greek
+tr Windows grécke
+
+# charsets.c:56
+en ISO Greek
+tr ISO grécke
+
+# charsets.c:57
+en Windows Turkish
+tr Windows turecké
+
+# charsets.c:58
+en ISO Turkish (Latin-5)
+tr ISO turecké (Latin-5)
+
+# charsets.c:59
+en Windows Baltic
+tr Windows baltské
+
+# charsets.c:60
+en ISO Baltic (Latin-7)
+tr ISO baltské (Latin-7)
+
+# charsets.c:61
+en Windows Hebrew
+tr Windows hebrejské
+
+# charsets.c:62
+en ISO Hebrew
+tr ISO hebrejské
+
+# charsets.c:63
+en Windows Arabic
+tr Windows arabské
+
+# charsets.c:64
+en ISO Arabic
+tr ISO arabské
+
+# charsets.c:65
+en Windows Vietnamese
+tr Windows vietnamské
+
+# charsets.c:66
+en Windows Thai
+tr Windows thajské
+
+# charsets.c:67
+en Thai TIS-620
+tr Thajské TIS-620
+
+# charsets.c:68
+en ISO South-Eastern European (Romanian, Latin-10)
+tr ISO juhovýchodoeurópske (rumunčina, Latin-10)
+
+# charsets.c:69
+en ISO South European (Maltese, Esperanto)
+tr ISO juhoeurópske (maltčina, esperanto)
+
+# charsets.c:70
+en ISO North European (Latin-4)
+tr ISO severoeurópske (Latin-4)
+
+# charsets.c:71
+en ISO Nordic (Latin-6)
+tr ISO severské (Latin-6)
+
+# charsets.c:72
+en ISO Celtic (Latin-8)
+tr ISO keltské (Latin-8)
+
+# charsets.c:73
+en Armenian
+tr Arménske
+
+# charsets.c:74
+en Georgian
+tr Gruzínske
+
+# charsets.c:75
+en Mac Roman (old Mac files)
+tr Mac Roman (staré súbory z Macu)
+
+# charsets.c:76
+en Mac Central European
+tr Mac stredoeurópske
+
+# charsets.c:77
+en DOS Western European
+tr DOS západoeurópske
+
+# charsets.c:78
+en Chinese Simplified (GBK)
+tr Zjednodušená čínština (GBK)
+
+# charsets.c:79
+en Chinese Simplified (GB18030)
+tr Zjednodušená čínština (GB18030)
+
+# charsets.c:80
+en Chinese Simplified (GB2312)
+tr Zjednodušená čínština (GB2312)
+
+# charsets.c:81
+en Chinese Simplified (Windows)
+tr Zjednodušená čínština (Windows)
+
+# charsets.c:82
+en Chinese Simplified (EUC-CN)
+tr Zjednodušená čínština (EUC-CN)
+
+# charsets.c:83
+en Chinese Simplified (HZ)
+tr Zjednodušená čínština (HZ)
+
+# charsets.c:84
+en Chinese (ISO-2022-CN)
+tr Čínština (ISO-2022-CN)
+
+# charsets.c:85
+en Chinese (ISO-2022-CN-EXT)
+tr Čínština (ISO-2022-CN-EXT)
+
+# charsets.c:86
+en Chinese Traditional (Big5)
+tr Tradičná čínština (Big5)
+
+# charsets.c:87
+en Chinese Traditional (Windows)
+tr Tradičná čínština (Windows)
+
+# charsets.c:88
+en Chinese Traditional, Hong Kong
+tr Tradičná čínština, Hongkong
+
+# charsets.c:89
+en Chinese Traditional, Hong Kong 2004
+tr Tradičná čínština, Hongkong 2004
+
+# charsets.c:90
+en Chinese Traditional, Hong Kong 2001
+tr Tradičná čínština, Hongkong 2001
+
+# charsets.c:91
+en Chinese Traditional, Hong Kong 1999
+tr Tradičná čínština, Hongkong 1999
+
+# charsets.c:92
+en Japanese (Windows)
+tr Japončina (Windows)
+
+# charsets.c:93
+en Japanese (Shift JIS)
+tr Japončina (Shift JIS)
+
+# charsets.c:94
+en Japanese (EUC-JP)
+tr Japončina (EUC-JP)
+
+# charsets.c:95
+en Korean (Windows)
+tr Kórejčina (Windows)
+
+# charsets.c:96
+en Korean (EUC-KR)
+tr Kórejčina (EUC-KR)
+
+# charsets.c:97
+en Korean (Johab)
+tr Kórejčina (Johab)
+
+# charsets.c:98
+en Korean (ISO-2022-KR)
+tr Kórejčina (ISO-2022-KR)
+
+# eq.c:12
+en Rock
+tr Rock
+
+# eq.c:12
+en Classical
+tr Klasika
+
+# eq.c:12
+en Jazz
+tr Jazz
+
+# eq.c:12
+en Pop
+tr Pop
+
+# eq.c:12
+en Dance
+tr Dance
+
+# eq.c:13
+en Vocal
+tr Vokály
+
+# eq.c:13
+en Metal
+tr Metal
+
+# language.c:15, language.c:421
+en English
+tr Angličtina
+
+# language.c:16, language.c:424
+en French
+tr Francúzština
+
+# language.c:16, language.c:425
+en German
+tr Nemčina
+
+# language.c:17, language.c:426
+en Spanish
+tr Španielčina
+
+# language.c:17, language.c:428
+en Russian
+tr Ruština
+
+# language.c:17, language.c:429
+en Italian
+tr Taliančina
+
+# language.c:431
+en Albanian
+tr Albánčina
+
+# language.c:432
+en Belarusian
+tr Bieloruština
+
+# language.c:433
+en Bulgarian
+tr Bulharčina
+
+# language.c:434
+en Catalan
+tr Katalánčina
+
+# language.c:435
+en Croatian
+tr Chorvátčina
+
+# language.c:436
+en Czech
+tr Čeština
+
+# language.c:437
+en Danish
+tr Dánčina
+
+# language.c:438
+en Dutch
+tr Holandčina
+
+# language.c:439
+en Estonian
+tr Estónčina
+
+# language.c:440
+en Finnish
+tr Fínčina
+
+# language.c:441
+en Galician
+tr Galícijčina
+
+# language.c:443
+en Hungarian
+tr Maďarčina
+
+# language.c:444
+en Icelandic
+tr Islandčina
+
+# language.c:445
+en Indonesian
+tr Indonézština
+
+# language.c:446
+en Latvian
+tr Lotyština
+
+# language.c:447
+en Lithuanian
+tr Litovčina
+
+# language.c:448
+en Macedonian
+tr Macedónčina
+
+# language.c:449
+en Norwegian
+tr Nórčina
+
+# language.c:450
+en Polish
+tr Poľština
+
+# language.c:451
+en Portuguese
+tr Portugalčina
+
+# language.c:452
+en Romanian
+tr Rumunčina
+
+# language.c:453
+en Serbian
+tr Srbčina
+
+# language.c:454
+en Slovak
+tr Slovenčina
+
+# language.c:455
+en Slovenian
+tr Slovinčina
+
+# language.c:456
+en Swedish
+tr Švédčina
+
+# language.c:458
+en Ukrainian
+tr Ukrajinčina
+
+# main.c:78
+en Player
+tr Prehrávač
+
+# main.c:78
+en Maintenance
+tr Údržba
+
+# main.c:79
+en Bug fixes
+tr Opravy chýb
+
+# main.c:79
+en Equalizer
+tr Ekvalizér
+
+# main.c:80
+en Features
+tr Funkcie
+
+# main.c:80
+en Language
+tr Jazyk
+
+# main.c:81
+en Log
+tr Protokol
+
+# main.c:148
+en Unsupported firmware
+tr Nepodporovaný firmvér
+
+# main.c:148
+en Not read yet
+tr Zatiaľ nenačítané
+
+# main.c:263
+en USB connection
+tr Pripojenie USB
+
+# main.c:267
+en Connect by USB with ADB enabled.
+tr Pripojte cez USB so zapnutým ADB.
+
+# main.c:269
+en FW1.1.1  /  Factory code pages
+tr FW1.1.1  /  Výrobné kódové stránky
+
+# main.c:269
+en FW1.1.1  /  Modified code pages
+tr FW1.1.1  /  Upravené kódové stránky
+
+# main.c:274, main.c:318
+en Read player
+tr Načítať prehrávač
+
+# main.c:275
+en Full backup (zip)
+tr Úplná záloha (zip)
+
+# main.c:277
+en Full backup and player copies are in m3pfix-data\\backups.
+tr Úplná záloha a kópie z prehrávača sú v m3pfix-data\\backups.
+
+# main.c:278
+en Full backup required: press "Full backup (zip)". Until it exists, m3pfix changes nothing on the player and the other controls stay locked.
+tr Je potrebná úplná záloha: kliknite na „Úplná záloha (zip)“. Kým neexistuje, m3pfix v prehrávači nič nemení a ostatné ovládacie prvky zostávajú zamknuté.
+
+# main.c:282
+en Copy FW1.1.1 update to SD card
+tr Kopírovať aktualizáciu FW1.1.1 na SD kartu
+
+# main.c:283
+en Drop FiiO's M3Pro.zip here, then copy the update and install it on the player.
+tr Presuňte sem M3Pro.zip od FiiO, potom skopírujte aktualizáciu a nainštalujte ju v prehrávači.
+
+# main.c:291
+en Connect the player to this PC with a USB data cable and switch it on.
+tr Pripojte prehrávač k tomuto počítaču dátovým káblom USB a zapnite ho.
+
+# main.c:292
+en On the player open Settings, then System settings.
+tr V prehrávači otvorte „Nastavenia“ (Settings) a potom „Systém“ (System settings).
+
+# main.c:293
+en Scroll to the end of the list and open About M3 Pro (the last row).
+tr Prejdite na koniec zoznamu a otvorte posledný riadok, „O zariadení M3 Pro“ (About M3 Pro).
+
+# main.c:294
+en Tap the 3rd row - the SD card size, right under the firmware version (FW1.1.1) - 10 times quickly, less than half a second apart.
+tr Ťuknite 10-krát rýchlo za sebou, s odstupom kratším ako pol sekundy, na 3. riadok – „Kapacita microSD“ (Capacity of micro SD), hneď pod verziou firmvéru (FW1.1.1).
+
+# main.c:296
+en The player shows ADB MODE. m3pfix then finds and reads the player by itself.
+tr Prehrávač zobrazí ADB MODE. m3pfix potom prehrávač sám nájde a načíta.
+
+# main.c:298
+en Player found, reading...
+tr Prehrávač nájdený, načítava sa...
+
+# main.c:298
+en Connect the player
+tr Pripojte prehrávač
+
+# main.c:311
+en ADB switched on this way stays on until the player restarts. With Permanent ADB (Maintenance page) it is on after every start, and steps 2 to 4 are not needed.
+tr Takto zapnuté ADB zostane zapnuté do reštartu prehrávača. S voľbou „Trvalé ADB“ (stránka „Údržba“) je zapnuté po každom štarte a kroky 2 až 4 nie sú potrebné.
+
+# main.c:314
+en The first time, m3pfix asks you to make a full backup of the player before anything else; it takes about a minute and a half.
+tr Pri prvom pripojení vás m3pfix pred čímkoľvek iným vyzve na úplnú zálohu prehrávača; trvá asi minútu a pol.
+
+# main.c:326
+en System settings
+tr Systémové nastavenia
+
+# main.c:330, main.c:334
+en Keep USB debugging available after a restart.
+tr Ponechať ladenie USB dostupné aj po reštarte.
+
+# main.c:332
+en %s Boot script MD5: %s%s.
+tr %s MD5 spúšťacieho skriptu: %s%s.
+
+# main.c:333
+en On, with a different boot script: switch it off and on to replace it.
+tr Zapnuté, s iným spúšťacím skriptom: na nahradenie vypnite a znova zapnite.
+
+# main.c:335
+en unknown
+tr neznáme
+
+# main.c:336
+en  (different)
+tr  (iný)
+
+# main.c:336
+en  (current)
+tr  (aktuálny)
+
+# main.c:337
+en Permanent ADB
+tr Trvalé ADB
+
+# main.c:344
+en File transfer (mass storage) keeps ADB on, so m3pfix reaches the player in that mode too. Takes effect with 'Write to player'.
+tr Prenos súborov (veľkokapacitné úložisko) ponechá ADB zapnuté, takže m3pfix prehrávač zastihne aj v tomto režime. Prejaví sa po „Zapísať do prehrávača“.
+
+# main.c:355
+en Use this computer's local date and time.
+tr Použiť miestny dátum a čas tohto počítača.
+
+# main.c:362
+en Use this computer's local date and time. The M3 Pro's clock: %s.
+tr Použiť miestny dátum a čas tohto počítača. Hodiny M3 Pro: %s.
+
+# main.c:364
+en Set clock from PC
+tr Nastaviť hodiny z PC
+
+# main.c:368, main.c:2026
+en Restart player
+tr Reštartovať prehrávač
+
+# main.c:386, main.c:1217
+en Saved as %s in %s
+tr Uložené ako %s v %s
+
+# main.c:390, main.c:1245
+en Loaded %s from %s. Press 'Write to player' to use it.
+tr Načítané %s z %s. Na použitie kliknite na „Zapísať do prehrávača“.
+
+# main.c:394, main.c:1248
+en %s failed: %s
+tr %s zlyhalo: %s
+
+# main.c:394, main.c:1248
+en Saving
+tr Ukladanie
+
+# main.c:394, main.c:1248
+en Loading
+tr Načítanie
+
+# main.c:405
+en Factory reset (everything)
+tr Výrobný stav (všetko)
+
+# main.c:406
+en Reset fixes, features, scrolling text, touch limits, home order, EQ and code pages, then review the write. Permanent ADB is kept.
+tr Obnoví výrobný stav opráv, funkcií, posúvaného textu, limitov dotyku, poradia na domovskej obrazovke, EQ a kódových stránok, potom skontrolujte zápis. Trvalé ADB zostane.
+
+# main.c:415
+en My settings
+tr Moje nastavenia
+
+# main.c:416
+en Code pages, switches, touch limits and home order in a small text file. After loading, 'Write to player' puts them on the player.
+tr Kódové stránky, prepínače, limity dotyku a poradie na domovskej obrazovke v malom textovom súbore. Po načítaní ich „Zapísať do prehrávača“ prenesie do prehrávača.
+
+# main.c:419, main.c:1321
+en Save as...
+tr Uložiť ako...
+
+# main.c:420, main.c:1322
+en Load...
+tr Načítať...
+
+# main.c:444
+en Activity log
+tr Protokol činnosti
+
+# main.c:444
+en Latest activity
+tr Posledná činnosť
+
+# main.c:455
+en An older version is on the player; 'Write to player' updates it. 
+tr V prehrávači je staršia verzia; „Zapísať do prehrávača“ ju aktualizuje. 
+
+# main.c:466
+en Feature switches
+tr Prepínače funkcií
+
+# main.c:466
+en Bug fix switches
+tr Prepínače opráv chýb
+
+# main.c:469, main.c:540
+en Switch all on
+tr Zapnúť všetko
+
+# main.c:488
+en Letter bar and slider
+tr Lišta písmen a posúvač
+
+# main.c:494
+en Letter bar
+tr Lišta písmen
+
+# main.c:495
+en The strip of letters at the right edge of the album, artist, genre and song lists and of the file browser while they scroll; a drag on it jumps to a letter. Off: no strip, the right edge scrolls the list like the rest of it, and the file names reach closer to the right edge.
+tr Pás písmen pri pravom okraji zoznamov albumov, interpretov, žánrov a skladieb a prehliadača súborov pri posúvaní; ťahanie po ňom skočí na písmeno. Vypnuté: žiadny pás, pravý okraj posúva zoznam ako zvyšok a názvy súborov siahajú bližšie k pravému okraju.
+
+# main.c:502
+en Highlight the letters on screen
+tr Zvýrazniť písmená na obrazovke
+
+# main.c:503
+en On the letter bar, a green box from the letter of the first item on screen to the letter of the last.
+tr Na lište písmen zelený rámček od písmena prvej položky na obrazovke po písmeno poslednej.
+
+# main.c:508
+en Position slider
+tr Posúvač polohy
+
+# main.c:509
+en A thin green bar at the very right edge while a list scrolls: where it sits shows where the view is in the list, its length how much of the list is on the screen.
+tr Tenký zelený pás priamo pri pravom okraji, keď sa zoznam posúva: jeho miesto ukazuje, kde v zozname je zobrazenie, jeho dĺžka, aká časť zoznamu je na obrazovke.
+
+# main.c:521, main.c:659
+en The player's setting
+tr Nastavenie prehrávača
+
+# main.c:522
+en Always
+tr Vždy
+
+# main.c:523
+en %d.%d s
+tr %d,%d s
+
+# main.c:524, main.c:661
+en %d s
+tr %d s
+
+# main.c:526
+en Stays after scrolling
+tr Zostane po posúvaní
+
+# main.c:529
+en How long the letter bar and the slider stay on the screen after the list stops. The player's setting: they go at the end of a swipe and at every new touch. Always: they are always there.
+tr Ako dlho zostane lišta písmen a posúvač na obrazovke po zastavení zoznamu. Nastavenie prehrávača: zmiznú na konci švihnutia a pri každom novom dotyku. Vždy: sú tam stále.
+
+# main.c:537
+en Scrolling text
+tr Posúvaný text
+
+# main.c:538
+en A line that does not fit shows its start for 3 s, then slides slowly to its end, waits a moment there and slides back. Choose where.
+tr Riadok, ktorý sa nezmestí, 3 s ukazuje svoj začiatok, potom sa pomaly posunie na koniec, chvíľu tam počká a posunie sa späť. Vyberte, kde.
+
+# main.c:584, mods.c:1216
+en Lock screen
+tr Zámka obrazovky
+
+# main.c:587
+en The playing song
+tr Prehrávaná skladba
+
+# main.c:587
+en The song's title and artist on the lock screen while music plays.
+tr Názov a interpret skladby na uzamknutej obrazovke, kým hrá hudba.
+
+# main.c:591
+en Play/pause and skip buttons
+tr Tlačidlá prehrať/pozastaviť a preskočiť
+
+# main.c:591
+en Under the song on the lock screen. Off: the panel shows only the song, and the swipe that unlocks works anywhere.
+tr Pod skladbou na uzamknutej obrazovke. Vypnuté: panel ukazuje len skladbu a ťah, ktorý odomyká, funguje kdekoľvek.
+
+# main.c:596
+en The home screen editor can also place a Lock screen icon.
+tr Editor domovskej obrazovky môže umiestniť aj ikonu „Zámka obrazovky“.
+
+# main.c:602
+en Date and time
+tr Dátum a čas
+
+# main.c:603
+en The status bar clock and the clock faces of the lock screen; the date shows on the lock screen.
+tr Hodiny stavového riadka a ciferníky uzamknutej obrazovky; dátum sa zobrazuje na uzamknutej obrazovke.
+
+# main.c:608
+en Own date and time format
+tr Vlastný formát dátumu a času
+
+# main.c:608
+en Off: the player's own formats.
+tr Vypnuté: vlastné formáty prehrávača.
+
+# main.c:615
+en Match the player's language (%s)
+tr Podľa jazyka prehrávača (%s)
+
+# main.c:619
+en Each clock face's own
+tr Vlastný pre každý ciferník
+
+# main.c:620
+en Date
+tr Dátum
+
+# main.c:622
+en The player's 24-hour setting
+tr „24-hodinový formát“ prehrávača
+
+# main.c:622
+en 24 h
+tr 24 h
+
+# main.c:622
+en 12 h
+tr 12 h
+
+# main.c:623
+en Clock
+tr Hodiny
+
+# main.c:626
+en Day of the week
+tr Deň v týždni
+
+# main.c:626
+en The player's own weekday name after the date.
+tr Názov dňa z prehrávača za dátumom.
+
+# main.c:630
+en AM/PM
+tr AM/PM
+
+# main.c:630
+en In 12 h mode; on the lock screen it moves to the date line when the time has seconds.
+tr V režime 12 h; na uzamknutej obrazovke sa presunie do riadka dátumu, keď má čas sekundy.
+
+# main.c:636
+en Seconds on the lock screen
+tr Sekundy na uzamknutej obrazovke
+
+# main.c:636
+en The lock screen's clock shows the seconds.
+tr Hodiny uzamknutej obrazovky zobrazujú sekundy.
+
+# main.c:639
+en Seconds in the status bar
+tr Sekundy v stavovom riadku
+
+# main.c:640
+en Uses more battery: the status bar is redrawn every second while the screen is on (the player's own clock is redrawn every 5 seconds).
+tr Spotrebúva viac batérie: pri zapnutej obrazovke sa stavový riadok prekresľuje každú sekundu (vlastné hodiny prehrávača sa prekresľujú každých 5 sekúnd).
+
+# main.c:650
+en Status bar: %s. Lock screen: %s, %s.
+tr Stavový riadok: %s. Uzamknutá obrazovka: %s, %s.
+
+# main.c:651
+en each clock face's own date
+tr vlastný dátum každého ciferníka
+
+# main.c:660
+en Never
+tr Nikdy
+
+# main.c:662
+en %d min
+tr %d min
+
+# main.c:663
+en %d h
+tr %d h
+
+# main.c:669
+en Screen off
+tr Vypnutie obrazovky
+
+# main.c:670
+en How long the screen stays on without a touch or a key. "The player's setting" is the Backlight time of the player's own settings (30 s to 2 min); the player checks every 5 seconds. On the charger: while a charger or a computer powers the player.
+tr Ako dlho zostane obrazovka zapnutá bez dotyku alebo tlačidla. „Nastavenie prehrávača“ je čas podsvietenia z vlastných nastavení prehrávača (30 s až 2 min); prehrávač to kontroluje každých 5 sekúnd. Na nabíjačke: kým prehrávač napája nabíjačka alebo počítač.
+
+# main.c:673
+en On battery
+tr Na batérii
+
+# main.c:673
+en On the charger
+tr Na nabíjačke
+
+# main.c:684
+en Never on battery: the screen stays on until the power key turns it off, which drains the battery.
+tr Nikdy na batérii: obrazovka svieti, kým ju nevypne tlačidlo napájania, a vybíja batériu.
+
+# main.c:691
+en Not recommended features
+tr Neodporúčané funkcie
+
+# main.c:692
+en These change how the player works in ways most owners do not want. They are not recommended for general use: switch one on only if you know you need it.
+tr Menia správanie prehrávača spôsobom, ktorý väčšina majiteľov nechce. Na bežné použitie sa neodporúčajú: niektorú zapnite, iba ak viete, že ju potrebujete.
+
+# main.c:700
+en Touch limits
+tr Limity dotyku
+
+# main.c:703
+en %s Factory %d%s%s.
+tr %s Z výroby: %d%s%s.
+
+# main.c:725
+en Factory values
+tr Výrobné hodnoty
+
+# main.c:730
+en Player font
+tr Písmo prehrávača
+
+# main.c:731
+en Read the player to see its font.
+tr Načítajte prehrávač, aby ste videli jeho písmo.
+
+# main.c:732
+en Factory font (Microsoft YaHei, all languages).
+tr Výrobné písmo (Microsoft YaHei, všetky jazyky).
+
+# main.c:733
+en Custom font on trial, confirmed after a minute of use.
+tr Vlastné písmo na skúšku, potvrdí sa po minúte používania.
+
+# main.c:733
+en Custom font installed.
+tr Vlastné písmo nainštalované.
+
+# main.c:735
+en Drop a .ttf or .otf file onto the window to use it for all text on the player.
+tr Presuňte do okna súbor .ttf alebo .otf a použije sa na všetok text v prehrávači.
+
+# main.c:736
+en Factory reset
+tr Výrobný stav
+
+# main.c:744
+en Home screen
+tr Domovská obrazovka
+
+# main.c:745
+en Drag icons to swap places. Empty slots stay where you leave them. Settings always stays on the home screen.
+tr Presunutím ikon vymeníte ich miesta. Prázdne miesta zostanú, kde ich necháte. „Nastavenia“ zostávajú vždy na domovskej obrazovke.
+
+# main.c:757
+en Empty
+tr Prázdne
+
+# main.c:761
+en Hide
+tr Skryť
+
+# main.c:769
+en Hidden icons. Drag onto a slot, or click to fill the first empty slot.
+tr Skryté ikony. Presuňte ikonu na miesto, alebo kliknite a vyplní prvé prázdne miesto.
+
+# main.c:769
+en No hidden icons.
+tr Žiadne skryté ikony.
+
+# main.c:799, main.c:925
+en Factory order
+tr Výrobné poradie
+
+# main.c:836
+en Unknown encoding
+tr Neznáme kódovanie
+
+# main.c:896
+en Code page editor
+tr Editor kódových stránok
+
+# main.c:897
+en Drag an encoding from the left onto a row to replace it, or select a row and click an arrow. Drag a row on the right to reorder.
+tr Presuňte kódovanie zľava na riadok, ktorý má nahradiť, alebo vyberte riadok a kliknite na šípku. Poradie zmeníte presunutím riadka vpravo.
+
+# main.c:902
+en Fallback order  /  Row %02d
+tr Záložné poradie  /  Riadok %02d
+
+# main.c:903
+en Available encodings
+tr Dostupné kódovania
+
+# main.c:917, main.c:1104, main.c:1316
+en Move up
+tr Nahor
+
+# main.c:919, main.c:1106, main.c:1318
+en Move down
+tr Nadol
+
+# main.c:922
+en Undo my changes
+tr Zahodiť moje zmeny
+
+# main.c:927
+en Old ID3v1 and ANSI ID3v2 tags need a code page to display their letters. Unicode tags always show correctly.
+tr Staré tagy ID3v1 a ANSI ID3v2 potrebujú na zobrazenie svojich písmen kódovú stránku. Tagy v Unicode sa zobrazia vždy správne.
+
+# main.c:928
+en The player uses the first encoding that reads the whole title. The factory list starts with Chinese and contains only Asian encodings.
+tr Prehrávač použije prvé kódovanie, ktoré prečíta celý názov. Výrobný zoznam začína čínštinou a obsahuje iba ázijské kódovania.
+
+# main.c:929
+en Put the encodings of your language first, then write to the player. European encodings accept almost any text, so old Chinese, Japanese or Korean tags may then display incorrectly. 'Factory order' restores the original order.
+tr Dajte kódovania svojho jazyka na začiatok a potom zapíšte do prehrávača. Európske kódovania prijmú takmer akýkoľvek text, takže staré čínske, japonské alebo kórejské tagy sa potom môžu zobraziť chybne. „Výrobné poradie“ obnoví pôvodné poradie.
+
+# main.c:1003
+en Player language
+tr Jazyk prehrávača
+
+# main.c:1011
+en The player's Language menu always has 11 languages. Drag a language from the left onto a row to put it there, or select a row and click an arrow; the language it replaces leaves the list. Drag a row, or use the buttons, to change the order. English, Chinese, Japanese and Korean stay in their rows, because the player treats those rows differently. Click a circle to choose the language the player starts in. The player program does not change.
+tr Ponuka „Jazyk“ prehrávača má vždy 11 jazykov. Presuňte jazyk zľava na riadok, kam ho chcete dať, alebo vyberte riadok a kliknite na šípku; jazyk, ktorý tým nahradíte, zo zoznamu odíde. Poradie zmeníte presunutím riadka alebo tlačidlami. Angličtina, čínština, japončina a kórejčina zostávajú na svojich riadkoch, pretože s nimi prehrávač zaobchádza inak. Kliknutím na krúžok zvolíte jazyk, v ktorom prehrávač štartuje. Program prehrávača sa nemení.
+
+# main.c:1021
+en Language list  /  Row %02d
+tr Zoznam jazykov  /  Riadok %02d
+
+# main.c:1022
+en Available languages
+tr Dostupné jazyky
+
+# main.c:1071, main.c:1075
+en fixed
+tr pevné
+
+# main.c:1112
+en Set on the player
+tr Nastaviť v prehrávači
+
+# main.c:1114
+en Factory list
+tr Výrobný zoznam
+
+# main.c:1258
+en EQ presets
+tr Predvoľby EQ
+
+# main.c:1261
+en The player's EQ menu: seven presets and Custom 1-3. Select one to edit it on the right. Drag a preset, or use the buttons, to change their order; Custom 1-3 stay at the end. 'Write to player' puts the changes on the player.
+tr Ponuka EQ prehrávača: sedem predvolieb a Vlastný 1-3. Vyberte jednu a upravte ju vpravo. Poradie zmeníte presunutím predvoľby alebo tlačidlami; Vlastný 1-3 zostávajú na konci. „Zapísať do prehrávača“ prenesie zmeny do prehrávača.
+
+# main.c:1265
+en The preset names could not be read from the player: names and order cannot be changed now.
+tr Názvy predvolieb sa nepodarilo načítať z prehrávača: názvy a poradie teraz nemožno meniť.
+
+# main.c:1275, main.c:1385
+en Custom %d
+tr Vlastný %d
+
+# main.c:1324
+en Factory EQ
+tr Výrobný EQ
+
+# main.c:1393
+en Name (empty: the factory name, in every language of the player):
+tr Názov (prázdny: výrobný názov, vo všetkých jazykoch prehrávača):
+
+# main.c:1480
+en A preset gets no headroom: a band above 0 dB can clip loud music. Prefer cuts.
+tr Predvoľba nemá žiadnu rezervu: pásmo nad 0 dB môže pri hlasnej hudbe spôsobiť prebudenie. Radšej uberajte.
+
+# main.c:1482
+en Custom curves use the player's fixed bands; the player's own EQ editor changes them too.
+tr Vlastné krivky používajú pevné pásma prehrávača; mení ich aj vlastný editor EQ prehrávača.
+
+# main.c:1651
+en %s  /  %s
+tr %s  /  %s
+
+# main.c:1651
+en Replace row
+tr Nahradiť riadok
+
+# main.c:1651
+en Move row
+tr Presunúť riadok
+
+# main.c:1677
+en Player found
+tr Prehrávač nájdený
+
+# main.c:1678, main.c:1682
+en Reading over USB
+tr Načítanie cez USB
+
+# main.c:1678
+en USB detected
+tr USB rozpoznané
+
+# main.c:1681
+en Working
+tr Pracujem
+
+# main.c:1682
+en Job in progress
+tr Prebieha úloha
+
+# main.c:1685
+en M3 Pro connected
+tr M3 Pro pripojený
+
+# main.c:1689
+en Not connected
+tr Nepripojené
+
+# main.c:1690
+en Waiting for USB
+tr Čakanie na USB
+
+# main.c:1736, main.c:1740, main.c:1747
+en Pages
+tr Stránky
+
+# main.c:1741
+en Language & code pages
+tr Jazyk a kódové stránky
+
+# main.c:1747
+en Close
+tr Zavrieť
+
+# main.c:1763
+en Row %d is empty. Every row needs an encoding name.
+tr Riadok %d je prázdny. Každý riadok potrebuje názov kódovania.
+
+# main.c:1764
+en Row %d: "%s" is not an encoding the player knows.
+tr Riadok %d: „%s“ nie je kódovanie, ktoré prehrávač pozná.
+
+# main.c:1768
+en Changes not yet written
+tr Zmeny ešte nie sú zapísané
+
+# main.c:1768
+en Full backup required
+tr Je potrebná úplná záloha
+
+# main.c:1769
+en Language changes not yet set: 'Set on the player' on the Language page
+tr Zmeny jazyka ešte nie sú nastavené: „Nastaviť v prehrávači“ na stránke „Jazyk“
+
+# main.c:1770
+en No pending changes
+tr Žiadne čakajúce zmeny
+
+# main.c:1770
+en Read the player to compare settings
+tr Načítajte prehrávač na porovnanie nastavení
+
+# main.c:1777, main.c:1793
+en Undo all changes
+tr Zahodiť všetky zmeny
+
+# main.c:1777, main.c:1796, main.c:2014
+en Write to player
+tr Zapísať do prehrávača
+
+# main.c:1830
+en Language of m3pfix
+tr Jazyk m3pfix
+
+# main.c:1830
+en The player's own menu language is set on the Language page.
+tr Jazyk ponúk samotného prehrávača sa nastavuje na stránke „Jazyk“.
+
+# main.c:1923
+en Before anything else, m3pfix makes a full backup of your player.
+tr Pred čímkoľvek iným vytvorí m3pfix úplnú zálohu vášho prehrávača.
+
+# main.c:1924
+en It copies the whole memory of the player (every NAND partition and /data) into a zip file on this PC, in m3pfix-data\\backups. It only reads: nothing on the player changes. It takes about a minute and a half; keep the player connected until it is done.
+tr Skopíruje celú pamäť prehrávača (každý oddiel NAND a /data) do súboru zip v tomto počítači, do m3pfix-data\\backups. Iba číta: v prehrávači sa nič nezmení. Trvá asi minútu a pol; nechajte prehrávač pripojený, kým neskončí.
+
+# main.c:1927
+en Until this backup exists, m3pfix changes nothing on the player. With it, the player can always be brought back to the state it is in now.
+tr Kým táto záloha neexistuje, m3pfix v prehrávači nič nemení. S ňou sa dá prehrávač vždy vrátiť do súčasného stavu.
+
+# main.c:1939
+en Your M3 Pro is connected
+tr Váš M3 Pro je pripojený
+
+# main.c:1946
+en Start the full backup
+tr Spustiť úplnú zálohu
+
+# main.c:1947
+en Not now
+tr Teraz nie
+
+# main.c:1952
+en Full backup in progress
+tr Prebieha úplná záloha
+
+# main.c:1953
+en Full backup complete
+tr Úplná záloha dokončená
+
+# main.c:1953
+en Full backup failed
+tr Úplná záloha zlyhala
+
+# main.c:1956
+en m3pfix is copying the whole memory of the player (every NAND partition and /data) into a zip file on this PC. It only reads: nothing on the player changes.
+tr m3pfix kopíruje celú pamäť prehrávača (každý oddiel NAND a /data) do súboru zip v tomto počítači. Iba číta: v prehrávači sa nič nezmení.
+
+# main.c:1958
+en Do not unplug the player and do not close m3pfix until it is done. It takes about a minute and a half.
+tr Neodpájajte prehrávač a nezatvárajte m3pfix, kým nie je hotovo. Trvá to asi minútu a pol.
+
+# main.c:1962
+en The whole player is saved in m3pfix-data\\backups\\%s on this PC. The other controls are unlocked now.
+tr Celý prehrávač je uložený v m3pfix-data\\backups\\%s v tomto počítači. Ostatné ovládacie prvky sú teraz odomknuté.
+
+# main.c:1964
+en Keep this file: with it the player can be brought back to this state.
+tr Tento súbor si uschovajte: s ním sa dá prehrávač vrátiť do tohto stavu.
+
+# main.c:1967
+en The backup did not finish and its file was deleted. The player was not changed. Check the cable and ADB, then press "Full backup (zip)" on the Player page.
+tr Záloha sa nedokončila a jej súbor bol vymazaný. Prehrávač nebol zmenený. Skontrolujte kábel a ADB a potom kliknite na „Úplná záloha (zip)“ na stránke „Prehrávač“.
+
+# main.c:1996
+en %d %%  -  partition %d of %d (%s)  -  %llu of %llu MB  -  %d:%02d
+tr %d %%  -  oddiel %d z %d (%s)  -  %llu z %llu MB  -  %d:%02d
+
+# main.c:1999
+en %d %%  -  %s  -  %d:%02d
+tr %d %%  -  %s  -  %d:%02d
+
+# main.c:2003
+en OK
+tr OK
+
+# main.c:2014, main.c:2047
+en Write and restart
+tr Zapísať a reštartovať
+
+# main.c:2015
+en The player will stop. The code pages, fixes, touch limits and home order are written and checked. If the check fails, the old bytes are put back automatically.\n\nDo not unplug the cable until the log says it is done.\n\nThe player saves settings only when switched off normally. Changes since the last power-off will be lost. If you changed any settings, switch the player off and on first.
+tr Prehrávač sa zastaví. Kódové stránky, opravy, limity dotyku a poradie na domovskej obrazovke sa zapíšu a skontrolujú. Ak kontrola zlyhá, pôvodné bajty sa automaticky vrátia.\n\nNeodpájajte kábel, kým protokol neoznámi dokončenie.\n\nPrehrávač ukladá nastavenia iba pri bežnom vypnutí. Zmeny od posledného vypnutia sa stratia. Ak ste menili nastavenia, najprv prehrávač vypnite a znova zapnite.
+
+# main.c:2020
+en Turn permanent ADB off
+tr Vypnúť trvalé ADB
+
+# main.c:2020
+en Turn permanent ADB on
+tr Zapnúť trvalé ADB
+
+# main.c:2021
+en Turn off
+tr Vypnúť
+
+# main.c:2021
+en Turn on
+tr Zapnúť
+
+# main.c:2022
+en The boot script is removed. After the next restart, ADB needs the 10-tap trick again.
+tr Spúšťací skript sa odstráni. Po ďalšom reštarte bude ADB opäť vyžadovať trik s 10 ťuknutiami.
+
+# main.c:2023
+en A small boot script switches USB ADB on at every start, as the 10-tap trick does. Factory scripts are unchanged. Turning it off removes the script.
+tr Malý spúšťací skript zapne USB ADB pri každom štarte, rovnako ako trik s 10 ťuknutiami. Výrobné skripty zostanú bez zmeny. Vypnutím sa skript odstráni.
+
+# main.c:2026
+en Restart
+tr Reštartovať
+
+# main.c:2027
+en The player reboots. Without permanent ADB, enable ADB again afterwards to make further changes.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Prehrávač sa reštartuje. Bez trvalého ADB potom na ďalšie zmeny znova zapnite ADB.\n\nNastavenia zmenené od posledného bežného vypnutia sa stratia. Prehrávač ich ukladá iba pri vypnutí.
+
+# main.c:2031
+en Factory font reset
+tr Obnovenie výrobného písma
+
+# main.c:2031
+en Restore
+tr Obnoviť
+
+# main.c:2032
+en The configuration is pointed at the factory font again, any custom font is deleted and the player reboots.\n\nSettings changed since the last normal power-off are lost.
+tr Konfigurácia sa znova nasmeruje na výrobné písmo, prípadné vlastné písmo sa vymaže a prehrávač sa reštartuje.\n\nNastavenia zmenené od posledného bežného vypnutia sa stratia.
+
+# main.c:2036
+en Use this font on the player
+tr Použiť toto písmo v prehrávači
+
+# main.c:2036
+en Install
+tr Inštalovať
+
+# main.c:2037
+en %s, %.1f MB\nAccented Latin %d/%d, Cyrillic %d/%d, Greek %d/%d, Chinese/Japanese/Korean %d/%d.\n\nMissing letters appear empty in song titles and menus. The font goes to the data partition and the player reboots. If the player does not start with the font, the boot script restores the factory font.\n\nSettings changed since the last normal power-off are lost.
+tr %s, %.1f MB\nLatinka s diakritikou %d/%d, cyrilika %d/%d, gréčtina %d/%d, čínština/japončina/kórejčina %d/%d.\n\nChýbajúce písmená sa v názvoch skladieb a v ponukách zobrazia prázdne. Písmo sa uloží do dátového oddielu a prehrávač sa reštartuje. Ak prehrávač s týmto písmom nenaštartuje, spúšťací skript obnoví výrobné písmo.\n\nNastavenia zmenené od posledného bežného vypnutia sa stratia.
+
+# main.c:2047
+en Write the language list
+tr Zapísať zoznam jazykov
+
+# main.c:2048
+en The player stops, the language texts are put into their places in its list, and it restarts. The first time, the factory language folders are copied on the player (about 1 MB), so that the factory list can always be put back.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Prehrávač sa zastaví, jazykové texty sa umiestnia na svoje miesta v jeho zozname a prehrávač sa reštartuje. Prvýkrát sa v prehrávači skopírujú výrobné jazykové priečinky (asi 1 MB), aby sa výrobný zoznam dal vždy vrátiť.\n\nNastavenia zmenené od posledného bežného vypnutia sa stratia. Prehrávač ich ukladá iba pri vypnutí.
+
+# main.c:2056
+en It starts in %s.
+tr Spustí sa v jazyku: %s.
+
+# main.c:2059
+en Change the player's language
+tr Zmeniť jazyk prehrávača
+
+# main.c:2059
+en Change and restart
+tr Zmeniť a reštartovať
+
+# main.c:2060
+en The player stops, its menu language is set to %s, and it restarts in it.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Prehrávač sa zastaví, nastaví sa jazyk ponúk (%s) a prehrávač sa v ňom reštartuje.\n\nNastavenia zmenené od posledného bežného vypnutia sa stratia. Prehrávač ich ukladá iba pri vypnutí.
+
+# main.c:2100
+en Write only
+tr Iba zapísať
+
+# main.c:2101
+en Cancel
+tr Zrušiť
+
+# mods.c:951
+en Keep ADB in file transfer mode
+tr Ponechať ADB v režime prenosu súborov
+
+# mods.c:952
+en File transfer (mass storage) keeps ADB on. The player then shows up with the ADB USB id 18d1:d002 in this mode too.
+tr Prenos súborov (veľkokapacitné úložisko) ponechá ADB zapnuté. Prehrávač sa potom aj v tomto režime hlási s ADB USB ID 18d1:d002.
+
+# mods.c:955
+en Keep the lock-screen picture
+tr Zachovať obrázok uzamknutej obrazovky
+
+# mods.c:956
+en A custom lock-screen picture is no longer reset to the theme default when the SD card is unmounted (around sleep).
+tr Vlastný obrázok uzamknutej obrazovky sa už neresetuje na predvolený obrázok témy, keď sa odpojí SD karta (okolo uspania).
+
+# mods.c:959
+en Recognise UTF-8 tags
+tr Rozpoznávať tagy UTF-8
+
+# mods.c:960
+en Tags already in UTF-8 (M4A, FLAC, ID3v2.4) are shown as they are, not converted again as old code page tags (which garbled accented letters).
+tr Tagy, ktoré už sú v UTF-8 (M4A, FLAC, ID3v2.4), sa zobrazia tak, ako sú, a znova sa neprevádzajú ako staré tagy v kódovej stránke (čo komolilo písmená s diakritikou).
+
+# mods.c:963
+en Room below the last list item
+tr Miesto pod poslednou položkou zoznamu
+
+# mods.c:964
+en Lists scroll one empty row further, so the last item is no longer at the bottom edge of the screen. Picker wheels are unchanged.
+tr Zoznamy sa posunú o jeden prázdny riadok ďalej, takže posledná položka už nie je pri dolnom okraji obrazovky. Výberové kolieska sa nemenia.
+
+# mods.c:967
+en Letter bar follows the finger
+tr Lišta písmen sleduje prst
+
+# mods.c:968
+en Dragging on the letter bar at the right edge of the lists jumps to the letter under the finger, not one letter per 10 px of movement.
+tr Ťahanie po lište písmen pri pravom okraji zoznamov skočí na písmeno pod prstom, nie o jedno písmeno na každých 10 px pohybu.
+
+# mods.c:971
+en Letter bar: highlight and slider
+tr Lišta písmen: zvýraznenie a posúvač
+
+# mods.c:972
+en The letters of the items on screen are highlighted on the letter bar, and a green slider at the edge shows the position and size of the view in the list.
+tr Písmená položiek na obrazovke sa na lište písmen zvýraznia a zelený posúvač pri okraji ukazuje polohu a veľkosť zobrazenia v zozname.
+
+# mods.c:975
+en Letters for folders
+tr Písmená pre priečinky
+
+# mods.c:976
+en In the file browser, folders use their first letter for the letter bar and its big letter, instead of always '#'.
+tr V prehliadači „Súbory“ používajú priečinky pre lištu písmen a jej veľké písmeno svoje prvé písmeno, nie vždy '#'.
+
+# mods.c:979
+en SD card: wait and retry longer
+tr SD karta: čakať a skúšať dlhšie
+
+# mods.c:980
+en After a card insert the player waits 1 s instead of 0.2 s, and after waking it retries the mount for about 3 s instead of 0.25 s.
+tr Po vložení karty čaká prehrávač 1 s namiesto 0,2 s a po prebudení skúša pripojiť kartu asi 3 s namiesto 0,25 s.
+
+# mods.c:983
+en Resume: read the saved song once
+tr Pokračovanie: uloženú skladbu čítať iba raz
+
+# mods.c:984
+en The resume point is deleted right after it is read at power-on, so a song that hangs on resume cannot hang every start. A normal power-off saves a new one.
+tr Bod pokračovania sa vymaže hneď po načítaní pri zapnutí, takže skladba, ktorá sa pri pokračovaní zasekne, nemôže zablokovať každý štart. Bežné vypnutie uloží nový.
+
+# mods.c:987
+en Seek: stop waiting after 10 s
+tr Pretáčanie: prestať čakať po 10 s
+
+# mods.c:988
+en A seek (resume position or seek bar) waited forever for the decoder; now it gives up after 10 s, so a file whose seek never ends cannot freeze playback.
+tr Pretáčanie (pozícia pokračovania alebo posúvač) čakalo na dekodér donekonečna; teraz to po 10 s vzdá, takže súbor, ktorého pretáčanie nikdy neskončí, nemôže zmraziť prehrávanie.
+
+# mods.c:991
+en Stop after 5 unplayable files
+tr Zastaviť po 5 neprehrateľných súboroch
+
+# mods.c:992
+en Five unplayable files in a row stop playback also while the play screen is open; before, it kept skipping through the whole list.
+tr Päť neprehrateľných súborov za sebou zastaví prehrávanie aj pri otvorenej obrazovke prehrávania; predtým prehrávač preskakoval celým zoznamom.
+
+# mods.c:995
+en USB during a scan: no endless wait
+tr USB pri skenovaní: žiadne nekonečné čakanie
+
+# mods.c:996
+en Plugging in USB while the library is scanned can no longer freeze the player: the wait for the scanner checks every second whether the scan has ended.
+tr Pripojenie USB počas skenovania knižnice už nemôže zmraziť prehrávač: čakanie na skener každú sekundu kontroluje, či skenovanie skončilo.
+
+# mods.c:999
+en Touch turns the screen on
+tr Dotyk zapne obrazovku
+
+# mods.c:1000
+en Screen off while playing: a touch turns it on like the power key (not from deep sleep); the rest of that swipe is ignored, so it cannot change the volume or the song.
+tr Obrazovka vypnutá počas prehrávania: dotyk ju zapne ako vypínač (nie z hlbokého spánku); zvyšok tohto ťahu sa ignoruje, takže nemôže zmeniť hlasitosť ani skladbu.
+
+# mods.c:1003
+en Tap to cancel a library update
+tr Ťuknutie zruší aktualizáciu knižnice
+
+# mods.c:1004
+en While the media library is updated, a tap on the 'Updating' box stops the update; the songs found so far are kept, and 'Update now' scans again.
+tr Počas aktualizácie knižnice médií ťuknutie na okno „Aktualizácia knižnice…“ aktualizáciu zastaví; doteraz nájdené skladby zostanú a „Aktualizovať teraz“ kartu znova prehľadá.
+
+# mods.c:1007
+en Custom EQ: no fixed 12 dB cut
+tr EQ „Vlastný“: bez pevného zníženia o 12 dB
+
+# mods.c:1008
+en A Custom EQ lowered the sound by 12 dB even with flat bands; now it lowers it only by the largest boost, so a curve without boosts keeps the full level and boosts still cannot clip.
+tr EQ „Vlastný“ znižoval hlasitosť o 12 dB aj pri rovných pásmach; teraz ju znižuje iba o najväčšie zosilnenie, takže krivka bez zosilnení si ponechá plnú úroveň a zosilnenia napriek tomu nemôžu spôsobiť prebudenie.
+
+# mods.c:1010
+en Gapless: no pause between tracks
+tr „Bez medzier“: žiadna pauza medzi skladbami
+
+# mods.c:1011
+en With Gapless on (Play settings), the next track starts right after the last sample of the current one when both have the same format (another sample rate starts the normal way, with the DAC set up for it), and no track loses its last moment. Also from the last entry of a cue sheet to the next file, and MP3 (LAME/Xing header) and AAC M4A files (iTunSMPB or edit list) lose the encoder's silence at their start and end. A sample-rate change and DSD still pause briefly.
+tr Ak je zapnuté „Bez medzier“ (nastavenia „Prehrávanie“), ďalšia skladba začne hneď po poslednej vzorke aktuálnej, ak majú obe rovnaký formát (iná vzorkovacia frekvencia začne bežným spôsobom, s DAC nastaveným pre ňu), a žiadna skladba nepríde o svoj posledný okamih. Platí to aj od poslednej položky cue sheetu k ďalšiemu súboru a súbory MP3 (hlavička LAME/Xing) a AAC M4A (iTunSMPB alebo edit list) prídu o ticho kodéra na začiatku a na konci. Zmena vzorkovacej frekvencie a DSD stále spôsobia krátku pauzu.
+
+# mods.c:1013
+en Cue sheets: every EAC layout
+tr Cue sheety: každé rozloženie EAC
+
+# mods.c:1014
+en Cue sheets with one file per track (EAC 'Multiple WAV Files With Gaps (Noncompliant)', 'With Corrected Gaps', 'With Left Out Gaps') play as their tracks, like 'Single WAV File' sheets. A file named with another extension (.wav for .flac) is found too. Files a sheet covers are not played twice; a sheet with a missing file is ignored and its files play as plain files.
+tr Cue sheety s jedným súborom na skladbu (EAC 'Multiple WAV Files With Gaps (Noncompliant)', 'With Corrected Gaps', 'With Left Out Gaps') sa prehrajú ako svoje skladby, rovnako ako sheety 'Single WAV File'. Nájde sa aj súbor uvedený s inou príponou (.wav namiesto .flac). Súbory, ktoré sheet pokrýva, sa neprehrajú dvakrát; sheet s chýbajúcim súborom sa ignoruje a jeho súbory sa prehrajú ako bežné súbory.
+
+# mods.c:1016
+en Cue sheets as folders
+tr Cue sheety ako priečinky
+
+# mods.c:1017
+en In the file browser a cue sheet is one folder row beside the audio files, instead of its tracks at the end of the list. Tapping it lists its tracks, and a track plays on through the sheet only; tapping an audio file plays the folder's files as they are, so nothing plays twice. Marked sheet rows add their tracks to favourites and play lists.
+tr V prehliadači „Súbory“ je cue sheet jedným riadkom priečinka vedľa zvukových súborov, namiesto jeho skladieb na konci zoznamu. Ťuknutím sa zobrazia jeho skladby a skladba potom hrá ďalej iba v rámci sheetu; ťuknutie na zvukový súbor prehrá súbory priečinka tak, ako sú, takže nič nehrá dvakrát. Označené riadky sheetov pridajú svoje skladby do obľúbených a zoznamov skladieb.
+
+# mods.c:1019
+en Save every setting without a power-off
+tr Ukladať každé nastavenie bez vypnutia
+
+# mods.c:1020
+en Changed settings (play and system settings, volume, play mode, Bluetooth) are saved 5 to 10 seconds after the last change, so a restart or a flat battery does not lose them; before, many were saved only when leaving the menu or at a normal power-off. Auto update (media library) is saved at the tap.
+tr Zmenené nastavenia (prehrávanie a systém, hlasitosť, režim prehrávania, Bluetooth) sa ukladajú 5 až 10 sekúnd po poslednej zmene, takže ich reštart ani vybitá batéria nestratí; predtým sa mnohé ukladali iba pri opustení ponuky alebo pri bežnom vypnutí. „Automatická aktualizácia“ (knižnica médií) sa ukladá pri ťuknutí.
+
+# mods.c:1022
+en Track numbers in cue sheets
+tr Čísla skladieb v cue sheetoch
+
+# mods.c:1023
+en The file browser shows each cue sheet track with its track number before the title ("01 Title"). Only the list row changes, not the title on the Now Playing screen.
+tr Prehliadač „Súbory“ zobrazuje každú skladbu cue sheetu s jej číslom pred názvom („01 Názov“). Mení sa iba riadok zoznamu, nie názov na obrazovke „Práve hrá“.
+
+# mods.c:1025
+en No delete on the player
+tr Žiadne mazanie v prehrávači
+
+# mods.c:1026
+en The player cannot delete files: the Delete buttons of the file browser, M3U lists and the Now Playing screen are gone. Removing songs from favourites, play lists and the library, and formatting the card in Settings, still work.
+tr Prehrávač nemôže mazať súbory: tlačidlá „Vymazať“ v prehliadači „Súbory“, v zoznamoch M3U a na obrazovke „Práve hrá“ zmiznú. Odstraňovanie skladieb z obľúbených, zoznamov skladieb a knižnice a formátovanie karty v „Nastaveniach“ naďalej fungujú.
+
+# mods.c:1028
+en Taps at the bottom edge
+tr Ťuknutia pri dolnom okraji
+
+# mods.c:1029
+en A touch in the bottom 17 pixels of the screen started the 'swipe up to Home' and never reached a button, so the buttons of the bulk management bar took many taps. Now every tap there reaches its button, and a swipe up from the bottom edge still goes Home.
+tr Dotyk v dolných 17 pixeloch obrazovky spustil „potiahnutie nahor na domovskú obrazovku“ a nikdy nedosiahol tlačidlo, takže tlačidlá lišty hromadnej správy vyžadovali veľa ťuknutí. Teraz každé ťuknutie tam zasiahne svoje tlačidlo a potiahnutie nahor od dolného okraja stále vedie na domovskú obrazovku.
+
+# mods.c:1031
+en No swipe up to Home
+tr Bez potiahnutia nahor na domovskú obrazovku
+
+# mods.c:1032
+en Swiping up from the bottom edge of the screen no longer goes to the Home screen (the Now Playing screen keeps its own swipes). Without B12 this also lets every tap at the bottom edge reach its button.
+tr Potiahnutie nahor od dolného okraja obrazovky už nevedie na domovskú obrazovku (obrazovka „Práve hrá“ si ponechá svoje vlastné potiahnutia). Bez B12 tým aj každé ťuknutie pri dolnom okraji zasiahne svoje tlačidlo.
+
+# mods.c:1034
+en Player log: written at once, kept
+tr Protokol prehrávača: zapísaný hneď, zachovaný
+
+# mods.c:1035
+en The player's log (/data/userfs/app.log) reaches the file within 5 seconds instead of in 4 KB chunks, and when it passes 1 MB it is renamed to app.log.1 instead of deleted, so the last megabyte before it is kept.
+tr Protokol prehrávača (/data/userfs/app.log) sa do súboru dostane do 5 sekúnd namiesto po blokoch 4 KB, a keď prekročí 1 MB, premenuje sa na app.log.1 namiesto vymazania, takže posledný megabajt pred tým zostane zachovaný.
+
+# mods.c:1037
+en Say when a cover is too large
+tr Oznámiť príliš veľký obal
+
+# mods.c:1038
+en The player skips a cover embedded in an M4A file when it is larger than 1.5 MB, and showed the default cover (or nothing better, when the folder's picture is too large to load) as if the song had none. Now it shows a picture that says 'Embedded cover too large'.
+tr Prehrávač preskočí obal vložený do súboru M4A, ak je väčší ako 1,5 MB, a zobrazoval predvolený obal (alebo nič lepšie, keď je obrázok priečinka príliš veľký na načítanie), akoby skladba žiadny nemala. Teraz zobrazí obrázok s textom 'Embedded cover too large'.
+
+# mods.c:1040
+en Keep the clock at a restart
+tr Zachovať hodiny pri reštarte
+
+# mods.c:1041
+en During every restart or power-off FiiO's start script launches the player again; when it no longer finds its settings it set the clock to 2020-01-01, so the time was sometimes lost. Now the clock is kept.
+tr Pri každom reštarte alebo vypnutí spúšťací skript FiiO znova spustí prehrávač; keď ten už nenašiel svoje nastavenia, nastavil hodiny na 2020-01-01, takže čas sa niekedy stratil. Teraz sa hodiny zachovajú.
+
+# mods.c:1043
+en Bitrate in Track Info
+tr Dátový tok v „Info o skladbe“
+
+# mods.c:1044
+en Track Info shows the average bitrate next to the file size ("26.3MB  1411kbps"): file size by duration, so embedded pictures count too. A cue sheet track keeps only the size.
+tr „Info o skladbe“ zobrazuje priemerný dátový tok vedľa veľkosti súboru („26.3MB  1411kbps“): veľkosť súboru delená dĺžkou, takže sa započítajú aj vložené obrázky. Skladba cue sheetu ponechá iba veľkosť.
+
+# mods.c:1046
+en Cover pictures: cover, folder, front first
+tr Obrázky obalu: najprv cover, folder, front
+
+# mods.c:1047
+en When a song has no embedded cover, the player looked for folder and cover pictures by a name that never matched, and showed whichever picture of the folder came first. Now a picture named folder, cover or front (any case, JPG, PNG or BMP) is preferred, after one named like the song.
+tr Keď skladba nemá vložený obal, prehrávač hľadal obrázky priečinka a obalu podľa názvu, ktorý nikdy nezodpovedal, a zobrazil ten obrázok z priečinka, ktorý bol prvý. Teraz má prednosť obrázok pomenovaný folder, cover alebo front (ľubovoľná veľkosť písmen, JPG, PNG alebo BMP), hneď po obrázku pomenovanom ako skladba.
+
+# mods.c:1049
+en ReplayGain
+tr ReplayGain
+
+# mods.c:1050
+en Plays every song at the level its ReplayGain tags ask for. The player reads such tags but never used them and has no setting for it; this adds a "ReplayGain" row at the end of Play settings: OFF (the start value), Album or Track. Works with the EQ and on every output; DSD is never changed.
+tr Prehrá každú skladbu na úrovni, ktorú požadujú jej tagy ReplayGain. Prehrávač také tagy číta, ale nikdy ich nepoužil a nemá na ne nastavenie; táto funkcia pridá na koniec nastavení „Prehrávanie“ riadok „ReplayGain“: VYP (počiatočná hodnota), Album alebo Skladba. Funguje s EQ a na každom výstupe; DSD sa nikdy nemení.
+
+# mods.c:1052
+en Shuffle: no skipped songs
+tr Náhodne: žiadne preskočené skladby
+
+# mods.c:1053
+en In shuffle play with Gapless on, every gapless track change skipped a song of the shuffled order, and Previous on the first song made it play twice. Now every song of a round plays once, in order; the first song of a new round starts the normal way.
+tr Pri náhodnom prehrávaní so zapnutým „Bez medzier“ každá plynulá zmena skladby preskočila jednu skladbu zamiešaného poradia a „Predchádzajúca“ na prvej skladbe ju prehrala dvakrát. Teraz každá skladba kola hrá raz, po poradí; prvá skladba nového kola začne bežným spôsobom.
+
+# mods.c:1055
+en Seek: the right place in MP3 and FLAC
+tr Pretáčanie: správne miesto v MP3 a FLAC
+
+# mods.c:1056
+en Seeking in an MP3 with a LAME/Xing header, or in a FLAC with a picture, landed too early (by almost a minute with a large cover, or inside the picture), so the clock ran past the end of the song. Now the seek lands where the bar says.
+tr Pretáčanie v MP3 s hlavičkou LAME/Xing alebo vo FLAC s obrázkom dopadlo príliš skoro (s veľkým obalom takmer o minútu, alebo dovnútra obrázka), takže čas bežal za koniec skladby. Teraz pretáčanie dopadne tam, kam ukazuje posúvač.
+
+# mods.c:1058
+en Seek: no click in MP3
+tr Pretáčanie: žiadne cvaknutie v MP3
+
+# mods.c:1059
+en After every seek in an MP3 the decoder made its first one or two frames from missing data, a burst of noise up to full volume. Now these frames are silent and the music fades in within 6 ms.
+tr Po každom pretočení v MP3 vytvoril dekodér prvý jeden alebo dva rámce z chýbajúcich dát, nárazový šum až do plnej hlasitosti. Teraz sú tieto rámce tiché a hudba do 6 ms plynulo nastúpi.
+
+# mods.c:1061
+en Covers: fast, never the old one
+tr Obaly: rýchlo, nikdy ten starý
+
+# mods.c:1062
+en After a track change the previous cover stayed on screen while the new one was decoded at full size. Now JPEG covers are decoded at a reduced size (2-10 times faster), the cover area turns black at once while a new cover loads (the default cover at once when there is none), a track from the same folder with the same picture keeps the cover on screen, and a track change stops a slow load at once.
+tr Po zmene skladby zostával na obrazovke predchádzajúci obal, kým sa nový dekódoval v plnej veľkosti. Teraz sa obaly JPEG dekódujú v zmenšenej veľkosti (2-10-krát rýchlejšie), oblasť obalu hneď sčernie, kým sa nový obal načítava (hneď predvolený obal, keď žiadny nie je), skladba z rovnakého priečinka s rovnakým obrázkom ponechá obal na obrazovke a zmena skladby pomalé načítavanie hneď zastaví.
+
+# mods.c:1064
+en Settings: Lock screen row
+tr Nastavenia: riadok „Zámka obrazovky“
+
+# mods.c:1065
+en A fourth row in the Settings menu, under System settings, goes to the lock screen at once (as the power key does with Lockscreen clock on).
+tr Štvrtý riadok v ponuke „Nastavenia“, pod „Systém“, vedie hneď na uzamknutú obrazovku (ako vypínač pri zapnutých „Hodiny na uzamknutej obrazovke“).
+
+# mods.c:1067
+en Resume paused
+tr Pokračovanie pozastavené
+
+# mods.c:1068
+en After a restart, with Resume mode (Play settings) on Song or Position, the interrupted song comes back at its place but paused: nothing plays until the play key.
+tr Po reštarte, ak je „Pokračovanie“ (nastavenia „Prehrávanie“) na „Skladba“ alebo „Pozícia“, sa prerušená skladba vráti na svoje miesto, ale pozastavená: nič nehrá až do stlačenia tlačidla prehrávania.
+
+# mods.c:1070
+en Wake to Now Playing
+tr Prebudenie na „Práve hrá“
+
+# mods.c:1071
+en While music plays, the screen comes back on Now Playing after the power key or the screen timeout turned it off (after the unlock swipe when the lock screen is on). Paused or stopped: as before.
+tr Keď hrá hudba, obrazovka vypnutá tlačidlom napájania alebo časovým limitom obrazovky sa vráti na „Práve hrá“ (po odomykacom potiahnutí, ak je zapnutá zámka obrazovky). Pozastavené alebo zastavené: ako doteraz.
+
+# mods.c:1087
+en Tap: most views
+tr Ťuknutie: väčšina zobrazení
+
+# mods.c:1087
+en List rows, icons, text, sliders: most movement still a tap.
+tr Riadky zoznamov, ikony, text, posúvače: najväčší pohyb, ktorý je ešte ťuknutie.
+
+# mods.c:1088
+en Tap: settings, buttons
+tr Ťuknutie: nastavenia, tlačidlá
+
+# mods.c:1088
+en Settings rows and buttons: most movement still a tap.
+tr Riadky nastavení a tlačidlá: najväčší pohyb, ktorý je ešte ťuknutie.
+
+# mods.c:1089
+en List scroll start
+tr Začiatok posúvania zoznamu
+
+# mods.c:1089
+en Scrolls when up/down movement beats sideways by this much.
+tr Posúva, keď pohyb nahor/nadol prevýši bočný pohyb o toľko.
+
+# mods.c:1090
+en Tap: file browser rows
+tr Ťuknutie: riadky prehliadača súborov
+
+# mods.c:1090
+en File browser rows, scrolling titles, pictures, e-book: finger speed at release still a tap (0 = only a perfectly still finger).
+tr Riadky prehliadača súborov, bežiace názvy, obrázky, e-kniha: rýchlosť prsta pri uvoľnení, ktorá je ešte ťuknutie (0 = iba úplne nehybný prst).
+
+# mods.c:1215
+en (empty)
+tr (prázdne)
+
+# mods.c:1215
+en Library
+tr Kategórie
+
+# mods.c:1215
+en Now playing
+tr Práve hrá
+
+# mods.c:1215
+en File browser
+tr Súbory
+
+# mods.c:1215
+en Recorder
+tr Nahrávanie
+
+# mods.c:1215
+en Settings
+tr Nastavenia
+
+# mods.c:1215
+en E-book
+tr E-kniha
+
+# mods.c:1215
+en Calculator
+tr Kalkulačka
+
+# mods.c:1215
+en Gallery
+tr Galéria
+
+# mods.c:2015
+en Now Playing: title, artist, album
+tr „Práve hrá“: názov, interpret, album
+
+# mods.c:2015
+en The title and the artist above the cover, the album under it; the screen also gets a 12 px margin at both edges.
+tr Názov a interpret nad obalom, album pod ním; obrazovka dostane aj okraj 12 px na oboch stranách.
+
+# mods.c:2017
+en Track Info: title, artist, album, genre
+tr „Info o skladbe“: názov, interpret, album, žáner
+
+# mods.c:2017
+en The rows of the Track Info screen (from the Now Playing menu).
+tr Riadky obrazovky „Info o skladbe“ (z ponuky „Práve hrá“).
+
+# mods.c:2019
+en File browser: file and folder names
+tr „Súbory“: názvy súborov a priečinkov
+
+# mods.c:2019
+en The names in the file browser rows.
+tr Názvy v riadkoch prehliadača súborov.
+
+# mods.c:2020
+en Everywhere else
+tr Všade inde
+
+# mods.c:2020
+en Every other single-line text field: menus, settings, picture and e-book titles.
+tr Každé iné jednoriadkové textové pole: ponuky, nastavenia, názvy obrázkov a e-kníh.

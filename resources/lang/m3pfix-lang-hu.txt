@@ -1,0 +1,1755 @@
+# m3pfix window texts: Hungarian (hu). Format: src/i18n.h; updated by research/tools/dev/i18n_catalog.py.
+# "en" is the English text (do not change it), "tr" its translation; \n is a line break.
+# Keep every %s, %d, %02d, ... in the same order; keep m3pfix, M3 Pro, ADB, FW1.1.1 and file names.
+
+# charsets.c:18
+en Factory setting (Chinese first)
+tr Gyári beállítás (kínai elöl)
+
+# charsets.c:19
+en As shipped by FiiO. Old tags in Chinese (GBK) show correctly; accented European letters usually do not.
+tr Ahogy a FiiO szállítja. A régi kínai (GBK) címkék helyesen jelennek meg, az ékezetes európai betűk általában nem.
+
+# charsets.c:21
+en Central European
+tr Közép-európai
+
+# charsets.c:22
+en Hungarian, Polish, Czech, Slovak, Slovenian, Croatian, Bosnian, Serbian (Latin), Romanian, Albanian.
+tr Magyar, lengyel, cseh, szlovák, szlovén, horvát, bosnyák, szerb (latin betűs), román, albán.
+
+# charsets.c:24
+en Western European and Americas
+tr Nyugat-európai és amerikai
+
+# charsets.c:25
+en English, German, French, Spanish, Portuguese, Italian, Dutch, Danish, Norwegian, Swedish, Finnish, Icelandic, Catalan, Irish, Indonesian, Malay, Swahili.
+tr Angol, német, francia, spanyol, portugál, olasz, holland, dán, norvég, svéd, finn, izlandi, katalán, ír, indonéz, maláj, szuahéli.
+
+# charsets.c:28
+en Cyrillic
+tr Cirill
+
+# charsets.c:29
+en Russian, Ukrainian, Belarusian, Bulgarian, Serbian (Cyrillic), Macedonian, Kazakh, Kyrgyz, Mongolian.
+tr Orosz, ukrán, belarusz, bolgár, szerb (cirill betűs), macedón, kazah, kirgiz, mongol.
+
+# charsets.c:31, language.c:442
+en Greek
+tr Görög
+
+# charsets.c:31
+en Greek.
+tr Görög.
+
+# charsets.c:32, language.c:457
+en Turkish
+tr Török
+
+# charsets.c:32
+en Turkish, Azerbaijani (Latin).
+tr Török, azerbajdzsáni (latin betűs).
+
+# charsets.c:33
+en Baltic
+tr Balti
+
+# charsets.c:33
+en Estonian, Latvian, Lithuanian.
+tr Észt, lett, litván.
+
+# charsets.c:34
+en Hebrew
+tr Héber
+
+# charsets.c:34
+en Hebrew, Yiddish.
+tr Héber, jiddis.
+
+# charsets.c:35
+en Arabic
+tr Arab
+
+# charsets.c:35
+en Arabic, Persian (Farsi), Urdu.
+tr Arab, perzsa (fárszi), urdu.
+
+# charsets.c:36
+en Vietnamese
+tr Vietnámi
+
+# charsets.c:36
+en Vietnamese.
+tr Vietnámi.
+
+# charsets.c:37, language.c:17, language.c:427
+en Thai
+tr Thai
+
+# charsets.c:37
+en Thai.
+tr Thai.
+
+# charsets.c:38, language.c:16, language.c:422
+en Japanese
+tr Japán
+
+# charsets.c:38
+en Japanese.
+tr Japán.
+
+# charsets.c:39, language.c:16, language.c:423
+en Korean
+tr Koreai
+
+# charsets.c:39
+en Korean.
+tr Koreai.
+
+# charsets.c:40, language.c:15, language.c:420
+en Chinese (Traditional)
+tr Kínai (hagyományos)
+
+# charsets.c:40
+en Taiwan, Hong Kong, Macau.
+tr Tajvan, Hongkong, Makaó.
+
+# charsets.c:41, language.c:15, language.c:419
+en Chinese (Simplified)
+tr Kínai (egyszerűsített)
+
+# charsets.c:41
+en Mainland China, Singapore. Same as the factory setting.
+tr Kínai szárazföld, Szingapúr. Azonos a gyári beállítással.
+
+# charsets.c:46
+en Windows Central European
+tr Windows közép-európai
+
+# charsets.c:47
+en ISO Central European (Latin-2)
+tr ISO közép-európai (Latin-2)
+
+# charsets.c:48
+en Windows Western European
+tr Windows nyugat-európai
+
+# charsets.c:49
+en ISO Western European (Latin-1)
+tr ISO nyugat-európai (Latin-1)
+
+# charsets.c:50
+en ISO Western European with euro (Latin-9)
+tr ISO nyugat-európai euróval (Latin-9)
+
+# charsets.c:51
+en Windows Cyrillic
+tr Windows cirill
+
+# charsets.c:52
+en Russian KOI8-R
+tr Orosz KOI8-R
+
+# charsets.c:53
+en Ukrainian KOI8-U
+tr Ukrán KOI8-U
+
+# charsets.c:54
+en DOS Cyrillic
+tr DOS cirill
+
+# charsets.c:55
+en Windows Greek
+tr Windows görög
+
+# charsets.c:56
+en ISO Greek
+tr ISO görög
+
+# charsets.c:57
+en Windows Turkish
+tr Windows török
+
+# charsets.c:58
+en ISO Turkish (Latin-5)
+tr ISO török (Latin-5)
+
+# charsets.c:59
+en Windows Baltic
+tr Windows balti
+
+# charsets.c:60
+en ISO Baltic (Latin-7)
+tr ISO balti (Latin-7)
+
+# charsets.c:61
+en Windows Hebrew
+tr Windows héber
+
+# charsets.c:62
+en ISO Hebrew
+tr ISO héber
+
+# charsets.c:63
+en Windows Arabic
+tr Windows arab
+
+# charsets.c:64
+en ISO Arabic
+tr ISO arab
+
+# charsets.c:65
+en Windows Vietnamese
+tr Windows vietnámi
+
+# charsets.c:66
+en Windows Thai
+tr Windows thai
+
+# charsets.c:67
+en Thai TIS-620
+tr Thai TIS-620
+
+# charsets.c:68
+en ISO South-Eastern European (Romanian, Latin-10)
+tr ISO délkelet-európai (román, Latin-10)
+
+# charsets.c:69
+en ISO South European (Maltese, Esperanto)
+tr ISO dél-európai (máltai, eszperantó)
+
+# charsets.c:70
+en ISO North European (Latin-4)
+tr ISO észak-európai (Latin-4)
+
+# charsets.c:71
+en ISO Nordic (Latin-6)
+tr ISO skandináv (Latin-6)
+
+# charsets.c:72
+en ISO Celtic (Latin-8)
+tr ISO kelta (Latin-8)
+
+# charsets.c:73
+en Armenian
+tr Örmény
+
+# charsets.c:74
+en Georgian
+tr Grúz
+
+# charsets.c:75
+en Mac Roman (old Mac files)
+tr Mac Roman (régi Mac-fájlok)
+
+# charsets.c:76
+en Mac Central European
+tr Mac közép-európai
+
+# charsets.c:77
+en DOS Western European
+tr DOS nyugat-európai
+
+# charsets.c:78
+en Chinese Simplified (GBK)
+tr Egyszerűsített kínai (GBK)
+
+# charsets.c:79
+en Chinese Simplified (GB18030)
+tr Egyszerűsített kínai (GB18030)
+
+# charsets.c:80
+en Chinese Simplified (GB2312)
+tr Egyszerűsített kínai (GB2312)
+
+# charsets.c:81
+en Chinese Simplified (Windows)
+tr Egyszerűsített kínai (Windows)
+
+# charsets.c:82
+en Chinese Simplified (EUC-CN)
+tr Egyszerűsített kínai (EUC-CN)
+
+# charsets.c:83
+en Chinese Simplified (HZ)
+tr Egyszerűsített kínai (HZ)
+
+# charsets.c:84
+en Chinese (ISO-2022-CN)
+tr Kínai (ISO-2022-CN)
+
+# charsets.c:85
+en Chinese (ISO-2022-CN-EXT)
+tr Kínai (ISO-2022-CN-EXT)
+
+# charsets.c:86
+en Chinese Traditional (Big5)
+tr Hagyományos kínai (Big5)
+
+# charsets.c:87
+en Chinese Traditional (Windows)
+tr Hagyományos kínai (Windows)
+
+# charsets.c:88
+en Chinese Traditional, Hong Kong
+tr Hagyományos kínai, Hongkong
+
+# charsets.c:89
+en Chinese Traditional, Hong Kong 2004
+tr Hagyományos kínai, Hongkong 2004
+
+# charsets.c:90
+en Chinese Traditional, Hong Kong 2001
+tr Hagyományos kínai, Hongkong 2001
+
+# charsets.c:91
+en Chinese Traditional, Hong Kong 1999
+tr Hagyományos kínai, Hongkong 1999
+
+# charsets.c:92
+en Japanese (Windows)
+tr Japán (Windows)
+
+# charsets.c:93
+en Japanese (Shift JIS)
+tr Japán (Shift JIS)
+
+# charsets.c:94
+en Japanese (EUC-JP)
+tr Japán (EUC-JP)
+
+# charsets.c:95
+en Korean (Windows)
+tr Koreai (Windows)
+
+# charsets.c:96
+en Korean (EUC-KR)
+tr Koreai (EUC-KR)
+
+# charsets.c:97
+en Korean (Johab)
+tr Koreai (Johab)
+
+# charsets.c:98
+en Korean (ISO-2022-KR)
+tr Koreai (ISO-2022-KR)
+
+# eq.c:12
+en Rock
+tr Rock
+
+# eq.c:12
+en Classical
+tr Klasszikus
+
+# eq.c:12
+en Jazz
+tr Jazz
+
+# eq.c:12
+en Pop
+tr Pop
+
+# eq.c:12
+en Dance
+tr Dance
+
+# eq.c:13
+en Vocal
+tr Ének
+
+# eq.c:13
+en Metal
+tr Metal
+
+# language.c:15, language.c:421
+en English
+tr Angol
+
+# language.c:16, language.c:424
+en French
+tr Francia
+
+# language.c:16, language.c:425
+en German
+tr Német
+
+# language.c:17, language.c:426
+en Spanish
+tr Spanyol
+
+# language.c:17, language.c:428
+en Russian
+tr Orosz
+
+# language.c:17, language.c:429
+en Italian
+tr Olasz
+
+# language.c:431
+en Albanian
+tr Albán
+
+# language.c:432
+en Belarusian
+tr Belarusz
+
+# language.c:433
+en Bulgarian
+tr Bolgár
+
+# language.c:434
+en Catalan
+tr Katalán
+
+# language.c:435
+en Croatian
+tr Horvát
+
+# language.c:436
+en Czech
+tr Cseh
+
+# language.c:437
+en Danish
+tr Dán
+
+# language.c:438
+en Dutch
+tr Holland
+
+# language.c:439
+en Estonian
+tr Észt
+
+# language.c:440
+en Finnish
+tr Finn
+
+# language.c:441
+en Galician
+tr Galiciai
+
+# language.c:443
+en Hungarian
+tr Magyar
+
+# language.c:444
+en Icelandic
+tr Izlandi
+
+# language.c:445
+en Indonesian
+tr Indonéz
+
+# language.c:446
+en Latvian
+tr Lett
+
+# language.c:447
+en Lithuanian
+tr Litván
+
+# language.c:448
+en Macedonian
+tr Macedón
+
+# language.c:449
+en Norwegian
+tr Norvég
+
+# language.c:450
+en Polish
+tr Lengyel
+
+# language.c:451
+en Portuguese
+tr Portugál
+
+# language.c:452
+en Romanian
+tr Román
+
+# language.c:453
+en Serbian
+tr Szerb
+
+# language.c:454
+en Slovak
+tr Szlovák
+
+# language.c:455
+en Slovenian
+tr Szlovén
+
+# language.c:456
+en Swedish
+tr Svéd
+
+# language.c:458
+en Ukrainian
+tr Ukrán
+
+# main.c:78
+en Player
+tr Lejátszó
+
+# main.c:78
+en Maintenance
+tr Karbantartás
+
+# main.c:79
+en Bug fixes
+tr Hibajavítások
+
+# main.c:79
+en Equalizer
+tr Hangszínszabályzó
+
+# main.c:80
+en Features
+tr Funkciók
+
+# main.c:80
+en Language
+tr Nyelv
+
+# main.c:81
+en Log
+tr Napló
+
+# main.c:148
+en Unsupported firmware
+tr Nem támogatott firmware
+
+# main.c:148
+en Not read yet
+tr Még nincs beolvasva
+
+# main.c:263
+en USB connection
+tr USB-kapcsolat
+
+# main.c:267
+en Connect by USB with ADB enabled.
+tr Csatlakoztasd USB-n, bekapcsolt ADB-vel.
+
+# main.c:269
+en FW1.1.1  /  Factory code pages
+tr FW1.1.1  /  Gyári kódlapok
+
+# main.c:269
+en FW1.1.1  /  Modified code pages
+tr FW1.1.1  /  Módosított kódlapok
+
+# main.c:274, main.c:318
+en Read player
+tr Lejátszó beolvasása
+
+# main.c:275
+en Full backup (zip)
+tr Teljes mentés (zip)
+
+# main.c:277
+en Full backup and player copies are in m3pfix-data\\backups.
+tr A teljes mentés és a lejátszóról készült másolatok helye: m3pfix-data\\backups.
+
+# main.c:278
+en Full backup required: press "Full backup (zip)". Until it exists, m3pfix changes nothing on the player and the other controls stay locked.
+tr Teljes mentés szükséges: nyomd meg a „Teljes mentés (zip)” gombot. Amíg nincs meg, az m3pfix semmit sem változtat a lejátszón, és a többi vezérlő zárolva marad.
+
+# main.c:282
+en Copy FW1.1.1 update to SD card
+tr FW1.1.1 frissítés másolása az SD-kártyára
+
+# main.c:283
+en Drop FiiO's M3Pro.zip here, then copy the update and install it on the player.
+tr Húzd ide a FiiO M3Pro.zip fájlját, aztán másold fel a frissítést, és telepítsd a lejátszón.
+
+# main.c:291
+en Connect the player to this PC with a USB data cable and switch it on.
+tr Csatlakoztasd a lejátszót ehhez a géphez USB-adatkábellel, és kapcsold be.
+
+# main.c:292
+en On the player open Settings, then System settings.
+tr A lejátszón nyisd meg a „Beállítások” (Settings), majd a „Rendszer” (System settings) menüt.
+
+# main.c:293
+en Scroll to the end of the list and open About M3 Pro (the last row).
+tr Görgess a lista végére, és nyisd meg „Az M3 Pro névjegye” (About M3 Pro) sort (ez az utolsó).
+
+# main.c:294
+en Tap the 3rd row - the SD card size, right under the firmware version (FW1.1.1) - 10 times quickly, less than half a second apart.
+tr Koppints a 3. sorra – „A microSD mérete” (Capacity of micro SD), közvetlenül a firmware-verzió (FW1.1.1) alatt – tízszer gyorsan egymás után, fél másodpercnél rövidebb szünetekkel.
+
+# main.c:296
+en The player shows ADB MODE. m3pfix then finds and reads the player by itself.
+tr A lejátszón megjelenik az ADB MODE felirat. Az m3pfix ezután magától megtalálja és beolvassa a lejátszót.
+
+# main.c:298
+en Player found, reading...
+tr Lejátszó megtalálva, beolvasás...
+
+# main.c:298
+en Connect the player
+tr Csatlakoztasd a lejátszót
+
+# main.c:311
+en ADB switched on this way stays on until the player restarts. With Permanent ADB (Maintenance page) it is on after every start, and steps 2 to 4 are not needed.
+tr Az így bekapcsolt ADB a lejátszó újraindításáig marad bekapcsolva. Az „Állandó ADB” kapcsolóval („Karbantartás” oldal) minden indítás után be van kapcsolva, és a 2–4. lépésre nincs szükség.
+
+# main.c:314
+en The first time, m3pfix asks you to make a full backup of the player before anything else; it takes about a minute and a half.
+tr Első alkalommal az m3pfix mindenekelőtt teljes mentést kér a lejátszóról; ez nagyjából másfél percig tart.
+
+# main.c:326
+en System settings
+tr Rendszerbeállítások
+
+# main.c:330, main.c:334
+en Keep USB debugging available after a restart.
+tr Az USB-hibakeresés újraindítás után is elérhető marad.
+
+# main.c:332
+en %s Boot script MD5: %s%s.
+tr %s Indítószkript MD5: %s%s.
+
+# main.c:333
+en On, with a different boot script: switch it off and on to replace it.
+tr Be van kapcsolva, de eltérő indítószkripttel: kapcsold ki, majd be a cseréjéhez.
+
+# main.c:335
+en unknown
+tr ismeretlen
+
+# main.c:336
+en  (different)
+tr  (eltérő)
+
+# main.c:336
+en  (current)
+tr  (aktuális)
+
+# main.c:337
+en Permanent ADB
+tr Állandó ADB
+
+# main.c:344
+en File transfer (mass storage) keeps ADB on, so m3pfix reaches the player in that mode too. Takes effect with 'Write to player'.
+tr Fájlátviteli (háttértár) módban is bekapcsolva marad az ADB, így az m3pfix ebben a módban is eléri a lejátszót. Az „Írás a lejátszóra” gombbal lép életbe.
+
+# main.c:355
+en Use this computer's local date and time.
+tr A számítógép helyi dátumát és idejét használja.
+
+# main.c:362
+en Use this computer's local date and time. The M3 Pro's clock: %s.
+tr A számítógép helyi dátumát és idejét használja. Az M3 Pro órája: %s.
+
+# main.c:364
+en Set clock from PC
+tr Óra beállítása a PC-ről
+
+# main.c:368, main.c:2026
+en Restart player
+tr Lejátszó újraindítása
+
+# main.c:386, main.c:1217
+en Saved as %s in %s
+tr Mentve %s néven ide: %s
+
+# main.c:390, main.c:1245
+en Loaded %s from %s. Press 'Write to player' to use it.
+tr Betöltve: %s, innen: %s. Az alkalmazásához nyomd meg az „Írás a lejátszóra” gombot.
+
+# main.c:394, main.c:1248
+en %s failed: %s
+tr %s sikertelen: %s
+
+# main.c:394, main.c:1248
+en Saving
+tr Mentés
+
+# main.c:394, main.c:1248
+en Loading
+tr Betöltés
+
+# main.c:405
+en Factory reset (everything)
+tr Gyári állapot (minden)
+
+# main.c:406
+en Reset fixes, features, scrolling text, touch limits, home order, EQ and code pages, then review the write. Permanent ADB is kept.
+tr A hibajavítások, funkciók, görgetett szöveg, érintési határok, kezdőképernyő-sorrend, EQ és kódlapok gyári értékre állnak, utána átnézheted az írást. Az állandó ADB megmarad.
+
+# main.c:415
+en My settings
+tr Saját beállítások
+
+# main.c:416
+en Code pages, switches, touch limits and home order in a small text file. After loading, 'Write to player' puts them on the player.
+tr Kódlapok, kapcsolók, érintési határok és a kezdőképernyő sorrendje egy kis szövegfájlban. Betöltés után az „Írás a lejátszóra” teszi fel őket a lejátszóra.
+
+# main.c:419, main.c:1321
+en Save as...
+tr Mentés másként...
+
+# main.c:420, main.c:1322
+en Load...
+tr Betöltés...
+
+# main.c:444
+en Activity log
+tr Tevékenységnapló
+
+# main.c:444
+en Latest activity
+tr Legutóbbi tevékenység
+
+# main.c:455
+en An older version is on the player; 'Write to player' updates it. 
+tr Régebbi változat van a lejátszón; az „Írás a lejátszóra” frissíti. 
+
+# main.c:466
+en Feature switches
+tr Funkciókapcsolók
+
+# main.c:466
+en Bug fix switches
+tr Hibajavítás-kapcsolók
+
+# main.c:469, main.c:540
+en Switch all on
+tr Összes bekapcsolása
+
+# main.c:488
+en Letter bar and slider
+tr Betűsáv és csúszka
+
+# main.c:494
+en Letter bar
+tr Betűsáv
+
+# main.c:495
+en The strip of letters at the right edge of the album, artist, genre and song lists and of the file browser while they scroll; a drag on it jumps to a letter. Off: no strip, the right edge scrolls the list like the rest of it, and the file names reach closer to the right edge.
+tr A betűk sávja az album-, előadó-, műfaj- és dallistákban, valamint a fájlböngészőben a jobb szélen, görgetés közben; rajta húzva egy betűre ugrik. Kikapcsolva: nincs sáv, a jobb szél is úgy görgeti a listát, mint a többi része, és a fájlnevek közelebb érnek a jobb szélhez.
+
+# main.c:502
+en Highlight the letters on screen
+tr A képernyőn lévő betűk kiemelése
+
+# main.c:503
+en On the letter bar, a green box from the letter of the first item on screen to the letter of the last.
+tr A betűsávon zöld keret a képernyő első elemének betűjétől az utolsóéig.
+
+# main.c:508
+en Position slider
+tr Helyzetjelző csúszka
+
+# main.c:509
+en A thin green bar at the very right edge while a list scrolls: where it sits shows where the view is in the list, its length how much of the list is on the screen.
+tr Vékony zöld sáv a jobb szélen, amíg a lista görög: a helye mutatja, hol tart a nézet a listában, a hossza, hogy a lista mekkora része van a képernyőn.
+
+# main.c:521, main.c:659
+en The player's setting
+tr A lejátszó beállítása
+
+# main.c:522
+en Always
+tr Mindig
+
+# main.c:523
+en %d.%d s
+tr %d,%d mp
+
+# main.c:524, main.c:661
+en %d s
+tr %d mp
+
+# main.c:526
+en Stays after scrolling
+tr Görgetés után kint marad
+
+# main.c:529
+en How long the letter bar and the slider stay on the screen after the list stops. The player's setting: they go at the end of a swipe and at every new touch. Always: they are always there.
+tr Mennyi ideig marad a képernyőn a betűsáv és a csúszka, miután a lista megállt. A lejátszó beállítása: a lendítés végén és minden új érintésnél eltűnnek. Mindig: mindig ott vannak.
+
+# main.c:537
+en Scrolling text
+tr Görgetett szöveg
+
+# main.c:538
+en A line that does not fit shows its start for 3 s, then slides slowly to its end, waits a moment there and slides back. Choose where.
+tr A ki nem férő sor 3 másodpercig az elejét mutatja, aztán lassan a végéig csúszik, ott egy kicsit vár, majd visszacsúszik. Válaszd ki, hol.
+
+# main.c:584, mods.c:1216
+en Lock screen
+tr Zárolóképernyő
+
+# main.c:587
+en The playing song
+tr A szóló dal
+
+# main.c:587
+en The song's title and artist on the lock screen while music plays.
+tr A dal címe és előadója a zárolóképernyőn, amíg zene szól.
+
+# main.c:591
+en Play/pause and skip buttons
+tr Lejátszás/szünet és léptetés gombok
+
+# main.c:591
+en Under the song on the lock screen. Off: the panel shows only the song, and the swipe that unlocks works anywhere.
+tr A dal alatt a zárolóképernyőn. Kikapcsolva a panel csak a dalt mutatja, és a feloldó húzás bárhol működik.
+
+# main.c:596
+en The home screen editor can also place a Lock screen icon.
+tr A kezdőképernyő-szerkesztő Zárolóképernyő ikont is el tud helyezni.
+
+# main.c:602
+en Date and time
+tr Dátum és idő
+
+# main.c:603
+en The status bar clock and the clock faces of the lock screen; the date shows on the lock screen.
+tr Az állapotsor órája és a zárolóképernyő óralapjai; a dátum a zárolóképernyőn látszik.
+
+# main.c:608
+en Own date and time format
+tr Saját dátum- és időformátum
+
+# main.c:608
+en Off: the player's own formats.
+tr Kikapcsolva: a lejátszó saját formátumai.
+
+# main.c:615
+en Match the player's language (%s)
+tr A lejátszó nyelvéhez illő (%s)
+
+# main.c:619
+en Each clock face's own
+tr Minden óralap a sajátját
+
+# main.c:620
+en Date
+tr Dátum
+
+# main.c:622
+en The player's 24-hour setting
+tr A lejátszó 24 órás beállítása
+
+# main.c:622
+en 24 h
+tr 24 órás
+
+# main.c:622
+en 12 h
+tr 12 órás
+
+# main.c:623
+en Clock
+tr Óra
+
+# main.c:626
+en Day of the week
+tr A hét napja
+
+# main.c:626
+en The player's own weekday name after the date.
+tr A lejátszó saját napneve a dátum után.
+
+# main.c:630
+en AM/PM
+tr De./du.
+
+# main.c:630
+en In 12 h mode; on the lock screen it moves to the date line when the time has seconds.
+tr 12 órás módban; a zárolóképernyőn a dátum sorába kerül, ha az időben másodperc is van.
+
+# main.c:636
+en Seconds on the lock screen
+tr Másodperc a zárolóképernyőn
+
+# main.c:636
+en The lock screen's clock shows the seconds.
+tr A zárolóképernyő órája a másodpercet is mutatja.
+
+# main.c:639
+en Seconds in the status bar
+tr Másodperc az állapotsorban
+
+# main.c:640
+en Uses more battery: the status bar is redrawn every second while the screen is on (the player's own clock is redrawn every 5 seconds).
+tr Több áramot fogyaszt: bekapcsolt kijelzőnél az állapotsor másodpercenként újrarajzolódik (a lejátszó saját órája 5 másodpercenként).
+
+# main.c:650
+en Status bar: %s. Lock screen: %s, %s.
+tr Állapotsor: %s. Zárolóképernyő: %s, %s.
+
+# main.c:651
+en each clock face's own date
+tr minden óralap a saját dátumát mutatja
+
+# main.c:660
+en Never
+tr Soha
+
+# main.c:662
+en %d min
+tr %d perc
+
+# main.c:663
+en %d h
+tr %d óra
+
+# main.c:669
+en Screen off
+tr Képernyő kikapcsolása
+
+# main.c:670
+en How long the screen stays on without a touch or a key. "The player's setting" is the Backlight time of the player's own settings (30 s to 2 min); the player checks every 5 seconds. On the charger: while a charger or a computer powers the player.
+tr Mennyi ideig marad bekapcsolva a képernyő érintés vagy gombnyomás nélkül. „A lejátszó beállítása” a lejátszó saját beállításai közötti háttérvilágítási idő (30 mp – 2 perc); a lejátszó 5 másodpercenként ellenőrzi. Töltőn: amíg töltő vagy számítógép táplálja a lejátszót.
+
+# main.c:673
+en On battery
+tr Akkumulátorról
+
+# main.c:673
+en On the charger
+tr Töltőn
+
+# main.c:684
+en Never on battery: the screen stays on until the power key turns it off, which drains the battery.
+tr Akkumulátorról soha: a képernyő addig világít, amíg a bekapcsológombbal ki nem kapcsolod, ez meríti az akkumulátort.
+
+# main.c:691
+en Not recommended features
+tr Nem ajánlott funkciók
+
+# main.c:692
+en These change how the player works in ways most owners do not want. They are not recommended for general use: switch one on only if you know you need it.
+tr Ezek úgy változtatják meg a lejátszó működését, ahogy a legtöbb tulajdonos nem szeretné. Általános használatra nem ajánlottak: csak akkor kapcsold be valamelyiket, ha tudod, hogy szükséged van rá.
+
+# main.c:700
+en Touch limits
+tr Érintési határok
+
+# main.c:703
+en %s Factory %d%s%s.
+tr %s Gyári érték: %d%s%s.
+
+# main.c:725
+en Factory values
+tr Gyári értékek
+
+# main.c:730
+en Player font
+tr A lejátszó betűtípusa
+
+# main.c:731
+en Read the player to see its font.
+tr A betűtípus megtekintéséhez olvasd be a lejátszót.
+
+# main.c:732
+en Factory font (Microsoft YaHei, all languages).
+tr Gyári betűtípus (Microsoft YaHei, minden nyelvhez).
+
+# main.c:733
+en Custom font on trial, confirmed after a minute of use.
+tr Saját betűtípus próbán; egy perc használat után véglegesül.
+
+# main.c:733
+en Custom font installed.
+tr Saját betűtípus telepítve.
+
+# main.c:735
+en Drop a .ttf or .otf file onto the window to use it for all text on the player.
+tr Húzz egy .ttf vagy .otf fájlt az ablakra, és a lejátszó minden szövege azzal jelenik meg.
+
+# main.c:736
+en Factory reset
+tr Gyári állapot
+
+# main.c:744
+en Home screen
+tr Kezdőképernyő
+
+# main.c:745
+en Drag icons to swap places. Empty slots stay where you leave them. Settings always stays on the home screen.
+tr Húzd az ikonokat, hogy helyet cseréljenek. Az üres helyek ott maradnak, ahol hagyod őket. A „Beállítások” mindig a kezdőképernyőn marad.
+
+# main.c:757
+en Empty
+tr Üres
+
+# main.c:761
+en Hide
+tr Elrejtés
+
+# main.c:769
+en Hidden icons. Drag onto a slot, or click to fill the first empty slot.
+tr Rejtett ikonok. Húzd őket egy helyre, vagy kattints rájuk, és az első üres helyre kerülnek.
+
+# main.c:769
+en No hidden icons.
+tr Nincs rejtett ikon.
+
+# main.c:799, main.c:925
+en Factory order
+tr Gyári sorrend
+
+# main.c:836
+en Unknown encoding
+tr Ismeretlen kódolás
+
+# main.c:896
+en Code page editor
+tr Kódlap-szerkesztő
+
+# main.c:897
+en Drag an encoding from the left onto a row to replace it, or select a row and click an arrow. Drag a row on the right to reorder.
+tr Egy sor cseréjéhez húzz rá egy kódolást a bal oldalról, vagy jelöld ki a sort, és kattints egy nyílra. A sorrend módosításához húzd a jobb oldali sorokat.
+
+# main.c:902
+en Fallback order  /  Row %02d
+tr Próbálási sorrend  /  %02d. sor
+
+# main.c:903
+en Available encodings
+tr Elérhető kódolások
+
+# main.c:917, main.c:1104, main.c:1316
+en Move up
+tr Feljebb
+
+# main.c:919, main.c:1106, main.c:1318
+en Move down
+tr Lejjebb
+
+# main.c:922
+en Undo my changes
+tr Módosításaim visszavonása
+
+# main.c:927
+en Old ID3v1 and ANSI ID3v2 tags need a code page to display their letters. Unicode tags always show correctly.
+tr A régi ID3v1 és az ANSI ID3v2 címkék betűinek megjelenítéséhez kódlap kell. A Unicode címkék mindig helyesen jelennek meg.
+
+# main.c:928
+en The player uses the first encoding that reads the whole title. The factory list starts with Chinese and contains only Asian encodings.
+tr A lejátszó az első olyan kódolást használja, amellyel a teljes cím olvasható. A gyári lista kínaival kezdődik, és csak ázsiai kódolásokat tartalmaz.
+
+# main.c:929
+en Put the encodings of your language first, then write to the player. European encodings accept almost any text, so old Chinese, Japanese or Korean tags may then display incorrectly. 'Factory order' restores the original order.
+tr Tedd előre a nyelved kódolásait, majd írd a lejátszóra. Az európai kódolások szinte bármilyen szöveget elfogadnak, ezért a régi kínai, japán vagy koreai címkék ekkor hibásan jelenhetnek meg. A „Gyári sorrend” visszaállítja az eredeti sorrendet.
+
+# main.c:1003
+en Player language
+tr A lejátszó nyelve
+
+# main.c:1011
+en The player's Language menu always has 11 languages. Drag a language from the left onto a row to put it there, or select a row and click an arrow; the language it replaces leaves the list. Drag a row, or use the buttons, to change the order. English, Chinese, Japanese and Korean stay in their rows, because the player treats those rows differently. Click a circle to choose the language the player starts in. The player program does not change.
+tr A lejátszó Nyelv menüjében mindig 11 nyelv van. Húzz egy nyelvet balról egy sorra, hogy oda kerüljön, vagy jelölj ki egy sort, és kattints egy nyílra; a nyelv, amelynek a helyére kerül, kikerül a listából. A sorrendet egy sor áthúzásával vagy a gombokkal változtathatod. Az angol, a kínai, a japán és a koreai a helyén marad, mert a lejátszó ezeket a sorokat másként kezeli. Kattints egy körre, hogy kiválaszd, melyik nyelven induljon a lejátszó. A lejátszó programja nem változik.
+
+# main.c:1021
+en Language list  /  Row %02d
+tr Nyelvlista  /  %02d. sor
+
+# main.c:1022
+en Available languages
+tr Elérhető nyelvek
+
+# main.c:1071, main.c:1075
+en fixed
+tr fix
+
+# main.c:1112
+en Set on the player
+tr Beállítás a lejátszón
+
+# main.c:1114
+en Factory list
+tr Gyári lista
+
+# main.c:1258
+en EQ presets
+tr EQ-előbeállítások
+
+# main.c:1261
+en The player's EQ menu: seven presets and Custom 1-3. Select one to edit it on the right. Drag a preset, or use the buttons, to change their order; Custom 1-3 stay at the end. 'Write to player' puts the changes on the player.
+tr A lejátszó EQ menüje: hét előbeállítás és Egyéni 1-3. Válassz ki egyet, és jobb oldalon szerkesztheted. Húzz el egy előbeállítást, vagy használd a gombokat a sorrend módosításához; az Egyéni 1-3 a végén marad. Az „Írás a lejátszóra” teszi fel a módosításokat a lejátszóra.
+
+# main.c:1265
+en The preset names could not be read from the player: names and order cannot be changed now.
+tr Az előbeállítások nevét nem sikerült kiolvasni a lejátszóból: a nevek és a sorrend most nem módosítható.
+
+# main.c:1275, main.c:1385
+en Custom %d
+tr Egyéni %d
+
+# main.c:1324
+en Factory EQ
+tr Gyári EQ
+
+# main.c:1393
+en Name (empty: the factory name, in every language of the player):
+tr Név (üresen: a gyári név, a lejátszó minden nyelvén):
+
+# main.c:1480
+en A preset gets no headroom: a band above 0 dB can clip loud music. Prefer cuts.
+tr Az előbeállítás nem kap tartalékot: a 0 dB fölé emelt sáv a hangos zenét túlvezérelheti. Inkább csökkents.
+
+# main.c:1482
+en Custom curves use the player's fixed bands; the player's own EQ editor changes them too.
+tr Az egyéni görbék a lejátszó rögzített sávjait használják; a lejátszó saját EQ-szerkesztője is módosítja őket.
+
+# main.c:1651
+en %s  /  %s
+tr %s  /  %s
+
+# main.c:1651
+en Replace row
+tr Sor cseréje
+
+# main.c:1651
+en Move row
+tr Sor áthelyezése
+
+# main.c:1677
+en Player found
+tr Lejátszó megtalálva
+
+# main.c:1678, main.c:1682
+en Reading over USB
+tr Beolvasás USB-n
+
+# main.c:1678
+en USB detected
+tr USB érzékelve
+
+# main.c:1681
+en Working
+tr Folyamatban
+
+# main.c:1682
+en Job in progress
+tr Művelet folyamatban
+
+# main.c:1685
+en M3 Pro connected
+tr M3 Pro csatlakoztatva
+
+# main.c:1689
+en Not connected
+tr Nincs csatlakoztatva
+
+# main.c:1690
+en Waiting for USB
+tr Várakozás USB-re
+
+# main.c:1736, main.c:1740, main.c:1747
+en Pages
+tr Oldalak
+
+# main.c:1741
+en Language & code pages
+tr Nyelv és kódlapok
+
+# main.c:1747
+en Close
+tr Bezárás
+
+# main.c:1763
+en Row %d is empty. Every row needs an encoding name.
+tr %d. sor: üres. Minden sorba kell egy kódolásnév.
+
+# main.c:1764
+en Row %d: "%s" is not an encoding the player knows.
+tr %d. sor: a lejátszó nem ismer „%s” nevű kódolást.
+
+# main.c:1768
+en Changes not yet written
+tr Még ki nem írt módosítások
+
+# main.c:1768
+en Full backup required
+tr Teljes mentés szükséges
+
+# main.c:1769
+en Language changes not yet set: 'Set on the player' on the Language page
+tr A nyelvi változások még nincsenek a lejátszón: „Beállítás a lejátszón” a Nyelv oldalon
+
+# main.c:1770
+en No pending changes
+tr Nincs függő módosítás
+
+# main.c:1770
+en Read the player to compare settings
+tr A beállítások összevetéséhez olvasd be a lejátszót
+
+# main.c:1777, main.c:1793
+en Undo all changes
+tr Minden módosítás visszavonása
+
+# main.c:1777, main.c:1796, main.c:2014
+en Write to player
+tr Írás a lejátszóra
+
+# main.c:1830
+en Language of m3pfix
+tr Az m3pfix nyelve
+
+# main.c:1830
+en The player's own menu language is set on the Language page.
+tr A lejátszó saját menünyelvét a „Nyelv” oldalon állíthatod be.
+
+# main.c:1923
+en Before anything else, m3pfix makes a full backup of your player.
+tr Mindenekelőtt az m3pfix teljes mentést készít a lejátszódról.
+
+# main.c:1924
+en It copies the whole memory of the player (every NAND partition and /data) into a zip file on this PC, in m3pfix-data\\backups. It only reads: nothing on the player changes. It takes about a minute and a half; keep the player connected until it is done.
+tr A lejátszó teljes memóriáját (minden NAND-partíciót és a /data területet) egy zip-fájlba másolja ezen a gépen, az m3pfix-data\\backups mappába. Csak olvas: a lejátszón semmi sem változik. Nagyjából másfél percig tart; hagyd csatlakoztatva a lejátszót, amíg el nem készül.
+
+# main.c:1927
+en Until this backup exists, m3pfix changes nothing on the player. With it, the player can always be brought back to the state it is in now.
+tr Amíg ez a mentés nincs meg, az m3pfix semmit sem változtat a lejátszón. Vele a lejátszó mindig visszaállítható a mostani állapotába.
+
+# main.c:1939
+en Your M3 Pro is connected
+tr Az M3 Pro csatlakoztatva van
+
+# main.c:1946
+en Start the full backup
+tr Teljes mentés indítása
+
+# main.c:1947
+en Not now
+tr Most nem
+
+# main.c:1952
+en Full backup in progress
+tr Teljes mentés folyamatban
+
+# main.c:1953
+en Full backup complete
+tr A teljes mentés elkészült
+
+# main.c:1953
+en Full backup failed
+tr A teljes mentés nem sikerült
+
+# main.c:1956
+en m3pfix is copying the whole memory of the player (every NAND partition and /data) into a zip file on this PC. It only reads: nothing on the player changes.
+tr Az m3pfix a lejátszó teljes memóriáját (minden NAND-partíciót és a /data területet) egy zip-fájlba másolja ezen a gépen. Csak olvas: a lejátszón semmi sem változik.
+
+# main.c:1958
+en Do not unplug the player and do not close m3pfix until it is done. It takes about a minute and a half.
+tr Amíg el nem készül, ne húzd ki a lejátszót, és ne zárd be az m3pfix programot. Nagyjából másfél percig tart.
+
+# main.c:1962
+en The whole player is saved in m3pfix-data\\backups\\%s on this PC. The other controls are unlocked now.
+tr A teljes lejátszó mentése ezen a gépen: m3pfix-data\\backups\\%s. A többi vezérlő zárolása feloldva.
+
+# main.c:1964
+en Keep this file: with it the player can be brought back to this state.
+tr Őrizd meg ezt a fájlt: vele a lejátszó visszaállítható ebbe az állapotba.
+
+# main.c:1967
+en The backup did not finish and its file was deleted. The player was not changed. Check the cable and ADB, then press "Full backup (zip)" on the Player page.
+tr A mentés nem fejeződött be, a fájlját az m3pfix törölte. A lejátszó nem változott. Ellenőrizd a kábelt és az ADB-t, aztán nyomd meg a „Teljes mentés (zip)” gombot a „Lejátszó” oldalon.
+
+# main.c:1996
+en %d %%  -  partition %d of %d (%s)  -  %llu of %llu MB  -  %d:%02d
+tr %d %%  -  partíció: %d/%d (%s)  -  %llu/%llu MB  -  %d:%02d
+
+# main.c:1999
+en %d %%  -  %s  -  %d:%02d
+tr %d %%  -  %s  -  %d:%02d
+
+# main.c:2003
+en OK
+tr OK
+
+# main.c:2014, main.c:2047
+en Write and restart
+tr Írás és újraindítás
+
+# main.c:2015
+en The player will stop. The code pages, fixes, touch limits and home order are written and checked. If the check fails, the old bytes are put back automatically.\n\nDo not unplug the cable until the log says it is done.\n\nThe player saves settings only when switched off normally. Changes since the last power-off will be lost. If you changed any settings, switch the player off and on first.
+tr A lejátszó leáll. Az m3pfix kiírja és ellenőrzi a kódlapokat, a javításokat, az érintési határokat és a kezdőképernyő sorrendjét. Ha az ellenőrzés nem sikerül, a régi bájtok automatikusan visszakerülnek.\n\nNe húzd ki a kábelt, amíg a napló nem jelzi, hogy kész.\n\nA lejátszó csak szabályos kikapcsoláskor menti a beállításait. Az utolsó kikapcsolás óta tett módosítások elvesznek. Ha módosítottál beállításokat, előbb kapcsold ki, majd be a lejátszót.
+
+# main.c:2020
+en Turn permanent ADB off
+tr Állandó ADB kikapcsolása
+
+# main.c:2020
+en Turn permanent ADB on
+tr Állandó ADB bekapcsolása
+
+# main.c:2021
+en Turn off
+tr Kikapcsolás
+
+# main.c:2021
+en Turn on
+tr Bekapcsolás
+
+# main.c:2022
+en The boot script is removed. After the next restart, ADB needs the 10-tap trick again.
+tr Az indítószkript törlődik. A következő újraindítás után az ADB-hez ismét a tízszeri koppintás kell.
+
+# main.c:2023
+en A small boot script switches USB ADB on at every start, as the 10-tap trick does. Factory scripts are unchanged. Turning it off removes the script.
+tr Egy kis indítószkript minden indításkor bekapcsolja az USB ADB-t, ahogy a tízszeri koppintás is. A gyári szkriptek nem változnak. Kikapcsoláskor a szkript törlődik.
+
+# main.c:2026
+en Restart
+tr Újraindítás
+
+# main.c:2027
+en The player reboots. Without permanent ADB, enable ADB again afterwards to make further changes.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr A lejátszó újraindul. Állandó ADB nélkül utána újra be kell kapcsolnod az ADB-t a további módosításokhoz.\n\nAz utolsó szabályos kikapcsolás óta módosított beállítások elvesznek. A lejátszó csak kikapcsoláskor menti őket.
+
+# main.c:2031
+en Factory font reset
+tr Gyári betűtípus visszaállítása
+
+# main.c:2031
+en Restore
+tr Visszaállítás
+
+# main.c:2032
+en The configuration is pointed at the factory font again, any custom font is deleted and the player reboots.\n\nSettings changed since the last normal power-off are lost.
+tr A beállítás újra a gyári betűtípusra mutat, az esetleges saját betűtípus törlődik, és a lejátszó újraindul.\n\nAz utolsó szabályos kikapcsolás óta módosított beállítások elvesznek.
+
+# main.c:2036
+en Use this font on the player
+tr Ez a betűtípus legyen a lejátszón
+
+# main.c:2036
+en Install
+tr Telepítés
+
+# main.c:2037
+en %s, %.1f MB\nAccented Latin %d/%d, Cyrillic %d/%d, Greek %d/%d, Chinese/Japanese/Korean %d/%d.\n\nMissing letters appear empty in song titles and menus. The font goes to the data partition and the player reboots. If the player does not start with the font, the boot script restores the factory font.\n\nSettings changed since the last normal power-off are lost.
+tr %s, %.1f MB\nÉkezetes latin %d/%d, cirill %d/%d, görög %d/%d, kínai/japán/koreai %d/%d.\n\nA hiányzó betűk üresen jelennek meg a dalcímekben és a menükben. A betűtípus az adatpartícióra kerül, és a lejátszó újraindul. Ha a lejátszó nem indul el a betűtípussal, az indítószkript visszaállítja a gyári betűtípust.\n\nAz utolsó szabályos kikapcsolás óta módosított beállítások elvesznek.
+
+# main.c:2047
+en Write the language list
+tr A nyelvlista írása
+
+# main.c:2048
+en The player stops, the language texts are put into their places in its list, and it restarts. The first time, the factory language folders are copied on the player (about 1 MB), so that the factory list can always be put back.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr A lejátszó leáll, a nyelvek szövegei a helyükre kerülnek a listájában, majd újraindul. Első alkalommal a gyári nyelvi mappák másolata a lejátszóra kerül (kb. 1 MB), hogy a gyári lista mindig visszaállítható legyen.\n\nA legutóbbi szabályos kikapcsolás óta módosított beállítások elvesznek. A lejátszó csak kikapcsoláskor menti őket.
+
+# main.c:2056
+en It starts in %s.
+tr Indulási nyelv: %s.
+
+# main.c:2059
+en Change the player's language
+tr A lejátszó nyelvének módosítása
+
+# main.c:2059
+en Change and restart
+tr Módosítás és újraindítás
+
+# main.c:2060
+en The player stops, its menu language is set to %s, and it restarts in it.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr A lejátszó leáll, a menü nyelve erre változik: %s, majd ezen a nyelven indul újra.\n\nAz utolsó szabályos kikapcsolás óta módosított beállítások elvesznek. A lejátszó csak kikapcsoláskor menti őket.
+
+# main.c:2100
+en Write only
+tr Csak írás
+
+# main.c:2101
+en Cancel
+tr Mégse
+
+# mods.c:951
+en Keep ADB in file transfer mode
+tr ADB fájlátviteli módban is
+
+# mods.c:952
+en File transfer (mass storage) keeps ADB on. The player then shows up with the ADB USB id 18d1:d002 in this mode too.
+tr Fájlátviteli (háttértár) módban is bekapcsolva marad az ADB. A lejátszó ilyenkor ebben a módban is a 18d1:d002 ADB USB-azonosítóval jelenik meg.
+
+# mods.c:955
+en Keep the lock-screen picture
+tr A zárolt képernyő képe megmarad
+
+# mods.c:956
+en A custom lock-screen picture is no longer reset to the theme default when the SD card is unmounted (around sleep).
+tr A saját zárolt képernyős kép már nem áll vissza a téma alapértelmezett képére, amikor az SD-kártya leválasztódik (az alvás körül).
+
+# mods.c:959
+en Recognise UTF-8 tags
+tr UTF-8 címkék felismerése
+
+# mods.c:960
+en Tags already in UTF-8 (M4A, FLAC, ID3v2.4) are shown as they are, not converted again as old code page tags (which garbled accented letters).
+tr A már UTF-8 kódolású címkék (M4A, FLAC, ID3v2.4) változatlanul jelennek meg, a lejátszó nem alakítja át őket még egyszer régi kódlapos címkeként (ami elrontotta az ékezetes betűket).
+
+# mods.c:963
+en Room below the last list item
+tr Hely az utolsó listaelem alatt
+
+# mods.c:964
+en Lists scroll one empty row further, so the last item is no longer at the bottom edge of the screen. Picker wheels are unchanged.
+tr A listák egy üres sorral tovább görgethetők, így az utolsó elem már nem a képernyő alsó szélén van. A választótárcsák nem változnak.
+
+# mods.c:967
+en Letter bar follows the finger
+tr A betűsáv követi az ujjat
+
+# mods.c:968
+en Dragging on the letter bar at the right edge of the lists jumps to the letter under the finger, not one letter per 10 px of movement.
+tr A listák jobb szélén lévő betűsávon húzva az ujj alatti betűre ugrik, nem 10 px mozgásonként egy betűt lép.
+
+# mods.c:971
+en Letter bar: highlight and slider
+tr Betűsáv: kiemelés és csúszka
+
+# mods.c:972
+en The letters of the items on screen are highlighted on the letter bar, and a green slider at the edge shows the position and size of the view in the list.
+tr A betűsávon kiemelve látszanak a képernyőn lévő elemek betűi, a szélén pedig egy zöld csúszka mutatja a látható rész helyét és méretét a listában.
+
+# mods.c:975
+en Letters for folders
+tr Betűk a mappáknak
+
+# mods.c:976
+en In the file browser, folders use their first letter for the letter bar and its big letter, instead of always '#'.
+tr A „Fájlok” nézetben a mappák az első betűjükkel szerepelnek a betűsávon és a nagy betűs kijelzésben, nem mindig „#” jellel.
+
+# mods.c:979
+en SD card: wait and retry longer
+tr SD-kártya: hosszabb várakozás és újrapróbálás
+
+# mods.c:980
+en After a card insert the player waits 1 s instead of 0.2 s, and after waking it retries the mount for about 3 s instead of 0.25 s.
+tr Kártya behelyezése után a lejátszó 0,2 s helyett 1 s-ot vár, ébredés után pedig 0,25 s helyett kb. 3 s-ig próbálja újra a csatolást.
+
+# mods.c:983
+en Resume: read the saved song once
+tr Folytatás: a mentett dal egyszeri beolvasása
+
+# mods.c:984
+en The resume point is deleted right after it is read at power-on, so a song that hangs on resume cannot hang every start. A normal power-off saves a new one.
+tr A folytatási pontot a lejátszó bekapcsoláskor a beolvasása után azonnal törli, így egy folytatáskor lefagyó dal nem fagyaszthat le minden indítást. Szabályos kikapcsoláskor új pont mentődik.
+
+# mods.c:987
+en Seek: stop waiting after 10 s
+tr Tekerés: várakozás vége 10 s után
+
+# mods.c:988
+en A seek (resume position or seek bar) waited forever for the decoder; now it gives up after 10 s, so a file whose seek never ends cannot freeze playback.
+tr A tekerés (folytatási pozíció vagy tekerősáv) a végtelenségig várt a dekóderre; most 10 s után feladja, így egy olyan fájl, amelyben a tekerés sosem ér véget, nem fagyaszthatja le a lejátszást.
+
+# mods.c:991
+en Stop after 5 unplayable files
+tr Leállás 5 lejátszhatatlan fájl után
+
+# mods.c:992
+en Five unplayable files in a row stop playback also while the play screen is open; before, it kept skipping through the whole list.
+tr Öt egymást követő lejátszhatatlan fájl akkor is leállítja a lejátszást, ha a lejátszási képernyő nyitva van; korábban végigugrált az egész listán.
+
+# mods.c:995
+en USB during a scan: no endless wait
+tr USB médiatár-frissítés közben: nincs végtelen várakozás
+
+# mods.c:996
+en Plugging in USB while the library is scanned can no longer freeze the player: the wait for the scanner checks every second whether the scan has ended.
+tr Ha a médiatár frissítése közben csatlakoztatod az USB-t, a lejátszó már nem fagyhat le: a frissítőre való várakozás másodpercenként ellenőrzi, hogy véget ért-e a frissítés.
+
+# mods.c:999
+en Touch turns the screen on
+tr Érintésre bekapcsol a képernyő
+
+# mods.c:1000
+en Screen off while playing: a touch turns it on like the power key (not from deep sleep); the rest of that swipe is ignored, so it cannot change the volume or the song.
+tr Ha lejátszás közben ki van kapcsolva a képernyő, egy érintés a bekapcsológombhoz hasonlóan bekapcsolja (mély alvásból nem); a simítás többi részét a lejátszó figyelmen kívül hagyja, így az nem változtathatja meg a hangerőt vagy a dalt.
+
+# mods.c:1003
+en Tap to cancel a library update
+tr Médiatár-frissítés megszakítása koppintással
+
+# mods.c:1004
+en While the media library is updated, a tap on the 'Updating' box stops the update; the songs found so far are kept, and 'Update now' scans again.
+tr A médiatár frissítése közben a „Médiatár frissítése…” ablakra koppintva leáll a frissítés; az addig talált dalok megmaradnak, és a „Frissítés most” újra átnézi a kártyát.
+
+# mods.c:1007
+en Custom EQ: no fixed 12 dB cut
+tr Egyéni EQ: nincs fix 12 dB-es csökkentés
+
+# mods.c:1008
+en A Custom EQ lowered the sound by 12 dB even with flat bands; now it lowers it only by the largest boost, so a curve without boosts keeps the full level and boosts still cannot clip.
+tr Az „Egyéni” hangszínszabályzó sima sávokkal is 12 dB-lel halkította a hangot; most csak a legnagyobb kiemelés mértékével, így a kiemelés nélküli görbe megtartja a teljes szintet, a kiemelések pedig továbbra sem okozhatnak túlvezérlést.
+
+# mods.c:1010
+en Gapless: no pause between tracks
+tr Szünet nélkül: nincs szünet a dalok között
+
+# mods.c:1011
+en With Gapless on (Play settings), the next track starts right after the last sample of the current one when both have the same format (another sample rate starts the normal way, with the DAC set up for it), and no track loses its last moment. Also from the last entry of a cue sheet to the next file, and MP3 (LAME/Xing header) and AAC M4A files (iTunSMPB or edit list) lose the encoder's silence at their start and end. A sample-rate change and DSD still pause briefly.
+tr Ha a „Szünet nélkül” be van állítva (a „Lejátszás” beállításoknál), a következő dal közvetlenül az aktuális dal utolsó mintája után indul, ha a kettő formátuma azonos (más mintavételi frekvenciánál a szokásos módon indul, a DAC-ot arra beállítva), és egyik dal sem veszíti el az utolsó pillanatát. Így van ez a cue sheet utolsó tételétől a következő fájlig is, az MP3 (LAME/Xing fejléc) és az AAC M4A fájlok (iTunSMPB vagy edit list) elejéről és végéről pedig lemarad a kódoló csendje. Mintavételi frekvencia váltásakor és DSD-nél továbbra is van egy rövid szünet.
+
+# mods.c:1013
+en Cue sheets: every EAC layout
+tr Cue sheetek: minden EAC-elrendezés
+
+# mods.c:1014
+en Cue sheets with one file per track (EAC 'Multiple WAV Files With Gaps (Noncompliant)', 'With Corrected Gaps', 'With Left Out Gaps') play as their tracks, like 'Single WAV File' sheets. A file named with another extension (.wav for .flac) is found too. Files a sheet covers are not played twice; a sheet with a missing file is ignored and its files play as plain files.
+tr A számonként egy fájlos cue sheetek (EAC „Multiple WAV Files With Gaps (Noncompliant)”, „With Corrected Gaps”, „With Left Out Gaps”) a számaikként szólnak, mint a „Single WAV File” sheetek. A más kiterjesztéssel megnevezett fájlt (.wav a .flac helyett) is megtalálja. A sheet által lefedett fájlok nem szólnak kétszer; a hiányzó fájlú sheetet a lejátszó figyelmen kívül hagyja, és a fájljai sima fájlként szólnak.
+
+# mods.c:1016
+en Cue sheets as folders
+tr Cue sheetek mappaként
+
+# mods.c:1017
+en In the file browser a cue sheet is one folder row beside the audio files, instead of its tracks at the end of the list. Tapping it lists its tracks, and a track plays on through the sheet only; tapping an audio file plays the folder's files as they are, so nothing plays twice. Marked sheet rows add their tracks to favourites and play lists.
+tr A „Fájlok” nézetben a cue sheet egyetlen mappasor a hangfájlok mellett, ahelyett hogy a számai a lista végén lennének. Rákoppintva kilistázza a számait, és egy szám után csak a sheet számai szólnak tovább; egy hangfájlra koppintva a mappa fájljai szólnak úgy, ahogy vannak, így semmi sem szól kétszer. A kijelölt sheet-sorok a számaikat adják a kedvencekhez és a lejátszási listákhoz.
+
+# mods.c:1019
+en Save every setting without a power-off
+tr Minden beállítás mentése kikapcsolás nélkül
+
+# mods.c:1020
+en Changed settings (play and system settings, volume, play mode, Bluetooth) are saved 5 to 10 seconds after the last change, so a restart or a flat battery does not lose them; before, many were saved only when leaving the menu or at a normal power-off. Auto update (media library) is saved at the tap.
+tr A módosított beállítások (lejátszási és rendszerbeállítások, hangerő, lejátszási mód, Bluetooth) 5–10 másodperccel az utolsó módosítás után mentődnek, így egy újraindítás vagy lemerült akkumulátor nem veszi el őket; korábban sok közülük csak a menü elhagyásakor vagy szabályos kikapcsoláskor mentődött. Az „Automatikus frissítés” (médiatár) a koppintáskor mentődik.
+
+# mods.c:1022
+en Track numbers in cue sheets
+tr Sorszámok a cue sheetekben
+
+# mods.c:1023
+en The file browser shows each cue sheet track with its track number before the title ("01 Title"). Only the list row changes, not the title on the Now Playing screen.
+tr A „Fájlok” nézet minden cue sheet-számot a sorszámával a cím előtt mutat („01 Cím”). Csak a lista sora változik, a „Most szól” képernyőn látható cím nem.
+
+# mods.c:1025
+en No delete on the player
+tr Nincs törlés a lejátszón
+
+# mods.c:1026
+en The player cannot delete files: the Delete buttons of the file browser, M3U lists and the Now Playing screen are gone. Removing songs from favourites, play lists and the library, and formatting the card in Settings, still work.
+tr A lejátszó nem tud fájlt törölni: eltűnnek a „Törlés” gombok a „Fájlok” nézetből, az M3U listákból és a „Most szól” képernyőről. A dalok eltávolítása a kedvencekből, a lejátszási listákból és a médiatárból, valamint a kártya formázása a „Beállítások” menüben továbbra is működik.
+
+# mods.c:1028
+en Taps at the bottom edge
+tr Koppintás az alsó szélen
+
+# mods.c:1029
+en A touch in the bottom 17 pixels of the screen started the 'swipe up to Home' and never reached a button, so the buttons of the bulk management bar took many taps. Now every tap there reaches its button, and a swipe up from the bottom edge still goes Home.
+tr A képernyő alsó 17 képpontjában az érintés a „felfelé simítás a kezdőképernyőre” mozdulatot indította el, és sosem jutott el a gombig, így a csoportos kezelősáv gombjai sok koppintást igényeltek. Most minden ott tett koppintás eljut a gombjához, az alsó szélről felfelé simítás pedig továbbra is a kezdőképernyőre visz.
+
+# mods.c:1031
+en No swipe up to Home
+tr Nincs felfelé simítás a kezdőképernyőre
+
+# mods.c:1032
+en Swiping up from the bottom edge of the screen no longer goes to the Home screen (the Now Playing screen keeps its own swipes). Without B12 this also lets every tap at the bottom edge reach its button.
+tr A képernyő alsó széléről felfelé simítás már nem visz a kezdőképernyőre (a „Most szól” képernyő megtartja a saját simításait). B12 nélkül ettől az alsó szélen is minden koppintás eljut a gombjához.
+
+# mods.c:1034
+en Player log: written at once, kept
+tr Lejátszónapló: azonnali írás, megőrzés
+
+# mods.c:1035
+en The player's log (/data/userfs/app.log) reaches the file within 5 seconds instead of in 4 KB chunks, and when it passes 1 MB it is renamed to app.log.1 instead of deleted, so the last megabyte before it is kept.
+tr A lejátszó naplója (/data/userfs/app.log) 4 KB-os darabok helyett 5 másodpercen belül a fájlba kerül, és amikor meghaladja az 1 MB-ot, törlés helyett app.log.1 nevet kap, így megmarad az előtte lévő utolsó megabájt.
+
+# mods.c:1037
+en Say when a cover is too large
+tr Jelzés, ha a borító túl nagy
+
+# mods.c:1038
+en The player skips a cover embedded in an M4A file when it is larger than 1.5 MB, and showed the default cover (or nothing better, when the folder's picture is too large to load) as if the song had none. Now it shows a picture that says 'Embedded cover too large'.
+tr A lejátszó kihagyja az M4A fájlba ágyazott borítót, ha 1,5 MB-nál nagyobb, és ilyenkor az alapértelmezett borítót mutatta (vagy semmi jobbat, ha a mappa képe túl nagy a betöltéshez), mintha a dalnak nem lenne borítója. Most egy „Embedded cover too large” feliratú képet mutat.
+
+# mods.c:1040
+en Keep the clock at a restart
+tr Az óra megmarad újraindításkor
+
+# mods.c:1041
+en During every restart or power-off FiiO's start script launches the player again; when it no longer finds its settings it set the clock to 2020-01-01, so the time was sometimes lost. Now the clock is kept.
+tr Minden újraindításkor és kikapcsoláskor a FiiO indítószkriptje újra elindítja a lejátszóprogramot; ha az nem találta a beállításait, 2020-01-01-re állította az órát, így az idő néha elveszett. Most az óra megmarad.
+
+# mods.c:1043
+en Bitrate in Track Info
+tr Bitráta a „Dal adatai” ablakban
+
+# mods.c:1044
+en Track Info shows the average bitrate next to the file size ("26.3MB  1411kbps"): file size by duration, so embedded pictures count too. A cue sheet track keeps only the size.
+tr A „Dal adatai” a fájlméret mellett az átlagos bitrátát is mutatja („26.3MB  1411kbps”): a fájlméret osztva a hosszal, így a beágyazott képek is beleszámítanak. A cue sheet-számoknál csak a méret marad.
+
+# mods.c:1046
+en Cover pictures: cover, folder, front first
+tr Borítóképek: cover, folder, front elöl
+
+# mods.c:1047
+en When a song has no embedded cover, the player looked for folder and cover pictures by a name that never matched, and showed whichever picture of the folder came first. Now a picture named folder, cover or front (any case, JPG, PNG or BMP) is preferred, after one named like the song.
+tr Ha egy dalnak nincs beágyazott borítója, a lejátszó egy soha nem egyező néven kereste a folder és cover képeket, és a mappa elsőként talált képét mutatta. Most a folder, cover vagy front nevű kép (kis- és nagybetűtől függetlenül, JPG, PNG vagy BMP) élvez elsőbbséget, a dallal egyező nevű kép után.
+
+# mods.c:1049
+en ReplayGain
+tr ReplayGain
+
+# mods.c:1050
+en Plays every song at the level its ReplayGain tags ask for. The player reads such tags but never used them and has no setting for it; this adds a "ReplayGain" row at the end of Play settings: OFF (the start value), Album or Track. Works with the EQ and on every output; DSD is never changed.
+tr Minden dalt azon a szinten játszik le, amelyet a ReplayGain címkéi kérnek. A lejátszó beolvassa ezeket a címkéket, de sosem használta őket, és nincs hozzájuk beállítása; ez a funkció egy „ReplayGain” sort ad a „Lejátszás” beállítások végéhez: KI (a kezdőérték), Album vagy Dal. Működik az EQ-val és minden kimeneten; a DSD-t sosem módosítja.
+
+# mods.c:1052
+en Shuffle: no skipped songs
+tr Véletlen sorrend: nincs kihagyott dal
+
+# mods.c:1053
+en In shuffle play with Gapless on, every gapless track change skipped a song of the shuffled order, and Previous on the first song made it play twice. Now every song of a round plays once, in order; the first song of a new round starts the normal way.
+tr Véletlen sorrendű lejátszáskor, bekapcsolt „Szünet nélkül” mellett minden szünet nélküli dalváltás kihagyott egy dalt a kevert sorrendből, az első dalon az „Előző” pedig kétszer játszatta le. Most egy kör minden dala egyszer, sorrendben szól; az új kör első dala a szokásos módon indul.
+
+# mods.c:1055
+en Seek: the right place in MP3 and FLAC
+tr Tekerés: pontos hely MP3-ban és FLAC-ban
+
+# mods.c:1056
+en Seeking in an MP3 with a LAME/Xing header, or in a FLAC with a picture, landed too early (by almost a minute with a large cover, or inside the picture), so the clock ran past the end of the song. Now the seek lands where the bar says.
+tr LAME/Xing fejléces MP3-ban vagy képet tartalmazó FLAC-ban tekerve a lejátszó túl korai helyre ugrott (nagy borítónál majdnem egy perccel, vagy a kép belsejébe), így az óra túlfutott a dal végén. Most a tekerés oda ugrik, ahová a sáv mutatja.
+
+# mods.c:1058
+en Seek: no click in MP3
+tr Tekerés: nincs kattanás MP3-ban
+
+# mods.c:1059
+en After every seek in an MP3 the decoder made its first one or two frames from missing data, a burst of noise up to full volume. Now these frames are silent and the music fades in within 6 ms.
+tr MP3-ban minden tekerés után a dekóder az első egy-két keretét hiányzó adatokból állította elő, ami akár teljes hangerejű zajlöketet okozott. Most ezek a keretek csendesek, és a zene 6 ms alatt felúszik.
+
+# mods.c:1061
+en Covers: fast, never the old one
+tr Borítók: gyorsan, sosem a régi
+
+# mods.c:1062
+en After a track change the previous cover stayed on screen while the new one was decoded at full size. Now JPEG covers are decoded at a reduced size (2-10 times faster), the cover area turns black at once while a new cover loads (the default cover at once when there is none), a track from the same folder with the same picture keeps the cover on screen, and a track change stops a slow load at once.
+tr Dalváltás után az előző borító a képernyőn maradt, amíg az új teljes méretben dekódolódott. Most a JPEG borítók csökkentett méretben dekódolódnak (2–10-szer gyorsabban), új borító betöltésekor a borító helye azonnal feketére vált (ha nincs borító, azonnal az alapértelmezett jelenik meg), az ugyanabból a mappából való, ugyanazzal a képpel rendelkező dalnál a borító a képernyőn marad, és a dalváltás azonnal leállítja a lassú betöltést.
+
+# mods.c:1064
+en Settings: Lock screen row
+tr Beállítások: Zárolóképernyő sor
+
+# mods.c:1065
+en A fourth row in the Settings menu, under System settings, goes to the lock screen at once (as the power key does with Lockscreen clock on).
+tr A Beállítások menü negyedik sora, a „Rendszer” alatt, azonnal a zárolóképernyőre visz (ahogy a bekapcsológomb, ha be van kapcsolva a zárolt képernyő órája).
+
+# mods.c:1067
+en Resume paused
+tr Folytatás szünetelve
+
+# mods.c:1068
+en After a restart, with Resume mode (Play settings) on Song or Position, the interrupted song comes back at its place but paused: nothing plays until the play key.
+tr Újraindítás után, ha a „Folytatás” (Lejátszás menü) „Dal” vagy „Pozíció” értéken áll, a megszakított dal a helyén tér vissza, de szünetelve: semmi nem szól, amíg meg nem nyomod a lejátszás gombot.
+
+# mods.c:1070
+en Wake to Now Playing
+tr Ébredéskor „Most szól”
+
+# mods.c:1071
+en While music plays, the screen comes back on Now Playing after the power key or the screen timeout turned it off (after the unlock swipe when the lock screen is on). Paused or stopped: as before.
+tr Ha zene szól, a bekapcsológombbal vagy az időkorláttal kikapcsolt kijelző a „Most szól” nézettel kapcsol vissza (bekapcsolt zárolóképernyőnél a feloldó húzás után). Szünetelve vagy leállítva: mint eddig.
+
+# mods.c:1087
+en Tap: most views
+tr Koppintás: a legtöbb nézet
+
+# mods.c:1087
+en List rows, icons, text, sliders: most movement still a tap.
+tr Listasorok, ikonok, szöveg, csúszkák: a legnagyobb mozgás, ami még koppintásnak számít.
+
+# mods.c:1088
+en Tap: settings, buttons
+tr Koppintás: beállítások, gombok
+
+# mods.c:1088
+en Settings rows and buttons: most movement still a tap.
+tr Beállítássorok és gombok: a legnagyobb mozgás, ami még koppintásnak számít.
+
+# mods.c:1089
+en List scroll start
+tr Listagörgetés indulása
+
+# mods.c:1089
+en Scrolls when up/down movement beats sideways by this much.
+tr Akkor görget, ha a fel-le mozgás ennyivel nagyobb az oldalirányúnál.
+
+# mods.c:1090
+en Tap: file browser rows
+tr Koppintás: a Fájlok sorai
+
+# mods.c:1090
+en File browser rows, scrolling titles, pictures, e-book: finger speed at release still a tap (0 = only a perfectly still finger).
+tr A „Fájlok” sorai, görgő címek, képek, e-könyv: az ujj legnagyobb sebessége elengedéskor, ami még koppintásnak számít (0 = csak teljesen mozdulatlan ujj).
+
+# mods.c:1215
+en (empty)
+tr (üres)
+
+# mods.c:1215
+en Library
+tr Kategóriák
+
+# mods.c:1215
+en Now playing
+tr Most szól
+
+# mods.c:1215
+en File browser
+tr Fájlok
+
+# mods.c:1215
+en Recorder
+tr Felvétel
+
+# mods.c:1215
+en Settings
+tr Beállítások
+
+# mods.c:1215
+en E-book
+tr E-könyv
+
+# mods.c:1215
+en Calculator
+tr Számológép
+
+# mods.c:1215
+en Gallery
+tr Képek
+
+# mods.c:2015
+en Now Playing: title, artist, album
+tr „Most szól”: cím, előadó, album
+
+# mods.c:2015
+en The title and the artist above the cover, the album under it; the screen also gets a 12 px margin at both edges.
+tr A cím és az előadó a borító fölött, az album alatta; a képernyő két széle 12 képpontos margót is kap.
+
+# mods.c:2017
+en Track Info: title, artist, album, genre
+tr „Dal adatai”: cím, előadó, album, műfaj
+
+# mods.c:2017
+en The rows of the Track Info screen (from the Now Playing menu).
+tr A „Dal adatai” képernyő sorai (a „Most szól” nézet menüjéből).
+
+# mods.c:2019
+en File browser: file and folder names
+tr „Fájlok”: fájl- és mappanevek
+
+# mods.c:2019
+en The names in the file browser rows.
+tr A nevek a fájlböngésző soraiban.
+
+# mods.c:2020
+en Everywhere else
+tr Mindenhol máshol
+
+# mods.c:2020
+en Every other single-line text field: menus, settings, picture and e-book titles.
+tr Minden más egysoros szövegmező: menük, beállítások, kép- és e-könyv-címek.

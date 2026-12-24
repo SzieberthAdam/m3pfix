@@ -1,0 +1,1755 @@
+# m3pfix window texts: Latvian (lv). Format: src/i18n.h; updated by research/tools/dev/i18n_catalog.py.
+# "en" is the English text (do not change it), "tr" its translation; \n is a line break.
+# Keep every %s, %d, %02d, ... in the same order; keep m3pfix, M3 Pro, ADB, FW1.1.1 and file names.
+
+# charsets.c:18
+en Factory setting (Chinese first)
+tr Rūpnīcas iestatījums (vispirms ķīniešu)
+
+# charsets.c:19
+en As shipped by FiiO. Old tags in Chinese (GBK) show correctly; accented European letters usually do not.
+tr Kā piegādā FiiO. Vecie ķīniešu (GBK) tagi tiek rādīti pareizi; Eiropas burti ar diakritiskajām zīmēm parasti ne.
+
+# charsets.c:21
+en Central European
+tr Centrāleiropas
+
+# charsets.c:22
+en Hungarian, Polish, Czech, Slovak, Slovenian, Croatian, Bosnian, Serbian (Latin), Romanian, Albanian.
+tr Ungāru, poļu, čehu, slovāku, slovēņu, horvātu, bosniešu, serbu (latīņu), rumāņu, albāņu.
+
+# charsets.c:24
+en Western European and Americas
+tr Rietumeiropas un Amerikas
+
+# charsets.c:25
+en English, German, French, Spanish, Portuguese, Italian, Dutch, Danish, Norwegian, Swedish, Finnish, Icelandic, Catalan, Irish, Indonesian, Malay, Swahili.
+tr Angļu, vācu, franču, spāņu, portugāļu, itāļu, nīderlandiešu, dāņu, norvēģu, zviedru, somu, islandiešu, katalāņu, īru, indonēziešu, malajiešu, svahili.
+
+# charsets.c:28
+en Cyrillic
+tr Kirilica
+
+# charsets.c:29
+en Russian, Ukrainian, Belarusian, Bulgarian, Serbian (Cyrillic), Macedonian, Kazakh, Kyrgyz, Mongolian.
+tr Krievu, ukraiņu, baltkrievu, bulgāru, serbu (kirilica), maķedoniešu, kazahu, kirgīzu, mongoļu.
+
+# charsets.c:31, language.c:442
+en Greek
+tr Grieķu
+
+# charsets.c:31
+en Greek.
+tr Grieķu.
+
+# charsets.c:32, language.c:457
+en Turkish
+tr Turku
+
+# charsets.c:32
+en Turkish, Azerbaijani (Latin).
+tr Turku, azerbaidžāņu (latīņu).
+
+# charsets.c:33
+en Baltic
+tr Baltijas
+
+# charsets.c:33
+en Estonian, Latvian, Lithuanian.
+tr Igauņu, latviešu, lietuviešu.
+
+# charsets.c:34
+en Hebrew
+tr Ivrits
+
+# charsets.c:34
+en Hebrew, Yiddish.
+tr Ivrits, jidišs.
+
+# charsets.c:35
+en Arabic
+tr Arābu
+
+# charsets.c:35
+en Arabic, Persian (Farsi), Urdu.
+tr Arābu, persiešu (farsi), urdu.
+
+# charsets.c:36
+en Vietnamese
+tr Vjetnamiešu
+
+# charsets.c:36
+en Vietnamese.
+tr Vjetnamiešu.
+
+# charsets.c:37, language.c:17, language.c:427
+en Thai
+tr Taju
+
+# charsets.c:37
+en Thai.
+tr Taju.
+
+# charsets.c:38, language.c:16, language.c:422
+en Japanese
+tr Japāņu
+
+# charsets.c:38
+en Japanese.
+tr Japāņu.
+
+# charsets.c:39, language.c:16, language.c:423
+en Korean
+tr Korejiešu
+
+# charsets.c:39
+en Korean.
+tr Korejiešu.
+
+# charsets.c:40, language.c:15, language.c:420
+en Chinese (Traditional)
+tr Ķīniešu (tradicionālā)
+
+# charsets.c:40
+en Taiwan, Hong Kong, Macau.
+tr Taivāna, Honkonga, Makao.
+
+# charsets.c:41, language.c:15, language.c:419
+en Chinese (Simplified)
+tr Ķīniešu (vienkāršotā)
+
+# charsets.c:41
+en Mainland China, Singapore. Same as the factory setting.
+tr Kontinentālā Ķīna, Singapūra. Tāds pats kā rūpnīcas iestatījums.
+
+# charsets.c:46
+en Windows Central European
+tr Windows Centrāleiropas
+
+# charsets.c:47
+en ISO Central European (Latin-2)
+tr ISO Centrāleiropas (Latin-2)
+
+# charsets.c:48
+en Windows Western European
+tr Windows Rietumeiropas
+
+# charsets.c:49
+en ISO Western European (Latin-1)
+tr ISO Rietumeiropas (Latin-1)
+
+# charsets.c:50
+en ISO Western European with euro (Latin-9)
+tr ISO Rietumeiropas ar eiro (Latin-9)
+
+# charsets.c:51
+en Windows Cyrillic
+tr Windows kirilica
+
+# charsets.c:52
+en Russian KOI8-R
+tr Krievu KOI8-R
+
+# charsets.c:53
+en Ukrainian KOI8-U
+tr Ukraiņu KOI8-U
+
+# charsets.c:54
+en DOS Cyrillic
+tr DOS kirilica
+
+# charsets.c:55
+en Windows Greek
+tr Windows grieķu
+
+# charsets.c:56
+en ISO Greek
+tr ISO grieķu
+
+# charsets.c:57
+en Windows Turkish
+tr Windows turku
+
+# charsets.c:58
+en ISO Turkish (Latin-5)
+tr ISO turku (Latin-5)
+
+# charsets.c:59
+en Windows Baltic
+tr Windows Baltijas
+
+# charsets.c:60
+en ISO Baltic (Latin-7)
+tr ISO Baltijas (Latin-7)
+
+# charsets.c:61
+en Windows Hebrew
+tr Windows ivrits
+
+# charsets.c:62
+en ISO Hebrew
+tr ISO ivrits
+
+# charsets.c:63
+en Windows Arabic
+tr Windows arābu
+
+# charsets.c:64
+en ISO Arabic
+tr ISO arābu
+
+# charsets.c:65
+en Windows Vietnamese
+tr Windows vjetnamiešu
+
+# charsets.c:66
+en Windows Thai
+tr Windows taju
+
+# charsets.c:67
+en Thai TIS-620
+tr Taju TIS-620
+
+# charsets.c:68
+en ISO South-Eastern European (Romanian, Latin-10)
+tr ISO Dienvidaustrumeiropas (rumāņu, Latin-10)
+
+# charsets.c:69
+en ISO South European (Maltese, Esperanto)
+tr ISO Dienvideiropas (maltiešu, esperanto)
+
+# charsets.c:70
+en ISO North European (Latin-4)
+tr ISO Ziemeļeiropas (Latin-4)
+
+# charsets.c:71
+en ISO Nordic (Latin-6)
+tr ISO Ziemeļvalstu (Latin-6)
+
+# charsets.c:72
+en ISO Celtic (Latin-8)
+tr ISO ķeltu (Latin-8)
+
+# charsets.c:73
+en Armenian
+tr Armēņu
+
+# charsets.c:74
+en Georgian
+tr Gruzīnu
+
+# charsets.c:75
+en Mac Roman (old Mac files)
+tr Mac Roman (veci Mac faili)
+
+# charsets.c:76
+en Mac Central European
+tr Mac Centrāleiropas
+
+# charsets.c:77
+en DOS Western European
+tr DOS Rietumeiropas
+
+# charsets.c:78
+en Chinese Simplified (GBK)
+tr Vienkāršotā ķīniešu (GBK)
+
+# charsets.c:79
+en Chinese Simplified (GB18030)
+tr Vienkāršotā ķīniešu (GB18030)
+
+# charsets.c:80
+en Chinese Simplified (GB2312)
+tr Vienkāršotā ķīniešu (GB2312)
+
+# charsets.c:81
+en Chinese Simplified (Windows)
+tr Vienkāršotā ķīniešu (Windows)
+
+# charsets.c:82
+en Chinese Simplified (EUC-CN)
+tr Vienkāršotā ķīniešu (EUC-CN)
+
+# charsets.c:83
+en Chinese Simplified (HZ)
+tr Vienkāršotā ķīniešu (HZ)
+
+# charsets.c:84
+en Chinese (ISO-2022-CN)
+tr Ķīniešu (ISO-2022-CN)
+
+# charsets.c:85
+en Chinese (ISO-2022-CN-EXT)
+tr Ķīniešu (ISO-2022-CN-EXT)
+
+# charsets.c:86
+en Chinese Traditional (Big5)
+tr Tradicionālā ķīniešu (Big5)
+
+# charsets.c:87
+en Chinese Traditional (Windows)
+tr Tradicionālā ķīniešu (Windows)
+
+# charsets.c:88
+en Chinese Traditional, Hong Kong
+tr Tradicionālā ķīniešu, Honkonga
+
+# charsets.c:89
+en Chinese Traditional, Hong Kong 2004
+tr Tradicionālā ķīniešu, Honkonga 2004
+
+# charsets.c:90
+en Chinese Traditional, Hong Kong 2001
+tr Tradicionālā ķīniešu, Honkonga 2001
+
+# charsets.c:91
+en Chinese Traditional, Hong Kong 1999
+tr Tradicionālā ķīniešu, Honkonga 1999
+
+# charsets.c:92
+en Japanese (Windows)
+tr Japāņu (Windows)
+
+# charsets.c:93
+en Japanese (Shift JIS)
+tr Japāņu (Shift JIS)
+
+# charsets.c:94
+en Japanese (EUC-JP)
+tr Japāņu (EUC-JP)
+
+# charsets.c:95
+en Korean (Windows)
+tr Korejiešu (Windows)
+
+# charsets.c:96
+en Korean (EUC-KR)
+tr Korejiešu (EUC-KR)
+
+# charsets.c:97
+en Korean (Johab)
+tr Korejiešu (Johab)
+
+# charsets.c:98
+en Korean (ISO-2022-KR)
+tr Korejiešu (ISO-2022-KR)
+
+# eq.c:12
+en Rock
+tr Roks
+
+# eq.c:12
+en Classical
+tr Klasika
+
+# eq.c:12
+en Jazz
+tr Džezs
+
+# eq.c:12
+en Pop
+tr Pops
+
+# eq.c:12
+en Dance
+tr Deju
+
+# eq.c:13
+en Vocal
+tr Vokāls
+
+# eq.c:13
+en Metal
+tr Metāls
+
+# language.c:15, language.c:421
+en English
+tr Angļu
+
+# language.c:16, language.c:424
+en French
+tr Franču
+
+# language.c:16, language.c:425
+en German
+tr Vācu
+
+# language.c:17, language.c:426
+en Spanish
+tr Spāņu
+
+# language.c:17, language.c:428
+en Russian
+tr Krievu
+
+# language.c:17, language.c:429
+en Italian
+tr Itāļu
+
+# language.c:431
+en Albanian
+tr Albāņu
+
+# language.c:432
+en Belarusian
+tr Baltkrievu
+
+# language.c:433
+en Bulgarian
+tr Bulgāru
+
+# language.c:434
+en Catalan
+tr Katalāņu
+
+# language.c:435
+en Croatian
+tr Horvātu
+
+# language.c:436
+en Czech
+tr Čehu
+
+# language.c:437
+en Danish
+tr Dāņu
+
+# language.c:438
+en Dutch
+tr Nīderlandiešu
+
+# language.c:439
+en Estonian
+tr Igauņu
+
+# language.c:440
+en Finnish
+tr Somu
+
+# language.c:441
+en Galician
+tr Galisiešu
+
+# language.c:443
+en Hungarian
+tr Ungāru
+
+# language.c:444
+en Icelandic
+tr Islandiešu
+
+# language.c:445
+en Indonesian
+tr Indonēziešu
+
+# language.c:446
+en Latvian
+tr Latviešu
+
+# language.c:447
+en Lithuanian
+tr Lietuviešu
+
+# language.c:448
+en Macedonian
+tr Maķedoniešu
+
+# language.c:449
+en Norwegian
+tr Norvēģu
+
+# language.c:450
+en Polish
+tr Poļu
+
+# language.c:451
+en Portuguese
+tr Portugāļu
+
+# language.c:452
+en Romanian
+tr Rumāņu
+
+# language.c:453
+en Serbian
+tr Serbu
+
+# language.c:454
+en Slovak
+tr Slovāku
+
+# language.c:455
+en Slovenian
+tr Slovēņu
+
+# language.c:456
+en Swedish
+tr Zviedru
+
+# language.c:458
+en Ukrainian
+tr Ukraiņu
+
+# main.c:78
+en Player
+tr Atskaņotājs
+
+# main.c:78
+en Maintenance
+tr Apkope
+
+# main.c:79
+en Bug fixes
+tr Kļūdu labojumi
+
+# main.c:79
+en Equalizer
+tr Ekvalaizers
+
+# main.c:80
+en Features
+tr Funkcijas
+
+# main.c:80
+en Language
+tr Valoda
+
+# main.c:81
+en Log
+tr Žurnāls
+
+# main.c:148
+en Unsupported firmware
+tr Neatbalstīta programmaparatūra
+
+# main.c:148
+en Not read yet
+tr Vēl nav nolasīts
+
+# main.c:263
+en USB connection
+tr USB savienojums
+
+# main.c:267
+en Connect by USB with ADB enabled.
+tr Pievienojiet ar USB, ar ieslēgtu ADB.
+
+# main.c:269
+en FW1.1.1  /  Factory code pages
+tr FW1.1.1  /  Rūpnīcas kodu lapas
+
+# main.c:269
+en FW1.1.1  /  Modified code pages
+tr FW1.1.1  /  Mainītas kodu lapas
+
+# main.c:274, main.c:318
+en Read player
+tr Nolasīt atskaņotāju
+
+# main.c:275
+en Full backup (zip)
+tr Pilna dublējkopija (zip)
+
+# main.c:277
+en Full backup and player copies are in m3pfix-data\\backups.
+tr Pilnā dublējkopija un atskaņotāja kopijas atrodas mapē m3pfix-data\\backups.
+
+# main.c:278
+en Full backup required: press "Full backup (zip)". Until it exists, m3pfix changes nothing on the player and the other controls stay locked.
+tr Nepieciešama pilna dublējkopija: nospiediet „Pilna dublējkopija (zip)”. Kamēr tās nav, m3pfix atskaņotājā neko nemaina un pārējās vadīklas paliek bloķētas.
+
+# main.c:282
+en Copy FW1.1.1 update to SD card
+tr Kopēt FW1.1.1 atjauninājumu uz SD karti
+
+# main.c:283
+en Drop FiiO's M3Pro.zip here, then copy the update and install it on the player.
+tr Ievelciet šeit FiiO failu M3Pro.zip, tad nokopējiet atjauninājumu un instalējiet to atskaņotājā.
+
+# main.c:291
+en Connect the player to this PC with a USB data cable and switch it on.
+tr Pievienojiet atskaņotāju šim datoram ar USB datu kabeli un ieslēdziet to.
+
+# main.c:292
+en On the player open Settings, then System settings.
+tr Atskaņotājā atveriet „Iestatījumi” (Settings), tad „Sistēma” (System settings).
+
+# main.c:293
+en Scroll to the end of the list and open About M3 Pro (the last row).
+tr Ritiniet līdz saraksta beigām un atveriet pēdējo rindu „Par M3 Pro” (About M3 Pro).
+
+# main.c:294
+en Tap the 3rd row - the SD card size, right under the firmware version (FW1.1.1) - 10 times quickly, less than half a second apart.
+tr Pieskarieties 3. rindai – „microSD ietilpība” (Capacity of micro SD), tieši zem programmaparatūras versijas (FW1.1.1) – 10 reizes ātri pēc kārtas, ar mazāk nekā pussekundes starpību.
+
+# main.c:296
+en The player shows ADB MODE. m3pfix then finds and reads the player by itself.
+tr Atskaņotājā parādās ADB MODE. Pēc tam m3pfix pats atrod un nolasa atskaņotāju.
+
+# main.c:298
+en Player found, reading...
+tr Atskaņotājs atrasts, nolasa...
+
+# main.c:298
+en Connect the player
+tr Pievienojiet atskaņotāju
+
+# main.c:311
+en ADB switched on this way stays on until the player restarts. With Permanent ADB (Maintenance page) it is on after every start, and steps 2 to 4 are not needed.
+tr Šādi ieslēgts ADB paliek ieslēgts līdz atskaņotāja restartēšanai. Ar „Pastāvīgs ADB” (lapa „Apkope”) tas ir ieslēgts pēc katras startēšanas, un 2.–4. darbība nav vajadzīga.
+
+# main.c:314
+en The first time, m3pfix asks you to make a full backup of the player before anything else; it takes about a minute and a half.
+tr Pirmajā reizē m3pfix pirms visa cita lūdz izveidot pilnu atskaņotāja dublējkopiju; tas aizņem apmēram pusotru minūti.
+
+# main.c:326
+en System settings
+tr Sistēmas iestatījumi
+
+# main.c:330, main.c:334
+en Keep USB debugging available after a restart.
+tr USB atkļūdošana paliek pieejama arī pēc restartēšanas.
+
+# main.c:332
+en %s Boot script MD5: %s%s.
+tr %s Sāknēšanas skripta MD5: %s%s.
+
+# main.c:333
+en On, with a different boot script: switch it off and on to replace it.
+tr Ieslēgts, bet ar citu sāknēšanas skriptu: izslēdziet un ieslēdziet, lai to aizstātu.
+
+# main.c:335
+en unknown
+tr nezināms
+
+# main.c:336
+en  (different)
+tr  (atšķirīgs)
+
+# main.c:336
+en  (current)
+tr  (pašreizējais)
+
+# main.c:337
+en Permanent ADB
+tr Pastāvīgs ADB
+
+# main.c:344
+en File transfer (mass storage) keeps ADB on, so m3pfix reaches the player in that mode too. Takes effect with 'Write to player'.
+tr Failu pārsūtīšanas (lielapjoma atmiņas) režīmā ADB paliek ieslēgts, tāpēc m3pfix sasniedz atskaņotāju arī šajā režīmā. Stājas spēkā ar „Rakstīt atskaņotājā”.
+
+# main.c:355
+en Use this computer's local date and time.
+tr Izmanto šī datora vietējo datumu un laiku.
+
+# main.c:362
+en Use this computer's local date and time. The M3 Pro's clock: %s.
+tr Izmanto šī datora vietējo datumu un laiku. M3 Pro pulkstenis: %s.
+
+# main.c:364
+en Set clock from PC
+tr Iestatīt pulksteni no datora
+
+# main.c:368, main.c:2026
+en Restart player
+tr Restartēt atskaņotāju
+
+# main.c:386, main.c:1217
+en Saved as %s in %s
+tr Saglabāts kā %s mapē %s
+
+# main.c:390, main.c:1245
+en Loaded %s from %s. Press 'Write to player' to use it.
+tr Ielādēts %s no %s. Lai to izmantotu, nospiediet „Rakstīt atskaņotājā”.
+
+# main.c:394, main.c:1248
+en %s failed: %s
+tr %s neizdevās: %s
+
+# main.c:394, main.c:1248
+en Saving
+tr Saglabāšana
+
+# main.c:394, main.c:1248
+en Loading
+tr Ielāde
+
+# main.c:405
+en Factory reset (everything)
+tr Rūpnīcas stāvoklis (viss)
+
+# main.c:406
+en Reset fixes, features, scrolling text, touch limits, home order, EQ and code pages, then review the write. Permanent ADB is kept.
+tr Atiestata labojumus, funkcijas, ritinošo tekstu, pieskārienu robežas, sākuma ekrāna secību, EQ un kodu lapas, pēc tam pārskatiet ierakstīšanu. Pastāvīgs ADB paliek.
+
+# main.c:415
+en My settings
+tr Mani iestatījumi
+
+# main.c:416
+en Code pages, switches, touch limits and home order in a small text file. After loading, 'Write to player' puts them on the player.
+tr Kodu lapas, slēdži, pieskārienu robežas un sākuma ekrāna secība nelielā teksta failā. Pēc ielādes „Rakstīt atskaņotājā” tos ieraksta atskaņotājā.
+
+# main.c:419, main.c:1321
+en Save as...
+tr Saglabāt kā...
+
+# main.c:420, main.c:1322
+en Load...
+tr Ielādēt...
+
+# main.c:444
+en Activity log
+tr Darbību žurnāls
+
+# main.c:444
+en Latest activity
+tr Pēdējās darbības
+
+# main.c:455
+en An older version is on the player; 'Write to player' updates it. 
+tr Atskaņotājā ir vecāka versija; „Rakstīt atskaņotājā” to atjaunina. 
+
+# main.c:466
+en Feature switches
+tr Funkciju slēdži
+
+# main.c:466
+en Bug fix switches
+tr Kļūdu labojumu slēdži
+
+# main.c:469, main.c:540
+en Switch all on
+tr Ieslēgt visus
+
+# main.c:488
+en Letter bar and slider
+tr Burtu josla un slīdnis
+
+# main.c:494
+en Letter bar
+tr Burtu josla
+
+# main.c:495
+en The strip of letters at the right edge of the album, artist, genre and song lists and of the file browser while they scroll; a drag on it jumps to a letter. Off: no strip, the right edge scrolls the list like the rest of it, and the file names reach closer to the right edge.
+tr Burtu josla albumu, izpildītāju, žanru un dziesmu sarakstu un failu pārlūka labajā malā ritināšanas laikā; vilkšana pa to pāriet uz burtu. Izslēgts: nav joslas, labā mala ritina sarakstu kā pārējā daļa, un failu nosaukumi sniedzas tuvāk labajai malai.
+
+# main.c:502
+en Highlight the letters on screen
+tr Izcelt ekrānā redzamos burtus
+
+# main.c:503
+en On the letter bar, a green box from the letter of the first item on screen to the letter of the last.
+tr Burtu joslā zaļš lodziņš no ekrāna pirmā vienuma burta līdz pēdējā vienuma burtam.
+
+# main.c:508
+en Position slider
+tr Pozīcijas slīdnis
+
+# main.c:509
+en A thin green bar at the very right edge while a list scrolls: where it sits shows where the view is in the list, its length how much of the list is on the screen.
+tr Plāna zaļa josla pašā labajā malā, kamēr saraksts ritinās: tās vieta rāda, kur sarakstā ir skats, un garums, cik liela saraksta daļa ir ekrānā.
+
+# main.c:521, main.c:659
+en The player's setting
+tr Atskaņotāja iestatījums
+
+# main.c:522
+en Always
+tr Vienmēr
+
+# main.c:523
+en %d.%d s
+tr %d,%d s
+
+# main.c:524, main.c:661
+en %d s
+tr %d s
+
+# main.c:526
+en Stays after scrolling
+tr Paliek pēc ritināšanas
+
+# main.c:529
+en How long the letter bar and the slider stay on the screen after the list stops. The player's setting: they go at the end of a swipe and at every new touch. Always: they are always there.
+tr Cik ilgi burtu josla un slīdnis paliek ekrānā pēc saraksta apstāšanās. Atskaņotāja iestatījums: tie pazūd vilkšanas beigās un ar katru jaunu pieskārienu. Vienmēr: tie vienmēr ir redzami.
+
+# main.c:537
+en Scrolling text
+tr Ritinošs teksts
+
+# main.c:538
+en A line that does not fit shows its start for 3 s, then slides slowly to its end, waits a moment there and slides back. Choose where.
+tr Rinda, kas neietilpst, 3 sekundes rāda savu sākumu, tad lēni slīd līdz beigām, tur brīdi pagaida un slīd atpakaļ. Izvēlieties, kur.
+
+# main.c:584, mods.c:1216
+en Lock screen
+tr Ekrāna bloķēšana
+
+# main.c:587
+en The playing song
+tr Atskaņotā dziesma
+
+# main.c:587
+en The song's title and artist on the lock screen while music plays.
+tr Dziesmas nosaukums un izpildītājs bloķēšanas ekrānā, kamēr skan mūzika.
+
+# main.c:591
+en Play/pause and skip buttons
+tr Atskaņošanas/pauzes un pārlēkšanas pogas
+
+# main.c:591
+en Under the song on the lock screen. Off: the panel shows only the song, and the swipe that unlocks works anywhere.
+tr Zem dziesmas bloķēšanas ekrānā. Izslēgts: panelis rāda tikai dziesmu, un vilkšana, kas atbloķē, darbojas jebkur.
+
+# main.c:596
+en The home screen editor can also place a Lock screen icon.
+tr Sākuma ekrāna redaktors var novietot arī ikonu „Ekrāna bloķēšana”.
+
+# main.c:602
+en Date and time
+tr Datums un laiks
+
+# main.c:603
+en The status bar clock and the clock faces of the lock screen; the date shows on the lock screen.
+tr Statusa joslas pulkstenis un bloķēšanas ekrāna ciparnīcas; datums redzams bloķēšanas ekrānā.
+
+# main.c:608
+en Own date and time format
+tr Savs datuma un laika formāts
+
+# main.c:608
+en Off: the player's own formats.
+tr Izslēgts: atskaņotāja paša formāti.
+
+# main.c:615
+en Match the player's language (%s)
+tr Atbilstoši atskaņotāja valodai (%s)
+
+# main.c:619
+en Each clock face's own
+tr Katras ciparnīcas savs
+
+# main.c:620
+en Date
+tr Datums
+
+# main.c:622
+en The player's 24-hour setting
+tr Atskaņotāja „24 stundu formāts”
+
+# main.c:622
+en 24 h
+tr 24 h
+
+# main.c:622
+en 12 h
+tr 12 h
+
+# main.c:623
+en Clock
+tr Pulkstenis
+
+# main.c:626
+en Day of the week
+tr Nedēļas diena
+
+# main.c:626
+en The player's own weekday name after the date.
+tr Atskaņotāja paša nedēļas dienas nosaukums pēc datuma.
+
+# main.c:630
+en AM/PM
+tr AM/PM
+
+# main.c:630
+en In 12 h mode; on the lock screen it moves to the date line when the time has seconds.
+tr 12 h režīmā; bloķēšanas ekrānā tas pārvietojas uz datuma rindu, ja laikā ir sekundes.
+
+# main.c:636
+en Seconds on the lock screen
+tr Sekundes bloķēšanas ekrānā
+
+# main.c:636
+en The lock screen's clock shows the seconds.
+tr Bloķēšanas ekrāna pulkstenis rāda sekundes.
+
+# main.c:639
+en Seconds in the status bar
+tr Sekundes statusa joslā
+
+# main.c:640
+en Uses more battery: the status bar is redrawn every second while the screen is on (the player's own clock is redrawn every 5 seconds).
+tr Patērē vairāk akumulatora: statusa josla tiek pārzīmēta katru sekundi, kamēr ekrāns ir ieslēgts (atskaņotāja paša pulkstenis ik pēc 5 sekundēm).
+
+# main.c:650
+en Status bar: %s. Lock screen: %s, %s.
+tr Statusa josla: %s. Bloķēšanas ekrāns: %s, %s.
+
+# main.c:651
+en each clock face's own date
+tr katras ciparnīcas savs datums
+
+# main.c:660
+en Never
+tr Nekad
+
+# main.c:662
+en %d min
+tr %d min
+
+# main.c:663
+en %d h
+tr %d h
+
+# main.c:669
+en Screen off
+tr Ekrāna izslēgšana
+
+# main.c:670
+en How long the screen stays on without a touch or a key. "The player's setting" is the Backlight time of the player's own settings (30 s to 2 min); the player checks every 5 seconds. On the charger: while a charger or a computer powers the player.
+tr Cik ilgi ekrāns paliek ieslēgts bez pieskāriena vai taustiņa. “Atskaņotāja iestatījums” ir fona apgaismojuma laiks atskaņotāja iestatījumos (30 s līdz 2 min); atskaņotājs pārbauda ik pēc 5 sekundēm. Ar lādētāju: kamēr atskaņotāju baro lādētājs vai dators.
+
+# main.c:673
+en On battery
+tr No akumulatora
+
+# main.c:673
+en On the charger
+tr Ar lādētāju
+
+# main.c:684
+en Never on battery: the screen stays on until the power key turns it off, which drains the battery.
+tr Nekad no akumulatora: ekrāns spīd, līdz barošanas taustiņš to izslēdz, un tas iztukšo akumulatoru.
+
+# main.c:691
+en Not recommended features
+tr Neieteicamas funkcijas
+
+# main.c:692
+en These change how the player works in ways most owners do not want. They are not recommended for general use: switch one on only if you know you need it.
+tr Tās maina atskaņotāja darbību tā, kā vairums īpašnieku nevēlas. Tās nav ieteicamas vispārējai lietošanai: ieslēdziet kādu tikai tad, ja zināt, ka jums tā ir vajadzīga.
+
+# main.c:700
+en Touch limits
+tr Pieskārienu robežas
+
+# main.c:703
+en %s Factory %d%s%s.
+tr %s Rūpnīcas vērtība: %d%s%s.
+
+# main.c:725
+en Factory values
+tr Rūpnīcas vērtības
+
+# main.c:730
+en Player font
+tr Atskaņotāja fonts
+
+# main.c:731
+en Read the player to see its font.
+tr Nolasiet atskaņotāju, lai redzētu tā fontu.
+
+# main.c:732
+en Factory font (Microsoft YaHei, all languages).
+tr Rūpnīcas fonts (Microsoft YaHei, visām valodām).
+
+# main.c:733
+en Custom font on trial, confirmed after a minute of use.
+tr Pielāgotais fonts izmēģinājumā; tiks apstiprināts pēc minūtes lietošanas.
+
+# main.c:733
+en Custom font installed.
+tr Pielāgotais fonts instalēts.
+
+# main.c:735
+en Drop a .ttf or .otf file onto the window to use it for all text on the player.
+tr Ievelciet logā .ttf vai .otf failu, lai to izmantotu visam atskaņotāja tekstam.
+
+# main.c:736
+en Factory reset
+tr Rūpnīcas stāvoklis
+
+# main.c:744
+en Home screen
+tr Sākuma ekrāns
+
+# main.c:745
+en Drag icons to swap places. Empty slots stay where you leave them. Settings always stays on the home screen.
+tr Velciet ikonas, lai samainītu tās vietām. Tukšās vietas paliek tur, kur tās atstājat. „Iestatījumi” vienmēr paliek sākuma ekrānā.
+
+# main.c:757
+en Empty
+tr Tukšs
+
+# main.c:761
+en Hide
+tr Paslēpt
+
+# main.c:769
+en Hidden icons. Drag onto a slot, or click to fill the first empty slot.
+tr Paslēptās ikonas. Ievelciet vietā vai noklikšķiniet, lai aizpildītu pirmo tukšo vietu.
+
+# main.c:769
+en No hidden icons.
+tr Nav paslēptu ikonu.
+
+# main.c:799, main.c:925
+en Factory order
+tr Rūpnīcas secība
+
+# main.c:836
+en Unknown encoding
+tr Nezināms kodējums
+
+# main.c:896
+en Code page editor
+tr Kodu lapu redaktors
+
+# main.c:897
+en Drag an encoding from the left onto a row to replace it, or select a row and click an arrow. Drag a row on the right to reorder.
+tr Ievelciet kodējumu no kreisās puses uz rindas, lai to aizstātu, vai atlasiet rindu un noklikšķiniet uz bultiņas. Velciet rindu labajā pusē, lai mainītu secību.
+
+# main.c:902
+en Fallback order  /  Row %02d
+tr Rezerves secība  /  %02d. rinda
+
+# main.c:903
+en Available encodings
+tr Pieejamie kodējumi
+
+# main.c:917, main.c:1104, main.c:1316
+en Move up
+tr Uz augšu
+
+# main.c:919, main.c:1106, main.c:1318
+en Move down
+tr Uz leju
+
+# main.c:922
+en Undo my changes
+tr Atsaukt manas izmaiņas
+
+# main.c:927
+en Old ID3v1 and ANSI ID3v2 tags need a code page to display their letters. Unicode tags always show correctly.
+tr Veciem ID3v1 un ANSI ID3v2 tagiem burtu attēlošanai vajadzīga kodu lapa. Unicode tagi vienmēr tiek rādīti pareizi.
+
+# main.c:928
+en The player uses the first encoding that reads the whole title. The factory list starts with Chinese and contains only Asian encodings.
+tr Atskaņotājs izmanto pirmo kodējumu, ar kuru var nolasīt visu nosaukumu. Rūpnīcas saraksts sākas ar ķīniešu un satur tikai Āzijas kodējumus.
+
+# main.c:929
+en Put the encodings of your language first, then write to the player. European encodings accept almost any text, so old Chinese, Japanese or Korean tags may then display incorrectly. 'Factory order' restores the original order.
+tr Novietojiet savas valodas kodējumus pirmos, tad rakstiet atskaņotājā. Eiropas kodējumi pieņem gandrīz jebkuru tekstu, tāpēc veci ķīniešu, japāņu vai korejiešu tagi tad var tikt rādīti nepareizi. „Rūpnīcas secība” atjauno sākotnējo secību.
+
+# main.c:1003
+en Player language
+tr Atskaņotāja valoda
+
+# main.c:1011
+en The player's Language menu always has 11 languages. Drag a language from the left onto a row to put it there, or select a row and click an arrow; the language it replaces leaves the list. Drag a row, or use the buttons, to change the order. English, Chinese, Japanese and Korean stay in their rows, because the player treats those rows differently. Click a circle to choose the language the player starts in. The player program does not change.
+tr Atskaņotāja izvēlnē „Valoda” vienmēr ir 11 valodas. Ievelciet valodu no kreisās puses uz rindas, lai to tur ievietotu, vai atlasiet rindu un noklikšķiniet uz bultiņas; valoda, kuru tā aizstāj, tiek izņemta no saraksta. Lai mainītu secību, velciet rindu vai izmantojiet pogas. Angļu, ķīniešu, japāņu un korejiešu valoda paliek savās rindās, jo atskaņotājs šīs rindas apstrādā citādi. Noklikšķiniet uz aplīša, lai izvēlētos valodu, kurā atskaņotājs startē. Atskaņotāja programma nemainās.
+
+# main.c:1021
+en Language list  /  Row %02d
+tr Valodu saraksts  /  %02d. rinda
+
+# main.c:1022
+en Available languages
+tr Pieejamās valodas
+
+# main.c:1071, main.c:1075
+en fixed
+tr fiksēta
+
+# main.c:1112
+en Set on the player
+tr Iestatīt atskaņotājā
+
+# main.c:1114
+en Factory list
+tr Rūpnīcas saraksts
+
+# main.c:1258
+en EQ presets
+tr EQ priekšiestatījumi
+
+# main.c:1261
+en The player's EQ menu: seven presets and Custom 1-3. Select one to edit it on the right. Drag a preset, or use the buttons, to change their order; Custom 1-3 stay at the end. 'Write to player' puts the changes on the player.
+tr Atskaņotāja EQ izvēlne: septiņi priekšiestatījumi un Pielāgots 1-3. Atlasiet vienu, lai to rediģētu labajā pusē. Lai mainītu secību, velciet priekšiestatījumu vai izmantojiet pogas; Pielāgots 1-3 paliek beigās. „Rakstīt atskaņotājā” ieraksta izmaiņas atskaņotājā.
+
+# main.c:1265
+en The preset names could not be read from the player: names and order cannot be changed now.
+tr Priekšiestatījumu nosaukumus neizdevās nolasīt no atskaņotāja: nosaukumus un secību pašlaik nevar mainīt.
+
+# main.c:1275, main.c:1385
+en Custom %d
+tr Pielāgots %d
+
+# main.c:1324
+en Factory EQ
+tr Rūpnīcas EQ
+
+# main.c:1393
+en Name (empty: the factory name, in every language of the player):
+tr Nosaukums (tukšs: rūpnīcas nosaukums visās atskaņotāja valodās):
+
+# main.c:1480
+en A preset gets no headroom: a band above 0 dB can clip loud music. Prefer cuts.
+tr Priekšiestatījumam nav rezerves: josla virs 0 dB var pārslogot skaļu mūziku. Labāk samaziniet.
+
+# main.c:1482
+en Custom curves use the player's fixed bands; the player's own EQ editor changes them too.
+tr Pielāgotās līknes izmanto atskaņotāja fiksētās joslas; tās maina arī atskaņotāja paša EQ redaktors.
+
+# main.c:1651
+en %s  /  %s
+tr %s  /  %s
+
+# main.c:1651
+en Replace row
+tr Aizstāt rindu
+
+# main.c:1651
+en Move row
+tr Pārvietot rindu
+
+# main.c:1677
+en Player found
+tr Atskaņotājs atrasts
+
+# main.c:1678, main.c:1682
+en Reading over USB
+tr Nolasa caur USB
+
+# main.c:1678
+en USB detected
+tr USB konstatēts
+
+# main.c:1681
+en Working
+tr Notiek darbs
+
+# main.c:1682
+en Job in progress
+tr Notiek darbība
+
+# main.c:1685
+en M3 Pro connected
+tr M3 Pro pievienots
+
+# main.c:1689
+en Not connected
+tr Nav pievienots
+
+# main.c:1690
+en Waiting for USB
+tr Gaida USB
+
+# main.c:1736, main.c:1740, main.c:1747
+en Pages
+tr Lapas
+
+# main.c:1741
+en Language & code pages
+tr Valoda un kodu lapas
+
+# main.c:1747
+en Close
+tr Aizvērt
+
+# main.c:1763
+en Row %d is empty. Every row needs an encoding name.
+tr %d. rinda ir tukša. Katrā rindā jābūt kodējuma nosaukumam.
+
+# main.c:1764
+en Row %d: "%s" is not an encoding the player knows.
+tr %d. rinda: atskaņotājs nepazīst kodējumu „%s”.
+
+# main.c:1768
+en Changes not yet written
+tr Vēl neierakstītas izmaiņas
+
+# main.c:1768
+en Full backup required
+tr Nepieciešama pilna dublējkopija
+
+# main.c:1769
+en Language changes not yet set: 'Set on the player' on the Language page
+tr Valodas izmaiņas vēl nav iestatītas: „Iestatīt atskaņotājā” lapā „Valoda”
+
+# main.c:1770
+en No pending changes
+tr Nav neizpildītu izmaiņu
+
+# main.c:1770
+en Read the player to compare settings
+tr Nolasiet atskaņotāju, lai salīdzinātu iestatījumus
+
+# main.c:1777, main.c:1793
+en Undo all changes
+tr Atsaukt visas izmaiņas
+
+# main.c:1777, main.c:1796, main.c:2014
+en Write to player
+tr Rakstīt atskaņotājā
+
+# main.c:1830
+en Language of m3pfix
+tr m3pfix valoda
+
+# main.c:1830
+en The player's own menu language is set on the Language page.
+tr Atskaņotāja izvēlņu valodu iestata lapā „Valoda”.
+
+# main.c:1923
+en Before anything else, m3pfix makes a full backup of your player.
+tr Pirms visa cita m3pfix izveido pilnu jūsu atskaņotāja dublējkopiju.
+
+# main.c:1924
+en It copies the whole memory of the player (every NAND partition and /data) into a zip file on this PC, in m3pfix-data\\backups. It only reads: nothing on the player changes. It takes about a minute and a half; keep the player connected until it is done.
+tr Tā kopē visu atskaņotāja atmiņu (katru NAND nodalījumu un /data) zip failā šajā datorā, mapē m3pfix-data\\backups. Tā tikai lasa: atskaņotājā nekas nemainās. Tas aizņem apmēram pusotru minūti; turiet atskaņotāju pievienotu, līdz tas ir pabeigts.
+
+# main.c:1927
+en Until this backup exists, m3pfix changes nothing on the player. With it, the player can always be brought back to the state it is in now.
+tr Kamēr šīs dublējkopijas nav, m3pfix atskaņotājā neko nemaina. Ar to atskaņotāju vienmēr var atjaunot tagadējā stāvoklī.
+
+# main.c:1939
+en Your M3 Pro is connected
+tr Jūsu M3 Pro ir pievienots
+
+# main.c:1946
+en Start the full backup
+tr Sākt pilno dublēšanu
+
+# main.c:1947
+en Not now
+tr Ne tagad
+
+# main.c:1952
+en Full backup in progress
+tr Notiek pilnā dublēšana
+
+# main.c:1953
+en Full backup complete
+tr Pilnā dublēšana pabeigta
+
+# main.c:1953
+en Full backup failed
+tr Pilnā dublēšana neizdevās
+
+# main.c:1956
+en m3pfix is copying the whole memory of the player (every NAND partition and /data) into a zip file on this PC. It only reads: nothing on the player changes.
+tr m3pfix kopē visu atskaņotāja atmiņu (katru NAND nodalījumu un /data) zip failā šajā datorā. Tas tikai lasa: atskaņotājā nekas nemainās.
+
+# main.c:1958
+en Do not unplug the player and do not close m3pfix until it is done. It takes about a minute and a half.
+tr Neatvienojiet atskaņotāju un neaizveriet m3pfix, līdz darbs ir pabeigts. Tas aizņem apmēram pusotru minūti.
+
+# main.c:1962
+en The whole player is saved in m3pfix-data\\backups\\%s on this PC. The other controls are unlocked now.
+tr Viss atskaņotājs ir saglabāts šajā datorā: m3pfix-data\\backups\\%s. Pārējās vadīklas tagad ir atbloķētas.
+
+# main.c:1964
+en Keep this file: with it the player can be brought back to this state.
+tr Saglabājiet šo failu: ar to atskaņotāju var atjaunot šajā stāvoklī.
+
+# main.c:1967
+en The backup did not finish and its file was deleted. The player was not changed. Check the cable and ADB, then press "Full backup (zip)" on the Player page.
+tr Dublēšana netika pabeigta, un tās fails tika izdzēsts. Atskaņotājs netika mainīts. Pārbaudiet kabeli un ADB, tad lapā „Atskaņotājs” nospiediet „Pilna dublējkopija (zip)”.
+
+# main.c:1996
+en %d %%  -  partition %d of %d (%s)  -  %llu of %llu MB  -  %d:%02d
+tr %d %%  -  nodalījums %d no %d (%s)  -  %llu no %llu MB  -  %d:%02d
+
+# main.c:1999
+en %d %%  -  %s  -  %d:%02d
+tr %d %%  -  %s  -  %d:%02d
+
+# main.c:2003
+en OK
+tr OK
+
+# main.c:2014, main.c:2047
+en Write and restart
+tr Rakstīt un restartēt
+
+# main.c:2015
+en The player will stop. The code pages, fixes, touch limits and home order are written and checked. If the check fails, the old bytes are put back automatically.\n\nDo not unplug the cable until the log says it is done.\n\nThe player saves settings only when switched off normally. Changes since the last power-off will be lost. If you changed any settings, switch the player off and on first.
+tr Atskaņotājs apstāsies. Kodu lapas, labojumi, pieskārienu robežas un sākuma ekrāna secība tiek ierakstīti un pārbaudīti. Ja pārbaude neizdodas, vecie baiti tiek automātiski atjaunoti.\n\nNeatvienojiet kabeli, līdz žurnālā redzams, ka darbs ir pabeigts.\n\nAtskaņotājs saglabā iestatījumus tikai normālas izslēgšanas laikā. Kopš pēdējās izslēgšanas veiktās izmaiņas tiks zaudētas. Ja mainījāt kādus iestatījumus, vispirms izslēdziet un ieslēdziet atskaņotāju.
+
+# main.c:2020
+en Turn permanent ADB off
+tr Izslēgt pastāvīgo ADB
+
+# main.c:2020
+en Turn permanent ADB on
+tr Ieslēgt pastāvīgo ADB
+
+# main.c:2021
+en Turn off
+tr Izslēgt
+
+# main.c:2021
+en Turn on
+tr Ieslēgt
+
+# main.c:2022
+en The boot script is removed. After the next restart, ADB needs the 10-tap trick again.
+tr Sāknēšanas skripts tiek noņemts. Pēc nākamās restartēšanas ADB atkal būs vajadzīgs 10 pieskārienu triks.
+
+# main.c:2023
+en A small boot script switches USB ADB on at every start, as the 10-tap trick does. Factory scripts are unchanged. Turning it off removes the script.
+tr Neliels sāknēšanas skripts ieslēdz USB ADB katrā startēšanā, tāpat kā 10 pieskārienu triks. Rūpnīcas skripti netiek mainīti. Izslēdzot skripts tiek noņemts.
+
+# main.c:2026
+en Restart
+tr Restartēt
+
+# main.c:2027
+en The player reboots. Without permanent ADB, enable ADB again afterwards to make further changes.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Atskaņotājs restartējas. Bez pastāvīgā ADB pēc tam vēlreiz ieslēdziet ADB, lai veiktu turpmākas izmaiņas.\n\nKopš pēdējās normālās izslēgšanas mainītie iestatījumi tiek zaudēti. Atskaņotājs tos saglabā tikai izslēdzot.
+
+# main.c:2031
+en Factory font reset
+tr Rūpnīcas fonta atjaunošana
+
+# main.c:2031
+en Restore
+tr Atjaunot
+
+# main.c:2032
+en The configuration is pointed at the factory font again, any custom font is deleted and the player reboots.\n\nSettings changed since the last normal power-off are lost.
+tr Konfigurācija atkal norāda uz rūpnīcas fontu, pielāgotais fonts tiek izdzēsts, un atskaņotājs restartējas.\n\nKopš pēdējās normālās izslēgšanas mainītie iestatījumi tiek zaudēti.
+
+# main.c:2036
+en Use this font on the player
+tr Izmantot šo fontu atskaņotājā
+
+# main.c:2036
+en Install
+tr Instalēt
+
+# main.c:2037
+en %s, %.1f MB\nAccented Latin %d/%d, Cyrillic %d/%d, Greek %d/%d, Chinese/Japanese/Korean %d/%d.\n\nMissing letters appear empty in song titles and menus. The font goes to the data partition and the player reboots. If the player does not start with the font, the boot script restores the factory font.\n\nSettings changed since the last normal power-off are lost.
+tr %s, %.1f MB\nLatīņu ar diakritiskajām zīmēm %d/%d, kirilica %d/%d, grieķu %d/%d, ķīniešu/japāņu/korejiešu %d/%d.\n\nTrūkstošie burti dziesmu nosaukumos un izvēlnēs ir tukši. Fonts tiek ierakstīts datu nodalījumā, un atskaņotājs restartējas. Ja atskaņotājs ar šo fontu nestartē, sāknēšanas skripts atjauno rūpnīcas fontu.\n\nKopš pēdējās normālās izslēgšanas mainītie iestatījumi tiek zaudēti.
+
+# main.c:2047
+en Write the language list
+tr Rakstīt valodu sarakstu
+
+# main.c:2048
+en The player stops, the language texts are put into their places in its list, and it restarts. The first time, the factory language folders are copied on the player (about 1 MB), so that the factory list can always be put back.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Atskaņotājs apstājas, valodu teksti tiek ievietoti savās vietās tā sarakstā, un tas restartējas. Pirmajā reizē rūpnīcas valodu mapes tiek nokopētas atskaņotājā (apmēram 1 MB), lai rūpnīcas sarakstu vienmēr varētu atjaunot.\n\nKopš pēdējās normālās izslēgšanas mainītie iestatījumi tiek zaudēti. Atskaņotājs tos saglabā tikai izslēdzot.
+
+# main.c:2056
+en It starts in %s.
+tr Startēšanas valoda: %s.
+
+# main.c:2059
+en Change the player's language
+tr Mainīt atskaņotāja valodu
+
+# main.c:2059
+en Change and restart
+tr Mainīt un restartēt
+
+# main.c:2060
+en The player stops, its menu language is set to %s, and it restarts in it.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Atskaņotājs apstājas, tā izvēlņu valoda tiek mainīta uz šo: %s, un tas restartējas šajā valodā.\n\nKopš pēdējās normālās izslēgšanas mainītie iestatījumi tiek zaudēti. Atskaņotājs tos saglabā tikai izslēdzot.
+
+# main.c:2100
+en Write only
+tr Tikai rakstīt
+
+# main.c:2101
+en Cancel
+tr Atcelt
+
+# mods.c:951
+en Keep ADB in file transfer mode
+tr ADB failu pārsūtīšanas režīmā
+
+# mods.c:952
+en File transfer (mass storage) keeps ADB on. The player then shows up with the ADB USB id 18d1:d002 in this mode too.
+tr Failu pārsūtīšanas (lielapjoma atmiņas) režīmā ADB paliek ieslēgts. Atskaņotājs tad arī šajā režīmā parādās ar ADB USB ID 18d1:d002.
+
+# mods.c:955
+en Keep the lock-screen picture
+tr Saglabāt bloķēšanas ekrāna attēlu
+
+# mods.c:956
+en A custom lock-screen picture is no longer reset to the theme default when the SD card is unmounted (around sleep).
+tr Pielāgots bloķēšanas ekrāna attēls vairs netiek atiestatīts uz motīva noklusējumu, kad SD karte tiek atvienota (ap miega režīmu).
+
+# mods.c:959
+en Recognise UTF-8 tags
+tr Atpazīt UTF-8 tagus
+
+# mods.c:960
+en Tags already in UTF-8 (M4A, FLAC, ID3v2.4) are shown as they are, not converted again as old code page tags (which garbled accented letters).
+tr Tagi, kas jau ir UTF-8 (M4A, FLAC, ID3v2.4), tiek rādīti tādi, kādi tie ir, nevis vēlreiz pārveidoti kā veci kodu lapas tagi (kas sabojāja burtus ar diakritiskajām zīmēm).
+
+# mods.c:963
+en Room below the last list item
+tr Vieta zem pēdējā saraksta vienuma
+
+# mods.c:964
+en Lists scroll one empty row further, so the last item is no longer at the bottom edge of the screen. Picker wheels are unchanged.
+tr Saraksti ritinās par vienu tukšu rindu tālāk, tāpēc pēdējais vienums vairs nav ekrāna apakšējā malā. Izvēles ritenīši nemainās.
+
+# mods.c:967
+en Letter bar follows the finger
+tr Burtu josla seko pirkstam
+
+# mods.c:968
+en Dragging on the letter bar at the right edge of the lists jumps to the letter under the finger, not one letter per 10 px of movement.
+tr Vilkšana pa burtu joslu sarakstu labajā malā pārlec uz burtu zem pirksta, nevis par vienu burtu uz katriem 10 px kustības.
+
+# mods.c:971
+en Letter bar: highlight and slider
+tr Burtu josla: izcēlums un slīdnis
+
+# mods.c:972
+en The letters of the items on screen are highlighted on the letter bar, and a green slider at the edge shows the position and size of the view in the list.
+tr Ekrānā redzamo vienumu burti tiek izcelti burtu joslā, un zaļš slīdnis malā rāda skata vietu un lielumu sarakstā.
+
+# mods.c:975
+en Letters for folders
+tr Burti mapēm
+
+# mods.c:976
+en In the file browser, folders use their first letter for the letter bar and its big letter, instead of always '#'.
+tr Sadaļā „Faili” mapes burtu joslā un tās lielajā burtā izmanto savu pirmo burtu, nevis vienmēr „#”.
+
+# mods.c:979
+en SD card: wait and retry longer
+tr SD karte: ilgāka gaidīšana un atkārtošana
+
+# mods.c:980
+en After a card insert the player waits 1 s instead of 0.2 s, and after waking it retries the mount for about 3 s instead of 0.25 s.
+tr Pēc kartes ievietošanas atskaņotājs gaida 1 s, nevis 0,2 s, un pēc pamošanās mēģina montēšanu atkārtoti apmēram 3 s, nevis 0,25 s.
+
+# mods.c:983
+en Resume: read the saved song once
+tr Atsākšana: saglabāto dziesmu nolasa vienreiz
+
+# mods.c:984
+en The resume point is deleted right after it is read at power-on, so a song that hangs on resume cannot hang every start. A normal power-off saves a new one.
+tr Atsākšanas punkts tiek izdzēsts uzreiz pēc tam, kad tas ieslēgšanas brīdī nolasīts, tāpēc dziesma, kas uzkaras atsākot, nevar uzkārt katru startēšanu. Normāla izslēgšana saglabā jaunu.
+
+# mods.c:987
+en Seek: stop waiting after 10 s
+tr Pārtīšana: gaidīšanas beigas pēc 10 s
+
+# mods.c:988
+en A seek (resume position or seek bar) waited forever for the decoder; now it gives up after 10 s, so a file whose seek never ends cannot freeze playback.
+tr Pārtīšana (atsākšanas pozīcija vai pārtīšanas josla) gaidīja dekoderi bezgalīgi; tagad tā padodas pēc 10 s, tāpēc fails, kura pārtīšana nekad nebeidzas, nevar iesaldēt atskaņošanu.
+
+# mods.c:991
+en Stop after 5 unplayable files
+tr Apstāties pēc 5 neatskaņojamiem failiem
+
+# mods.c:992
+en Five unplayable files in a row stop playback also while the play screen is open; before, it kept skipping through the whole list.
+tr Pieci neatskaņojami faili pēc kārtas aptur atskaņošanu arī tad, kad atvērts atskaņošanas ekrāns; agrāk tas turpināja izlaist failus visā sarakstā.
+
+# mods.c:995
+en USB during a scan: no endless wait
+tr USB skenēšanas laikā: bez bezgalīgas gaidīšanas
+
+# mods.c:996
+en Plugging in USB while the library is scanned can no longer freeze the player: the wait for the scanner checks every second whether the scan has ended.
+tr USB pievienošana bibliotēkas skenēšanas laikā vairs nevar iesaldēt atskaņotāju: gaidīšana uz skeneri katru sekundi pārbauda, vai skenēšana ir beigusies.
+
+# mods.c:999
+en Touch turns the screen on
+tr Pieskāriens ieslēdz ekrānu
+
+# mods.c:1000
+en Screen off while playing: a touch turns it on like the power key (not from deep sleep); the rest of that swipe is ignored, so it cannot change the volume or the song.
+tr Ekrāns izslēgts atskaņošanas laikā: pieskāriens to ieslēdz kā barošanas poga (ne no dziļā miega); pārējā vilkšanas daļa tiek ignorēta, tāpēc tā nevar mainīt skaļumu vai dziesmu.
+
+# mods.c:1003
+en Tap to cancel a library update
+tr Pieskāriens atceļ bibliotēkas atjaunināšanu
+
+# mods.c:1004
+en While the media library is updated, a tap on the 'Updating' box stops the update; the songs found so far are kept, and 'Update now' scans again.
+tr Kamēr bibliotēka tiek atjaunināta, pieskāriens lodziņam „Atjaunina bibliotēku…” aptur atjaunināšanu; līdz tam atrastās dziesmas tiek saglabātas, un „Atjaunināt tagad” skenē vēlreiz.
+
+# mods.c:1007
+en Custom EQ: no fixed 12 dB cut
+tr Pielāgots EQ: bez fiksētas 12 dB samazināšanas
+
+# mods.c:1008
+en A Custom EQ lowered the sound by 12 dB even with flat bands; now it lowers it only by the largest boost, so a curve without boosts keeps the full level and boosts still cannot clip.
+tr Pielāgots EQ samazināja skaņu par 12 dB pat ar plakanām joslām; tagad tas to samazina tikai par lielāko pastiprinājumu, tāpēc līkne bez pastiprinājumiem saglabā pilnu līmeni un pastiprinājumi joprojām nevar radīt pārslodzi.
+
+# mods.c:1010
+en Gapless: no pause between tracks
+tr Bez pauzēm: nav pauzes starp dziesmām
+
+# mods.c:1011
+en With Gapless on (Play settings), the next track starts right after the last sample of the current one when both have the same format (another sample rate starts the normal way, with the DAC set up for it), and no track loses its last moment. Also from the last entry of a cue sheet to the next file, and MP3 (LAME/Xing header) and AAC M4A files (iTunSMPB or edit list) lose the encoder's silence at their start and end. A sample-rate change and DSD still pause briefly.
+tr Ja ieslēgts „Bez pauzēm” (sadaļā „Atskaņošana”), nākamā dziesma sākas uzreiz pēc pašreizējās dziesmas pēdējā parauga, ja abām ir vienāds formāts (cita iztveršanas frekvence sākas parastajā veidā, ar tai iestatītu DAC), un neviena dziesma nezaudē savu pēdējo mirkli. Tāpat no cue sheet pēdējā ieraksta uz nākamo failu, un MP3 (LAME/Xing galvene) un AAC M4A faili (iTunSMPB vai edit list) zaudē kodētāja klusumu sākumā un beigās. Iztveršanas frekvences maiņa un DSD joprojām rada īsu pauzi.
+
+# mods.c:1013
+en Cue sheets: every EAC layout
+tr Cue sheet: visi EAC izkārtojumi
+
+# mods.c:1014
+en Cue sheets with one file per track (EAC 'Multiple WAV Files With Gaps (Noncompliant)', 'With Corrected Gaps', 'With Left Out Gaps') play as their tracks, like 'Single WAV File' sheets. A file named with another extension (.wav for .flac) is found too. Files a sheet covers are not played twice; a sheet with a missing file is ignored and its files play as plain files.
+tr Cue sheet ar vienu failu katram celiņam (EAC „Multiple WAV Files With Gaps (Noncompliant)”, „With Corrected Gaps”, „With Left Out Gaps”) tiek atskaņoti kā to celiņi, tāpat kā „Single WAV File” sheet. Tiek atrasts arī fails, kas nosaukts ar citu paplašinājumu (.wav, nevis .flac). Faili, ko aptver sheet, netiek atskaņoti divreiz; sheet ar trūkstošu failu tiek ignorēts, un tā faili tiek atskaņoti kā parasti faili.
+
+# mods.c:1016
+en Cue sheets as folders
+tr Cue sheet kā mapes
+
+# mods.c:1017
+en In the file browser a cue sheet is one folder row beside the audio files, instead of its tracks at the end of the list. Tapping it lists its tracks, and a track plays on through the sheet only; tapping an audio file plays the folder's files as they are, so nothing plays twice. Marked sheet rows add their tracks to favourites and play lists.
+tr Sadaļā „Faili” cue sheet ir viena mapes rinda blakus audio failiem, nevis tā celiņi saraksta beigās. Pieskaroties tam, tiek parādīti tā celiņi, un celiņa atskaņošana turpinās tikai pa sheet; pieskaroties audio failam, mapes faili tiek atskaņoti tādi, kādi tie ir, tāpēc nekas netiek atskaņots divreiz. Atzīmētās sheet rindas pievieno savus celiņus izlasei un atskaņošanas sarakstiem.
+
+# mods.c:1019
+en Save every setting without a power-off
+tr Saglabāt visus iestatījumus bez izslēgšanas
+
+# mods.c:1020
+en Changed settings (play and system settings, volume, play mode, Bluetooth) are saved 5 to 10 seconds after the last change, so a restart or a flat battery does not lose them; before, many were saved only when leaving the menu or at a normal power-off. Auto update (media library) is saved at the tap.
+tr Mainītie iestatījumi (atskaņošanas un sistēmas iestatījumi, skaļums, atskaņošanas režīms, Bluetooth) tiek saglabāti 5 līdz 10 sekundes pēc pēdējās izmaiņas, tāpēc restartēšana vai izlādējies akumulators tos nezaudē; agrāk daudzi tika saglabāti tikai, izejot no izvēlnes vai normāli izslēdzot. „Automātiska atjaunināšana” (bibliotēka) tiek saglabāta pieskāriena brīdī.
+
+# mods.c:1022
+en Track numbers in cue sheets
+tr Celiņu numuri cue sheet
+
+# mods.c:1023
+en The file browser shows each cue sheet track with its track number before the title ("01 Title"). Only the list row changes, not the title on the Now Playing screen.
+tr Sadaļa „Faili” rāda katru cue sheet celiņu ar tā numuru pirms nosaukuma („01 Nosaukums”). Mainās tikai saraksta rinda, nevis nosaukums ekrānā „Tagad skan”.
+
+# mods.c:1025
+en No delete on the player
+tr Atskaņotājā nav dzēšanas
+
+# mods.c:1026
+en The player cannot delete files: the Delete buttons of the file browser, M3U lists and the Now Playing screen are gone. Removing songs from favourites, play lists and the library, and formatting the card in Settings, still work.
+tr Atskaņotājs nevar dzēst failus: pogas „Dzēst” sadaļā „Faili”, M3U sarakstos un ekrānā „Tagad skan” ir noņemtas. Dziesmu noņemšana no izlases, atskaņošanas sarakstiem un bibliotēkas, kā arī kartes formatēšana sadaļā „Iestatījumi” joprojām darbojas.
+
+# mods.c:1028
+en Taps at the bottom edge
+tr Pieskārieni apakšējā malā
+
+# mods.c:1029
+en A touch in the bottom 17 pixels of the screen started the 'swipe up to Home' and never reached a button, so the buttons of the bulk management bar took many taps. Now every tap there reaches its button, and a swipe up from the bottom edge still goes Home.
+tr Pieskāriens ekrāna apakšējos 17 pikseļos sāka „vilkšanu uz augšu uz sākuma ekrānu” un nekad nesasniedza pogu, tāpēc grupas pārvaldības joslas pogām vajadzēja daudz pieskārienu. Tagad katrs pieskāriens tur sasniedz savu pogu, un vilkšana uz augšu no apakšējās malas joprojām ved uz sākuma ekrānu.
+
+# mods.c:1031
+en No swipe up to Home
+tr Nav vilkšanas uz augšu uz sākuma ekrānu
+
+# mods.c:1032
+en Swiping up from the bottom edge of the screen no longer goes to the Home screen (the Now Playing screen keeps its own swipes). Without B12 this also lets every tap at the bottom edge reach its button.
+tr Vilkšana uz augšu no ekrāna apakšējās malas vairs neved uz sākuma ekrānu (ekrāns „Tagad skan” saglabā savas vilkšanas). Bez B12 tas arī ļauj katram pieskārienam apakšējā malā sasniegt savu pogu.
+
+# mods.c:1034
+en Player log: written at once, kept
+tr Atskaņotāja žurnāls: rakstīts uzreiz, saglabāts
+
+# mods.c:1035
+en The player's log (/data/userfs/app.log) reaches the file within 5 seconds instead of in 4 KB chunks, and when it passes 1 MB it is renamed to app.log.1 instead of deleted, so the last megabyte before it is kept.
+tr Atskaņotāja žurnāls (/data/userfs/app.log) nonāk failā 5 sekunžu laikā, nevis pa 4 KB gabaliem, un, kad tas pārsniedz 1 MB, tas tiek pārdēvēts par app.log.1, nevis izdzēsts, tāpēc pēdējais megabaits pirms tam tiek saglabāts.
+
+# mods.c:1037
+en Say when a cover is too large
+tr Paziņot, ja vāks ir pārāk liels
+
+# mods.c:1038
+en The player skips a cover embedded in an M4A file when it is larger than 1.5 MB, and showed the default cover (or nothing better, when the folder's picture is too large to load) as if the song had none. Now it shows a picture that says 'Embedded cover too large'.
+tr Atskaņotājs izlaiž M4A failā iegultu vāku, ja tas ir lielāks par 1,5 MB, un rādīja noklusējuma vāku (vai neko labāku, ja mapes attēls ir pārāk liels ielādei), it kā dziesmai vāka nebūtu. Tagad tas rāda attēlu ar uzrakstu „Embedded cover too large”.
+
+# mods.c:1040
+en Keep the clock at a restart
+tr Saglabāt pulksteni restartējot
+
+# mods.c:1041
+en During every restart or power-off FiiO's start script launches the player again; when it no longer finds its settings it set the clock to 2020-01-01, so the time was sometimes lost. Now the clock is kept.
+tr Katras restartēšanas vai izslēgšanas laikā FiiO startēšanas skripts atkal palaiž atskaņotāja programmu; kad tā vairs neatrada savus iestatījumus, tā iestatīja pulksteni uz 2020-01-01, tāpēc laiks dažreiz tika zaudēts. Tagad pulkstenis tiek saglabāts.
+
+# mods.c:1043
+en Bitrate in Track Info
+tr Bitu ātrums logā „Dziesmas informācija”
+
+# mods.c:1044
+en Track Info shows the average bitrate next to the file size ("26.3MB  1411kbps"): file size by duration, so embedded pictures count too. A cue sheet track keeps only the size.
+tr „Dziesmas informācija” rāda vidējo bitu ātrumu blakus faila izmēram („26.3MB  1411kbps”): faila izmērs, dalīts ar ilgumu, tāpēc tiek ieskaitīti arī iegultie attēli. Cue sheet celiņam paliek tikai izmērs.
+
+# mods.c:1046
+en Cover pictures: cover, folder, front first
+tr Vāka attēli: vispirms cover, folder, front
+
+# mods.c:1047
+en When a song has no embedded cover, the player looked for folder and cover pictures by a name that never matched, and showed whichever picture of the folder came first. Now a picture named folder, cover or front (any case, JPG, PNG or BMP) is preferred, after one named like the song.
+tr Ja dziesmai nav iegulta vāka, atskaņotājs meklēja folder un cover attēlus pēc nosaukuma, kas nekad nesakrita, un rādīja to mapes attēlu, kas bija pirmais. Tagad priekšroka tiek dota attēlam ar nosaukumu folder, cover vai front (jebkuriem burtiem, JPG, PNG vai BMP), pēc tāda, kas nosaukts tāpat kā dziesma.
+
+# mods.c:1049
+en ReplayGain
+tr ReplayGain
+
+# mods.c:1050
+en Plays every song at the level its ReplayGain tags ask for. The player reads such tags but never used them and has no setting for it; this adds a "ReplayGain" row at the end of Play settings: OFF (the start value), Album or Track. Works with the EQ and on every output; DSD is never changed.
+tr Atskaņo katru dziesmu tādā līmenī, kādu prasa tās ReplayGain tagi. Atskaņotājs šādus tagus nolasa, bet nekad tos neizmantoja, un tam nav attiecīga iestatījuma; šis pievieno rindu „ReplayGain” sadaļas „Atskaņošana” beigās: IZSL. (sākuma vērtība), Albums vai Dziesma. Darbojas ar EQ un katrā izejā; DSD nekad netiek mainīts.
+
+# mods.c:1052
+en Shuffle: no skipped songs
+tr Jaukti: nav izlaistu dziesmu
+
+# mods.c:1053
+en In shuffle play with Gapless on, every gapless track change skipped a song of the shuffled order, and Previous on the first song made it play twice. Now every song of a round plays once, in order; the first song of a new round starts the normal way.
+tr Jauktā atskaņošanā ar ieslēgtu „Bez pauzēm” katra dziesmu maiņa bez pauzes izlaida vienu dziesmu no sajauktās secības, un „Iepriekšējā” pirmajā dziesmā lika tai skanēt divreiz. Tagad katra apļa dziesma skan vienreiz, pēc kārtas; jauna apļa pirmā dziesma sākas parastajā veidā.
+
+# mods.c:1055
+en Seek: the right place in MP3 and FLAC
+tr Pārtīšana: pareizā vieta MP3 un FLAC
+
+# mods.c:1056
+en Seeking in an MP3 with a LAME/Xing header, or in a FLAC with a picture, landed too early (by almost a minute with a large cover, or inside the picture), so the clock ran past the end of the song. Now the seek lands where the bar says.
+tr Pārtīšana MP3 ar LAME/Xing galveni vai FLAC ar attēlu nonāca pārāk agri (gandrīz par minūti ar lielu vāku vai attēla iekšpusē), tāpēc pulkstenis gāja tālāk par dziesmas beigām. Tagad pārtīšana nonāk tur, kur rāda josla.
+
+# mods.c:1058
+en Seek: no click in MP3
+tr Pārtīšana: nav klikšķa MP3
+
+# mods.c:1059
+en After every seek in an MP3 the decoder made its first one or two frames from missing data, a burst of noise up to full volume. Now these frames are silent and the music fades in within 6 ms.
+tr Pēc katras pārtīšanas MP3 failā dekoderis veidoja savus pirmos vienu vai divus kadrus no trūkstošiem datiem – trokšņa uzliesmojumu līdz pilnam skaļumam. Tagad šie kadri ir klusi, un mūzika pieaug 6 ms laikā.
+
+# mods.c:1061
+en Covers: fast, never the old one
+tr Vāki: ātri, nekad vecais
+
+# mods.c:1062
+en After a track change the previous cover stayed on screen while the new one was decoded at full size. Now JPEG covers are decoded at a reduced size (2-10 times faster), the cover area turns black at once while a new cover loads (the default cover at once when there is none), a track from the same folder with the same picture keeps the cover on screen, and a track change stops a slow load at once.
+tr Pēc dziesmas maiņas iepriekšējais vāks palika ekrānā, kamēr jaunais tika dekodēts pilnā izmērā. Tagad JPEG vāki tiek dekodēti samazinātā izmērā (2-10 reizes ātrāk), vāka laukums uzreiz kļūst melns, kamēr ielādējas jauns vāks (ja vāka nav, uzreiz noklusējuma vāks), dziesma no tās pašas mapes ar to pašu attēlu saglabā vāku ekrānā, un dziesmas maiņa uzreiz aptur lēnu ielādi.
+
+# mods.c:1064
+en Settings: Lock screen row
+tr „Iestatījumi”: rinda „Ekrāna bloķēšana”
+
+# mods.c:1065
+en A fourth row in the Settings menu, under System settings, goes to the lock screen at once (as the power key does with Lockscreen clock on).
+tr Ceturtā rinda izvēlnē „Iestatījumi”, zem „Sistēma”, uzreiz ved uz bloķēšanas ekrānu (kā barošanas poga, kad ieslēgts „Bloķēšanas ekrāna pulkstenis”).
+
+# mods.c:1067
+en Resume paused
+tr Atsākšana pauzē
+
+# mods.c:1068
+en After a restart, with Resume mode (Play settings) on Song or Position, the interrupted song comes back at its place but paused: nothing plays until the play key.
+tr Pēc restartēšanas, ja „Atsākšana” (sadaļā „Atskaņošana”) ir „Dziesma” vai „Pozīcija”, pārtrauktā dziesma atgriežas savā vietā, bet pauzē: nekas neskan līdz atskaņošanas taustiņam.
+
+# mods.c:1070
+en Wake to Now Playing
+tr Pamošanās uz „Tagad skan”
+
+# mods.c:1071
+en While music plays, the screen comes back on Now Playing after the power key or the screen timeout turned it off (after the unlock swipe when the lock screen is on). Paused or stopped: as before.
+tr Kamēr skan mūzika, ar barošanas taustiņu vai ekrāna noildzi izslēgtais ekrāns atgriežas skatā „Tagad skan” (pēc atbloķēšanas vilkšanas, ja ekrāna bloķēšana ir ieslēgta). Pauzē vai apturēts: kā līdz šim.
+
+# mods.c:1087
+en Tap: most views
+tr Pieskāriens: vairums skatu
+
+# mods.c:1087
+en List rows, icons, text, sliders: most movement still a tap.
+tr Saraksta rindas, ikonas, teksts, slīdņi: lielākā kustība, kas vēl ir pieskāriens.
+
+# mods.c:1088
+en Tap: settings, buttons
+tr Pieskāriens: iestatījumi, pogas
+
+# mods.c:1088
+en Settings rows and buttons: most movement still a tap.
+tr Iestatījumu rindas un pogas: lielākā kustība, kas vēl ir pieskāriens.
+
+# mods.c:1089
+en List scroll start
+tr Saraksta ritināšanas sākums
+
+# mods.c:1089
+en Scrolls when up/down movement beats sideways by this much.
+tr Ritina, kad kustība uz augšu/leju par šo vērtību pārsniedz kustību uz sāniem.
+
+# mods.c:1090
+en Tap: file browser rows
+tr Pieskāriens: „Faili” rindas
+
+# mods.c:1090
+en File browser rows, scrolling titles, pictures, e-book: finger speed at release still a tap (0 = only a perfectly still finger).
+tr „Faili” rindas, ritinoši nosaukumi, attēli, e-grāmata: pirksta ātrums atlaišanas brīdī, kas vēl ir pieskāriens (0 = tikai pilnīgi nekustīgs pirksts).
+
+# mods.c:1215
+en (empty)
+tr (tukšs)
+
+# mods.c:1215
+en Library
+tr Kategorijas
+
+# mods.c:1215
+en Now playing
+tr Tagad skan
+
+# mods.c:1215
+en File browser
+tr Faili
+
+# mods.c:1215
+en Recorder
+tr Ierakstīšana
+
+# mods.c:1215
+en Settings
+tr Iestatījumi
+
+# mods.c:1215
+en E-book
+tr E-grāmata
+
+# mods.c:1215
+en Calculator
+tr Kalkulators
+
+# mods.c:1215
+en Gallery
+tr Galerija
+
+# mods.c:2015
+en Now Playing: title, artist, album
+tr „Tagad skan”: nosaukums, izpildītājs, albums
+
+# mods.c:2015
+en The title and the artist above the cover, the album under it; the screen also gets a 12 px margin at both edges.
+tr Nosaukums un izpildītājs virs vāciņa, albums zem tā; ekrāns arī saņem 12 px malu abās pusēs.
+
+# mods.c:2017
+en Track Info: title, artist, album, genre
+tr „Dziesmas informācija”: nosaukums, izpildītājs, albums, žanrs
+
+# mods.c:2017
+en The rows of the Track Info screen (from the Now Playing menu).
+tr Ekrāna „Dziesmas informācija” rindas (no ekrāna „Tagad skan” izvēlnes).
+
+# mods.c:2019
+en File browser: file and folder names
+tr „Faili”: failu un mapju nosaukumi
+
+# mods.c:2019
+en The names in the file browser rows.
+tr Nosaukumi sadaļas „Faili” rindās.
+
+# mods.c:2020
+en Everywhere else
+tr Visur citur
+
+# mods.c:2020
+en Every other single-line text field: menus, settings, picture and e-book titles.
+tr Jebkurš cits vienrindas teksta lauks: izvēlnes, iestatījumi, attēlu un e-grāmatu nosaukumi.

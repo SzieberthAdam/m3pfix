@@ -28,7 +28,7 @@
 #define PLAYER_SIZE 8140506u
 #define PLAYER_MD5_FACTORY "f52f17c351ec086b91154b490472d198"
 /* every patch region zeroed (mask_patch_regions in mods.c); checked by tests/test_mods.c */
-#define PLAYER_MD5_MASKED "ffc65e4c3ed21bc05fb6b490c577e054"
+#define PLAYER_MD5_MASKED "102892f79859333b420aabc2b040b577"
 
 typedef char CsTable[CS_SLOTS][CS_SLOT_SIZE];
 

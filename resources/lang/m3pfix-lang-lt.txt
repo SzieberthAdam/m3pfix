@@ -1,0 +1,1755 @@
+# m3pfix window texts: Lithuanian (lt). Format: src/i18n.h; updated by research/tools/dev/i18n_catalog.py.
+# "en" is the English text (do not change it), "tr" its translation; \n is a line break.
+# Keep every %s, %d, %02d, ... in the same order; keep m3pfix, M3 Pro, ADB, FW1.1.1 and file names.
+
+# charsets.c:18
+en Factory setting (Chinese first)
+tr Gamyklinis nustatymas (pirmiausia kinų)
+
+# charsets.c:19
+en As shipped by FiiO. Old tags in Chinese (GBK) show correctly; accented European letters usually do not.
+tr Kaip pristato FiiO. Senos kinų (GBK) žymės rodomos teisingai; Europos raidės su diakritikais paprastai ne.
+
+# charsets.c:21
+en Central European
+tr Vidurio Europos
+
+# charsets.c:22
+en Hungarian, Polish, Czech, Slovak, Slovenian, Croatian, Bosnian, Serbian (Latin), Romanian, Albanian.
+tr Vengrų, lenkų, čekų, slovakų, slovėnų, kroatų, bosnių, serbų (lotyniški rašmenys), rumunų, albanų.
+
+# charsets.c:24
+en Western European and Americas
+tr Vakarų Europos ir Amerikos
+
+# charsets.c:25
+en English, German, French, Spanish, Portuguese, Italian, Dutch, Danish, Norwegian, Swedish, Finnish, Icelandic, Catalan, Irish, Indonesian, Malay, Swahili.
+tr Anglų, vokiečių, prancūzų, ispanų, portugalų, italų, olandų, danų, norvegų, švedų, suomių, islandų, katalonų, airių, indoneziečių, malajų, suahilių.
+
+# charsets.c:28
+en Cyrillic
+tr Kirilica
+
+# charsets.c:29
+en Russian, Ukrainian, Belarusian, Bulgarian, Serbian (Cyrillic), Macedonian, Kazakh, Kyrgyz, Mongolian.
+tr Rusų, ukrainiečių, baltarusių, bulgarų, serbų (kirilica), makedonų, kazachų, kirgizų, mongolų.
+
+# charsets.c:31, language.c:442
+en Greek
+tr Graikų
+
+# charsets.c:31
+en Greek.
+tr Graikų.
+
+# charsets.c:32, language.c:457
+en Turkish
+tr Turkų
+
+# charsets.c:32
+en Turkish, Azerbaijani (Latin).
+tr Turkų, azerbaidžaniečių (lotyniški rašmenys).
+
+# charsets.c:33
+en Baltic
+tr Baltijos
+
+# charsets.c:33
+en Estonian, Latvian, Lithuanian.
+tr Estų, latvių, lietuvių.
+
+# charsets.c:34
+en Hebrew
+tr Hebrajų
+
+# charsets.c:34
+en Hebrew, Yiddish.
+tr Hebrajų, jidiš.
+
+# charsets.c:35
+en Arabic
+tr Arabų
+
+# charsets.c:35
+en Arabic, Persian (Farsi), Urdu.
+tr Arabų, persų (farsi), urdu.
+
+# charsets.c:36
+en Vietnamese
+tr Vietnamiečių
+
+# charsets.c:36
+en Vietnamese.
+tr Vietnamiečių.
+
+# charsets.c:37, language.c:17, language.c:427
+en Thai
+tr Tajų
+
+# charsets.c:37
+en Thai.
+tr Tajų.
+
+# charsets.c:38, language.c:16, language.c:422
+en Japanese
+tr Japonų
+
+# charsets.c:38
+en Japanese.
+tr Japonų.
+
+# charsets.c:39, language.c:16, language.c:423
+en Korean
+tr Korėjiečių
+
+# charsets.c:39
+en Korean.
+tr Korėjiečių.
+
+# charsets.c:40, language.c:15, language.c:420
+en Chinese (Traditional)
+tr Kinų (tradicinė)
+
+# charsets.c:40
+en Taiwan, Hong Kong, Macau.
+tr Taivanas, Honkongas, Makao.
+
+# charsets.c:41, language.c:15, language.c:419
+en Chinese (Simplified)
+tr Kinų (supaprastinta)
+
+# charsets.c:41
+en Mainland China, Singapore. Same as the factory setting.
+tr Žemyninė Kinija, Singapūras. Tas pats kaip gamyklinis nustatymas.
+
+# charsets.c:46
+en Windows Central European
+tr Windows Vidurio Europos
+
+# charsets.c:47
+en ISO Central European (Latin-2)
+tr ISO Vidurio Europos (Latin-2)
+
+# charsets.c:48
+en Windows Western European
+tr Windows Vakarų Europos
+
+# charsets.c:49
+en ISO Western European (Latin-1)
+tr ISO Vakarų Europos (Latin-1)
+
+# charsets.c:50
+en ISO Western European with euro (Latin-9)
+tr ISO Vakarų Europos su euru (Latin-9)
+
+# charsets.c:51
+en Windows Cyrillic
+tr Windows kirilica
+
+# charsets.c:52
+en Russian KOI8-R
+tr Rusų KOI8-R
+
+# charsets.c:53
+en Ukrainian KOI8-U
+tr Ukrainiečių KOI8-U
+
+# charsets.c:54
+en DOS Cyrillic
+tr DOS kirilica
+
+# charsets.c:55
+en Windows Greek
+tr Windows graikų
+
+# charsets.c:56
+en ISO Greek
+tr ISO graikų
+
+# charsets.c:57
+en Windows Turkish
+tr Windows turkų
+
+# charsets.c:58
+en ISO Turkish (Latin-5)
+tr ISO turkų (Latin-5)
+
+# charsets.c:59
+en Windows Baltic
+tr Windows Baltijos
+
+# charsets.c:60
+en ISO Baltic (Latin-7)
+tr ISO Baltijos (Latin-7)
+
+# charsets.c:61
+en Windows Hebrew
+tr Windows hebrajų
+
+# charsets.c:62
+en ISO Hebrew
+tr ISO hebrajų
+
+# charsets.c:63
+en Windows Arabic
+tr Windows arabų
+
+# charsets.c:64
+en ISO Arabic
+tr ISO arabų
+
+# charsets.c:65
+en Windows Vietnamese
+tr Windows vietnamiečių
+
+# charsets.c:66
+en Windows Thai
+tr Windows tajų
+
+# charsets.c:67
+en Thai TIS-620
+tr Tajų TIS-620
+
+# charsets.c:68
+en ISO South-Eastern European (Romanian, Latin-10)
+tr ISO Pietryčių Europos (rumunų, Latin-10)
+
+# charsets.c:69
+en ISO South European (Maltese, Esperanto)
+tr ISO Pietų Europos (maltiečių, esperanto)
+
+# charsets.c:70
+en ISO North European (Latin-4)
+tr ISO Šiaurės Europos (Latin-4)
+
+# charsets.c:71
+en ISO Nordic (Latin-6)
+tr ISO Šiaurės šalių (Latin-6)
+
+# charsets.c:72
+en ISO Celtic (Latin-8)
+tr ISO keltų (Latin-8)
+
+# charsets.c:73
+en Armenian
+tr Armėnų
+
+# charsets.c:74
+en Georgian
+tr Gruzinų
+
+# charsets.c:75
+en Mac Roman (old Mac files)
+tr Mac Roman (seni Mac failai)
+
+# charsets.c:76
+en Mac Central European
+tr Mac Vidurio Europos
+
+# charsets.c:77
+en DOS Western European
+tr DOS Vakarų Europos
+
+# charsets.c:78
+en Chinese Simplified (GBK)
+tr Supaprastinta kinų (GBK)
+
+# charsets.c:79
+en Chinese Simplified (GB18030)
+tr Supaprastinta kinų (GB18030)
+
+# charsets.c:80
+en Chinese Simplified (GB2312)
+tr Supaprastinta kinų (GB2312)
+
+# charsets.c:81
+en Chinese Simplified (Windows)
+tr Supaprastinta kinų (Windows)
+
+# charsets.c:82
+en Chinese Simplified (EUC-CN)
+tr Supaprastinta kinų (EUC-CN)
+
+# charsets.c:83
+en Chinese Simplified (HZ)
+tr Supaprastinta kinų (HZ)
+
+# charsets.c:84
+en Chinese (ISO-2022-CN)
+tr Kinų (ISO-2022-CN)
+
+# charsets.c:85
+en Chinese (ISO-2022-CN-EXT)
+tr Kinų (ISO-2022-CN-EXT)
+
+# charsets.c:86
+en Chinese Traditional (Big5)
+tr Tradicinė kinų (Big5)
+
+# charsets.c:87
+en Chinese Traditional (Windows)
+tr Tradicinė kinų (Windows)
+
+# charsets.c:88
+en Chinese Traditional, Hong Kong
+tr Tradicinė kinų, Honkongas
+
+# charsets.c:89
+en Chinese Traditional, Hong Kong 2004
+tr Tradicinė kinų, Honkongas 2004
+
+# charsets.c:90
+en Chinese Traditional, Hong Kong 2001
+tr Tradicinė kinų, Honkongas 2001
+
+# charsets.c:91
+en Chinese Traditional, Hong Kong 1999
+tr Tradicinė kinų, Honkongas 1999
+
+# charsets.c:92
+en Japanese (Windows)
+tr Japonų (Windows)
+
+# charsets.c:93
+en Japanese (Shift JIS)
+tr Japonų (Shift JIS)
+
+# charsets.c:94
+en Japanese (EUC-JP)
+tr Japonų (EUC-JP)
+
+# charsets.c:95
+en Korean (Windows)
+tr Korėjiečių (Windows)
+
+# charsets.c:96
+en Korean (EUC-KR)
+tr Korėjiečių (EUC-KR)
+
+# charsets.c:97
+en Korean (Johab)
+tr Korėjiečių (Johab)
+
+# charsets.c:98
+en Korean (ISO-2022-KR)
+tr Korėjiečių (ISO-2022-KR)
+
+# eq.c:12
+en Rock
+tr Rokas
+
+# eq.c:12
+en Classical
+tr Klasika
+
+# eq.c:12
+en Jazz
+tr Džiazas
+
+# eq.c:12
+en Pop
+tr Pop
+
+# eq.c:12
+en Dance
+tr Šokių
+
+# eq.c:13
+en Vocal
+tr Vokalas
+
+# eq.c:13
+en Metal
+tr Metalas
+
+# language.c:15, language.c:421
+en English
+tr Anglų
+
+# language.c:16, language.c:424
+en French
+tr Prancūzų
+
+# language.c:16, language.c:425
+en German
+tr Vokiečių
+
+# language.c:17, language.c:426
+en Spanish
+tr Ispanų
+
+# language.c:17, language.c:428
+en Russian
+tr Rusų
+
+# language.c:17, language.c:429
+en Italian
+tr Italų
+
+# language.c:431
+en Albanian
+tr Albanų
+
+# language.c:432
+en Belarusian
+tr Baltarusių
+
+# language.c:433
+en Bulgarian
+tr Bulgarų
+
+# language.c:434
+en Catalan
+tr Katalonų
+
+# language.c:435
+en Croatian
+tr Kroatų
+
+# language.c:436
+en Czech
+tr Čekų
+
+# language.c:437
+en Danish
+tr Danų
+
+# language.c:438
+en Dutch
+tr Olandų
+
+# language.c:439
+en Estonian
+tr Estų
+
+# language.c:440
+en Finnish
+tr Suomių
+
+# language.c:441
+en Galician
+tr Galisų
+
+# language.c:443
+en Hungarian
+tr Vengrų
+
+# language.c:444
+en Icelandic
+tr Islandų
+
+# language.c:445
+en Indonesian
+tr Indoneziečių
+
+# language.c:446
+en Latvian
+tr Latvių
+
+# language.c:447
+en Lithuanian
+tr Lietuvių
+
+# language.c:448
+en Macedonian
+tr Makedonų
+
+# language.c:449
+en Norwegian
+tr Norvegų
+
+# language.c:450
+en Polish
+tr Lenkų
+
+# language.c:451
+en Portuguese
+tr Portugalų
+
+# language.c:452
+en Romanian
+tr Rumunų
+
+# language.c:453
+en Serbian
+tr Serbų
+
+# language.c:454
+en Slovak
+tr Slovakų
+
+# language.c:455
+en Slovenian
+tr Slovėnų
+
+# language.c:456
+en Swedish
+tr Švedų
+
+# language.c:458
+en Ukrainian
+tr Ukrainiečių
+
+# main.c:78
+en Player
+tr Grotuvas
+
+# main.c:78
+en Maintenance
+tr Priežiūra
+
+# main.c:79
+en Bug fixes
+tr Klaidų taisymai
+
+# main.c:79
+en Equalizer
+tr Ekvalaizeris
+
+# main.c:80
+en Features
+tr Funkcijos
+
+# main.c:80
+en Language
+tr Kalba
+
+# main.c:81
+en Log
+tr Žurnalas
+
+# main.c:148
+en Unsupported firmware
+tr Nepalaikoma programinė aparatinė įranga
+
+# main.c:148
+en Not read yet
+tr Dar nenuskaityta
+
+# main.c:263
+en USB connection
+tr USB ryšys
+
+# main.c:267
+en Connect by USB with ADB enabled.
+tr Prijunkite per USB su įjungtu ADB.
+
+# main.c:269
+en FW1.1.1  /  Factory code pages
+tr FW1.1.1  /  Gamyklinės kodų lentelės
+
+# main.c:269
+en FW1.1.1  /  Modified code pages
+tr FW1.1.1  /  Pakeistos kodų lentelės
+
+# main.c:274, main.c:318
+en Read player
+tr Nuskaityti grotuvą
+
+# main.c:275
+en Full backup (zip)
+tr Pilna atsarginė kopija (zip)
+
+# main.c:277
+en Full backup and player copies are in m3pfix-data\\backups.
+tr Pilna atsarginė kopija ir grotuvo kopijos yra aplanke m3pfix-data\\backups.
+
+# main.c:278
+en Full backup required: press "Full backup (zip)". Until it exists, m3pfix changes nothing on the player and the other controls stay locked.
+tr Reikia pilnos atsarginės kopijos: paspauskite „Pilna atsarginė kopija (zip)“. Kol jos nėra, m3pfix grotuve nieko nekeičia, o kiti valdikliai lieka užrakinti.
+
+# main.c:282
+en Copy FW1.1.1 update to SD card
+tr Kopijuoti FW1.1.1 naujinį į SD kortelę
+
+# main.c:283
+en Drop FiiO's M3Pro.zip here, then copy the update and install it on the player.
+tr Nutempkite čia FiiO failą M3Pro.zip, tada nukopijuokite naujinį ir įdiekite jį grotuve.
+
+# main.c:291
+en Connect the player to this PC with a USB data cable and switch it on.
+tr Prijunkite grotuvą prie šio kompiuterio USB duomenų kabeliu ir įjunkite jį.
+
+# main.c:292
+en On the player open Settings, then System settings.
+tr Grotuve atidarykite „Nustatymai“ (Settings), tada „Sistema“ (System settings).
+
+# main.c:293
+en Scroll to the end of the list and open About M3 Pro (the last row).
+tr Slinkite į sąrašo pabaigą ir atidarykite paskutinę eilutę „Apie M3 Pro“ (About M3 Pro).
+
+# main.c:294
+en Tap the 3rd row - the SD card size, right under the firmware version (FW1.1.1) - 10 times quickly, less than half a second apart.
+tr Bakstelėkite 3-ią eilutę – „microSD talpa“ (Capacity of micro SD), iškart po programinės aparatinės įrangos versija (FW1.1.1) – 10 kartų greitai iš eilės, su mažesniais nei pusės sekundės tarpais.
+
+# main.c:296
+en The player shows ADB MODE. m3pfix then finds and reads the player by itself.
+tr Grotuve parodoma ADB MODE. Tada m3pfix pats suranda ir nuskaito grotuvą.
+
+# main.c:298
+en Player found, reading...
+tr Grotuvas rastas, nuskaitoma...
+
+# main.c:298
+en Connect the player
+tr Prijunkite grotuvą
+
+# main.c:311
+en ADB switched on this way stays on until the player restarts. With Permanent ADB (Maintenance page) it is on after every start, and steps 2 to 4 are not needed.
+tr Taip įjungtas ADB lieka įjungtas iki grotuvo paleidimo iš naujo. Su „Nuolatinis ADB“ (puslapis „Priežiūra“) jis įjungtas po kiekvieno paleidimo, o 2–4 žingsnių nereikia.
+
+# main.c:314
+en The first time, m3pfix asks you to make a full backup of the player before anything else; it takes about a minute and a half.
+tr Pirmą kartą m3pfix prieš viską paprašo padaryti pilną grotuvo atsarginę kopiją; tai trunka maždaug pusantros minutės.
+
+# main.c:326
+en System settings
+tr Sistemos nustatymai
+
+# main.c:330, main.c:334
+en Keep USB debugging available after a restart.
+tr USB derinimas lieka pasiekiamas ir po paleidimo iš naujo.
+
+# main.c:332
+en %s Boot script MD5: %s%s.
+tr %s Paleidimo scenarijaus MD5: %s%s.
+
+# main.c:333
+en On, with a different boot script: switch it off and on to replace it.
+tr Įjungta, bet su kitu paleidimo scenarijumi: išjunkite ir įjunkite, kad jį pakeistumėte.
+
+# main.c:335
+en unknown
+tr nežinomas
+
+# main.c:336
+en  (different)
+tr  (kitoks)
+
+# main.c:336
+en  (current)
+tr  (dabartinis)
+
+# main.c:337
+en Permanent ADB
+tr Nuolatinis ADB
+
+# main.c:344
+en File transfer (mass storage) keeps ADB on, so m3pfix reaches the player in that mode too. Takes effect with 'Write to player'.
+tr Failų perdavimo (masinės atmintinės) režimu ADB lieka įjungtas, todėl m3pfix pasiekia grotuvą ir šiuo režimu. Įsigalioja su „Įrašyti į grotuvą“.
+
+# main.c:355
+en Use this computer's local date and time.
+tr Naudoti šio kompiuterio vietinę datą ir laiką.
+
+# main.c:362
+en Use this computer's local date and time. The M3 Pro's clock: %s.
+tr Naudoti šio kompiuterio vietinę datą ir laiką. M3 Pro laikrodis: %s.
+
+# main.c:364
+en Set clock from PC
+tr Nustatyti laikrodį iš kompiuterio
+
+# main.c:368, main.c:2026
+en Restart player
+tr Paleisti grotuvą iš naujo
+
+# main.c:386, main.c:1217
+en Saved as %s in %s
+tr Išsaugota kaip %s aplanke %s
+
+# main.c:390, main.c:1245
+en Loaded %s from %s. Press 'Write to player' to use it.
+tr Įkelta %s iš %s. Kad tai pritaikytumėte, paspauskite „Įrašyti į grotuvą“.
+
+# main.c:394, main.c:1248
+en %s failed: %s
+tr %s nepavyko: %s
+
+# main.c:394, main.c:1248
+en Saving
+tr Išsaugojimas
+
+# main.c:394, main.c:1248
+en Loading
+tr Įkėlimas
+
+# main.c:405
+en Factory reset (everything)
+tr Gamyklinė būsena (viskas)
+
+# main.c:406
+en Reset fixes, features, scrolling text, touch limits, home order, EQ and code pages, then review the write. Permanent ADB is kept.
+tr Atstato taisymus, funkcijas, slenkantį tekstą, lietimo ribas, pradžios ekrano tvarką, EQ ir kodų lenteles į gamyklinę būseną, tada peržiūrėkite įrašymą. Nuolatinis ADB išlieka.
+
+# main.c:415
+en My settings
+tr Mano nustatymai
+
+# main.c:416
+en Code pages, switches, touch limits and home order in a small text file. After loading, 'Write to player' puts them on the player.
+tr Kodų lentelės, jungikliai, lietimo ribos ir pradžios ekrano tvarka mažame tekstiniame faile. Įkėlus „Įrašyti į grotuvą“ juos perkelia į grotuvą.
+
+# main.c:419, main.c:1321
+en Save as...
+tr Išsaugoti kaip...
+
+# main.c:420, main.c:1322
+en Load...
+tr Įkelti...
+
+# main.c:444
+en Activity log
+tr Veiklos žurnalas
+
+# main.c:444
+en Latest activity
+tr Naujausia veikla
+
+# main.c:455
+en An older version is on the player; 'Write to player' updates it. 
+tr Grotuve yra senesnė versija; „Įrašyti į grotuvą“ ją atnaujina. 
+
+# main.c:466
+en Feature switches
+tr Funkcijų jungikliai
+
+# main.c:466
+en Bug fix switches
+tr Klaidų taisymų jungikliai
+
+# main.c:469, main.c:540
+en Switch all on
+tr Įjungti visus
+
+# main.c:488
+en Letter bar and slider
+tr Raidžių juosta ir slankiklis
+
+# main.c:494
+en Letter bar
+tr Raidžių juosta
+
+# main.c:495
+en The strip of letters at the right edge of the album, artist, genre and song lists and of the file browser while they scroll; a drag on it jumps to a letter. Off: no strip, the right edge scrolls the list like the rest of it, and the file names reach closer to the right edge.
+tr Raidžių juosta albumų, atlikėjų, žanrų ir dainų sąrašų bei failų naršyklės dešiniajame krašte slenkant; vilkimas per ją peršoka į raidę. Išjungta: juostos nėra, dešinysis kraštas slenka sąrašą kaip ir likusi dalis, o failų pavadinimai siekia arčiau dešiniojo krašto.
+
+# main.c:502
+en Highlight the letters on screen
+tr Paryškinti ekrane matomas raides
+
+# main.c:503
+en On the letter bar, a green box from the letter of the first item on screen to the letter of the last.
+tr Raidžių juostoje žalias langelis nuo pirmo ekrane matomo elemento raidės iki paskutinio raidės.
+
+# main.c:508
+en Position slider
+tr Padėties slankiklis
+
+# main.c:509
+en A thin green bar at the very right edge while a list scrolls: where it sits shows where the view is in the list, its length how much of the list is on the screen.
+tr Plona žalia juosta pačiame dešiniajame krašte, kol sąrašas slenka: jos vieta rodo, kur sąraše yra vaizdas, o ilgis – kokia sąrašo dalis matoma ekrane.
+
+# main.c:521, main.c:659
+en The player's setting
+tr Grotuvo nustatymas
+
+# main.c:522
+en Always
+tr Visada
+
+# main.c:523
+en %d.%d s
+tr %d,%d s
+
+# main.c:524, main.c:661
+en %d s
+tr %d s
+
+# main.c:526
+en Stays after scrolling
+tr Lieka po slinkimo
+
+# main.c:529
+en How long the letter bar and the slider stay on the screen after the list stops. The player's setting: they go at the end of a swipe and at every new touch. Always: they are always there.
+tr Kiek laiko raidžių juosta ir slankiklis lieka ekrane, kai sąrašas sustoja. Grotuvo nustatymas: jie dingsta braukimo pabaigoje ir kiekvieną kartą palietus iš naujo. Visada: jie visada matomi.
+
+# main.c:537
+en Scrolling text
+tr Slenkantis tekstas
+
+# main.c:538
+en A line that does not fit shows its start for 3 s, then slides slowly to its end, waits a moment there and slides back. Choose where.
+tr Netelpanti eilutė 3 s rodo savo pradžią, tada lėtai nuslenka iki pabaigos, ten trumpai palaukia ir slenka atgal. Pasirinkite, kur.
+
+# main.c:584, mods.c:1216
+en Lock screen
+tr Ekrano užraktas
+
+# main.c:587
+en The playing song
+tr Grojama daina
+
+# main.c:587
+en The song's title and artist on the lock screen while music plays.
+tr Dainos pavadinimas ir atlikėjas užrakinimo ekrane, kol groja muzika.
+
+# main.c:591
+en Play/pause and skip buttons
+tr Grojimo/pauzės ir peršokimo mygtukai
+
+# main.c:591
+en Under the song on the lock screen. Off: the panel shows only the song, and the swipe that unlocks works anywhere.
+tr Po daina užrakinimo ekrane. Išjungta: skydelis rodo tik dainą, o atrakinimo braukimas veikia bet kur.
+
+# main.c:596
+en The home screen editor can also place a Lock screen icon.
+tr Pradžios ekrano redaktorius taip pat gali įdėti piktogramą „Ekrano užraktas“.
+
+# main.c:602
+en Date and time
+tr Data ir laikas
+
+# main.c:603
+en The status bar clock and the clock faces of the lock screen; the date shows on the lock screen.
+tr Būsenos juostos laikrodis ir užrakinimo ekrano ciferblatai; data rodoma užrakinimo ekrane.
+
+# main.c:608
+en Own date and time format
+tr Savas datos ir laiko formatas
+
+# main.c:608
+en Off: the player's own formats.
+tr Išjungta: paties grotuvo formatai.
+
+# main.c:615
+en Match the player's language (%s)
+tr Pagal grotuvo kalbą (%s)
+
+# main.c:619
+en Each clock face's own
+tr Kiekvieno ciferblato savas
+
+# main.c:620
+en Date
+tr Data
+
+# main.c:622
+en The player's 24-hour setting
+tr Grotuvo „24 val. formatas“
+
+# main.c:622
+en 24 h
+tr 24 val.
+
+# main.c:622
+en 12 h
+tr 12 val.
+
+# main.c:623
+en Clock
+tr Laikrodis
+
+# main.c:626
+en Day of the week
+tr Savaitės diena
+
+# main.c:626
+en The player's own weekday name after the date.
+tr Paties grotuvo savaitės dienos pavadinimas po datos.
+
+# main.c:630
+en AM/PM
+tr AM/PM
+
+# main.c:630
+en In 12 h mode; on the lock screen it moves to the date line when the time has seconds.
+tr 12 val. režimu; užrakinimo ekrane jis persikelia į datos eilutę, kai laike yra sekundės.
+
+# main.c:636
+en Seconds on the lock screen
+tr Sekundės užrakinimo ekrane
+
+# main.c:636
+en The lock screen's clock shows the seconds.
+tr Užrakinimo ekrano laikrodis rodo sekundes.
+
+# main.c:639
+en Seconds in the status bar
+tr Sekundės būsenos juostoje
+
+# main.c:640
+en Uses more battery: the status bar is redrawn every second while the screen is on (the player's own clock is redrawn every 5 seconds).
+tr Naudoja daugiau baterijos: būsenos juosta perpiešiama kas sekundę, kol ekranas įjungtas (paties grotuvo laikrodis – kas 5 sekundes).
+
+# main.c:650
+en Status bar: %s. Lock screen: %s, %s.
+tr Būsenos juosta: %s. Užrakinimo ekranas: %s, %s.
+
+# main.c:651
+en each clock face's own date
+tr kiekvieno ciferblato sava data
+
+# main.c:660
+en Never
+tr Niekada
+
+# main.c:662
+en %d min
+tr %d min
+
+# main.c:663
+en %d h
+tr %d val.
+
+# main.c:669
+en Screen off
+tr Ekrano išjungimas
+
+# main.c:670
+en How long the screen stays on without a touch or a key. "The player's setting" is the Backlight time of the player's own settings (30 s to 2 min); the player checks every 5 seconds. On the charger: while a charger or a computer powers the player.
+tr Kiek laiko ekranas lieka įjungtas be prisilietimo ar mygtuko. „Grotuvo nustatymas“ yra foninio apšvietimo laikas grotuvo nustatymuose (nuo 30 s iki 2 min); grotuvas tikrina kas 5 sekundes. Su įkrovikliu: kol grotuvą maitina įkroviklis arba kompiuteris.
+
+# main.c:673
+en On battery
+tr Iš akumuliatoriaus
+
+# main.c:673
+en On the charger
+tr Su įkrovikliu
+
+# main.c:684
+en Never on battery: the screen stays on until the power key turns it off, which drains the battery.
+tr Niekada iš akumuliatoriaus: ekranas šviečia, kol jo neišjungia maitinimo mygtukas, ir akumuliatorius senka.
+
+# main.c:691
+en Not recommended features
+tr Nerekomenduojamos funkcijos
+
+# main.c:692
+en These change how the player works in ways most owners do not want. They are not recommended for general use: switch one on only if you know you need it.
+tr Jos keičia grotuvo veikimą taip, kaip dauguma savininkų nenori. Jos nerekomenduojamos bendram naudojimui: įjunkite kurią nors tik tada, jei žinote, kad jos jums reikia.
+
+# main.c:700
+en Touch limits
+tr Lietimo ribos
+
+# main.c:703
+en %s Factory %d%s%s.
+tr %s Gamyklinė vertė: %d%s%s.
+
+# main.c:725
+en Factory values
+tr Gamyklinės vertės
+
+# main.c:730
+en Player font
+tr Grotuvo šriftas
+
+# main.c:731
+en Read the player to see its font.
+tr Nuskaitykite grotuvą, kad pamatytumėte jo šriftą.
+
+# main.c:732
+en Factory font (Microsoft YaHei, all languages).
+tr Gamyklinis šriftas (Microsoft YaHei, visoms kalboms).
+
+# main.c:733
+en Custom font on trial, confirmed after a minute of use.
+tr Pasirinktinis šriftas bandomas; bus patvirtintas po minutės naudojimo.
+
+# main.c:733
+en Custom font installed.
+tr Pasirinktinis šriftas įdiegtas.
+
+# main.c:735
+en Drop a .ttf or .otf file onto the window to use it for all text on the player.
+tr Nutempkite .ttf arba .otf failą ant lango, kad jis būtų naudojamas visam grotuvo tekstui.
+
+# main.c:736
+en Factory reset
+tr Gamyklinė būsena
+
+# main.c:744
+en Home screen
+tr Pradžios ekranas
+
+# main.c:745
+en Drag icons to swap places. Empty slots stay where you leave them. Settings always stays on the home screen.
+tr Tempkite piktogramas, kad jos susikeistų vietomis. Tuščios vietos lieka ten, kur jas paliekate. „Nustatymai“ visada lieka pradžios ekrane.
+
+# main.c:757
+en Empty
+tr Tuščia
+
+# main.c:761
+en Hide
+tr Slėpti
+
+# main.c:769
+en Hidden icons. Drag onto a slot, or click to fill the first empty slot.
+tr Paslėptos piktogramos. Nutempkite į vietą arba spustelėkite, kad užpildytumėte pirmą tuščią vietą.
+
+# main.c:769
+en No hidden icons.
+tr Paslėptų piktogramų nėra.
+
+# main.c:799, main.c:925
+en Factory order
+tr Gamyklinė tvarka
+
+# main.c:836
+en Unknown encoding
+tr Nežinoma koduotė
+
+# main.c:896
+en Code page editor
+tr Kodų lentelių redaktorius
+
+# main.c:897
+en Drag an encoding from the left onto a row to replace it, or select a row and click an arrow. Drag a row on the right to reorder.
+tr Nutempkite koduotę iš kairės ant eilutės, kad ją pakeistumėte, arba pasirinkite eilutę ir spustelėkite rodyklę. Tempkite eilutę dešinėje, kad pakeistumėte tvarką.
+
+# main.c:902
+en Fallback order  /  Row %02d
+tr Atsarginė tvarka  /  %02d eilutė
+
+# main.c:903
+en Available encodings
+tr Galimos koduotės
+
+# main.c:917, main.c:1104, main.c:1316
+en Move up
+tr Aukštyn
+
+# main.c:919, main.c:1106, main.c:1318
+en Move down
+tr Žemyn
+
+# main.c:922
+en Undo my changes
+tr Atšaukti mano pakeitimus
+
+# main.c:927
+en Old ID3v1 and ANSI ID3v2 tags need a code page to display their letters. Unicode tags always show correctly.
+tr Senoms ID3v1 ir ANSI ID3v2 žymėms raidėms rodyti reikia kodų lentelės. Unicode žymės visada rodomos teisingai.
+
+# main.c:928
+en The player uses the first encoding that reads the whole title. The factory list starts with Chinese and contains only Asian encodings.
+tr Grotuvas naudoja pirmą koduotę, kuria galima perskaityti visą pavadinimą. Gamyklinis sąrašas prasideda kinų ir turi tik Azijos koduotes.
+
+# main.c:929
+en Put the encodings of your language first, then write to the player. European encodings accept almost any text, so old Chinese, Japanese or Korean tags may then display incorrectly. 'Factory order' restores the original order.
+tr Perkelkite savo kalbos koduotes į pradžią, tada įrašykite į grotuvą. Europos koduotės priima beveik bet kokį tekstą, todėl senos kinų, japonų ar korėjiečių žymės tada gali būti rodomos neteisingai. „Gamyklinė tvarka“ atkuria pradinę tvarką.
+
+# main.c:1003
+en Player language
+tr Grotuvo kalba
+
+# main.c:1011
+en The player's Language menu always has 11 languages. Drag a language from the left onto a row to put it there, or select a row and click an arrow; the language it replaces leaves the list. Drag a row, or use the buttons, to change the order. English, Chinese, Japanese and Korean stay in their rows, because the player treats those rows differently. Click a circle to choose the language the player starts in. The player program does not change.
+tr Grotuvo meniu „Kalba“ visada yra 11 kalbų. Nutempkite kalbą iš kairės ant eilutės, kad ji ten atsidurtų, arba pasirinkite eilutę ir spustelėkite rodyklę; kalba, kurią ji pakeičia, pašalinama iš sąrašo. Tvarką keiskite tempdami eilutę arba mygtukais. Anglų, kinų, japonų ir korėjiečių kalbos lieka savo eilutėse, nes grotuvas šias eilutes apdoroja kitaip. Spustelėkite apskritimą, kad pasirinktumėte kalbą, kuria grotuvas pasileidžia. Grotuvo programa nesikeičia.
+
+# main.c:1021
+en Language list  /  Row %02d
+tr Kalbų sąrašas  /  %02d eilutė
+
+# main.c:1022
+en Available languages
+tr Galimos kalbos
+
+# main.c:1071, main.c:1075
+en fixed
+tr fiksuota
+
+# main.c:1112
+en Set on the player
+tr Nustatyti grotuve
+
+# main.c:1114
+en Factory list
+tr Gamyklinis sąrašas
+
+# main.c:1258
+en EQ presets
+tr EQ nustatymai
+
+# main.c:1261
+en The player's EQ menu: seven presets and Custom 1-3. Select one to edit it on the right. Drag a preset, or use the buttons, to change their order; Custom 1-3 stay at the end. 'Write to player' puts the changes on the player.
+tr Grotuvo EQ meniu: septyni nustatymai ir Pasirinktinis 1-3. Pasirinkite vieną, kad jį redaguotumėte dešinėje. Tvarką keiskite tempdami nustatymą arba mygtukais; Pasirinktinis 1-3 lieka pabaigoje. „Įrašyti į grotuvą“ perkelia pakeitimus į grotuvą.
+
+# main.c:1265
+en The preset names could not be read from the player: names and order cannot be changed now.
+tr Nustatymų pavadinimų nepavyko nuskaityti iš grotuvo: pavadinimų ir tvarkos dabar pakeisti negalima.
+
+# main.c:1275, main.c:1385
+en Custom %d
+tr Pasirinktinis %d
+
+# main.c:1324
+en Factory EQ
+tr Gamyklinis EQ
+
+# main.c:1393
+en Name (empty: the factory name, in every language of the player):
+tr Pavadinimas (tuščias: gamyklinis pavadinimas visomis grotuvo kalbomis):
+
+# main.c:1480
+en A preset gets no headroom: a band above 0 dB can clip loud music. Prefer cuts.
+tr Nustatymas negauna atsargos: juosta virš 0 dB gali perkrauti garsią muziką. Geriau mažinkite.
+
+# main.c:1482
+en Custom curves use the player's fixed bands; the player's own EQ editor changes them too.
+tr Pasirinktinės kreivės naudoja fiksuotas grotuvo juostas; jas keičia ir paties grotuvo EQ redaktorius.
+
+# main.c:1651
+en %s  /  %s
+tr %s  /  %s
+
+# main.c:1651
+en Replace row
+tr Pakeisti eilutę
+
+# main.c:1651
+en Move row
+tr Perkelti eilutę
+
+# main.c:1677
+en Player found
+tr Grotuvas rastas
+
+# main.c:1678, main.c:1682
+en Reading over USB
+tr Nuskaitoma per USB
+
+# main.c:1678
+en USB detected
+tr USB aptiktas
+
+# main.c:1681
+en Working
+tr Dirbama
+
+# main.c:1682
+en Job in progress
+tr Vykdoma užduotis
+
+# main.c:1685
+en M3 Pro connected
+tr M3 Pro prijungtas
+
+# main.c:1689
+en Not connected
+tr Neprijungta
+
+# main.c:1690
+en Waiting for USB
+tr Laukiama USB
+
+# main.c:1736, main.c:1740, main.c:1747
+en Pages
+tr Puslapiai
+
+# main.c:1741
+en Language & code pages
+tr Kalba ir kodų lentelės
+
+# main.c:1747
+en Close
+tr Uždaryti
+
+# main.c:1763
+en Row %d is empty. Every row needs an encoding name.
+tr %d eilutė tuščia. Kiekvienoje eilutėje turi būti koduotės pavadinimas.
+
+# main.c:1764
+en Row %d: "%s" is not an encoding the player knows.
+tr %d eilutė: grotuvas nežino koduotės „%s“.
+
+# main.c:1768
+en Changes not yet written
+tr Dar neįrašyti pakeitimai
+
+# main.c:1768
+en Full backup required
+tr Reikia pilnos atsarginės kopijos
+
+# main.c:1769
+en Language changes not yet set: 'Set on the player' on the Language page
+tr Kalbos pakeitimai dar nenustatyti: „Nustatyti grotuve“ puslapyje „Kalba“
+
+# main.c:1770
+en No pending changes
+tr Laukiančių pakeitimų nėra
+
+# main.c:1770
+en Read the player to compare settings
+tr Nuskaitykite grotuvą, kad palygintumėte nustatymus
+
+# main.c:1777, main.c:1793
+en Undo all changes
+tr Atšaukti visus pakeitimus
+
+# main.c:1777, main.c:1796, main.c:2014
+en Write to player
+tr Įrašyti į grotuvą
+
+# main.c:1830
+en Language of m3pfix
+tr m3pfix kalba
+
+# main.c:1830
+en The player's own menu language is set on the Language page.
+tr Grotuvo meniu kalba nustatoma puslapyje „Kalba“.
+
+# main.c:1923
+en Before anything else, m3pfix makes a full backup of your player.
+tr Prieš viską m3pfix padaro pilną jūsų grotuvo atsarginę kopiją.
+
+# main.c:1924
+en It copies the whole memory of the player (every NAND partition and /data) into a zip file on this PC, in m3pfix-data\\backups. It only reads: nothing on the player changes. It takes about a minute and a half; keep the player connected until it is done.
+tr Jis nukopijuoja visą grotuvo atmintį (kiekvieną NAND skaidinį ir /data) į zip failą šiame kompiuteryje, aplanke m3pfix-data\\backups. Jis tik skaito: grotuve niekas nesikeičia. Tai trunka maždaug pusantros minutės; laikykite grotuvą prijungtą, kol bus baigta.
+
+# main.c:1927
+en Until this backup exists, m3pfix changes nothing on the player. With it, the player can always be brought back to the state it is in now.
+tr Kol šios atsarginės kopijos nėra, m3pfix grotuve nieko nekeičia. Su ja grotuvą visada galima atkurti į dabartinę būseną.
+
+# main.c:1939
+en Your M3 Pro is connected
+tr Jūsų M3 Pro prijungtas
+
+# main.c:1946
+en Start the full backup
+tr Pradėti pilną atsarginę kopiją
+
+# main.c:1947
+en Not now
+tr Ne dabar
+
+# main.c:1952
+en Full backup in progress
+tr Daroma pilna atsarginė kopija
+
+# main.c:1953
+en Full backup complete
+tr Pilna atsarginė kopija baigta
+
+# main.c:1953
+en Full backup failed
+tr Pilnos atsarginės kopijos padaryti nepavyko
+
+# main.c:1956
+en m3pfix is copying the whole memory of the player (every NAND partition and /data) into a zip file on this PC. It only reads: nothing on the player changes.
+tr m3pfix kopijuoja visą grotuvo atmintį (kiekvieną NAND skaidinį ir /data) į zip failą šiame kompiuteryje. Jis tik skaito: grotuve niekas nesikeičia.
+
+# main.c:1958
+en Do not unplug the player and do not close m3pfix until it is done. It takes about a minute and a half.
+tr Neatjunkite grotuvo ir neuždarykite m3pfix, kol bus baigta. Tai trunka maždaug pusantros minutės.
+
+# main.c:1962
+en The whole player is saved in m3pfix-data\\backups\\%s on this PC. The other controls are unlocked now.
+tr Visas grotuvas išsaugotas šiame kompiuteryje: m3pfix-data\\backups\\%s. Kiti valdikliai dabar atrakinti.
+
+# main.c:1964
+en Keep this file: with it the player can be brought back to this state.
+tr Saugokite šį failą: su juo grotuvą galima atkurti į šią būseną.
+
+# main.c:1967
+en The backup did not finish and its file was deleted. The player was not changed. Check the cable and ADB, then press "Full backup (zip)" on the Player page.
+tr Atsarginė kopija nebaigta, o jos failas ištrintas. Grotuvas nepakeistas. Patikrinkite kabelį ir ADB, tada puslapyje „Grotuvas“ paspauskite „Pilna atsarginė kopija (zip)“.
+
+# main.c:1996
+en %d %%  -  partition %d of %d (%s)  -  %llu of %llu MB  -  %d:%02d
+tr %d %%  -  skaidinys %d iš %d (%s)  -  %llu iš %llu MB  -  %d:%02d
+
+# main.c:1999
+en %d %%  -  %s  -  %d:%02d
+tr %d %%  -  %s  -  %d:%02d
+
+# main.c:2003
+en OK
+tr OK
+
+# main.c:2014, main.c:2047
+en Write and restart
+tr Įrašyti ir paleisti iš naujo
+
+# main.c:2015
+en The player will stop. The code pages, fixes, touch limits and home order are written and checked. If the check fails, the old bytes are put back automatically.\n\nDo not unplug the cable until the log says it is done.\n\nThe player saves settings only when switched off normally. Changes since the last power-off will be lost. If you changed any settings, switch the player off and on first.
+tr Grotuvas sustos. Kodų lentelės, taisymai, lietimo ribos ir pradžios ekrano tvarka įrašomi ir patikrinami. Jei patikra nepavyksta, seni baitai automatiškai grąžinami.\n\nNeatjunkite kabelio, kol žurnale nebus parašyta, kad baigta.\n\nGrotuvas nustatymus išsaugo tik įprastai išjungiamas. Pakeitimai nuo paskutinio išjungimo bus prarasti. Jei keitėte nustatymus, pirmiausia išjunkite ir įjunkite grotuvą.
+
+# main.c:2020
+en Turn permanent ADB off
+tr Išjungti nuolatinį ADB
+
+# main.c:2020
+en Turn permanent ADB on
+tr Įjungti nuolatinį ADB
+
+# main.c:2021
+en Turn off
+tr Išjungti
+
+# main.c:2021
+en Turn on
+tr Įjungti
+
+# main.c:2022
+en The boot script is removed. After the next restart, ADB needs the 10-tap trick again.
+tr Paleidimo scenarijus pašalinamas. Po kito paleidimo iš naujo ADB vėl reikės 10 bakstelėjimų gudrybės.
+
+# main.c:2023
+en A small boot script switches USB ADB on at every start, as the 10-tap trick does. Factory scripts are unchanged. Turning it off removes the script.
+tr Mažas paleidimo scenarijus kiekvieno paleidimo metu įjungia USB ADB, kaip ir 10 bakstelėjimų gudrybė. Gamykliniai scenarijai nekeičiami. Išjungus scenarijus pašalinamas.
+
+# main.c:2026
+en Restart
+tr Paleisti iš naujo
+
+# main.c:2027
+en The player reboots. Without permanent ADB, enable ADB again afterwards to make further changes.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Grotuvas pasileidžia iš naujo. Be nuolatinio ADB po to vėl įjunkite ADB, kad galėtumėte daryti kitus pakeitimus.\n\nNustatymai, pakeisti nuo paskutinio įprasto išjungimo, prarandami. Grotuvas juos išsaugo tik išjungiamas.
+
+# main.c:2031
+en Factory font reset
+tr Gamyklinio šrifto atkūrimas
+
+# main.c:2031
+en Restore
+tr Atkurti
+
+# main.c:2032
+en The configuration is pointed at the factory font again, any custom font is deleted and the player reboots.\n\nSettings changed since the last normal power-off are lost.
+tr Konfigūracija vėl nukreipiama į gamyklinį šriftą, pasirinktinis šriftas ištrinamas, o grotuvas pasileidžia iš naujo.\n\nNustatymai, pakeisti nuo paskutinio įprasto išjungimo, prarandami.
+
+# main.c:2036
+en Use this font on the player
+tr Naudoti šį šriftą grotuve
+
+# main.c:2036
+en Install
+tr Įdiegti
+
+# main.c:2037
+en %s, %.1f MB\nAccented Latin %d/%d, Cyrillic %d/%d, Greek %d/%d, Chinese/Japanese/Korean %d/%d.\n\nMissing letters appear empty in song titles and menus. The font goes to the data partition and the player reboots. If the player does not start with the font, the boot script restores the factory font.\n\nSettings changed since the last normal power-off are lost.
+tr %s, %.1f MB\nLotyniškos raidės su diakritikais %d/%d, kirilica %d/%d, graikų %d/%d, kinų/japonų/korėjiečių %d/%d.\n\nTrūkstamos raidės dainų pavadinimuose ir meniu rodomos tuščios. Šriftas įrašomas į duomenų skaidinį, o grotuvas pasileidžia iš naujo. Jei grotuvas su šiuo šriftu nepasileidžia, paleidimo scenarijus atkuria gamyklinį šriftą.\n\nNustatymai, pakeisti nuo paskutinio įprasto išjungimo, prarandami.
+
+# main.c:2047
+en Write the language list
+tr Įrašyti kalbų sąrašą
+
+# main.c:2048
+en The player stops, the language texts are put into their places in its list, and it restarts. The first time, the factory language folders are copied on the player (about 1 MB), so that the factory list can always be put back.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Grotuvas sustoja, kalbų tekstai įrašomi į savo vietas jo sąraše, ir jis pasileidžia iš naujo. Pirmą kartą gamykliniai kalbų aplankai nukopijuojami grotuve (apie 1 MB), kad gamyklinį sąrašą visada būtų galima grąžinti.\n\nNustatymai, pakeisti nuo paskutinio įprasto išjungimo, prarandami. Grotuvas juos išsaugo tik išjungiamas.
+
+# main.c:2056
+en It starts in %s.
+tr Paleidimo kalba: %s.
+
+# main.c:2059
+en Change the player's language
+tr Pakeisti grotuvo kalbą
+
+# main.c:2059
+en Change and restart
+tr Pakeisti ir paleisti iš naujo
+
+# main.c:2060
+en The player stops, its menu language is set to %s, and it restarts in it.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Grotuvas sustoja, jo meniu kalba nustatoma į šią: %s, ir jis pasileidžia iš naujo šia kalba.\n\nNustatymai, pakeisti nuo paskutinio įprasto išjungimo, prarandami. Grotuvas juos išsaugo tik išjungiamas.
+
+# main.c:2100
+en Write only
+tr Tik įrašyti
+
+# main.c:2101
+en Cancel
+tr Atšaukti
+
+# mods.c:951
+en Keep ADB in file transfer mode
+tr ADB failų perdavimo režimu
+
+# mods.c:952
+en File transfer (mass storage) keeps ADB on. The player then shows up with the ADB USB id 18d1:d002 in this mode too.
+tr Failų perdavimo (masinės atmintinės) režimu ADB lieka įjungtas. Tada grotuvas ir šiuo režimu rodomas su ADB USB ID 18d1:d002.
+
+# mods.c:955
+en Keep the lock-screen picture
+tr Išlaikyti užrakinimo ekrano paveikslėlį
+
+# mods.c:956
+en A custom lock-screen picture is no longer reset to the theme default when the SD card is unmounted (around sleep).
+tr Pasirinktinis užrakinimo ekrano paveikslėlis nebeatstatomas į temos numatytąjį, kai SD kortelė atjungiama (apie miego režimą).
+
+# mods.c:959
+en Recognise UTF-8 tags
+tr Atpažinti UTF-8 žymes
+
+# mods.c:960
+en Tags already in UTF-8 (M4A, FLAC, ID3v2.4) are shown as they are, not converted again as old code page tags (which garbled accented letters).
+tr Jau UTF-8 koduotės žymės (M4A, FLAC, ID3v2.4) rodomos tokios, kokios yra, o ne dar kartą konvertuojamos kaip senos kodų lentelės žymės (o tai sugadindavo raides su diakritikais).
+
+# mods.c:963
+en Room below the last list item
+tr Vieta po paskutiniu sąrašo elementu
+
+# mods.c:964
+en Lists scroll one empty row further, so the last item is no longer at the bottom edge of the screen. Picker wheels are unchanged.
+tr Sąrašai slenka viena tuščia eilute toliau, todėl paskutinis elementas nebėra prie apatinio ekrano krašto. Parinkimo ratukai nesikeičia.
+
+# mods.c:967
+en Letter bar follows the finger
+tr Raidžių juosta seka pirštą
+
+# mods.c:968
+en Dragging on the letter bar at the right edge of the lists jumps to the letter under the finger, not one letter per 10 px of movement.
+tr Tempiant raidžių juostą dešiniajame sąrašų krašte peršokama į raidę po pirštu, o ne po vieną raidę kas 10 px judesio.
+
+# mods.c:971
+en Letter bar: highlight and slider
+tr Raidžių juosta: paryškinimas ir slankiklis
+
+# mods.c:972
+en The letters of the items on screen are highlighted on the letter bar, and a green slider at the edge shows the position and size of the view in the list.
+tr Ekrane matomų elementų raidės paryškinamos raidžių juostoje, o žalias slankiklis krašte rodo rodinio vietą ir dydį sąraše.
+
+# mods.c:975
+en Letters for folders
+tr Raidės aplankams
+
+# mods.c:976
+en In the file browser, folders use their first letter for the letter bar and its big letter, instead of always '#'.
+tr Skiltyje „Failai“ aplankai raidžių juostoje ir jos didelėje raidėje naudoja savo pirmąją raidę, o ne visada „#“.
+
+# mods.c:979
+en SD card: wait and retry longer
+tr SD kortelė: ilgiau laukti ir kartoti
+
+# mods.c:980
+en After a card insert the player waits 1 s instead of 0.2 s, and after waking it retries the mount for about 3 s instead of 0.25 s.
+tr Įdėjus kortelę grotuvas laukia 1 s vietoj 0,2 s, o pabudęs kartoja prijungimą maždaug 3 s vietoj 0,25 s.
+
+# mods.c:983
+en Resume: read the saved song once
+tr Tęsimas: išsaugota daina nuskaitoma kartą
+
+# mods.c:984
+en The resume point is deleted right after it is read at power-on, so a song that hangs on resume cannot hang every start. A normal power-off saves a new one.
+tr Tęsimo taškas ištrinamas iškart po to, kai nuskaitomas įjungiant, todėl daina, kuri užstringa tęsiant, negali užstrigdyti kiekvieno paleidimo. Įprastas išjungimas išsaugo naują.
+
+# mods.c:987
+en Seek: stop waiting after 10 s
+tr Prasukimas: nelaukti ilgiau nei 10 s
+
+# mods.c:988
+en A seek (resume position or seek bar) waited forever for the decoder; now it gives up after 10 s, so a file whose seek never ends cannot freeze playback.
+tr Prasukimas (tęsimo vieta arba prasukimo juosta) be galo laukdavo dekoderio; dabar po 10 s jis pasiduoda, todėl failas, kurio prasukimas niekada nesibaigia, negali užstrigdyti grojimo.
+
+# mods.c:991
+en Stop after 5 unplayable files
+tr Sustoti po 5 negrojamų failų
+
+# mods.c:992
+en Five unplayable files in a row stop playback also while the play screen is open; before, it kept skipping through the whole list.
+tr Penki negrojami failai iš eilės sustabdo grojimą ir tada, kai atidarytas grojimo ekranas; anksčiau jis toliau praleisdavo failus per visą sąrašą.
+
+# mods.c:995
+en USB during a scan: no endless wait
+tr USB skenuojant: be begalinio laukimo
+
+# mods.c:996
+en Plugging in USB while the library is scanned can no longer freeze the player: the wait for the scanner checks every second whether the scan has ended.
+tr USB prijungimas, kol skenuojama biblioteka, nebegali užstrigdyti grotuvo: laukimas skenerio kas sekundę tikrina, ar skenavimas baigėsi.
+
+# mods.c:999
+en Touch turns the screen on
+tr Lietimas įjungia ekraną
+
+# mods.c:1000
+en Screen off while playing: a touch turns it on like the power key (not from deep sleep); the rest of that swipe is ignored, so it cannot change the volume or the song.
+tr Ekranas išjungtas grojant: lietimas jį įjungia kaip maitinimo mygtukas (ne iš gilaus miego); likusi braukimo dalis ignoruojama, todėl ji negali pakeisti garsumo ar dainos.
+
+# mods.c:1003
+en Tap to cancel a library update
+tr Bakstelėjimas atšaukia bibliotekos atnaujinimą
+
+# mods.c:1004
+en While the media library is updated, a tap on the 'Updating' box stops the update; the songs found so far are kept, and 'Update now' scans again.
+tr Kol atnaujinama biblioteka, bakstelėjimas į langelį „Atnaujinama biblioteka…“ sustabdo atnaujinimą; iki tol rastos dainos išlieka, o „Atnaujinti dabar“ skenuoja iš naujo.
+
+# mods.c:1007
+en Custom EQ: no fixed 12 dB cut
+tr Pasirinktinis EQ: be fiksuoto 12 dB sumažinimo
+
+# mods.c:1008
+en A Custom EQ lowered the sound by 12 dB even with flat bands; now it lowers it only by the largest boost, so a curve without boosts keeps the full level and boosts still cannot clip.
+tr Pasirinktinis EQ sumažindavo garsą 12 dB net su lygiomis juostomis; dabar jis sumažina tik didžiausiu pakėlimu, todėl kreivė be pakėlimų išlaiko visą lygį, o pakėlimai vis tiek negali sukelti perkrovos.
+
+# mods.c:1010
+en Gapless: no pause between tracks
+tr Be pauzių: jokios pauzės tarp takelių
+
+# mods.c:1011
+en With Gapless on (Play settings), the next track starts right after the last sample of the current one when both have the same format (another sample rate starts the normal way, with the DAC set up for it), and no track loses its last moment. Also from the last entry of a cue sheet to the next file, and MP3 (LAME/Xing header) and AAC M4A files (iTunSMPB or edit list) lose the encoder's silence at their start and end. A sample-rate change and DSD still pause briefly.
+tr Kai įjungta „Be pauzių“ (skiltyje „Grojimas“), kitas takelis prasideda iškart po paskutinio dabartinio takelio pavyzdžio, jei abiejų formatas vienodas (kitas diskretizavimo dažnis prasideda įprastai, su tam nustatytu DAC), ir joks takelis nepraranda paskutinės akimirkos. Taip pat nuo paskutinio cue sheet įrašo iki kito failo, o MP3 (LAME/Xing antraštė) ir AAC M4A failai (iTunSMPB arba edit list) netenka kodavimo tylos pradžioje ir pabaigoje. Pasikeitus diskretizavimo dažniui ir su DSD vis dar būna trumpa pauzė.
+
+# mods.c:1013
+en Cue sheets: every EAC layout
+tr Cue sheet: visi EAC išdėstymai
+
+# mods.c:1014
+en Cue sheets with one file per track (EAC 'Multiple WAV Files With Gaps (Noncompliant)', 'With Corrected Gaps', 'With Left Out Gaps') play as their tracks, like 'Single WAV File' sheets. A file named with another extension (.wav for .flac) is found too. Files a sheet covers are not played twice; a sheet with a missing file is ignored and its files play as plain files.
+tr Cue sheet su vienu failu kiekvienam takeliui (EAC „Multiple WAV Files With Gaps (Noncompliant)“, „With Corrected Gaps“, „With Left Out Gaps“) grojami kaip jų takeliai, kaip ir „Single WAV File“ sheet. Randamas ir failas, pavadintas kitu plėtiniu (.wav vietoj .flac). Failai, kuriuos apima sheet, negrojami du kartus; sheet su trūkstamu failu ignoruojamas, o jo failai grojami kaip paprasti failai.
+
+# mods.c:1016
+en Cue sheets as folders
+tr Cue sheet kaip aplankai
+
+# mods.c:1017
+en In the file browser a cue sheet is one folder row beside the audio files, instead of its tracks at the end of the list. Tapping it lists its tracks, and a track plays on through the sheet only; tapping an audio file plays the folder's files as they are, so nothing plays twice. Marked sheet rows add their tracks to favourites and play lists.
+tr Skiltyje „Failai“ cue sheet yra viena aplanko eilutė šalia garso failų, o ne jo takeliai sąrašo pabaigoje. Bakstelėjus jį parodomi jo takeliai, o takelis toliau groja tik per sheet; bakstelėjus garso failą aplanko failai grojami tokie, kokie yra, todėl niekas negroja du kartus. Pažymėtos sheet eilutės prideda savo takelius prie mėgstamiausių ir grojaraščių.
+
+# mods.c:1019
+en Save every setting without a power-off
+tr Išsaugoti visus nustatymus be išjungimo
+
+# mods.c:1020
+en Changed settings (play and system settings, volume, play mode, Bluetooth) are saved 5 to 10 seconds after the last change, so a restart or a flat battery does not lose them; before, many were saved only when leaving the menu or at a normal power-off. Auto update (media library) is saved at the tap.
+tr Pakeisti nustatymai (grojimo ir sistemos nustatymai, garsumas, grojimo režimas, Bluetooth) išsaugomi praėjus 5–10 sekundžių po paskutinio pakeitimo, todėl paleidimas iš naujo ar išsikrovusi baterija jų nepraranda; anksčiau daugelis buvo išsaugomi tik išeinant iš meniu arba įprastai išjungiant. „Automatinis atnaujinimas“ (biblioteka) išsaugomas bakstelėjus.
+
+# mods.c:1022
+en Track numbers in cue sheets
+tr Takelių numeriai cue sheet
+
+# mods.c:1023
+en The file browser shows each cue sheet track with its track number before the title ("01 Title"). Only the list row changes, not the title on the Now Playing screen.
+tr Skiltis „Failai“ rodo kiekvieną cue sheet takelį su jo numeriu prieš pavadinimą („01 Pavadinimas“). Keičiasi tik sąrašo eilutė, o ne pavadinimas ekrane „Dabar groja“.
+
+# mods.c:1025
+en No delete on the player
+tr Jokio trynimo grotuve
+
+# mods.c:1026
+en The player cannot delete files: the Delete buttons of the file browser, M3U lists and the Now Playing screen are gone. Removing songs from favourites, play lists and the library, and formatting the card in Settings, still work.
+tr Grotuvas negali trinti failų: mygtukų „Ištrinti“ nebėra skiltyje „Failai“, M3U sąrašuose ir ekrane „Dabar groja“. Dainų šalinimas iš mėgstamiausių, grojaraščių ir bibliotekos bei kortelės formatavimas skiltyje „Nustatymai“ vis dar veikia.
+
+# mods.c:1028
+en Taps at the bottom edge
+tr Bakstelėjimai prie apatinio krašto
+
+# mods.c:1029
+en A touch in the bottom 17 pixels of the screen started the 'swipe up to Home' and never reached a button, so the buttons of the bulk management bar took many taps. Now every tap there reaches its button, and a swipe up from the bottom edge still goes Home.
+tr Lietimas apatiniuose 17 ekrano pikselių pradėdavo „braukimą aukštyn į pradžios ekraną“ ir niekada nepasiekdavo mygtuko, todėl masinio valdymo juostos mygtukus tekdavo bakstelėti daug kartų. Dabar kiekvienas bakstelėjimas ten pasiekia savo mygtuką, o braukimas aukštyn nuo apatinio krašto vis dar veda į pradžios ekraną.
+
+# mods.c:1031
+en No swipe up to Home
+tr Jokio braukimo aukštyn į pradžios ekraną
+
+# mods.c:1032
+en Swiping up from the bottom edge of the screen no longer goes to the Home screen (the Now Playing screen keeps its own swipes). Without B12 this also lets every tap at the bottom edge reach its button.
+tr Braukimas aukštyn nuo apatinio ekrano krašto nebeveda į pradžios ekraną (ekranas „Dabar groja“ išlaiko savo braukimus). Be B12 tai taip pat leidžia kiekvienam bakstelėjimui prie apatinio krašto pasiekti savo mygtuką.
+
+# mods.c:1034
+en Player log: written at once, kept
+tr Grotuvo žurnalas: rašomas iškart, išsaugomas
+
+# mods.c:1035
+en The player's log (/data/userfs/app.log) reaches the file within 5 seconds instead of in 4 KB chunks, and when it passes 1 MB it is renamed to app.log.1 instead of deleted, so the last megabyte before it is kept.
+tr Grotuvo žurnalas (/data/userfs/app.log) patenka į failą per 5 sekundes, o ne 4 KB dalimis, o viršijęs 1 MB jis pervadinamas į app.log.1, o ne ištrinamas, todėl išlieka paskutinis megabaitas prieš tai.
+
+# mods.c:1037
+en Say when a cover is too large
+tr Pranešti, kai viršelis per didelis
+
+# mods.c:1038
+en The player skips a cover embedded in an M4A file when it is larger than 1.5 MB, and showed the default cover (or nothing better, when the folder's picture is too large to load) as if the song had none. Now it shows a picture that says 'Embedded cover too large'.
+tr Grotuvas praleidžia į M4A failą įterptą viršelį, jei jis didesnis nei 1,5 MB, ir rodydavo numatytąjį viršelį (arba nieko geresnio, kai aplanko paveikslėlis per didelis įkelti), tarsi daina jo neturėtų. Dabar jis rodo paveikslėlį su užrašu „Embedded cover too large“.
+
+# mods.c:1040
+en Keep the clock at a restart
+tr Išlaikyti laikrodį paleidžiant iš naujo
+
+# mods.c:1041
+en During every restart or power-off FiiO's start script launches the player again; when it no longer finds its settings it set the clock to 2020-01-01, so the time was sometimes lost. Now the clock is kept.
+tr Kiekvieno paleidimo iš naujo ar išjungimo metu FiiO paleidimo scenarijus vėl paleidžia grotuvo programą; kai ji nebe rasdavo savo nustatymų, nustatydavo laikrodį į 2020-01-01, todėl laikas kartais būdavo prarandamas. Dabar laikrodis išlaikomas.
+
+# mods.c:1043
+en Bitrate in Track Info
+tr Bitų sparta lange „Dainos informacija“
+
+# mods.c:1044
+en Track Info shows the average bitrate next to the file size ("26.3MB  1411kbps"): file size by duration, so embedded pictures count too. A cue sheet track keeps only the size.
+tr „Dainos informacija“ šalia failo dydžio rodo vidutinę bitų spartą („26.3MB  1411kbps“): failo dydis, padalytas iš trukmės, todėl įskaičiuojami ir įterpti paveikslėliai. Cue sheet takeliui lieka tik dydis.
+
+# mods.c:1046
+en Cover pictures: cover, folder, front first
+tr Viršelių paveikslėliai: pirmiausia cover, folder, front
+
+# mods.c:1047
+en When a song has no embedded cover, the player looked for folder and cover pictures by a name that never matched, and showed whichever picture of the folder came first. Now a picture named folder, cover or front (any case, JPG, PNG or BMP) is preferred, after one named like the song.
+tr Kai daina neturi įterpto viršelio, grotuvas ieškodavo folder ir cover paveikslėlių pagal pavadinimą, kuris niekada nesutapdavo, ir rodydavo tą aplanko paveikslėlį, kuris buvo pirmas. Dabar pirmenybė teikiama paveikslėliui, pavadintam folder, cover arba front (bet kokiomis raidėmis, JPG, PNG arba BMP), po to, kuris pavadintas kaip daina.
+
+# mods.c:1049
+en ReplayGain
+tr ReplayGain
+
+# mods.c:1050
+en Plays every song at the level its ReplayGain tags ask for. The player reads such tags but never used them and has no setting for it; this adds a "ReplayGain" row at the end of Play settings: OFF (the start value), Album or Track. Works with the EQ and on every output; DSD is never changed.
+tr Groja kiekvieną dainą tokiu lygiu, kokio prašo jos ReplayGain žymės. Grotuvas tokias žymes nuskaito, bet niekada jų nenaudojo ir neturi tam nustatymo; tai prideda eilutę „ReplayGain“ skilties „Grojimas“ pabaigoje: IŠJ. (pradinė vertė), Albumas arba Daina. Veikia su EQ ir kiekvienoje išvestyje; DSD niekada nekeičiamas.
+
+# mods.c:1052
+en Shuffle: no skipped songs
+tr Maišyti: jokių praleistų dainų
+
+# mods.c:1053
+en In shuffle play with Gapless on, every gapless track change skipped a song of the shuffled order, and Previous on the first song made it play twice. Now every song of a round plays once, in order; the first song of a new round starts the normal way.
+tr Maišant su įjungtu „Be pauzių“ kiekvienas takelio pakeitimas be pauzės praleisdavo vieną sumaišytos tvarkos dainą, o „Ankstesnė“ ties pirma daina priversdavo ją groti du kartus. Dabar kiekviena rato daina groja kartą, iš eilės; naujo rato pirma daina prasideda įprastai.
+
+# mods.c:1055
+en Seek: the right place in MP3 and FLAC
+tr Prasukimas: tikslioji vieta MP3 ir FLAC
+
+# mods.c:1056
+en Seeking in an MP3 with a LAME/Xing header, or in a FLAC with a picture, landed too early (by almost a minute with a large cover, or inside the picture), so the clock ran past the end of the song. Now the seek lands where the bar says.
+tr Prasukant MP3 su LAME/Xing antrašte arba FLAC su paveikslėliu, buvo patenkama per anksti (beveik minute su dideliu viršeliu arba į paveikslėlio vidų), todėl laikrodis bėgdavo už dainos pabaigos. Dabar prasukimas patenka ten, kur rodo juosta.
+
+# mods.c:1058
+en Seek: no click in MP3
+tr Prasukimas: jokio spragtelėjimo MP3
+
+# mods.c:1059
+en After every seek in an MP3 the decoder made its first one or two frames from missing data, a burst of noise up to full volume. Now these frames are silent and the music fades in within 6 ms.
+tr Po kiekvieno prasukimo MP3 faile dekoderis savo pirmą vieną ar du kadrus sudarydavo iš trūkstamų duomenų – triukšmo pliūpsnis iki visiško garsumo. Dabar šie kadrai tylūs, o muzika sustiprėja per 6 ms.
+
+# mods.c:1061
+en Covers: fast, never the old one
+tr Viršeliai: greitai, niekada senas
+
+# mods.c:1062
+en After a track change the previous cover stayed on screen while the new one was decoded at full size. Now JPEG covers are decoded at a reduced size (2-10 times faster), the cover area turns black at once while a new cover loads (the default cover at once when there is none), a track from the same folder with the same picture keeps the cover on screen, and a track change stops a slow load at once.
+tr Pakeitus takelį ankstesnis viršelis likdavo ekrane, kol naujasis būdavo dekoduojamas visu dydžiu. Dabar JPEG viršeliai dekoduojami sumažintu dydžiu (2-10 kartų greičiau), viršelio sritis iškart pajuoduoja, kol įkeliamas naujas viršelis (kai viršelio nėra, iškart numatytasis), to paties aplanko takelis su tuo pačiu paveikslėliu išlaiko viršelį ekrane, o takelio pakeitimas iškart sustabdo lėtą įkėlimą.
+
+# mods.c:1064
+en Settings: Lock screen row
+tr „Nustatymai“: eilutė „Ekrano užraktas“
+
+# mods.c:1065
+en A fourth row in the Settings menu, under System settings, goes to the lock screen at once (as the power key does with Lockscreen clock on).
+tr Ketvirta eilutė meniu „Nustatymai“, po „Sistema“, iškart nuveda į užrakinimo ekraną (kaip maitinimo mygtukas, kai įjungtas „Užrakinimo ekrano laikrodis“).
+
+# mods.c:1067
+en Resume paused
+tr Tęsimas pristabdžius
+
+# mods.c:1068
+en After a restart, with Resume mode (Play settings) on Song or Position, the interrupted song comes back at its place but paused: nothing plays until the play key.
+tr Po paleidimo iš naujo, kai „Tęsimas“ (skiltyje „Grojimas“) nustatytas į „Daina“ arba „Vieta“, nutraukta daina grįžta į savo vietą, bet pristabdyta: niekas negroja iki grojimo mygtuko.
+
+# mods.c:1070
+en Wake to Now Playing
+tr Pažadinti į „Dabar groja“
+
+# mods.c:1071
+en While music plays, the screen comes back on Now Playing after the power key or the screen timeout turned it off (after the unlock swipe when the lock screen is on). Paused or stopped: as before.
+tr Kol groja muzika, maitinimo mygtuku arba ekrano laiko limitu išjungtas ekranas vėl įsijungia rodinyje „Dabar groja“ (po atrakinimo braukimo, kai įjungtas ekrano užraktas). Pristabdyta arba sustabdyta: kaip anksčiau.
+
+# mods.c:1087
+en Tap: most views
+tr Bakstelėjimas: dauguma rodinių
+
+# mods.c:1087
+en List rows, icons, text, sliders: most movement still a tap.
+tr Sąrašų eilutės, piktogramos, tekstas, slankikliai: didžiausias judesys, kuris dar yra bakstelėjimas.
+
+# mods.c:1088
+en Tap: settings, buttons
+tr Bakstelėjimas: nustatymai, mygtukai
+
+# mods.c:1088
+en Settings rows and buttons: most movement still a tap.
+tr Nustatymų eilutės ir mygtukai: didžiausias judesys, kuris dar yra bakstelėjimas.
+
+# mods.c:1089
+en List scroll start
+tr Sąrašo slinkimo pradžia
+
+# mods.c:1089
+en Scrolls when up/down movement beats sideways by this much.
+tr Slenka, kai judesys aukštyn/žemyn tiek viršija judesį į šoną.
+
+# mods.c:1090
+en Tap: file browser rows
+tr Bakstelėjimas: „Failai“ eilutės
+
+# mods.c:1090
+en File browser rows, scrolling titles, pictures, e-book: finger speed at release still a tap (0 = only a perfectly still finger).
+tr „Failai“ eilutės, slenkantys pavadinimai, paveikslėliai, el. knyga: piršto greitis atleidžiant, kuris dar yra bakstelėjimas (0 = tik visiškai nejudantis pirštas).
+
+# mods.c:1215
+en (empty)
+tr (tuščia)
+
+# mods.c:1215
+en Library
+tr Kategorijos
+
+# mods.c:1215
+en Now playing
+tr Dabar groja
+
+# mods.c:1215
+en File browser
+tr Failai
+
+# mods.c:1215
+en Recorder
+tr Įrašymas
+
+# mods.c:1215
+en Settings
+tr Nustatymai
+
+# mods.c:1215
+en E-book
+tr El. knyga
+
+# mods.c:1215
+en Calculator
+tr Skaičiuotuvas
+
+# mods.c:1215
+en Gallery
+tr Galerija
+
+# mods.c:2015
+en Now Playing: title, artist, album
+tr „Dabar groja“: pavadinimas, atlikėjas, albumas
+
+# mods.c:2015
+en The title and the artist above the cover, the album under it; the screen also gets a 12 px margin at both edges.
+tr Pavadinimas ir atlikėjas virš viršelio, albumas po juo; ekranas taip pat gauna 12 px paraštę abiejuose kraštuose.
+
+# mods.c:2017
+en Track Info: title, artist, album, genre
+tr „Dainos informacija“: pavadinimas, atlikėjas, albumas, žanras
+
+# mods.c:2017
+en The rows of the Track Info screen (from the Now Playing menu).
+tr „Dainos informacija“ ekrano eilutės (iš „Dabar groja“ meniu).
+
+# mods.c:2019
+en File browser: file and folder names
+tr „Failai“: failų ir aplankų pavadinimai
+
+# mods.c:2019
+en The names in the file browser rows.
+tr Pavadinimai failų naršyklės eilutėse.
+
+# mods.c:2020
+en Everywhere else
+tr Visur kitur
+
+# mods.c:2020
+en Every other single-line text field: menus, settings, picture and e-book titles.
+tr Visi kiti vienos eilutės teksto laukai: meniu, nustatymai, paveikslėlių ir el. knygų pavadinimai.

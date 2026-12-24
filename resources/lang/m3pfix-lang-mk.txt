@@ -1,0 +1,1755 @@
+# m3pfix window texts: Macedonian (mk). Format: src/i18n.h; updated by research/tools/dev/i18n_catalog.py.
+# "en" is the English text (do not change it), "tr" its translation; \n is a line break.
+# Keep every %s, %d, %02d, ... in the same order; keep m3pfix, M3 Pro, ADB, FW1.1.1 and file names.
+
+# charsets.c:18
+en Factory setting (Chinese first)
+tr Фабричка поставка (прво кинеско)
+
+# charsets.c:19
+en As shipped by FiiO. Old tags in Chinese (GBK) show correctly; accented European letters usually do not.
+tr Како што ја испорачува FiiO. Старите ознаки на кинески (GBK) се прикажуваат правилно; европските букви со дијакритици обично не.
+
+# charsets.c:21
+en Central European
+tr Централноевропско
+
+# charsets.c:22
+en Hungarian, Polish, Czech, Slovak, Slovenian, Croatian, Bosnian, Serbian (Latin), Romanian, Albanian.
+tr Унгарски, полски, чешки, словачки, словенечки, хрватски, босански, српски (латиница), романски, албански.
+
+# charsets.c:24
+en Western European and Americas
+tr Западноевропско и американско
+
+# charsets.c:25
+en English, German, French, Spanish, Portuguese, Italian, Dutch, Danish, Norwegian, Swedish, Finnish, Icelandic, Catalan, Irish, Indonesian, Malay, Swahili.
+tr Англиски, германски, француски, шпански, португалски, италијански, холандски, дански, норвешки, шведски, фински, исландски, каталонски, ирски, индонезиски, малајски, свахили.
+
+# charsets.c:28
+en Cyrillic
+tr Кирилица
+
+# charsets.c:29
+en Russian, Ukrainian, Belarusian, Bulgarian, Serbian (Cyrillic), Macedonian, Kazakh, Kyrgyz, Mongolian.
+tr Руски, украински, белоруски, бугарски, српски (кирилица), македонски, казахстански, киргиски, монголски.
+
+# charsets.c:31, language.c:442
+en Greek
+tr Грчко
+
+# charsets.c:31
+en Greek.
+tr Грчки.
+
+# charsets.c:32, language.c:457
+en Turkish
+tr Турско
+
+# charsets.c:32
+en Turkish, Azerbaijani (Latin).
+tr Турски, азербејџански (латиница).
+
+# charsets.c:33
+en Baltic
+tr Балтичко
+
+# charsets.c:33
+en Estonian, Latvian, Lithuanian.
+tr Естонски, латвиски, литвански.
+
+# charsets.c:34
+en Hebrew
+tr Хебрејско
+
+# charsets.c:34
+en Hebrew, Yiddish.
+tr Хебрејски, јидиш.
+
+# charsets.c:35
+en Arabic
+tr Арапско
+
+# charsets.c:35
+en Arabic, Persian (Farsi), Urdu.
+tr Арапски, персиски (фарси), урду.
+
+# charsets.c:36
+en Vietnamese
+tr Виетнамско
+
+# charsets.c:36
+en Vietnamese.
+tr Виетнамски.
+
+# charsets.c:37, language.c:17, language.c:427
+en Thai
+tr Тајландско
+
+# charsets.c:37
+en Thai.
+tr Тајландски.
+
+# charsets.c:38, language.c:16, language.c:422
+en Japanese
+tr Јапонско
+
+# charsets.c:38
+en Japanese.
+tr Јапонски.
+
+# charsets.c:39, language.c:16, language.c:423
+en Korean
+tr Корејско
+
+# charsets.c:39
+en Korean.
+tr Корејски.
+
+# charsets.c:40, language.c:15, language.c:420
+en Chinese (Traditional)
+tr Кинеско (традиционално)
+
+# charsets.c:40
+en Taiwan, Hong Kong, Macau.
+tr Тајван, Хонгконг, Макао.
+
+# charsets.c:41, language.c:15, language.c:419
+en Chinese (Simplified)
+tr Кинеско (поедноставено)
+
+# charsets.c:41
+en Mainland China, Singapore. Same as the factory setting.
+tr Континентална Кина, Сингапур. Исто како фабричката поставка.
+
+# charsets.c:46
+en Windows Central European
+tr Windows централноевропско
+
+# charsets.c:47
+en ISO Central European (Latin-2)
+tr ISO централноевропско (Latin-2)
+
+# charsets.c:48
+en Windows Western European
+tr Windows западноевропско
+
+# charsets.c:49
+en ISO Western European (Latin-1)
+tr ISO западноевропско (Latin-1)
+
+# charsets.c:50
+en ISO Western European with euro (Latin-9)
+tr ISO западноевропско со евро (Latin-9)
+
+# charsets.c:51
+en Windows Cyrillic
+tr Windows кирилица
+
+# charsets.c:52
+en Russian KOI8-R
+tr Руско KOI8-R
+
+# charsets.c:53
+en Ukrainian KOI8-U
+tr Украинско KOI8-U
+
+# charsets.c:54
+en DOS Cyrillic
+tr DOS кирилица
+
+# charsets.c:55
+en Windows Greek
+tr Windows грчко
+
+# charsets.c:56
+en ISO Greek
+tr ISO грчко
+
+# charsets.c:57
+en Windows Turkish
+tr Windows турско
+
+# charsets.c:58
+en ISO Turkish (Latin-5)
+tr ISO турско (Latin-5)
+
+# charsets.c:59
+en Windows Baltic
+tr Windows балтичко
+
+# charsets.c:60
+en ISO Baltic (Latin-7)
+tr ISO балтичко (Latin-7)
+
+# charsets.c:61
+en Windows Hebrew
+tr Windows хебрејско
+
+# charsets.c:62
+en ISO Hebrew
+tr ISO хебрејско
+
+# charsets.c:63
+en Windows Arabic
+tr Windows арапско
+
+# charsets.c:64
+en ISO Arabic
+tr ISO арапско
+
+# charsets.c:65
+en Windows Vietnamese
+tr Windows виетнамско
+
+# charsets.c:66
+en Windows Thai
+tr Windows тајландско
+
+# charsets.c:67
+en Thai TIS-620
+tr Тајландско TIS-620
+
+# charsets.c:68
+en ISO South-Eastern European (Romanian, Latin-10)
+tr ISO југоисточноевропско (романски, Latin-10)
+
+# charsets.c:69
+en ISO South European (Maltese, Esperanto)
+tr ISO јужноевропско (малтешки, есперанто)
+
+# charsets.c:70
+en ISO North European (Latin-4)
+tr ISO северноевропско (Latin-4)
+
+# charsets.c:71
+en ISO Nordic (Latin-6)
+tr ISO нордиско (Latin-6)
+
+# charsets.c:72
+en ISO Celtic (Latin-8)
+tr ISO келтско (Latin-8)
+
+# charsets.c:73
+en Armenian
+tr Ерменско
+
+# charsets.c:74
+en Georgian
+tr Грузиско
+
+# charsets.c:75
+en Mac Roman (old Mac files)
+tr Mac Roman (стари Mac-датотеки)
+
+# charsets.c:76
+en Mac Central European
+tr Mac централноевропско
+
+# charsets.c:77
+en DOS Western European
+tr DOS западноевропско
+
+# charsets.c:78
+en Chinese Simplified (GBK)
+tr Кинеско поедноставено (GBK)
+
+# charsets.c:79
+en Chinese Simplified (GB18030)
+tr Кинеско поедноставено (GB18030)
+
+# charsets.c:80
+en Chinese Simplified (GB2312)
+tr Кинеско поедноставено (GB2312)
+
+# charsets.c:81
+en Chinese Simplified (Windows)
+tr Кинеско поедноставено (Windows)
+
+# charsets.c:82
+en Chinese Simplified (EUC-CN)
+tr Кинеско поедноставено (EUC-CN)
+
+# charsets.c:83
+en Chinese Simplified (HZ)
+tr Кинеско поедноставено (HZ)
+
+# charsets.c:84
+en Chinese (ISO-2022-CN)
+tr Кинеско (ISO-2022-CN)
+
+# charsets.c:85
+en Chinese (ISO-2022-CN-EXT)
+tr Кинеско (ISO-2022-CN-EXT)
+
+# charsets.c:86
+en Chinese Traditional (Big5)
+tr Кинеско традиционално (Big5)
+
+# charsets.c:87
+en Chinese Traditional (Windows)
+tr Кинеско традиционално (Windows)
+
+# charsets.c:88
+en Chinese Traditional, Hong Kong
+tr Кинеско традиционално, Хонгконг
+
+# charsets.c:89
+en Chinese Traditional, Hong Kong 2004
+tr Кинеско традиционално, Хонгконг 2004
+
+# charsets.c:90
+en Chinese Traditional, Hong Kong 2001
+tr Кинеско традиционално, Хонгконг 2001
+
+# charsets.c:91
+en Chinese Traditional, Hong Kong 1999
+tr Кинеско традиционално, Хонгконг 1999
+
+# charsets.c:92
+en Japanese (Windows)
+tr Јапонско (Windows)
+
+# charsets.c:93
+en Japanese (Shift JIS)
+tr Јапонско (Shift JIS)
+
+# charsets.c:94
+en Japanese (EUC-JP)
+tr Јапонско (EUC-JP)
+
+# charsets.c:95
+en Korean (Windows)
+tr Корејско (Windows)
+
+# charsets.c:96
+en Korean (EUC-KR)
+tr Корејско (EUC-KR)
+
+# charsets.c:97
+en Korean (Johab)
+tr Корејско (Johab)
+
+# charsets.c:98
+en Korean (ISO-2022-KR)
+tr Корејско (ISO-2022-KR)
+
+# eq.c:12
+en Rock
+tr Рок
+
+# eq.c:12
+en Classical
+tr Класична
+
+# eq.c:12
+en Jazz
+tr Џез
+
+# eq.c:12
+en Pop
+tr Поп
+
+# eq.c:12
+en Dance
+tr Денс
+
+# eq.c:13
+en Vocal
+tr Вокал
+
+# eq.c:13
+en Metal
+tr Метал
+
+# language.c:15, language.c:421
+en English
+tr Англиски
+
+# language.c:16, language.c:424
+en French
+tr Француски
+
+# language.c:16, language.c:425
+en German
+tr Германски
+
+# language.c:17, language.c:426
+en Spanish
+tr Шпански
+
+# language.c:17, language.c:428
+en Russian
+tr Руски
+
+# language.c:17, language.c:429
+en Italian
+tr Италијански
+
+# language.c:431
+en Albanian
+tr Албански
+
+# language.c:432
+en Belarusian
+tr Белоруски
+
+# language.c:433
+en Bulgarian
+tr Бугарски
+
+# language.c:434
+en Catalan
+tr Каталонски
+
+# language.c:435
+en Croatian
+tr Хрватски
+
+# language.c:436
+en Czech
+tr Чешки
+
+# language.c:437
+en Danish
+tr Дански
+
+# language.c:438
+en Dutch
+tr Холандски
+
+# language.c:439
+en Estonian
+tr Естонски
+
+# language.c:440
+en Finnish
+tr Фински
+
+# language.c:441
+en Galician
+tr Галициски
+
+# language.c:443
+en Hungarian
+tr Унгарски
+
+# language.c:444
+en Icelandic
+tr Исландски
+
+# language.c:445
+en Indonesian
+tr Индонезиски
+
+# language.c:446
+en Latvian
+tr Латвиски
+
+# language.c:447
+en Lithuanian
+tr Литвански
+
+# language.c:448
+en Macedonian
+tr Македонски
+
+# language.c:449
+en Norwegian
+tr Норвешки
+
+# language.c:450
+en Polish
+tr Полски
+
+# language.c:451
+en Portuguese
+tr Португалски
+
+# language.c:452
+en Romanian
+tr Романски
+
+# language.c:453
+en Serbian
+tr Српски
+
+# language.c:454
+en Slovak
+tr Словачки
+
+# language.c:455
+en Slovenian
+tr Словенечки
+
+# language.c:456
+en Swedish
+tr Шведски
+
+# language.c:458
+en Ukrainian
+tr Украински
+
+# main.c:78
+en Player
+tr Плеер
+
+# main.c:78
+en Maintenance
+tr Одржување
+
+# main.c:79
+en Bug fixes
+tr Поправки
+
+# main.c:79
+en Equalizer
+tr Еквилајзер
+
+# main.c:80
+en Features
+tr Функции
+
+# main.c:80
+en Language
+tr Јазик
+
+# main.c:81
+en Log
+tr Дневник
+
+# main.c:148
+en Unsupported firmware
+tr Неподдржан фирмвер
+
+# main.c:148
+en Not read yet
+tr Сè уште не е прочитан
+
+# main.c:263
+en USB connection
+tr USB-врска
+
+# main.c:267
+en Connect by USB with ADB enabled.
+tr Поврзете преку USB со вклучен ADB.
+
+# main.c:269
+en FW1.1.1  /  Factory code pages
+tr FW1.1.1  /  Фабрички кодни страници
+
+# main.c:269
+en FW1.1.1  /  Modified code pages
+tr FW1.1.1  /  Изменети кодни страници
+
+# main.c:274, main.c:318
+en Read player
+tr Прочитај го плеерот
+
+# main.c:275
+en Full backup (zip)
+tr Целосна копија (zip)
+
+# main.c:277
+en Full backup and player copies are in m3pfix-data\\backups.
+tr Целосната копија и копиите од плеерот се во m3pfix-data\\backups.
+
+# main.c:278
+en Full backup required: press "Full backup (zip)". Until it exists, m3pfix changes nothing on the player and the other controls stay locked.
+tr Потребна е целосна копија: притиснете „Целосна копија (zip)“. Додека таа не постои, m3pfix не менува ништо на плеерот, а другите контроли остануваат заклучени.
+
+# main.c:282
+en Copy FW1.1.1 update to SD card
+tr Копирај го ажурирањето FW1.1.1 на SD-картичката
+
+# main.c:283
+en Drop FiiO's M3Pro.zip here, then copy the update and install it on the player.
+tr Повлечете го M3Pro.zip од FiiO тука, потоа копирајте го ажурирањето и инсталирајте го на плеерот.
+
+# main.c:291
+en Connect the player to this PC with a USB data cable and switch it on.
+tr Поврзете го плеерот со овој компјутер со USB-кабел за податоци и вклучете го.
+
+# main.c:292
+en On the player open Settings, then System settings.
+tr На плеерот отворете „Поставки“ (Settings), потоа „Систем“ (System settings).
+
+# main.c:293
+en Scroll to the end of the list and open About M3 Pro (the last row).
+tr Лизгајте до крајот на листата и отворете „За M3 Pro“ (About M3 Pro), последниот ред.
+
+# main.c:294
+en Tap the 3rd row - the SD card size, right under the firmware version (FW1.1.1) - 10 times quickly, less than half a second apart.
+tr Допрете го 3. ред – „Капацитет на microSD“ (Capacity of micro SD), веднаш под верзијата на фирмверот (FW1.1.1) – 10 пати брзо, со помалку од половина секунда меѓу допирите.
+
+# main.c:296
+en The player shows ADB MODE. m3pfix then finds and reads the player by itself.
+tr Плеерот прикажува ADB MODE. Потоа m3pfix сам го пронаоѓа и го чита плеерот.
+
+# main.c:298
+en Player found, reading...
+tr Плеерот е пронајден, се чита...
+
+# main.c:298
+en Connect the player
+tr Поврзете го плеерот
+
+# main.c:311
+en ADB switched on this way stays on until the player restarts. With Permanent ADB (Maintenance page) it is on after every start, and steps 2 to 4 are not needed.
+tr Вака вклучениот ADB останува вклучен до рестартирање на плеерот. Со „Постојан ADB“ (страница „Одржување“) тој е вклучен по секое стартување, и чекорите 2 до 4 не се потребни.
+
+# main.c:314
+en The first time, m3pfix asks you to make a full backup of the player before anything else; it takes about a minute and a half.
+tr Првиот пат m3pfix пред сè бара да направите целосна резервна копија на плеерот; тоа трае околу минута и пол.
+
+# main.c:326
+en System settings
+tr Системски поставки
+
+# main.c:330, main.c:334
+en Keep USB debugging available after a restart.
+tr USB-дебагирањето останува достапно и по рестартирање.
+
+# main.c:332
+en %s Boot script MD5: %s%s.
+tr %s MD5 на подигачката скрипта: %s%s.
+
+# main.c:333
+en On, with a different boot script: switch it off and on to replace it.
+tr Вклучено, но со друга подигачка скрипта: исклучете и вклучете за да ја замените.
+
+# main.c:335
+en unknown
+tr непознато
+
+# main.c:336
+en  (different)
+tr  (различна)
+
+# main.c:336
+en  (current)
+tr  (тековна)
+
+# main.c:337
+en Permanent ADB
+tr Постојан ADB
+
+# main.c:344
+en File transfer (mass storage) keeps ADB on, so m3pfix reaches the player in that mode too. Takes effect with 'Write to player'.
+tr Режимот за пренос на датотеки (масовна меморија) го остава ADB вклучен, па m3pfix го достигнува плеерот и во тој режим. Стапува на сила со „Запиши во плеерот“.
+
+# main.c:355
+en Use this computer's local date and time.
+tr Користи го локалниот датум и време на овој компјутер.
+
+# main.c:362
+en Use this computer's local date and time. The M3 Pro's clock: %s.
+tr Користи го локалниот датум и време на овој компјутер. Часовникот на M3 Pro: %s.
+
+# main.c:364
+en Set clock from PC
+tr Постави часовник од компјутерот
+
+# main.c:368, main.c:2026
+en Restart player
+tr Рестартирај го плеерот
+
+# main.c:386, main.c:1217
+en Saved as %s in %s
+tr Зачувано како %s во %s
+
+# main.c:390, main.c:1245
+en Loaded %s from %s. Press 'Write to player' to use it.
+tr Вчитано %s од %s. Притиснете „Запиши во плеерот“ за да се примени.
+
+# main.c:394, main.c:1248
+en %s failed: %s
+tr %s не успеа: %s
+
+# main.c:394, main.c:1248
+en Saving
+tr Зачувувањето
+
+# main.c:394, main.c:1248
+en Loading
+tr Вчитувањето
+
+# main.c:405
+en Factory reset (everything)
+tr Фабричка состојба (сè)
+
+# main.c:406
+en Reset fixes, features, scrolling text, touch limits, home order, EQ and code pages, then review the write. Permanent ADB is kept.
+tr Ги враќа на фабричко поправките, функциите, лизгачкиот текст, праговите на допир, редоследот на почетниот екран, EQ и кодните страници, потоа прегледајте го запишувањето. Постојаниот ADB останува.
+
+# main.c:415
+en My settings
+tr Мои поставки
+
+# main.c:416
+en Code pages, switches, touch limits and home order in a small text file. After loading, 'Write to player' puts them on the player.
+tr Кодни страници, прекинувачи, прагови на допир и редослед на почетниот екран во мала текстуална датотека. По вчитувањето, „Запиши во плеерот“ ги става на плеерот.
+
+# main.c:419, main.c:1321
+en Save as...
+tr Зачувај како...
+
+# main.c:420, main.c:1322
+en Load...
+tr Вчитај...
+
+# main.c:444
+en Activity log
+tr Дневник на активности
+
+# main.c:444
+en Latest activity
+tr Последна активност
+
+# main.c:455
+en An older version is on the player; 'Write to player' updates it. 
+tr На плеерот има постара верзија; „Запиши во плеерот“ ја ажурира. 
+
+# main.c:466
+en Feature switches
+tr Прекинувачи за функции
+
+# main.c:466
+en Bug fix switches
+tr Прекинувачи за поправки
+
+# main.c:469, main.c:540
+en Switch all on
+tr Вклучи ги сите
+
+# main.c:488
+en Letter bar and slider
+tr Лента со букви и лизгач
+
+# main.c:494
+en Letter bar
+tr Лента со букви
+
+# main.c:495
+en The strip of letters at the right edge of the album, artist, genre and song lists and of the file browser while they scroll; a drag on it jumps to a letter. Off: no strip, the right edge scrolls the list like the rest of it, and the file names reach closer to the right edge.
+tr Лентата со букви покрај десниот раб на списоците со албуми, изведувачи, жанрови и песни и на прелистувачот на датотеки при лизгање; влечење по неа скока на буква. Исклучено: нема лента, десниот раб го лизга списокот како и остатокот, а имињата на датотеките стигнуваат поблиску до десниот раб.
+
+# main.c:502
+en Highlight the letters on screen
+tr Истакни ги буквите на екранот
+
+# main.c:503
+en On the letter bar, a green box from the letter of the first item on screen to the letter of the last.
+tr На лентата со букви зелено поле од буквата на првата ставка на екранот до буквата на последната.
+
+# main.c:508
+en Position slider
+tr Лизгач за положба
+
+# main.c:509
+en A thin green bar at the very right edge while a list scrolls: where it sits shows where the view is in the list, its length how much of the list is on the screen.
+tr Тенка зелена лента точно до десниот раб додека списокот се лизга: нејзиното место покажува каде во списокот е приказот, а должината колкав дел од списокот е на екранот.
+
+# main.c:521, main.c:659
+en The player's setting
+tr Поставка на плеерот
+
+# main.c:522
+en Always
+tr Секогаш
+
+# main.c:523
+en %d.%d s
+tr %d,%d с
+
+# main.c:524, main.c:661
+en %d s
+tr %d с
+
+# main.c:526
+en Stays after scrolling
+tr Останува по лизгањето
+
+# main.c:529
+en How long the letter bar and the slider stay on the screen after the list stops. The player's setting: they go at the end of a swipe and at every new touch. Always: they are always there.
+tr Колку долго лентата со букви и лизгачот остануваат на екранот откако списокот ќе застане. Поставка на плеерот: исчезнуваат на крајот од повлекувањето и при секој нов допир. Секогаш: секогаш се на екранот.
+
+# main.c:537
+en Scrolling text
+tr Лизгачки текст
+
+# main.c:538
+en A line that does not fit shows its start for 3 s, then slides slowly to its end, waits a moment there and slides back. Choose where.
+tr Ред што не собира 3 секунди го покажува својот почеток, потоа полека се лизга до крајот, таму малку чека и се враќа назад. Изберете каде.
+
+# main.c:584, mods.c:1216
+en Lock screen
+tr Заклучен екран
+
+# main.c:587
+en The playing song
+tr Песната што свири
+
+# main.c:587
+en The song's title and artist on the lock screen while music plays.
+tr Насловот и изведувачот на песната на заклучениот екран додека свири музика.
+
+# main.c:591
+en Play/pause and skip buttons
+tr Копчиња за пуштање/пауза и прескокнување
+
+# main.c:591
+en Under the song on the lock screen. Off: the panel shows only the song, and the swipe that unlocks works anywhere.
+tr Под песната на заклучениот екран. Исклучено: панелот ја прикажува само песната, а повлекувањето за отклучување работи насекаде.
+
+# main.c:596
+en The home screen editor can also place a Lock screen icon.
+tr Уредувачот на почетниот екран може да постави и икона „Заклучен екран“.
+
+# main.c:602
+en Date and time
+tr Датум и време
+
+# main.c:603
+en The status bar clock and the clock faces of the lock screen; the date shows on the lock screen.
+tr Часовникот во статусната лента и бројчаниците на заклучениот екран; датумот се прикажува на заклучениот екран.
+
+# main.c:608
+en Own date and time format
+tr Сопствен формат на датум и време
+
+# main.c:608
+en Off: the player's own formats.
+tr Исклучено: сопствените формати на плеерот.
+
+# main.c:615
+en Match the player's language (%s)
+tr Според јазикот на плеерот (%s)
+
+# main.c:619
+en Each clock face's own
+tr Сопствен за секој бројчаник
+
+# main.c:620
+en Date
+tr Датум
+
+# main.c:622
+en The player's 24-hour setting
+tr „24-часовен формат“ на плеерот
+
+# main.c:622
+en 24 h
+tr 24 ч
+
+# main.c:622
+en 12 h
+tr 12 ч
+
+# main.c:623
+en Clock
+tr Часовник
+
+# main.c:626
+en Day of the week
+tr Ден во неделата
+
+# main.c:626
+en The player's own weekday name after the date.
+tr Името на денот од плеерот по датумот.
+
+# main.c:630
+en AM/PM
+tr AM/PM
+
+# main.c:630
+en In 12 h mode; on the lock screen it moves to the date line when the time has seconds.
+tr Во режим 12 ч; на заклучениот екран преминува во редот на датумот кога времето има секунди.
+
+# main.c:636
+en Seconds on the lock screen
+tr Секунди на заклучениот екран
+
+# main.c:636
+en The lock screen's clock shows the seconds.
+tr Часовникот на заклучениот екран ги прикажува секундите.
+
+# main.c:639
+en Seconds in the status bar
+tr Секунди во статусната лента
+
+# main.c:640
+en Uses more battery: the status bar is redrawn every second while the screen is on (the player's own clock is redrawn every 5 seconds).
+tr Троши повеќе батерија: додека екранот е вклучен, статусната лента се исцртува секоја секунда (сопствениот часовник на плеерот се исцртува на секои 5 секунди).
+
+# main.c:650
+en Status bar: %s. Lock screen: %s, %s.
+tr Статусна лента: %s. Заклучен екран: %s, %s.
+
+# main.c:651
+en each clock face's own date
+tr сопствениот датум на секој бројчаник
+
+# main.c:660
+en Never
+tr Никогаш
+
+# main.c:662
+en %d min
+tr %d мин
+
+# main.c:663
+en %d h
+tr %d ч
+
+# main.c:669
+en Screen off
+tr Исклучување на екранот
+
+# main.c:670
+en How long the screen stays on without a touch or a key. "The player's setting" is the Backlight time of the player's own settings (30 s to 2 min); the player checks every 5 seconds. On the charger: while a charger or a computer powers the player.
+tr Колку долго екранот останува вклучен без допир или копче. „Поставка на плеерот“ е времето на позадинското светло од поставките на плеерот (од 30 с до 2 мин); плеерот проверува на секои 5 секунди. На полнач: додека полнач или компјутер го напојува плеерот.
+
+# main.c:673
+en On battery
+tr На батерија
+
+# main.c:673
+en On the charger
+tr На полнач
+
+# main.c:684
+en Never on battery: the screen stays on until the power key turns it off, which drains the battery.
+tr Никогаш на батерија: екранот свети додека копчето за вклучување не го исклучи, а тоа ја празни батеријата.
+
+# main.c:691
+en Not recommended features
+tr Непрепорачани функции
+
+# main.c:692
+en These change how the player works in ways most owners do not want. They are not recommended for general use: switch one on only if you know you need it.
+tr Овие го менуваат работењето на плеерот на начини што повеќето сопственици не ги сакаат. Не се препорачуваат за општа употреба: вклучете некоја само ако знаете дека ви треба.
+
+# main.c:700
+en Touch limits
+tr Прагови на допир
+
+# main.c:703
+en %s Factory %d%s%s.
+tr %s Фабрички: %d%s%s.
+
+# main.c:725
+en Factory values
+tr Фабрички вредности
+
+# main.c:730
+en Player font
+tr Фонт на плеерот
+
+# main.c:731
+en Read the player to see its font.
+tr Прочитајте го плеерот за да го видите неговиот фонт.
+
+# main.c:732
+en Factory font (Microsoft YaHei, all languages).
+tr Фабрички фонт (Microsoft YaHei, сите јазици).
+
+# main.c:733
+en Custom font on trial, confirmed after a minute of use.
+tr Сопствен фонт на проба; се потврдува по една минута употреба.
+
+# main.c:733
+en Custom font installed.
+tr Сопствениот фонт е инсталиран.
+
+# main.c:735
+en Drop a .ttf or .otf file onto the window to use it for all text on the player.
+tr Повлечете .ttf или .otf датотека врз прозорецот за да се користи за сиот текст на плеерот.
+
+# main.c:736
+en Factory reset
+tr Фабричка состојба
+
+# main.c:744
+en Home screen
+tr Почетен екран
+
+# main.c:745
+en Drag icons to swap places. Empty slots stay where you leave them. Settings always stays on the home screen.
+tr Влечете ги иконите за да си ги заменат местата. Празните места остануваат каде што ќе ги оставите. „Поставки“ секогаш останува на почетниот екран.
+
+# main.c:757
+en Empty
+tr Празно
+
+# main.c:761
+en Hide
+tr Скриј
+
+# main.c:769
+en Hidden icons. Drag onto a slot, or click to fill the first empty slot.
+tr Скриени икони. Повлечете на место или кликнете за да го пополните првото празно место.
+
+# main.c:769
+en No hidden icons.
+tr Нема скриени икони.
+
+# main.c:799, main.c:925
+en Factory order
+tr Фабрички редослед
+
+# main.c:836
+en Unknown encoding
+tr Непознато кодирање
+
+# main.c:896
+en Code page editor
+tr Уредувач на кодни страници
+
+# main.c:897
+en Drag an encoding from the left onto a row to replace it, or select a row and click an arrow. Drag a row on the right to reorder.
+tr Повлечете кодирање од лево врз ред за да го замените, или изберете ред и кликнете стрелка. Повлечете ред од десно за да го смените редоследот.
+
+# main.c:902
+en Fallback order  /  Row %02d
+tr Редослед на обиди  /  Ред %02d
+
+# main.c:903
+en Available encodings
+tr Достапни кодирања
+
+# main.c:917, main.c:1104, main.c:1316
+en Move up
+tr Нагоре
+
+# main.c:919, main.c:1106, main.c:1318
+en Move down
+tr Надолу
+
+# main.c:922
+en Undo my changes
+tr Врати ги моите промени
+
+# main.c:927
+en Old ID3v1 and ANSI ID3v2 tags need a code page to display their letters. Unicode tags always show correctly.
+tr Старите ознаки ID3v1 и ANSI ID3v2 бараат кодна страница за да се прикажат нивните букви. Ознаките во Unicode секогаш се прикажуваат правилно.
+
+# main.c:928
+en The player uses the first encoding that reads the whole title. The factory list starts with Chinese and contains only Asian encodings.
+tr Плеерот го користи првото кодирање што го чита целиот наслов. Фабричката листа почнува со кинеско и содржи само азиски кодирања.
+
+# main.c:929
+en Put the encodings of your language first, then write to the player. European encodings accept almost any text, so old Chinese, Japanese or Korean tags may then display incorrectly. 'Factory order' restores the original order.
+tr Ставете ги кодирањата за вашиот јазик први, потоа запишете во плеерот. Европските кодирања прифаќаат речиси секаков текст, па старите кинески, јапонски или корејски ознаки тогаш може да се прикажуваат погрешно. „Фабрички редослед“ го враќа оригиналниот редослед.
+
+# main.c:1003
+en Player language
+tr Јазик на плеерот
+
+# main.c:1011
+en The player's Language menu always has 11 languages. Drag a language from the left onto a row to put it there, or select a row and click an arrow; the language it replaces leaves the list. Drag a row, or use the buttons, to change the order. English, Chinese, Japanese and Korean stay in their rows, because the player treats those rows differently. Click a circle to choose the language the player starts in. The player program does not change.
+tr Менито „Јазик“ на плеерот секогаш има 11 јазици. Повлечете јазик од лево врз ред за да го ставите таму, или изберете ред и кликнете стрелка; јазикот што го заменува излегува од листата. Повлечете ред или користете ги копчињата за да го смените редоследот. Англискиот, кинескиот, јапонскиот и корејскиот остануваат во своите редови, бидејќи плеерот ги третира тие редови поинаку. Кликнете круг за да го изберете јазикот со кој плеерот стартува. Програмата на плеерот не се менува.
+
+# main.c:1021
+en Language list  /  Row %02d
+tr Листа на јазици  /  Ред %02d
+
+# main.c:1022
+en Available languages
+tr Достапни јазици
+
+# main.c:1071, main.c:1075
+en fixed
+tr фиксно
+
+# main.c:1112
+en Set on the player
+tr Постави на плеерот
+
+# main.c:1114
+en Factory list
+tr Фабричка листа
+
+# main.c:1258
+en EQ presets
+tr EQ-профили
+
+# main.c:1261
+en The player's EQ menu: seven presets and Custom 1-3. Select one to edit it on the right. Drag a preset, or use the buttons, to change their order; Custom 1-3 stay at the end. 'Write to player' puts the changes on the player.
+tr Менито EQ на плеерот: седум профили и „Сопствено“ 1-3. Изберете еден за да го уредувате десно. Повлечете профил или користете ги копчињата за да го смените нивниот редослед; „Сопствено“ 1-3 остануваат на крајот. „Запиши во плеерот“ ги става промените на плеерот.
+
+# main.c:1265
+en The preset names could not be read from the player: names and order cannot be changed now.
+tr Имињата на профилите не можеа да се прочитаат од плеерот: имињата и редоследот сега не може да се менуваат.
+
+# main.c:1275, main.c:1385
+en Custom %d
+tr Сопствено %d
+
+# main.c:1324
+en Factory EQ
+tr Фабрички EQ
+
+# main.c:1393
+en Name (empty: the factory name, in every language of the player):
+tr Име (празно: фабричкото име, на секој јазик на плеерот):
+
+# main.c:1480
+en A preset gets no headroom: a band above 0 dB can clip loud music. Prefer cuts.
+tr Профилот нема резерва: опсег над 0 dB може да предизвика клипување кај гласна музика. Подобро намалувајте.
+
+# main.c:1482
+en Custom curves use the player's fixed bands; the player's own EQ editor changes them too.
+tr Сопствените криви ги користат фиксните опсези на плеерот; ги менува и сопствениот EQ-уредувач на плеерот.
+
+# main.c:1651
+en %s  /  %s
+tr %s  /  %s
+
+# main.c:1651
+en Replace row
+tr Замени ред
+
+# main.c:1651
+en Move row
+tr Премести ред
+
+# main.c:1677
+en Player found
+tr Плеерот е пронајден
+
+# main.c:1678, main.c:1682
+en Reading over USB
+tr Читање преку USB
+
+# main.c:1678
+en USB detected
+tr USB е откриен
+
+# main.c:1681
+en Working
+tr Во тек
+
+# main.c:1682
+en Job in progress
+tr Операција во тек
+
+# main.c:1685
+en M3 Pro connected
+tr M3 Pro е поврзан
+
+# main.c:1689
+en Not connected
+tr Не е поврзан
+
+# main.c:1690
+en Waiting for USB
+tr Се чека USB
+
+# main.c:1736, main.c:1740, main.c:1747
+en Pages
+tr Страници
+
+# main.c:1741
+en Language & code pages
+tr Јазик и кодни страници
+
+# main.c:1747
+en Close
+tr Затвори
+
+# main.c:1763
+en Row %d is empty. Every row needs an encoding name.
+tr Редот %d е празен. Секој ред бара име на кодирање.
+
+# main.c:1764
+en Row %d: "%s" is not an encoding the player knows.
+tr Ред %d: „%s“ не е кодирање што плеерот го познава.
+
+# main.c:1768
+en Changes not yet written
+tr Промени што уште не се запишани
+
+# main.c:1768
+en Full backup required
+tr Потребна е целосна копија
+
+# main.c:1769
+en Language changes not yet set: 'Set on the player' on the Language page
+tr Промените на јазикот уште не се поставени: „Постави на плеерот“ на страницата „Јазик“
+
+# main.c:1770
+en No pending changes
+tr Нема промени на чекање
+
+# main.c:1770
+en Read the player to compare settings
+tr Прочитајте го плеерот за да ги споредите поставките
+
+# main.c:1777, main.c:1793
+en Undo all changes
+tr Врати ги сите промени
+
+# main.c:1777, main.c:1796, main.c:2014
+en Write to player
+tr Запиши во плеерот
+
+# main.c:1830
+en Language of m3pfix
+tr Јазик на m3pfix
+
+# main.c:1830
+en The player's own menu language is set on the Language page.
+tr Јазикот на менијата на самиот плеер се поставува на страницата „Јазик“.
+
+# main.c:1923
+en Before anything else, m3pfix makes a full backup of your player.
+tr Пред сè, m3pfix прави целосна резервна копија на вашиот плеер.
+
+# main.c:1924
+en It copies the whole memory of the player (every NAND partition and /data) into a zip file on this PC, in m3pfix-data\\backups. It only reads: nothing on the player changes. It takes about a minute and a half; keep the player connected until it is done.
+tr Ја копира целата меморија на плеерот (секоја NAND-партиција и /data) во zip-датотека на овој компјутер, во m3pfix-data\\backups. Само чита: ништо на плеерот не се менува. Трае околу минута и пол; оставете го плеерот поврзан додека не заврши.
+
+# main.c:1927
+en Until this backup exists, m3pfix changes nothing on the player. With it, the player can always be brought back to the state it is in now.
+tr Додека не постои оваа копија, m3pfix не менува ништо на плеерот. Со неа плеерот секогаш може да се врати во сегашната состојба.
+
+# main.c:1939
+en Your M3 Pro is connected
+tr Вашиот M3 Pro е поврзан
+
+# main.c:1946
+en Start the full backup
+tr Започни целосна копија
+
+# main.c:1947
+en Not now
+tr Не сега
+
+# main.c:1952
+en Full backup in progress
+tr Целосна копија во тек
+
+# main.c:1953
+en Full backup complete
+tr Целосната копија е готова
+
+# main.c:1953
+en Full backup failed
+tr Целосната копија не успеа
+
+# main.c:1956
+en m3pfix is copying the whole memory of the player (every NAND partition and /data) into a zip file on this PC. It only reads: nothing on the player changes.
+tr m3pfix ја копира целата меморија на плеерот (секоја NAND-партиција и /data) во zip-датотека на овој компјутер. Само чита: ништо на плеерот не се менува.
+
+# main.c:1958
+en Do not unplug the player and do not close m3pfix until it is done. It takes about a minute and a half.
+tr Не исклучувајте го плеерот и не затворајте го m3pfix додека не заврши. Трае околу минута и пол.
+
+# main.c:1962
+en The whole player is saved in m3pfix-data\\backups\\%s on this PC. The other controls are unlocked now.
+tr Целиот плеер е зачуван во m3pfix-data\\backups\\%s на овој компјутер. Другите контроли сега се отклучени.
+
+# main.c:1964
+en Keep this file: with it the player can be brought back to this state.
+tr Чувајте ја оваа датотека: со неа плеерот може да се врати во оваа состојба.
+
+# main.c:1967
+en The backup did not finish and its file was deleted. The player was not changed. Check the cable and ADB, then press "Full backup (zip)" on the Player page.
+tr Копијата не заврши и нејзината датотека е избришана. Плеерот не е променет. Проверете го кабелот и ADB, потоа притиснете „Целосна копија (zip)“ на страницата „Плеер“.
+
+# main.c:1996
+en %d %%  -  partition %d of %d (%s)  -  %llu of %llu MB  -  %d:%02d
+tr %d %%  -  партиција %d од %d (%s)  -  %llu од %llu MB  -  %d:%02d
+
+# main.c:1999
+en %d %%  -  %s  -  %d:%02d
+tr %d %%  -  %s  -  %d:%02d
+
+# main.c:2003
+en OK
+tr OK
+
+# main.c:2014, main.c:2047
+en Write and restart
+tr Запиши и рестартирај
+
+# main.c:2015
+en The player will stop. The code pages, fixes, touch limits and home order are written and checked. If the check fails, the old bytes are put back automatically.\n\nDo not unplug the cable until the log says it is done.\n\nThe player saves settings only when switched off normally. Changes since the last power-off will be lost. If you changed any settings, switch the player off and on first.
+tr Плеерот ќе запре. Кодните страници, поправките, праговите на допир и редоследот на почетниот екран се запишуваат и проверуваат. Ако проверката не успее, старите бајти автоматски се враќаат.\n\nНе исклучувајте го кабелот додека дневникот не каже дека е готово.\n\nПлеерот ги зачувува поставките само при нормално исклучување. Промените од последното исклучување ќе се изгубат. Ако сте менувале поставки, прво исклучете го и повторно вклучете го плеерот.
+
+# main.c:2020
+en Turn permanent ADB off
+tr Исклучи постојан ADB
+
+# main.c:2020
+en Turn permanent ADB on
+tr Вклучи постојан ADB
+
+# main.c:2021
+en Turn off
+tr Исклучи
+
+# main.c:2021
+en Turn on
+tr Вклучи
+
+# main.c:2022
+en The boot script is removed. After the next restart, ADB needs the 10-tap trick again.
+tr Подигачката скрипта се отстранува. По следното рестартирање, за ADB повторно е потребен трикот со 10 допири.
+
+# main.c:2023
+en A small boot script switches USB ADB on at every start, as the 10-tap trick does. Factory scripts are unchanged. Turning it off removes the script.
+tr Мала подигачка скрипта го вклучува USB ADB при секое стартување, како и трикот со 10 допири. Фабричките скрипти не се менуваат. Исклучувањето ја отстранува скриптата.
+
+# main.c:2026
+en Restart
+tr Рестартирај
+
+# main.c:2027
+en The player reboots. Without permanent ADB, enable ADB again afterwards to make further changes.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Плеерот се рестартира. Без постојан ADB, потоа повторно вклучете ADB за да правите понатамошни промени.\n\nПоставките променети од последното нормално исклучување се губат. Плеерот ги зачувува само при исклучување.
+
+# main.c:2031
+en Factory font reset
+tr Враќање на фабричкиот фонт
+
+# main.c:2031
+en Restore
+tr Врати
+
+# main.c:2032
+en The configuration is pointed at the factory font again, any custom font is deleted and the player reboots.\n\nSettings changed since the last normal power-off are lost.
+tr Конфигурацијата повторно покажува на фабричкиот фонт, евентуалниот сопствен фонт се брише и плеерот се рестартира.\n\nПоставките променети од последното нормално исклучување се губат.
+
+# main.c:2036
+en Use this font on the player
+tr Користи го овој фонт на плеерот
+
+# main.c:2036
+en Install
+tr Инсталирај
+
+# main.c:2037
+en %s, %.1f MB\nAccented Latin %d/%d, Cyrillic %d/%d, Greek %d/%d, Chinese/Japanese/Korean %d/%d.\n\nMissing letters appear empty in song titles and menus. The font goes to the data partition and the player reboots. If the player does not start with the font, the boot script restores the factory font.\n\nSettings changed since the last normal power-off are lost.
+tr %s, %.1f MB\nЛатиница со дијакритици %d/%d, кирилица %d/%d, грчки %d/%d, кинески/јапонски/корејски %d/%d.\n\nБуквите што недостасуваат се прикажуваат празни во насловите на песните и во менијата. Фонтот оди на партицијата за податоци и плеерот се рестартира. Ако плеерот не стартува со фонтот, подигачката скрипта го враќа фабричкиот фонт.\n\nПоставките променети од последното нормално исклучување се губат.
+
+# main.c:2047
+en Write the language list
+tr Запиши ја листата на јазици
+
+# main.c:2048
+en The player stops, the language texts are put into their places in its list, and it restarts. The first time, the factory language folders are copied on the player (about 1 MB), so that the factory list can always be put back.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Плеерот запира, текстовите на јазиците се ставаат на нивните места во неговата листа и тој се рестартира. Првиот пат фабричките папки со јазици се копираат на плеерот (околу 1 MB), за фабричката листа секогаш да може да се врати.\n\nПоставките променети од последното нормално исклучување се губат. Плеерот ги зачувува само при исклучување.
+
+# main.c:2056
+en It starts in %s.
+tr Јазик при стартување: %s.
+
+# main.c:2059
+en Change the player's language
+tr Промени го јазикот на плеерот
+
+# main.c:2059
+en Change and restart
+tr Промени и рестартирај
+
+# main.c:2060
+en The player stops, its menu language is set to %s, and it restarts in it.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Плеерот запира, јазикот на менијата се поставува на „%s“ и тој се рестартира на тој јазик.\n\nПоставките променети од последното нормално исклучување се губат. Плеерот ги зачувува само при исклучување.
+
+# main.c:2100
+en Write only
+tr Само запиши
+
+# main.c:2101
+en Cancel
+tr Откажи
+
+# mods.c:951
+en Keep ADB in file transfer mode
+tr ADB во режим за пренос на датотеки
+
+# mods.c:952
+en File transfer (mass storage) keeps ADB on. The player then shows up with the ADB USB id 18d1:d002 in this mode too.
+tr Режимот за пренос на датотеки (масовна меморија) го остава ADB вклучен. Тогаш плеерот и во тој режим се појавува со ADB USB id 18d1:d002.
+
+# mods.c:955
+en Keep the lock-screen picture
+tr Задржи ја сликата на заклучениот екран
+
+# mods.c:956
+en A custom lock-screen picture is no longer reset to the theme default when the SD card is unmounted (around sleep).
+tr Сопствената слика на заклучениот екран повеќе не се враќа на стандардната слика од темата кога SD-картичката ќе се откачи (околу спиењето).
+
+# mods.c:959
+en Recognise UTF-8 tags
+tr Препознавај UTF-8 ознаки
+
+# mods.c:960
+en Tags already in UTF-8 (M4A, FLAC, ID3v2.4) are shown as they are, not converted again as old code page tags (which garbled accented letters).
+tr Ознаките што се веќе во UTF-8 (M4A, FLAC, ID3v2.4) се прикажуваат какви што се, а не се претвораат повторно како стари ознаки со кодна страница (што ги расипуваше буквите со дијакритици).
+
+# mods.c:963
+en Room below the last list item
+tr Простор под последната ставка
+
+# mods.c:964
+en Lists scroll one empty row further, so the last item is no longer at the bottom edge of the screen. Picker wheels are unchanged.
+tr Листите се лизгаат еден празен ред подалеку, па последната ставка повеќе не е на долниот раб на екранот. Тркалцата за избор не се менуваат.
+
+# mods.c:967
+en Letter bar follows the finger
+tr Лентата со букви го следи прстот
+
+# mods.c:968
+en Dragging on the letter bar at the right edge of the lists jumps to the letter under the finger, not one letter per 10 px of movement.
+tr Влечењето по лентата со букви на десниот раб на листите скока на буквата под прстот, а не по една буква на секои 10 px движење.
+
+# mods.c:971
+en Letter bar: highlight and slider
+tr Лента со букви: истакнување и лизгач
+
+# mods.c:972
+en The letters of the items on screen are highlighted on the letter bar, and a green slider at the edge shows the position and size of the view in the list.
+tr Буквите на ставките на екранот се истакнати на лентата со букви, а зелен лизгач на работ ја покажува позицијата и големината на видливиот дел во листата.
+
+# mods.c:975
+en Letters for folders
+tr Букви за папките
+
+# mods.c:976
+en In the file browser, folders use their first letter for the letter bar and its big letter, instead of always '#'.
+tr Во „Датотеки“ папките ја користат својата прва буква за лентата со букви и нејзината голема буква, наместо секогаш „#“.
+
+# mods.c:979
+en SD card: wait and retry longer
+tr SD-картичка: подолго чекање и повторни обиди
+
+# mods.c:980
+en After a card insert the player waits 1 s instead of 0.2 s, and after waking it retries the mount for about 3 s instead of 0.25 s.
+tr По ставање картичка плеерот чека 1 с наместо 0,2 с, а по будењето го повторува монтирањето околу 3 с наместо 0,25 с.
+
+# mods.c:983
+en Resume: read the saved song once
+tr Продолжување: зачуваната песна се чита еднаш
+
+# mods.c:984
+en The resume point is deleted right after it is read at power-on, so a song that hangs on resume cannot hang every start. A normal power-off saves a new one.
+tr Точката за продолжување се брише веднаш откако ќе се прочита при вклучување, па песна што се заглавува при продолжување не може да го заглави секое стартување. Нормалното исклучување зачувува нова.
+
+# mods.c:987
+en Seek: stop waiting after 10 s
+tr Премотување: крај на чекањето по 10 с
+
+# mods.c:988
+en A seek (resume position or seek bar) waited forever for the decoder; now it gives up after 10 s, so a file whose seek never ends cannot freeze playback.
+tr Премотувањето (позиција за продолжување или лента за премотување) чекаше на декодерот засекогаш; сега се откажува по 10 с, па датотека чие премотување никогаш не завршува не може да ја замрзне репродукцијата.
+
+# mods.c:991
+en Stop after 5 unplayable files
+tr Запирање по 5 датотеки што не се пуштаат
+
+# mods.c:992
+en Five unplayable files in a row stop playback also while the play screen is open; before, it kept skipping through the whole list.
+tr Пет последователни датотеки што не можат да се пуштат ја запираат репродукцијата и кога е отворен екранот за репродукција; претходно плеерот ја прескокнуваше целата листа.
+
+# mods.c:995
+en USB during a scan: no endless wait
+tr USB за време на скенирање: без бесконечно чекање
+
+# mods.c:996
+en Plugging in USB while the library is scanned can no longer freeze the player: the wait for the scanner checks every second whether the scan has ended.
+tr Приклучувањето USB додека се скенира библиотеката повеќе не може да го замрзне плеерот: чекањето на скенерот секоја секунда проверува дали скенирањето завршило.
+
+# mods.c:999
+en Touch turns the screen on
+tr Допир го вклучува екранот
+
+# mods.c:1000
+en Screen off while playing: a touch turns it on like the power key (not from deep sleep); the rest of that swipe is ignored, so it cannot change the volume or the song.
+tr Екранот е исклучен за време на репродукција: допир го вклучува како копчето за вклучување (не од длабоко спиење); остатокот од тоа повлекување се игнорира, па не може да ја смени јачината или песната.
+
+# mods.c:1003
+en Tap to cancel a library update
+tr Откажување на ажурирањето на библиотеката со допир
+
+# mods.c:1004
+en While the media library is updated, a tap on the 'Updating' box stops the update; the songs found so far are kept, and 'Update now' scans again.
+tr Додека се ажурира библиотеката, допир на прозорецот „Ажурирање на библиотеката…“ го запира ажурирањето; досега пронајдените песни се задржуваат, а „Ажурирај сега“ скенира повторно.
+
+# mods.c:1007
+en Custom EQ: no fixed 12 dB cut
+tr EQ „Сопствено“: без фиксно намалување од 12 dB
+
+# mods.c:1008
+en A Custom EQ lowered the sound by 12 dB even with flat bands; now it lowers it only by the largest boost, so a curve without boosts keeps the full level and boosts still cannot clip.
+tr EQ „Сопствено“ го намалуваше звукот за 12 dB дури и со рамни опсези; сега го намалува само за најголемото засилување, па крива без засилувања го задржува полното ниво, а засилувањата сè уште не можат да предизвикаат клипување.
+
+# mods.c:1010
+en Gapless: no pause between tracks
+tr „Без пауза“: нема пауза меѓу нумерите
+
+# mods.c:1011
+en With Gapless on (Play settings), the next track starts right after the last sample of the current one when both have the same format (another sample rate starts the normal way, with the DAC set up for it), and no track loses its last moment. Also from the last entry of a cue sheet to the next file, and MP3 (LAME/Xing header) and AAC M4A files (iTunSMPB or edit list) lose the encoder's silence at their start and end. A sample-rate change and DSD still pause briefly.
+tr Со вклучено „Без пауза“ (поставки „Репродукција“), следната нумера почнува веднаш по последниот семпл на тековната кога двете имаат ист формат (друга фреквенција на семплирање почнува на вообичаен начин, со DAC подесен за неа), и ниедна нумера не го губи својот последен момент. Исто и од последната ставка на cue sheet до следната датотека, а MP3 (LAME/Xing заглавие) и AAC M4A датотеките (iTunSMPB или edit list) ја губат тишината на енкодерот на почетокот и на крајот. Промена на фреквенцијата на семплирање и DSD сè уште прават кратка пауза.
+
+# mods.c:1013
+en Cue sheets: every EAC layout
+tr Cue sheet: секој EAC-распоред
+
+# mods.c:1014
+en Cue sheets with one file per track (EAC 'Multiple WAV Files With Gaps (Noncompliant)', 'With Corrected Gaps', 'With Left Out Gaps') play as their tracks, like 'Single WAV File' sheets. A file named with another extension (.wav for .flac) is found too. Files a sheet covers are not played twice; a sheet with a missing file is ignored and its files play as plain files.
+tr Cue sheet со по една датотека за нумера (EAC „Multiple WAV Files With Gaps (Noncompliant)“, „With Corrected Gaps“, „With Left Out Gaps“) се пуштаат како свои нумери, како cue sheet „Single WAV File“. Се пронаоѓа и датотека наведена со друга екстензија (.wav за .flac). Датотеките што ги покрива cue sheet не се пуштаат двапати; cue sheet со датотека што недостасува се игнорира и неговите датотеки се пуштаат како обични датотеки.
+
+# mods.c:1016
+en Cue sheets as folders
+tr Cue sheet како папки
+
+# mods.c:1017
+en In the file browser a cue sheet is one folder row beside the audio files, instead of its tracks at the end of the list. Tapping it lists its tracks, and a track plays on through the sheet only; tapping an audio file plays the folder's files as they are, so nothing plays twice. Marked sheet rows add their tracks to favourites and play lists.
+tr Во „Датотеки“ cue sheet е еден ред-папка покрај аудиодатотеките, наместо неговите нумери на крајот од листата. Допирот на него ги прикажува неговите нумери, а нумерата продолжува да свири само низ тој cue sheet; допирот на аудиодатотека ги пушта датотеките од папката какви што се, па ништо не се пушта двапати. Означените редови на cue sheet ги додаваат своите нумери во омилени и плејлисти.
+
+# mods.c:1019
+en Save every setting without a power-off
+tr Зачувување на сите поставки без исклучување
+
+# mods.c:1020
+en Changed settings (play and system settings, volume, play mode, Bluetooth) are saved 5 to 10 seconds after the last change, so a restart or a flat battery does not lose them; before, many were saved only when leaving the menu or at a normal power-off. Auto update (media library) is saved at the tap.
+tr Променетите поставки (поставки за репродукција и систем, јачина, режим на репродукција, Bluetooth) се зачувуваат 5 до 10 секунди по последната промена, па рестартирање или празна батерија не ги губи; претходно многу се зачувуваа само при излегување од менито или при нормално исклучување. „Автоматско ажурирање“ (библиотека) се зачувува веднаш при допирот.
+
+# mods.c:1022
+en Track numbers in cue sheets
+tr Броеви на нумери во cue sheet
+
+# mods.c:1023
+en The file browser shows each cue sheet track with its track number before the title ("01 Title"). Only the list row changes, not the title on the Now Playing screen.
+tr „Датотеки“ ја прикажува секоја нумера од cue sheet со нејзиниот број пред насловот („01 Наслов“). Се менува само редот во листата, не насловот на екранот „Сега свири“.
+
+# mods.c:1025
+en No delete on the player
+tr Без бришење на плеерот
+
+# mods.c:1026
+en The player cannot delete files: the Delete buttons of the file browser, M3U lists and the Now Playing screen are gone. Removing songs from favourites, play lists and the library, and formatting the card in Settings, still work.
+tr Плеерот не може да брише датотеки: копчињата „Избриши“ во „Датотеки“, M3U-листите и екранот „Сега свири“ се отстранети. Отстранувањето песни од омилени, плејлисти и библиотеката, како и форматирањето на картичката во „Поставки“, сè уште работат.
+
+# mods.c:1028
+en Taps at the bottom edge
+tr Допири на долниот раб
+
+# mods.c:1029
+en A touch in the bottom 17 pixels of the screen started the 'swipe up to Home' and never reached a button, so the buttons of the bulk management bar took many taps. Now every tap there reaches its button, and a swipe up from the bottom edge still goes Home.
+tr Допир во долните 17 пиксели од екранот го започнуваше „повлекување нагоре до почетниот екран“ и никогаш не стигнуваше до копче, па копчињата на лентата за групно управување бараа многу допири. Сега секој допир таму стигнува до своето копче, а повлекувањето нагоре од долниот раб сè уште води до почетниот екран.
+
+# mods.c:1031
+en No swipe up to Home
+tr Без повлекување нагоре до почетниот екран
+
+# mods.c:1032
+en Swiping up from the bottom edge of the screen no longer goes to the Home screen (the Now Playing screen keeps its own swipes). Without B12 this also lets every tap at the bottom edge reach its button.
+tr Повлекувањето нагоре од долниот раб на екранот повеќе не води до почетниот екран (екранот „Сега свири“ си ги задржува своите повлекувања). Без B12 ова исто така овозможува секој допир на долниот раб да стигне до своето копче.
+
+# mods.c:1034
+en Player log: written at once, kept
+tr Дневник на плеерот: веднаш запишан, зачуван
+
+# mods.c:1035
+en The player's log (/data/userfs/app.log) reaches the file within 5 seconds instead of in 4 KB chunks, and when it passes 1 MB it is renamed to app.log.1 instead of deleted, so the last megabyte before it is kept.
+tr Дневникот на плеерот (/data/userfs/app.log) стигнува во датотеката за 5 секунди наместо во делови од 4 KB, а кога ќе надмине 1 MB се преименува во app.log.1 наместо да се избрише, па последниот мегабајт пред тоа се зачувува.
+
+# mods.c:1037
+en Say when a cover is too large
+tr Известување кога корицата е преголема
+
+# mods.c:1038
+en The player skips a cover embedded in an M4A file when it is larger than 1.5 MB, and showed the default cover (or nothing better, when the folder's picture is too large to load) as if the song had none. Now it shows a picture that says 'Embedded cover too large'.
+tr Плеерот ја прескокнува корицата вградена во M4A-датотека кога е поголема од 1,5 MB, и ја прикажуваше стандардната корица (или ништо подобро, кога сликата од папката е преголема за вчитување) како песната да нема корица. Сега прикажува слика на која пишува „Embedded cover too large“.
+
+# mods.c:1040
+en Keep the clock at a restart
+tr Часовникот се задржува при рестартирање
+
+# mods.c:1041
+en During every restart or power-off FiiO's start script launches the player again; when it no longer finds its settings it set the clock to 2020-01-01, so the time was sometimes lost. Now the clock is kept.
+tr При секое рестартирање или исклучување почетната скрипта на FiiO повторно ја стартува програмата на плеерот; кога таа повеќе не ги наоѓаше своите поставки, го поставуваше часовникот на 2020-01-01, па времето понекогаш се губеше. Сега часовникот се задржува.
+
+# mods.c:1043
+en Bitrate in Track Info
+tr Битрејт во „Информации за песната“
+
+# mods.c:1044
+en Track Info shows the average bitrate next to the file size ("26.3MB  1411kbps"): file size by duration, so embedded pictures count too. A cue sheet track keeps only the size.
+tr „Информации за песната“ го прикажува просечниот битрејт до големината на датотеката („26.3MB  1411kbps“): големината на датотеката поделена со времетраењето, па се сметаат и вградените слики. Нумера од cue sheet ја задржува само големината.
+
+# mods.c:1046
+en Cover pictures: cover, folder, front first
+tr Корици: прво cover, folder, front
+
+# mods.c:1047
+en When a song has no embedded cover, the player looked for folder and cover pictures by a name that never matched, and showed whichever picture of the folder came first. Now a picture named folder, cover or front (any case, JPG, PNG or BMP) is preferred, after one named like the song.
+tr Кога песната нема вградена корица, плеерот бараше слики folder и cover по име што никогаш не се совпаѓаше, и ја прикажуваше сликата од папката што ќе дојде прва. Сега предност има слика со име folder, cover или front (било кои големи/мали букви, JPG, PNG или BMP), по слика со исто име како песната.
+
+# mods.c:1049
+en ReplayGain
+tr ReplayGain
+
+# mods.c:1050
+en Plays every song at the level its ReplayGain tags ask for. The player reads such tags but never used them and has no setting for it; this adds a "ReplayGain" row at the end of Play settings: OFF (the start value), Album or Track. Works with the EQ and on every output; DSD is never changed.
+tr Ја пушта секоја песна на нивото што го бараат нејзините ReplayGain-ознаки. Плеерот ги чита таквите ознаки, но никогаш не ги користел и нема поставка за тоа; ова додава ред „ReplayGain“ на крајот од поставките „Репродукција“: ИСКЛ (почетна вредност), Албум или Нумера. Работи со EQ и на секој излез; DSD никогаш не се менува.
+
+# mods.c:1052
+en Shuffle: no skipped songs
+tr Случаен редослед: без прескокнати песни
+
+# mods.c:1053
+en In shuffle play with Gapless on, every gapless track change skipped a song of the shuffled order, and Previous on the first song made it play twice. Now every song of a round plays once, in order; the first song of a new round starts the normal way.
+tr Во „Случаен редослед“ со вклучено „Без пауза“, секоја промена на нумера без пауза прескокнуваше песна од измешаниот редослед, а „Претходна“ на првата песна ја пушташе двапати. Сега секоја песна од еден круг се пушта еднаш, по ред; првата песна од новиот круг почнува на вообичаен начин.
+
+# mods.c:1055
+en Seek: the right place in MP3 and FLAC
+tr Премотување: точното место во MP3 и FLAC
+
+# mods.c:1056
+en Seeking in an MP3 with a LAME/Xing header, or in a FLAC with a picture, landed too early (by almost a minute with a large cover, or inside the picture), so the clock ran past the end of the song. Now the seek lands where the bar says.
+tr Премотувањето во MP3 со LAME/Xing заглавие или во FLAC со слика стигнуваше прерано (речиси за минута со голема корица, или во внатрешноста на сликата), па часовникот одеше подалеку од крајот на песната. Сега премотувањето стигнува таму каде што покажува лентата.
+
+# mods.c:1058
+en Seek: no click in MP3
+tr Премотување: без кликање во MP3
+
+# mods.c:1059
+en After every seek in an MP3 the decoder made its first one or two frames from missing data, a burst of noise up to full volume. Now these frames are silent and the music fades in within 6 ms.
+tr По секое премотување во MP3 декодерот ги правеше првите една или две рамки од податоци што недостасуваат, налет на шум до полна јачина. Сега тие рамки се тивки и музиката постепено се засилува за 6 ms.
+
+# mods.c:1061
+en Covers: fast, never the old one
+tr Корици: брзо, никогаш старата
+
+# mods.c:1062
+en After a track change the previous cover stayed on screen while the new one was decoded at full size. Now JPEG covers are decoded at a reduced size (2-10 times faster), the cover area turns black at once while a new cover loads (the default cover at once when there is none), a track from the same folder with the same picture keeps the cover on screen, and a track change stops a slow load at once.
+tr По промена на нумерата претходната корица остануваше на екранот додека новата се декодираше во полна големина. Сега JPEG-кориците се декодираат во намалена големина (2–10 пати побрзо), површината за корицата веднаш станува црна додека се вчитува новата корица (веднаш стандардната корица кога нема), нумера од истата папка со истата слика ја задржува корицата на екранот, а промената на нумерата веднаш го запира бавното вчитување.
+
+# mods.c:1064
+en Settings: Lock screen row
+tr Поставки: ред „Заклучен екран“
+
+# mods.c:1065
+en A fourth row in the Settings menu, under System settings, goes to the lock screen at once (as the power key does with Lockscreen clock on).
+tr Четврт ред во менито „Поставки“, под „Систем“, веднаш води на заклучениот екран (како копчето за вклучување кога е вклучено „Часовник на заклучен екран“).
+
+# mods.c:1067
+en Resume paused
+tr Продолжување на пауза
+
+# mods.c:1068
+en After a restart, with Resume mode (Play settings) on Song or Position, the interrupted song comes back at its place but paused: nothing plays until the play key.
+tr По рестартирање, со „Продолжување“ (поставки „Репродукција“) на „Песна“ или „Позиција“, прекинатата песна се враќа на своето место, но на пауза: ништо не свири до копчето за репродукција.
+
+# mods.c:1070
+en Wake to Now Playing
+tr Будење на „Сега свири“
+
+# mods.c:1071
+en While music plays, the screen comes back on Now Playing after the power key or the screen timeout turned it off (after the unlock swipe when the lock screen is on). Paused or stopped: as before.
+tr Додека свири музика, екранот исклучен со копчето за напојување или со истекот на времето на екранот се враќа на „Сега свири“ (по повлекувањето за отклучување кога заклучениот екран е вклучен). На пауза или запрено: како досега.
+
+# mods.c:1087
+en Tap: most views
+tr Допир: повеќето прикази
+
+# mods.c:1087
+en List rows, icons, text, sliders: most movement still a tap.
+tr Редови во листи, икони, текст, лизгачи: најголемо движење што сè уште е допир.
+
+# mods.c:1088
+en Tap: settings, buttons
+tr Допир: поставки, копчиња
+
+# mods.c:1088
+en Settings rows and buttons: most movement still a tap.
+tr Редови со поставки и копчиња: најголемо движење што сè уште е допир.
+
+# mods.c:1089
+en List scroll start
+tr Почеток на лизгање на листа
+
+# mods.c:1089
+en Scrolls when up/down movement beats sideways by this much.
+tr Лизга кога движењето нагоре/надолу е поголемо од страничното за оваа вредност.
+
+# mods.c:1090
+en Tap: file browser rows
+tr Допир: редови во „Датотеки“
+
+# mods.c:1090
+en File browser rows, scrolling titles, pictures, e-book: finger speed at release still a tap (0 = only a perfectly still finger).
+tr Редови во „Датотеки“, наслови што се лизгаат, слики, е-книги: брзина на прстот при пуштање што сè уште е допир (0 = само сосема неподвижен прст).
+
+# mods.c:1215
+en (empty)
+tr (празно)
+
+# mods.c:1215
+en Library
+tr Категории
+
+# mods.c:1215
+en Now playing
+tr Сега свири
+
+# mods.c:1215
+en File browser
+tr Датотеки
+
+# mods.c:1215
+en Recorder
+tr Снимање
+
+# mods.c:1215
+en Settings
+tr Поставки
+
+# mods.c:1215
+en E-book
+tr Е-книги
+
+# mods.c:1215
+en Calculator
+tr Калкулатор
+
+# mods.c:1215
+en Gallery
+tr Галерија
+
+# mods.c:2015
+en Now Playing: title, artist, album
+tr „Сега свири“: наслов, изведувач, албум
+
+# mods.c:2015
+en The title and the artist above the cover, the album under it; the screen also gets a 12 px margin at both edges.
+tr Насловот и изведувачот над обвивката, албумот под неа; екранот добива и маргина од 12 px на двата раба.
+
+# mods.c:2017
+en Track Info: title, artist, album, genre
+tr „Информации за песната“: наслов, изведувач, албум, жанр
+
+# mods.c:2017
+en The rows of the Track Info screen (from the Now Playing menu).
+tr Редовите на екранот „Информации за песната“ (од менито на „Сега свири“).
+
+# mods.c:2019
+en File browser: file and folder names
+tr „Датотеки“: имиња на датотеки и папки
+
+# mods.c:2019
+en The names in the file browser rows.
+tr Имињата во редовите на прелистувачот на датотеки.
+
+# mods.c:2020
+en Everywhere else
+tr Насекаде на друго место
+
+# mods.c:2020
+en Every other single-line text field: menus, settings, picture and e-book titles.
+tr Секое друго еднолиниско текстуално поле: менија, поставки, наслови на слики и е-книги.

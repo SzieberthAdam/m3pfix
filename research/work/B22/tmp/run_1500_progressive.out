@@ -1,0 +1,2 @@
+1500 progressive    0.57 MB -> 314: stock ok    383.5 M instr, B22 ok    167.4 M instr ( 2.3x); size (314, 314) / (314, 314); PSNR vs reference 23.7 / 26.5 dB
+1500 progressive    0.57 MB ->  68: stock ok    372.0 M instr, B22 ok    132.7 M instr ( 2.8x); size (68, 68) / (68, 68); PSNR vs reference 21.0 / 24.8 dB

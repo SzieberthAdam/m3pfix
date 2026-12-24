@@ -1,0 +1,1755 @@
+# m3pfix window texts: Catalan (ca). Format: src/i18n.h; updated by research/tools/dev/i18n_catalog.py.
+# "en" is the English text (do not change it), "tr" its translation; \n is a line break.
+# Keep every %s, %d, %02d, ... in the same order; keep m3pfix, M3 Pro, ADB, FW1.1.1 and file names.
+
+# charsets.c:18
+en Factory setting (Chinese first)
+tr Configuració de fàbrica (xinès primer)
+
+# charsets.c:19
+en As shipped by FiiO. Old tags in Chinese (GBK) show correctly; accented European letters usually do not.
+tr Tal com la lliura FiiO. Les etiquetes antigues en xinès (GBK) es mostren bé; les lletres europees accentuades normalment no.
+
+# charsets.c:21
+en Central European
+tr Centreeuropeu
+
+# charsets.c:22
+en Hungarian, Polish, Czech, Slovak, Slovenian, Croatian, Bosnian, Serbian (Latin), Romanian, Albanian.
+tr Hongarès, polonès, txec, eslovac, eslovè, croat, bosnià, serbi (llatí), romanès, albanès.
+
+# charsets.c:24
+en Western European and Americas
+tr Europa occidental i Amèrica
+
+# charsets.c:25
+en English, German, French, Spanish, Portuguese, Italian, Dutch, Danish, Norwegian, Swedish, Finnish, Icelandic, Catalan, Irish, Indonesian, Malay, Swahili.
+tr Anglès, alemany, francès, espanyol, portuguès, italià, neerlandès, danès, noruec, suec, finès, islandès, català, irlandès, indonesi, malai, suahili.
+
+# charsets.c:28
+en Cyrillic
+tr Ciríl·lic
+
+# charsets.c:29
+en Russian, Ukrainian, Belarusian, Bulgarian, Serbian (Cyrillic), Macedonian, Kazakh, Kyrgyz, Mongolian.
+tr Rus, ucraïnès, belarús, búlgar, serbi (ciríl·lic), macedoni, kazakh, kirguís, mongol.
+
+# charsets.c:31, language.c:442
+en Greek
+tr Grec
+
+# charsets.c:31
+en Greek.
+tr Grec.
+
+# charsets.c:32, language.c:457
+en Turkish
+tr Turc
+
+# charsets.c:32
+en Turkish, Azerbaijani (Latin).
+tr Turc, azerbaidjanès (llatí).
+
+# charsets.c:33
+en Baltic
+tr Bàltic
+
+# charsets.c:33
+en Estonian, Latvian, Lithuanian.
+tr Estonià, letó, lituà.
+
+# charsets.c:34
+en Hebrew
+tr Hebreu
+
+# charsets.c:34
+en Hebrew, Yiddish.
+tr Hebreu, ídix.
+
+# charsets.c:35
+en Arabic
+tr Àrab
+
+# charsets.c:35
+en Arabic, Persian (Farsi), Urdu.
+tr Àrab, persa (farsi), urdú.
+
+# charsets.c:36
+en Vietnamese
+tr Vietnamita
+
+# charsets.c:36
+en Vietnamese.
+tr Vietnamita.
+
+# charsets.c:37, language.c:17, language.c:427
+en Thai
+tr Tailandès
+
+# charsets.c:37
+en Thai.
+tr Tailandès.
+
+# charsets.c:38, language.c:16, language.c:422
+en Japanese
+tr Japonès
+
+# charsets.c:38
+en Japanese.
+tr Japonès.
+
+# charsets.c:39, language.c:16, language.c:423
+en Korean
+tr Coreà
+
+# charsets.c:39
+en Korean.
+tr Coreà.
+
+# charsets.c:40, language.c:15, language.c:420
+en Chinese (Traditional)
+tr Xinès (tradicional)
+
+# charsets.c:40
+en Taiwan, Hong Kong, Macau.
+tr Taiwan, Hong Kong, Macau.
+
+# charsets.c:41, language.c:15, language.c:419
+en Chinese (Simplified)
+tr Xinès (simplificat)
+
+# charsets.c:41
+en Mainland China, Singapore. Same as the factory setting.
+tr Xina continental, Singapur. Igual que la configuració de fàbrica.
+
+# charsets.c:46
+en Windows Central European
+tr Windows centreeuropeu
+
+# charsets.c:47
+en ISO Central European (Latin-2)
+tr ISO centreeuropeu (Latin-2)
+
+# charsets.c:48
+en Windows Western European
+tr Windows d'Europa occidental
+
+# charsets.c:49
+en ISO Western European (Latin-1)
+tr ISO d'Europa occidental (Latin-1)
+
+# charsets.c:50
+en ISO Western European with euro (Latin-9)
+tr ISO d'Europa occidental amb euro (Latin-9)
+
+# charsets.c:51
+en Windows Cyrillic
+tr Windows ciríl·lic
+
+# charsets.c:52
+en Russian KOI8-R
+tr Rus KOI8-R
+
+# charsets.c:53
+en Ukrainian KOI8-U
+tr Ucraïnès KOI8-U
+
+# charsets.c:54
+en DOS Cyrillic
+tr DOS ciríl·lic
+
+# charsets.c:55
+en Windows Greek
+tr Windows grec
+
+# charsets.c:56
+en ISO Greek
+tr ISO grec
+
+# charsets.c:57
+en Windows Turkish
+tr Windows turc
+
+# charsets.c:58
+en ISO Turkish (Latin-5)
+tr ISO turc (Latin-5)
+
+# charsets.c:59
+en Windows Baltic
+tr Windows bàltic
+
+# charsets.c:60
+en ISO Baltic (Latin-7)
+tr ISO bàltic (Latin-7)
+
+# charsets.c:61
+en Windows Hebrew
+tr Windows hebreu
+
+# charsets.c:62
+en ISO Hebrew
+tr ISO hebreu
+
+# charsets.c:63
+en Windows Arabic
+tr Windows àrab
+
+# charsets.c:64
+en ISO Arabic
+tr ISO àrab
+
+# charsets.c:65
+en Windows Vietnamese
+tr Windows vietnamita
+
+# charsets.c:66
+en Windows Thai
+tr Windows tailandès
+
+# charsets.c:67
+en Thai TIS-620
+tr Tailandès TIS-620
+
+# charsets.c:68
+en ISO South-Eastern European (Romanian, Latin-10)
+tr ISO d'Europa del sud-est (romanès, Latin-10)
+
+# charsets.c:69
+en ISO South European (Maltese, Esperanto)
+tr ISO d'Europa del sud (maltès, esperanto)
+
+# charsets.c:70
+en ISO North European (Latin-4)
+tr ISO d'Europa del nord (Latin-4)
+
+# charsets.c:71
+en ISO Nordic (Latin-6)
+tr ISO nòrdic (Latin-6)
+
+# charsets.c:72
+en ISO Celtic (Latin-8)
+tr ISO cèltic (Latin-8)
+
+# charsets.c:73
+en Armenian
+tr Armeni
+
+# charsets.c:74
+en Georgian
+tr Georgià
+
+# charsets.c:75
+en Mac Roman (old Mac files)
+tr Mac Roman (fitxers Mac antics)
+
+# charsets.c:76
+en Mac Central European
+tr Mac centreeuropeu
+
+# charsets.c:77
+en DOS Western European
+tr DOS d'Europa occidental
+
+# charsets.c:78
+en Chinese Simplified (GBK)
+tr Xinès simplificat (GBK)
+
+# charsets.c:79
+en Chinese Simplified (GB18030)
+tr Xinès simplificat (GB18030)
+
+# charsets.c:80
+en Chinese Simplified (GB2312)
+tr Xinès simplificat (GB2312)
+
+# charsets.c:81
+en Chinese Simplified (Windows)
+tr Xinès simplificat (Windows)
+
+# charsets.c:82
+en Chinese Simplified (EUC-CN)
+tr Xinès simplificat (EUC-CN)
+
+# charsets.c:83
+en Chinese Simplified (HZ)
+tr Xinès simplificat (HZ)
+
+# charsets.c:84
+en Chinese (ISO-2022-CN)
+tr Xinès (ISO-2022-CN)
+
+# charsets.c:85
+en Chinese (ISO-2022-CN-EXT)
+tr Xinès (ISO-2022-CN-EXT)
+
+# charsets.c:86
+en Chinese Traditional (Big5)
+tr Xinès tradicional (Big5)
+
+# charsets.c:87
+en Chinese Traditional (Windows)
+tr Xinès tradicional (Windows)
+
+# charsets.c:88
+en Chinese Traditional, Hong Kong
+tr Xinès tradicional, Hong Kong
+
+# charsets.c:89
+en Chinese Traditional, Hong Kong 2004
+tr Xinès tradicional, Hong Kong 2004
+
+# charsets.c:90
+en Chinese Traditional, Hong Kong 2001
+tr Xinès tradicional, Hong Kong 2001
+
+# charsets.c:91
+en Chinese Traditional, Hong Kong 1999
+tr Xinès tradicional, Hong Kong 1999
+
+# charsets.c:92
+en Japanese (Windows)
+tr Japonès (Windows)
+
+# charsets.c:93
+en Japanese (Shift JIS)
+tr Japonès (Shift JIS)
+
+# charsets.c:94
+en Japanese (EUC-JP)
+tr Japonès (EUC-JP)
+
+# charsets.c:95
+en Korean (Windows)
+tr Coreà (Windows)
+
+# charsets.c:96
+en Korean (EUC-KR)
+tr Coreà (EUC-KR)
+
+# charsets.c:97
+en Korean (Johab)
+tr Coreà (Johab)
+
+# charsets.c:98
+en Korean (ISO-2022-KR)
+tr Coreà (ISO-2022-KR)
+
+# eq.c:12
+en Rock
+tr Rock
+
+# eq.c:12
+en Classical
+tr Clàssica
+
+# eq.c:12
+en Jazz
+tr Jazz
+
+# eq.c:12
+en Pop
+tr Pop
+
+# eq.c:12
+en Dance
+tr Dance
+
+# eq.c:13
+en Vocal
+tr Veu
+
+# eq.c:13
+en Metal
+tr Metal
+
+# language.c:15, language.c:421
+en English
+tr Anglès
+
+# language.c:16, language.c:424
+en French
+tr Francès
+
+# language.c:16, language.c:425
+en German
+tr Alemany
+
+# language.c:17, language.c:426
+en Spanish
+tr Espanyol
+
+# language.c:17, language.c:428
+en Russian
+tr Rus
+
+# language.c:17, language.c:429
+en Italian
+tr Italià
+
+# language.c:431
+en Albanian
+tr Albanès
+
+# language.c:432
+en Belarusian
+tr Belarús
+
+# language.c:433
+en Bulgarian
+tr Búlgar
+
+# language.c:434
+en Catalan
+tr Català
+
+# language.c:435
+en Croatian
+tr Croat
+
+# language.c:436
+en Czech
+tr Txec
+
+# language.c:437
+en Danish
+tr Danès
+
+# language.c:438
+en Dutch
+tr Neerlandès
+
+# language.c:439
+en Estonian
+tr Estonià
+
+# language.c:440
+en Finnish
+tr Finès
+
+# language.c:441
+en Galician
+tr Gallec
+
+# language.c:443
+en Hungarian
+tr Hongarès
+
+# language.c:444
+en Icelandic
+tr Islandès
+
+# language.c:445
+en Indonesian
+tr Indonesi
+
+# language.c:446
+en Latvian
+tr Letó
+
+# language.c:447
+en Lithuanian
+tr Lituà
+
+# language.c:448
+en Macedonian
+tr Macedoni
+
+# language.c:449
+en Norwegian
+tr Noruec
+
+# language.c:450
+en Polish
+tr Polonès
+
+# language.c:451
+en Portuguese
+tr Portuguès
+
+# language.c:452
+en Romanian
+tr Romanès
+
+# language.c:453
+en Serbian
+tr Serbi
+
+# language.c:454
+en Slovak
+tr Eslovac
+
+# language.c:455
+en Slovenian
+tr Eslovè
+
+# language.c:456
+en Swedish
+tr Suec
+
+# language.c:458
+en Ukrainian
+tr Ucraïnès
+
+# main.c:78
+en Player
+tr Reproductor
+
+# main.c:78
+en Maintenance
+tr Manteniment
+
+# main.c:79
+en Bug fixes
+tr Correccions
+
+# main.c:79
+en Equalizer
+tr Equalitzador
+
+# main.c:80
+en Features
+tr Funcions
+
+# main.c:80
+en Language
+tr Idioma
+
+# main.c:81
+en Log
+tr Registre
+
+# main.c:148
+en Unsupported firmware
+tr Microprogramari no compatible
+
+# main.c:148
+en Not read yet
+tr Encara no llegit
+
+# main.c:263
+en USB connection
+tr Connexió USB
+
+# main.c:267
+en Connect by USB with ADB enabled.
+tr Connecteu per USB amb l'ADB activat.
+
+# main.c:269
+en FW1.1.1  /  Factory code pages
+tr FW1.1.1  /  Pàgines de codis de fàbrica
+
+# main.c:269
+en FW1.1.1  /  Modified code pages
+tr FW1.1.1  /  Pàgines de codis modificades
+
+# main.c:274, main.c:318
+en Read player
+tr Llegeix el reproductor
+
+# main.c:275
+en Full backup (zip)
+tr Còpia completa (zip)
+
+# main.c:277
+en Full backup and player copies are in m3pfix-data\\backups.
+tr La còpia completa i les còpies del reproductor són a m3pfix-data\\backups.
+
+# main.c:278
+en Full backup required: press "Full backup (zip)". Until it exists, m3pfix changes nothing on the player and the other controls stay locked.
+tr Cal una còpia completa: premeu «Còpia completa (zip)». Fins que no existeixi, m3pfix no canvia res al reproductor i la resta de controls continuen bloquejats.
+
+# main.c:282
+en Copy FW1.1.1 update to SD card
+tr Copia l'actualització FW1.1.1 a la targeta SD
+
+# main.c:283
+en Drop FiiO's M3Pro.zip here, then copy the update and install it on the player.
+tr Deixeu anar aquí el fitxer M3Pro.zip de FiiO; després copieu l'actualització i instal·leu-la al reproductor.
+
+# main.c:291
+en Connect the player to this PC with a USB data cable and switch it on.
+tr Connecteu el reproductor a aquest ordinador amb un cable de dades USB i engegueu-lo.
+
+# main.c:292
+en On the player open Settings, then System settings.
+tr Al reproductor obriu «Configuració» (Settings) i després «Sistema» (System settings).
+
+# main.c:293
+en Scroll to the end of the list and open About M3 Pro (the last row).
+tr Desplaceu-vos fins al final de la llista i obriu «Quant a l'M3 Pro» (About M3 Pro) (l'última fila).
+
+# main.c:294
+en Tap the 3rd row - the SD card size, right under the firmware version (FW1.1.1) - 10 times quickly, less than half a second apart.
+tr Toqueu la 3a fila - «Capacitat de la microSD» (Capacity of micro SD), just sota la versió del microprogramari (FW1.1.1) - 10 vegades ràpidament, amb menys de mig segon entre tocs.
+
+# main.c:296
+en The player shows ADB MODE. m3pfix then finds and reads the player by itself.
+tr El reproductor mostra ADB MODE. Aleshores m3pfix troba i llegeix el reproductor tot sol.
+
+# main.c:298
+en Player found, reading...
+tr Reproductor trobat, llegint...
+
+# main.c:298
+en Connect the player
+tr Connecteu el reproductor
+
+# main.c:311
+en ADB switched on this way stays on until the player restarts. With Permanent ADB (Maintenance page) it is on after every start, and steps 2 to 4 are not needed.
+tr L'ADB activat d'aquesta manera es manté fins que el reproductor es reinicia. Amb «ADB permanent» (pàgina «Manteniment») s'activa a cada engegada i els passos 2 a 4 no calen.
+
+# main.c:314
+en The first time, m3pfix asks you to make a full backup of the player before anything else; it takes about a minute and a half.
+tr La primera vegada, m3pfix us demana abans de res una còpia completa del reproductor; triga aproximadament un minut i mig.
+
+# main.c:326
+en System settings
+tr Configuració del sistema
+
+# main.c:330, main.c:334
+en Keep USB debugging available after a restart.
+tr Manté la depuració USB disponible després d'un reinici.
+
+# main.c:332
+en %s Boot script MD5: %s%s.
+tr %s MD5 de l'script d'arrencada: %s%s.
+
+# main.c:333
+en On, with a different boot script: switch it off and on to replace it.
+tr Activat, amb un script d'arrencada diferent: desactiveu-lo i torneu-lo a activar per substituir-lo.
+
+# main.c:335
+en unknown
+tr desconegut
+
+# main.c:336
+en  (different)
+tr  (diferent)
+
+# main.c:336
+en  (current)
+tr  (actual)
+
+# main.c:337
+en Permanent ADB
+tr ADB permanent
+
+# main.c:344
+en File transfer (mass storage) keeps ADB on, so m3pfix reaches the player in that mode too. Takes effect with 'Write to player'.
+tr La transferència de fitxers (emmagatzematge massiu) manté l'ADB activat, de manera que m3pfix també arriba al reproductor en aquest mode. S'aplica amb «Escriu al reproductor».
+
+# main.c:355
+en Use this computer's local date and time.
+tr Fa servir la data i l'hora locals d'aquest ordinador.
+
+# main.c:362
+en Use this computer's local date and time. The M3 Pro's clock: %s.
+tr Fa servir la data i l'hora locals d'aquest ordinador. Rellotge de l'M3 Pro: %s.
+
+# main.c:364
+en Set clock from PC
+tr Ajusta el rellotge des del PC
+
+# main.c:368, main.c:2026
+en Restart player
+tr Reinicia el reproductor
+
+# main.c:386, main.c:1217
+en Saved as %s in %s
+tr Desat com a %s a %s
+
+# main.c:390, main.c:1245
+en Loaded %s from %s. Press 'Write to player' to use it.
+tr S'ha carregat %s de %s. Premeu «Escriu al reproductor» per aplicar-ho.
+
+# main.c:394, main.c:1248
+en %s failed: %s
+tr %s ha fallat: %s
+
+# main.c:394, main.c:1248
+en Saving
+tr Desament
+
+# main.c:394, main.c:1248
+en Loading
+tr Càrrega
+
+# main.c:405
+en Factory reset (everything)
+tr Restabliment de fàbrica (tot)
+
+# main.c:406
+en Reset fixes, features, scrolling text, touch limits, home order, EQ and code pages, then review the write. Permanent ADB is kept.
+tr Restableix les correccions, les funcions, el text desplaçable, els límits tàctils, l'ordre de la pantalla d'inici, l'EQ i les pàgines de codis, i després reviseu l'escriptura. L'ADB permanent es manté.
+
+# main.c:415
+en My settings
+tr La meva configuració
+
+# main.c:416
+en Code pages, switches, touch limits and home order in a small text file. After loading, 'Write to player' puts them on the player.
+tr Pàgines de codis, interruptors, límits tàctils i ordre de la pantalla d'inici en un petit fitxer de text. Després de carregar-lo, «Escriu al reproductor» els posa al reproductor.
+
+# main.c:419, main.c:1321
+en Save as...
+tr Desa com a...
+
+# main.c:420, main.c:1322
+en Load...
+tr Carrega...
+
+# main.c:444
+en Activity log
+tr Registre d'activitat
+
+# main.c:444
+en Latest activity
+tr Activitat recent
+
+# main.c:455
+en An older version is on the player; 'Write to player' updates it. 
+tr Hi ha una versió més antiga al reproductor; «Escriu al reproductor» l'actualitza. 
+
+# main.c:466
+en Feature switches
+tr Interruptors de funcions
+
+# main.c:466
+en Bug fix switches
+tr Interruptors de correccions
+
+# main.c:469, main.c:540
+en Switch all on
+tr Activa-ho tot
+
+# main.c:488
+en Letter bar and slider
+tr Barra de lletres i control lliscant
+
+# main.c:494
+en Letter bar
+tr Barra de lletres
+
+# main.c:495
+en The strip of letters at the right edge of the album, artist, genre and song lists and of the file browser while they scroll; a drag on it jumps to a letter. Off: no strip, the right edge scrolls the list like the rest of it, and the file names reach closer to the right edge.
+tr La franja de lletres a la vora dreta de les llistes d'àlbums, artistes, gèneres i cançons i de l'explorador de fitxers mentre es desplacen; arrossegar-hi salta a una lletra. Desactivat: sense franja, la vora dreta desplaça la llista com la resta, i els noms de fitxer arriben més a prop de la vora dreta.
+
+# main.c:502
+en Highlight the letters on screen
+tr Ressalta les lletres de la pantalla
+
+# main.c:503
+en On the letter bar, a green box from the letter of the first item on screen to the letter of the last.
+tr A la barra de lletres, un requadre verd des de la lletra del primer element de la pantalla fins a la de l'últim.
+
+# main.c:508
+en Position slider
+tr Control lliscant de posició
+
+# main.c:509
+en A thin green bar at the very right edge while a list scrolls: where it sits shows where the view is in the list, its length how much of the list is on the screen.
+tr Una barra verda fina a tocar de la vora dreta mentre una llista es desplaça: el seu lloc mostra on és la vista a la llista, i la seva llargada quina part de la llista hi ha a la pantalla.
+
+# main.c:521, main.c:659
+en The player's setting
+tr Configuració del reproductor
+
+# main.c:522
+en Always
+tr Sempre
+
+# main.c:523
+en %d.%d s
+tr %d,%d s
+
+# main.c:524, main.c:661
+en %d s
+tr %d s
+
+# main.c:526
+en Stays after scrolling
+tr Es queda després de desplaçar
+
+# main.c:529
+en How long the letter bar and the slider stay on the screen after the list stops. The player's setting: they go at the end of a swipe and at every new touch. Always: they are always there.
+tr Quant de temps es queden a la pantalla la barra de lletres i el control lliscant quan la llista s'atura. Ajust del reproductor: desapareixen al final d'un lliscament i a cada toc nou. Sempre: hi són sempre.
+
+# main.c:537
+en Scrolling text
+tr Text desplaçable
+
+# main.c:538
+en A line that does not fit shows its start for 3 s, then slides slowly to its end, waits a moment there and slides back. Choose where.
+tr Una línia que no hi cap mostra el seu inici durant 3 segons, després llisca lentament fins al final, s'hi espera un moment i torna enrere. Trieu on.
+
+# main.c:584, mods.c:1216
+en Lock screen
+tr Bloqueig
+
+# main.c:587
+en The playing song
+tr La cançó que sona
+
+# main.c:587
+en The song's title and artist on the lock screen while music plays.
+tr El títol i l'artista de la cançó a la pantalla de bloqueig mentre sona música.
+
+# main.c:591
+en Play/pause and skip buttons
+tr Botons de reproducció/pausa i salt
+
+# main.c:591
+en Under the song on the lock screen. Off: the panel shows only the song, and the swipe that unlocks works anywhere.
+tr Sota la cançó a la pantalla de bloqueig. Desactivat: el plafó només mostra la cançó, i el lliscament que desbloqueja funciona a qualsevol lloc.
+
+# main.c:596
+en The home screen editor can also place a Lock screen icon.
+tr L'editor de la pantalla d'inici també pot col·locar una icona «Bloqueig».
+
+# main.c:602
+en Date and time
+tr Data i hora
+
+# main.c:603
+en The status bar clock and the clock faces of the lock screen; the date shows on the lock screen.
+tr El rellotge de la barra d'estat i les esferes de rellotge de la pantalla de bloqueig; la data es mostra a la pantalla de bloqueig.
+
+# main.c:608
+en Own date and time format
+tr Format propi de data i hora
+
+# main.c:608
+en Off: the player's own formats.
+tr Desactivat: els formats propis del reproductor.
+
+# main.c:615
+en Match the player's language (%s)
+tr Segons l'idioma del reproductor (%s)
+
+# main.c:619
+en Each clock face's own
+tr El propi de cada esfera
+
+# main.c:620
+en Date
+tr Data
+
+# main.c:622
+en The player's 24-hour setting
+tr «Format de 24 hores» del reproductor
+
+# main.c:622
+en 24 h
+tr 24 h
+
+# main.c:622
+en 12 h
+tr 12 h
+
+# main.c:623
+en Clock
+tr Rellotge
+
+# main.c:626
+en Day of the week
+tr Dia de la setmana
+
+# main.c:626
+en The player's own weekday name after the date.
+tr El nom del dia propi del reproductor després de la data.
+
+# main.c:630
+en AM/PM
+tr a. m./p. m.
+
+# main.c:630
+en In 12 h mode; on the lock screen it moves to the date line when the time has seconds.
+tr En mode de 12 h; a la pantalla de bloqueig passa a la línia de la data quan l'hora té segons.
+
+# main.c:636
+en Seconds on the lock screen
+tr Segons a la pantalla de bloqueig
+
+# main.c:636
+en The lock screen's clock shows the seconds.
+tr El rellotge de la pantalla de bloqueig mostra els segons.
+
+# main.c:639
+en Seconds in the status bar
+tr Segons a la barra d'estat
+
+# main.c:640
+en Uses more battery: the status bar is redrawn every second while the screen is on (the player's own clock is redrawn every 5 seconds).
+tr Consumeix més bateria: la barra d'estat es redibuixa cada segon mentre la pantalla està encesa (el rellotge propi del reproductor, cada 5 segons).
+
+# main.c:650
+en Status bar: %s. Lock screen: %s, %s.
+tr Barra d'estat: %s. Pantalla de bloqueig: %s, %s.
+
+# main.c:651
+en each clock face's own date
+tr la data pròpia de cada esfera
+
+# main.c:660
+en Never
+tr Mai
+
+# main.c:662
+en %d min
+tr %d min
+
+# main.c:663
+en %d h
+tr %d h
+
+# main.c:669
+en Screen off
+tr Apagada de la pantalla
+
+# main.c:670
+en How long the screen stays on without a touch or a key. "The player's setting" is the Backlight time of the player's own settings (30 s to 2 min); the player checks every 5 seconds. On the charger: while a charger or a computer powers the player.
+tr Quant de temps queda encesa la pantalla sense cap toc ni tecla. «Configuració del reproductor» és el temps de retroil·luminació de la configuració del reproductor (de 30 s a 2 min); el reproductor ho comprova cada 5 segons. Amb carregador: mentre un carregador o un ordinador alimenta el reproductor.
+
+# main.c:673
+en On battery
+tr Amb bateria
+
+# main.c:673
+en On the charger
+tr Amb carregador
+
+# main.c:684
+en Never on battery: the screen stays on until the power key turns it off, which drains the battery.
+tr Mai amb bateria: la pantalla queda encesa fins que la tecla d'engegada l'apaga, i això buida la bateria.
+
+# main.c:691
+en Not recommended features
+tr Funcions no recomanades
+
+# main.c:692
+en These change how the player works in ways most owners do not want. They are not recommended for general use: switch one on only if you know you need it.
+tr Aquestes funcions canvien el funcionament del reproductor d'una manera que la majoria de propietaris no volen. No es recomanen per a l'ús general: activeu-ne una només si sabeu que la necessiteu.
+
+# main.c:700
+en Touch limits
+tr Límits tàctils
+
+# main.c:703
+en %s Factory %d%s%s.
+tr %s De fàbrica: %d%s%s.
+
+# main.c:725
+en Factory values
+tr Valors de fàbrica
+
+# main.c:730
+en Player font
+tr Tipus de lletra del reproductor
+
+# main.c:731
+en Read the player to see its font.
+tr Llegiu el reproductor per veure'n el tipus de lletra.
+
+# main.c:732
+en Factory font (Microsoft YaHei, all languages).
+tr Tipus de lletra de fàbrica (Microsoft YaHei, tots els idiomes).
+
+# main.c:733
+en Custom font on trial, confirmed after a minute of use.
+tr Tipus de lletra personalitzat a prova; es confirma després d'un minut d'ús.
+
+# main.c:733
+en Custom font installed.
+tr Tipus de lletra personalitzat instal·lat.
+
+# main.c:735
+en Drop a .ttf or .otf file onto the window to use it for all text on the player.
+tr Deixeu anar un fitxer .ttf o .otf a la finestra per fer-lo servir en tot el text del reproductor.
+
+# main.c:736
+en Factory reset
+tr Restabliment de fàbrica
+
+# main.c:744
+en Home screen
+tr Pantalla d'inici
+
+# main.c:745
+en Drag icons to swap places. Empty slots stay where you leave them. Settings always stays on the home screen.
+tr Arrossegueu les icones per intercanviar-les de lloc. Les posicions buides es queden on les deixeu. «Configuració» sempre es queda a la pantalla d'inici.
+
+# main.c:757
+en Empty
+tr Buit
+
+# main.c:761
+en Hide
+tr Amaga
+
+# main.c:769
+en Hidden icons. Drag onto a slot, or click to fill the first empty slot.
+tr Icones amagades. Arrossegueu-les a una posició o feu-hi clic per omplir la primera posició buida.
+
+# main.c:769
+en No hidden icons.
+tr No hi ha icones amagades.
+
+# main.c:799, main.c:925
+en Factory order
+tr Ordre de fàbrica
+
+# main.c:836
+en Unknown encoding
+tr Codificació desconeguda
+
+# main.c:896
+en Code page editor
+tr Editor de pàgines de codis
+
+# main.c:897
+en Drag an encoding from the left onto a row to replace it, or select a row and click an arrow. Drag a row on the right to reorder.
+tr Arrossegueu una codificació de l'esquerra a una fila per substituir-la, o seleccioneu una fila i feu clic en una fletxa. Arrossegueu una fila de la dreta per canviar l'ordre.
+
+# main.c:902
+en Fallback order  /  Row %02d
+tr Ordre de prova  /  Fila %02d
+
+# main.c:903
+en Available encodings
+tr Codificacions disponibles
+
+# main.c:917, main.c:1104, main.c:1316
+en Move up
+tr Amunt
+
+# main.c:919, main.c:1106, main.c:1318
+en Move down
+tr Avall
+
+# main.c:922
+en Undo my changes
+tr Desfés els meus canvis
+
+# main.c:927
+en Old ID3v1 and ANSI ID3v2 tags need a code page to display their letters. Unicode tags always show correctly.
+tr Les etiquetes ID3v1 antigues i les ID3v2 en ANSI necessiten una pàgina de codis per mostrar les lletres. Les etiquetes Unicode sempre es mostren bé.
+
+# main.c:928
+en The player uses the first encoding that reads the whole title. The factory list starts with Chinese and contains only Asian encodings.
+tr El reproductor fa servir la primera codificació que llegeix tot el títol. La llista de fàbrica comença pel xinès i només conté codificacions asiàtiques.
+
+# main.c:929
+en Put the encodings of your language first, then write to the player. European encodings accept almost any text, so old Chinese, Japanese or Korean tags may then display incorrectly. 'Factory order' restores the original order.
+tr Poseu primer les codificacions del vostre idioma i després escriviu al reproductor. Les codificacions europees accepten gairebé qualsevol text, de manera que les etiquetes antigues en xinès, japonès o coreà es poden mostrar malament. «Ordre de fàbrica» restaura l'ordre original.
+
+# main.c:1003
+en Player language
+tr Idioma del reproductor
+
+# main.c:1011
+en The player's Language menu always has 11 languages. Drag a language from the left onto a row to put it there, or select a row and click an arrow; the language it replaces leaves the list. Drag a row, or use the buttons, to change the order. English, Chinese, Japanese and Korean stay in their rows, because the player treats those rows differently. Click a circle to choose the language the player starts in. The player program does not change.
+tr El menú «Idioma» (Language) del reproductor sempre té 11 idiomes. Arrossegueu un idioma de l'esquerra a una fila per posar-lo allà, o seleccioneu una fila i feu clic en una fletxa; l'idioma substituït surt de la llista. Arrossegueu una fila, o feu servir els botons, per canviar l'ordre. L'anglès, el xinès, el japonès i el coreà es queden a les seves files, perquè el reproductor tracta aquestes files de manera diferent. Feu clic en un cercle per triar l'idioma amb què s'engega el reproductor. El programa del reproductor no canvia.
+
+# main.c:1021
+en Language list  /  Row %02d
+tr Llista d'idiomes  /  Fila %02d
+
+# main.c:1022
+en Available languages
+tr Idiomes disponibles
+
+# main.c:1071, main.c:1075
+en fixed
+tr fix
+
+# main.c:1112
+en Set on the player
+tr Aplica al reproductor
+
+# main.c:1114
+en Factory list
+tr Llista de fàbrica
+
+# main.c:1258
+en EQ presets
+tr Preajustos d'EQ
+
+# main.c:1261
+en The player's EQ menu: seven presets and Custom 1-3. Select one to edit it on the right. Drag a preset, or use the buttons, to change their order; Custom 1-3 stay at the end. 'Write to player' puts the changes on the player.
+tr El menú d'EQ del reproductor: set preajustos i Personalitzat 1-3. Seleccioneu-ne un per editar-lo a la dreta. Arrossegueu un preajust, o feu servir els botons, per canviar-ne l'ordre; Personalitzat 1-3 es queden al final. «Escriu al reproductor» hi posa els canvis.
+
+# main.c:1265
+en The preset names could not be read from the player: names and order cannot be changed now.
+tr No s'han pogut llegir els noms dels preajustos del reproductor: ara no es poden canviar ni els noms ni l'ordre.
+
+# main.c:1275, main.c:1385
+en Custom %d
+tr Personalitzat %d
+
+# main.c:1324
+en Factory EQ
+tr EQ de fàbrica
+
+# main.c:1393
+en Name (empty: the factory name, in every language of the player):
+tr Nom (buit: el nom de fàbrica, en tots els idiomes del reproductor):
+
+# main.c:1480
+en A preset gets no headroom: a band above 0 dB can clip loud music. Prefer cuts.
+tr Un preajust no té marge: una banda per sobre de 0 dB pot saturar la música forta. Millor retallar.
+
+# main.c:1482
+en Custom curves use the player's fixed bands; the player's own EQ editor changes them too.
+tr Les corbes personalitzades fan servir les bandes fixes del reproductor; l'editor d'EQ del mateix reproductor també les canvia.
+
+# main.c:1651
+en %s  /  %s
+tr %s  /  %s
+
+# main.c:1651
+en Replace row
+tr Substitueix la fila
+
+# main.c:1651
+en Move row
+tr Mou la fila
+
+# main.c:1677
+en Player found
+tr Reproductor trobat
+
+# main.c:1678, main.c:1682
+en Reading over USB
+tr Llegint per USB
+
+# main.c:1678
+en USB detected
+tr USB detectat
+
+# main.c:1681
+en Working
+tr Treballant
+
+# main.c:1682
+en Job in progress
+tr Tasca en curs
+
+# main.c:1685
+en M3 Pro connected
+tr M3 Pro connectat
+
+# main.c:1689
+en Not connected
+tr No connectat
+
+# main.c:1690
+en Waiting for USB
+tr Esperant l'USB
+
+# main.c:1736, main.c:1740, main.c:1747
+en Pages
+tr Pàgines
+
+# main.c:1741
+en Language & code pages
+tr Idioma i pàgines de codis
+
+# main.c:1747
+en Close
+tr Tanca
+
+# main.c:1763
+en Row %d is empty. Every row needs an encoding name.
+tr La fila %d és buida. Cada fila necessita un nom de codificació.
+
+# main.c:1764
+en Row %d: "%s" is not an encoding the player knows.
+tr Fila %d: «%s» no és una codificació que el reproductor conegui.
+
+# main.c:1768
+en Changes not yet written
+tr Canvis encara no escrits
+
+# main.c:1768
+en Full backup required
+tr Cal una còpia completa
+
+# main.c:1769
+en Language changes not yet set: 'Set on the player' on the Language page
+tr Canvis d'idioma encara no aplicats: «Aplica al reproductor» a la pàgina «Idioma»
+
+# main.c:1770
+en No pending changes
+tr No hi ha canvis pendents
+
+# main.c:1770
+en Read the player to compare settings
+tr Llegiu el reproductor per comparar la configuració
+
+# main.c:1777, main.c:1793
+en Undo all changes
+tr Desfés tots els canvis
+
+# main.c:1777, main.c:1796, main.c:2014
+en Write to player
+tr Escriu al reproductor
+
+# main.c:1830
+en Language of m3pfix
+tr Idioma de m3pfix
+
+# main.c:1830
+en The player's own menu language is set on the Language page.
+tr L'idioma dels menús del reproductor es defineix a la pàgina «Idioma».
+
+# main.c:1923
+en Before anything else, m3pfix makes a full backup of your player.
+tr Abans de res, m3pfix fa una còpia completa del vostre reproductor.
+
+# main.c:1924
+en It copies the whole memory of the player (every NAND partition and /data) into a zip file on this PC, in m3pfix-data\\backups. It only reads: nothing on the player changes. It takes about a minute and a half; keep the player connected until it is done.
+tr Copia tota la memòria del reproductor (cada partició NAND i /data) en un fitxer zip d'aquest ordinador, a m3pfix-data\\backups. Només llegeix: al reproductor no canvia res. Triga aproximadament un minut i mig; mantingueu el reproductor connectat fins que acabi.
+
+# main.c:1927
+en Until this backup exists, m3pfix changes nothing on the player. With it, the player can always be brought back to the state it is in now.
+tr Fins que no existeixi aquesta còpia, m3pfix no canvia res al reproductor. Amb ella, el reproductor sempre es pot tornar a l'estat actual.
+
+# main.c:1939
+en Your M3 Pro is connected
+tr L'M3 Pro està connectat
+
+# main.c:1946
+en Start the full backup
+tr Inicia la còpia completa
+
+# main.c:1947
+en Not now
+tr Ara no
+
+# main.c:1952
+en Full backup in progress
+tr Còpia completa en curs
+
+# main.c:1953
+en Full backup complete
+tr Còpia completa acabada
+
+# main.c:1953
+en Full backup failed
+tr Ha fallat la còpia completa
+
+# main.c:1956
+en m3pfix is copying the whole memory of the player (every NAND partition and /data) into a zip file on this PC. It only reads: nothing on the player changes.
+tr m3pfix està copiant tota la memòria del reproductor (cada partició NAND i /data) en un fitxer zip d'aquest ordinador. Només llegeix: al reproductor no canvia res.
+
+# main.c:1958
+en Do not unplug the player and do not close m3pfix until it is done. It takes about a minute and a half.
+tr No desconnecteu el reproductor ni tanqueu m3pfix fins que acabi. Triga aproximadament un minut i mig.
+
+# main.c:1962
+en The whole player is saved in m3pfix-data\\backups\\%s on this PC. The other controls are unlocked now.
+tr Tot el reproductor s'ha desat a m3pfix-data\\backups\\%s en aquest ordinador. Ara la resta de controls estan desbloquejats.
+
+# main.c:1964
+en Keep this file: with it the player can be brought back to this state.
+tr Conserveu aquest fitxer: amb ell el reproductor es pot tornar a aquest estat.
+
+# main.c:1967
+en The backup did not finish and its file was deleted. The player was not changed. Check the cable and ADB, then press "Full backup (zip)" on the Player page.
+tr La còpia no s'ha acabat i se n'ha suprimit el fitxer. El reproductor no ha canviat. Comproveu el cable i l'ADB i després premeu «Còpia completa (zip)» a la pàgina «Reproductor».
+
+# main.c:1996
+en %d %%  -  partition %d of %d (%s)  -  %llu of %llu MB  -  %d:%02d
+tr %d %%  -  partició %d de %d (%s)  -  %llu de %llu MB  -  %d:%02d
+
+# main.c:1999
+en %d %%  -  %s  -  %d:%02d
+tr %d %%  -  %s  -  %d:%02d
+
+# main.c:2003
+en OK
+tr D'acord
+
+# main.c:2014, main.c:2047
+en Write and restart
+tr Escriu i reinicia
+
+# main.c:2015
+en The player will stop. The code pages, fixes, touch limits and home order are written and checked. If the check fails, the old bytes are put back automatically.\n\nDo not unplug the cable until the log says it is done.\n\nThe player saves settings only when switched off normally. Changes since the last power-off will be lost. If you changed any settings, switch the player off and on first.
+tr El reproductor s'aturarà. S'escriuen i es comproven les pàgines de codis, les correccions, els límits tàctils i l'ordre de la pantalla d'inici. Si la comprovació falla, es restauren automàticament els bytes antics.\n\nNo desconnecteu el cable fins que el registre indiqui que ha acabat.\n\nEl reproductor només desa la configuració quan s'apaga normalment. Els canvis des de l'última apagada es perdran. Si heu canviat alguna opció, apagueu i engegueu el reproductor primer.
+
+# main.c:2020
+en Turn permanent ADB off
+tr Desactiva l'ADB permanent
+
+# main.c:2020
+en Turn permanent ADB on
+tr Activa l'ADB permanent
+
+# main.c:2021
+en Turn off
+tr Desactiva
+
+# main.c:2021
+en Turn on
+tr Activa
+
+# main.c:2022
+en The boot script is removed. After the next restart, ADB needs the 10-tap trick again.
+tr S'elimina l'script d'arrencada. Després del proper reinici, l'ADB tornarà a necessitar el truc dels 10 tocs.
+
+# main.c:2023
+en A small boot script switches USB ADB on at every start, as the 10-tap trick does. Factory scripts are unchanged. Turning it off removes the script.
+tr Un petit script d'arrencada activa l'ADB per USB a cada engegada, com fa el truc dels 10 tocs. Els scripts de fàbrica no canvien. En desactivar-lo s'elimina l'script.
+
+# main.c:2026
+en Restart
+tr Reinicia
+
+# main.c:2027
+en The player reboots. Without permanent ADB, enable ADB again afterwards to make further changes.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr El reproductor es reinicia. Sense l'ADB permanent, torneu a activar l'ADB després per fer més canvis.\n\nEs perden els canvis de configuració fets des de l'última apagada normal. El reproductor només els desa en apagar-se.
+
+# main.c:2031
+en Factory font reset
+tr Restabliment del tipus de lletra
+
+# main.c:2031
+en Restore
+tr Restaura
+
+# main.c:2032
+en The configuration is pointed at the factory font again, any custom font is deleted and the player reboots.\n\nSettings changed since the last normal power-off are lost.
+tr La configuració torna a apuntar al tipus de lletra de fàbrica, s'elimina qualsevol tipus de lletra personalitzat i el reproductor es reinicia.\n\nEs perden els canvis de configuració fets des de l'última apagada normal.
+
+# main.c:2036
+en Use this font on the player
+tr Fes servir aquest tipus de lletra al reproductor
+
+# main.c:2036
+en Install
+tr Instal·la
+
+# main.c:2037
+en %s, %.1f MB\nAccented Latin %d/%d, Cyrillic %d/%d, Greek %d/%d, Chinese/Japanese/Korean %d/%d.\n\nMissing letters appear empty in song titles and menus. The font goes to the data partition and the player reboots. If the player does not start with the font, the boot script restores the factory font.\n\nSettings changed since the last normal power-off are lost.
+tr %s, %.1f MB\nLlatí accentuat %d/%d, ciríl·lic %d/%d, grec %d/%d, xinès/japonès/coreà %d/%d.\n\nLes lletres que falten apareixen buides als títols de les cançons i als menús. El tipus de lletra va a la partició de dades i el reproductor es reinicia. Si el reproductor no s'engega amb el tipus de lletra, l'script d'arrencada restaura el de fàbrica.\n\nEs perden els canvis de configuració fets des de l'última apagada normal.
+
+# main.c:2047
+en Write the language list
+tr Escriu la llista d'idiomes
+
+# main.c:2048
+en The player stops, the language texts are put into their places in its list, and it restarts. The first time, the factory language folders are copied on the player (about 1 MB), so that the factory list can always be put back.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr El reproductor s'atura, els textos dels idiomes es col·loquen al seu lloc de la llista i es reinicia. La primera vegada, les carpetes d'idiomes de fàbrica es copien al reproductor (aproximadament 1 MB), perquè sempre es pugui restaurar la llista de fàbrica.\n\nEs perden els canvis de configuració fets des de l'última apagada normal. El reproductor només els desa en apagar-se.
+
+# main.c:2056
+en It starts in %s.
+tr S'engega en %s.
+
+# main.c:2059
+en Change the player's language
+tr Canvia l'idioma del reproductor
+
+# main.c:2059
+en Change and restart
+tr Canvia i reinicia
+
+# main.c:2060
+en The player stops, its menu language is set to %s, and it restarts in it.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr El reproductor s'atura, l'idioma dels menús passa a ser %s i es reinicia en aquest idioma.\n\nEs perden els canvis de configuració fets des de l'última apagada normal. El reproductor només els desa en apagar-se.
+
+# main.c:2100
+en Write only
+tr Només escriu
+
+# main.c:2101
+en Cancel
+tr Cancel·la
+
+# mods.c:951
+en Keep ADB in file transfer mode
+tr Manté l'ADB en mode de transferència de fitxers
+
+# mods.c:952
+en File transfer (mass storage) keeps ADB on. The player then shows up with the ADB USB id 18d1:d002 in this mode too.
+tr La transferència de fitxers (emmagatzematge massiu) manté l'ADB activat. Aleshores el reproductor també apareix amb l'identificador USB d'ADB 18d1:d002 en aquest mode.
+
+# mods.c:955
+en Keep the lock-screen picture
+tr Conserva la imatge de la pantalla de bloqueig
+
+# mods.c:956
+en A custom lock-screen picture is no longer reset to the theme default when the SD card is unmounted (around sleep).
+tr Una imatge personalitzada de la pantalla de bloqueig ja no torna a la predeterminada del tema quan es desmunta la targeta SD (al voltant del repòs).
+
+# mods.c:959
+en Recognise UTF-8 tags
+tr Reconeix les etiquetes UTF-8
+
+# mods.c:960
+en Tags already in UTF-8 (M4A, FLAC, ID3v2.4) are shown as they are, not converted again as old code page tags (which garbled accented letters).
+tr Les etiquetes que ja són UTF-8 (M4A, FLAC, ID3v2.4) es mostren tal com són, sense tornar-les a convertir com a etiquetes antigues de pàgina de codis (cosa que desfigurava les lletres accentuades).
+
+# mods.c:963
+en Room below the last list item
+tr Espai sota l'últim element de la llista
+
+# mods.c:964
+en Lists scroll one empty row further, so the last item is no longer at the bottom edge of the screen. Picker wheels are unchanged.
+tr Les llistes es desplacen una fila buida més, de manera que l'últim element ja no queda a la vora inferior de la pantalla. Les rodes de selecció no canvien.
+
+# mods.c:967
+en Letter bar follows the finger
+tr La barra de lletres segueix el dit
+
+# mods.c:968
+en Dragging on the letter bar at the right edge of the lists jumps to the letter under the finger, not one letter per 10 px of movement.
+tr Arrossegar sobre la barra de lletres de la vora dreta de les llistes salta a la lletra que hi ha sota el dit, no una lletra per cada 10 px de moviment.
+
+# mods.c:971
+en Letter bar: highlight and slider
+tr Barra de lletres: ressaltat i control lliscant
+
+# mods.c:972
+en The letters of the items on screen are highlighted on the letter bar, and a green slider at the edge shows the position and size of the view in the list.
+tr Les lletres dels elements de la pantalla es ressalten a la barra de lletres, i un control lliscant verd a la vora mostra la posició i la mida de la vista dins la llista.
+
+# mods.c:975
+en Letters for folders
+tr Lletres per a les carpetes
+
+# mods.c:976
+en In the file browser, folders use their first letter for the letter bar and its big letter, instead of always '#'.
+tr A «Fitxers», les carpetes fan servir la seva primera lletra per a la barra de lletres i la seva lletra gran, en lloc de sempre '#'.
+
+# mods.c:979
+en SD card: wait and retry longer
+tr Targeta SD: espera i reintent més llargs
+
+# mods.c:980
+en After a card insert the player waits 1 s instead of 0.2 s, and after waking it retries the mount for about 3 s instead of 0.25 s.
+tr Després d'inserir una targeta, el reproductor espera 1 s en lloc de 0,2 s, i després de despertar-se reintenta el muntatge durant uns 3 s en lloc de 0,25 s.
+
+# mods.c:983
+en Resume: read the saved song once
+tr Represa: llegeix la cançó desada un sol cop
+
+# mods.c:984
+en The resume point is deleted right after it is read at power-on, so a song that hangs on resume cannot hang every start. A normal power-off saves a new one.
+tr El punt de represa s'esborra just després de llegir-lo a l'engegada, de manera que una cançó que es penja en reprendre-la no pot penjar cada engegada. Una apagada normal en desa un de nou.
+
+# mods.c:987
+en Seek: stop waiting after 10 s
+tr Cerca: deixa d'esperar al cap de 10 s
+
+# mods.c:988
+en A seek (resume position or seek bar) waited forever for the decoder; now it gives up after 10 s, so a file whose seek never ends cannot freeze playback.
+tr Una cerca (posició de represa o barra de cerca) esperava el descodificador indefinidament; ara desisteix al cap de 10 s, de manera que un fitxer la cerca del qual no acaba mai no pot congelar la reproducció.
+
+# mods.c:991
+en Stop after 5 unplayable files
+tr Atura després de 5 fitxers no reproduïbles
+
+# mods.c:992
+en Five unplayable files in a row stop playback also while the play screen is open; before, it kept skipping through the whole list.
+tr Cinc fitxers no reproduïbles seguits aturen la reproducció també amb la pantalla de reproducció oberta; abans, anava saltant per tota la llista.
+
+# mods.c:995
+en USB during a scan: no endless wait
+tr USB durant una exploració: sense espera infinita
+
+# mods.c:996
+en Plugging in USB while the library is scanned can no longer freeze the player: the wait for the scanner checks every second whether the scan has ended.
+tr Connectar l'USB mentre s'explora la biblioteca ja no pot congelar el reproductor: l'espera de l'explorador comprova cada segon si l'exploració ha acabat.
+
+# mods.c:999
+en Touch turns the screen on
+tr Un toc encén la pantalla
+
+# mods.c:1000
+en Screen off while playing: a touch turns it on like the power key (not from deep sleep); the rest of that swipe is ignored, so it cannot change the volume or the song.
+tr Pantalla apagada durant la reproducció: un toc l'encén com el botó d'engegada (no des del son profund); la resta d'aquell lliscament s'ignora, de manera que no pot canviar el volum ni la cançó.
+
+# mods.c:1003
+en Tap to cancel a library update
+tr Toc per cancel·lar l'actualització de la biblioteca
+
+# mods.c:1004
+en While the media library is updated, a tap on the 'Updating' box stops the update; the songs found so far are kept, and 'Update now' scans again.
+tr Mentre s'actualitza la biblioteca, un toc al quadre «Actualitzant la biblioteca…» atura l'actualització; les cançons trobades fins aleshores es conserven, i «Actualitza ara» torna a explorar.
+
+# mods.c:1007
+en Custom EQ: no fixed 12 dB cut
+tr EQ personalitzat: sense retall fix de 12 dB
+
+# mods.c:1008
+en A Custom EQ lowered the sound by 12 dB even with flat bands; now it lowers it only by the largest boost, so a curve without boosts keeps the full level and boosts still cannot clip.
+tr Un EQ «Personalitzat» abaixava el so 12 dB fins i tot amb les bandes planes; ara només l'abaixa tant com el realçament més gran, de manera que una corba sense realçaments manté el nivell complet i els realçaments continuen sense poder saturar.
+
+# mods.c:1010
+en Gapless: no pause between tracks
+tr Sense pausa: cap pausa entre pistes
+
+# mods.c:1011
+en With Gapless on (Play settings), the next track starts right after the last sample of the current one when both have the same format (another sample rate starts the normal way, with the DAC set up for it), and no track loses its last moment. Also from the last entry of a cue sheet to the next file, and MP3 (LAME/Xing header) and AAC M4A files (iTunSMPB or edit list) lose the encoder's silence at their start and end. A sample-rate change and DSD still pause briefly.
+tr Amb «Sense pausa» activat («Reproducció»), la pista següent comença just després de l'última mostra de l'actual quan totes dues tenen el mateix format (una altra freqüència de mostreig comença de la manera normal, amb el DAC configurat per a ella), i cap pista no perd el seu últim instant. També des de l'última entrada d'un cue sheet fins al fitxer següent, i els fitxers MP3 (capçalera LAME/Xing) i AAC M4A (iTunSMPB o edit list) perden el silenci del codificador al principi i al final. Un canvi de freqüència de mostreig i el DSD encara fan una pausa breu.
+
+# mods.c:1013
+en Cue sheets: every EAC layout
+tr Cue sheets: tots els formats d'EAC
+
+# mods.c:1014
+en Cue sheets with one file per track (EAC 'Multiple WAV Files With Gaps (Noncompliant)', 'With Corrected Gaps', 'With Left Out Gaps') play as their tracks, like 'Single WAV File' sheets. A file named with another extension (.wav for .flac) is found too. Files a sheet covers are not played twice; a sheet with a missing file is ignored and its files play as plain files.
+tr Els cue sheets amb un fitxer per pista (EAC 'Multiple WAV Files With Gaps (Noncompliant)', 'With Corrected Gaps', 'With Left Out Gaps') es reprodueixen com a pistes, igual que els de 'Single WAV File'. També es troba un fitxer anomenat amb una altra extensió (.wav per .flac). Els fitxers que cobreix un cue sheet no es reprodueixen dues vegades; un cue sheet amb un fitxer que falta s'ignora i els seus fitxers es reprodueixen com a fitxers normals.
+
+# mods.c:1016
+en Cue sheets as folders
+tr Cue sheets com a carpetes
+
+# mods.c:1017
+en In the file browser a cue sheet is one folder row beside the audio files, instead of its tracks at the end of the list. Tapping it lists its tracks, and a track plays on through the sheet only; tapping an audio file plays the folder's files as they are, so nothing plays twice. Marked sheet rows add their tracks to favourites and play lists.
+tr A «Fitxers», un cue sheet és una fila de carpeta al costat dels fitxers d'àudio, en lloc de tenir les pistes al final de la llista. En tocar-lo es mostren les pistes, i una pista continua reproduint només dins del cue sheet; en tocar un fitxer d'àudio es reprodueixen els fitxers de la carpeta tal com són, de manera que res no sona dues vegades. Les files de cue sheet marcades afegeixen les seves pistes als preferits i a les llistes de reproducció.
+
+# mods.c:1019
+en Save every setting without a power-off
+tr Desa cada opció sense apagar
+
+# mods.c:1020
+en Changed settings (play and system settings, volume, play mode, Bluetooth) are saved 5 to 10 seconds after the last change, so a restart or a flat battery does not lose them; before, many were saved only when leaving the menu or at a normal power-off. Auto update (media library) is saved at the tap.
+tr Les opcions canviades (configuració de reproducció i del sistema, volum, mode de reproducció, Bluetooth) es desen de 5 a 10 segons després de l'últim canvi, de manera que un reinici o una bateria esgotada no les fa perdre; abans, moltes només es desaven en sortir del menú o en una apagada normal. «Actualització automàtica» (biblioteca) es desa en tocar-la.
+
+# mods.c:1022
+en Track numbers in cue sheets
+tr Números de pista als cue sheets
+
+# mods.c:1023
+en The file browser shows each cue sheet track with its track number before the title ("01 Title"). Only the list row changes, not the title on the Now Playing screen.
+tr «Fitxers» mostra cada pista d'un cue sheet amb el seu número de pista davant del títol («01 Títol»). Només canvia la fila de la llista, no el títol de la pantalla «Ara sona».
+
+# mods.c:1025
+en No delete on the player
+tr Sense suprimir al reproductor
+
+# mods.c:1026
+en The player cannot delete files: the Delete buttons of the file browser, M3U lists and the Now Playing screen are gone. Removing songs from favourites, play lists and the library, and formatting the card in Settings, still work.
+tr El reproductor no pot suprimir fitxers: desapareixen els botons «Suprimeix» de «Fitxers», de les llistes M3U i de la pantalla «Ara sona». Treure cançons dels preferits, de les llistes de reproducció i de la biblioteca, i formatar la targeta a «Configuració», continuen funcionant.
+
+# mods.c:1028
+en Taps at the bottom edge
+tr Tocs a la vora inferior
+
+# mods.c:1029
+en A touch in the bottom 17 pixels of the screen started the 'swipe up to Home' and never reached a button, so the buttons of the bulk management bar took many taps. Now every tap there reaches its button, and a swipe up from the bottom edge still goes Home.
+tr Un toc als 17 píxels inferiors de la pantalla iniciava el gest «llisca amunt per anar a l'inici» i no arribava mai a cap botó, de manera que els botons de la barra de gestió en bloc necessitaven molts tocs. Ara cada toc allà arriba al seu botó, i lliscar amunt des de la vora inferior encara porta a l'inici.
+
+# mods.c:1031
+en No swipe up to Home
+tr Sense lliscar amunt per anar a l'inici
+
+# mods.c:1032
+en Swiping up from the bottom edge of the screen no longer goes to the Home screen (the Now Playing screen keeps its own swipes). Without B12 this also lets every tap at the bottom edge reach its button.
+tr Lliscar amunt des de la vora inferior de la pantalla ja no porta a la pantalla d'inici (la pantalla «Ara sona» conserva els seus gestos). Sense B12, això també fa que cada toc a la vora inferior arribi al seu botó.
+
+# mods.c:1034
+en Player log: written at once, kept
+tr Registre del reproductor: escrit de seguida, conservat
+
+# mods.c:1035
+en The player's log (/data/userfs/app.log) reaches the file within 5 seconds instead of in 4 KB chunks, and when it passes 1 MB it is renamed to app.log.1 instead of deleted, so the last megabyte before it is kept.
+tr El registre del reproductor (/data/userfs/app.log) arriba al fitxer en menys de 5 segons en lloc de fer-ho en blocs de 4 KB, i quan supera 1 MB es reanomena a app.log.1 en lloc d'esborrar-se, de manera que es conserva l'últim megabyte anterior.
+
+# mods.c:1037
+en Say when a cover is too large
+tr Avisa quan una caràtula és massa gran
+
+# mods.c:1038
+en The player skips a cover embedded in an M4A file when it is larger than 1.5 MB, and showed the default cover (or nothing better, when the folder's picture is too large to load) as if the song had none. Now it shows a picture that says 'Embedded cover too large'.
+tr El reproductor omet una caràtula incrustada en un fitxer M4A quan és més gran d'1,5 MB, i mostrava la caràtula predeterminada (o res millor, quan la imatge de la carpeta és massa gran per carregar-la) com si la cançó no en tingués. Ara mostra una imatge que diu 'Embedded cover too large'.
+
+# mods.c:1040
+en Keep the clock at a restart
+tr Conserva el rellotge en reiniciar
+
+# mods.c:1041
+en During every restart or power-off FiiO's start script launches the player again; when it no longer finds its settings it set the clock to 2020-01-01, so the time was sometimes lost. Now the clock is kept.
+tr En cada reinici o apagada, l'script d'inici de FiiO torna a llançar el reproductor; quan ja no trobava la seva configuració, posava el rellotge a 2020-01-01, de manera que de vegades es perdia l'hora. Ara el rellotge es conserva.
+
+# mods.c:1043
+en Bitrate in Track Info
+tr Taxa de bits a «Info de la pista»
+
+# mods.c:1044
+en Track Info shows the average bitrate next to the file size ("26.3MB  1411kbps"): file size by duration, so embedded pictures count too. A cue sheet track keeps only the size.
+tr «Info de la pista» mostra la taxa de bits mitjana al costat de la mida del fitxer («26.3MB  1411kbps»): la mida del fitxer dividida per la durada, de manera que també compten les imatges incrustades. Una pista d'un cue sheet només mostra la mida.
+
+# mods.c:1046
+en Cover pictures: cover, folder, front first
+tr Caràtules: cover, folder, front primer
+
+# mods.c:1047
+en When a song has no embedded cover, the player looked for folder and cover pictures by a name that never matched, and showed whichever picture of the folder came first. Now a picture named folder, cover or front (any case, JPG, PNG or BMP) is preferred, after one named like the song.
+tr Quan una cançó no té caràtula incrustada, el reproductor buscava les imatges folder i cover amb un nom que no coincidia mai, i mostrava la primera imatge de la carpeta que trobava. Ara es prefereix una imatge anomenada folder, cover o front (majúscules o minúscules, JPG, PNG o BMP), després d'una anomenada com la cançó.
+
+# mods.c:1049
+en ReplayGain
+tr ReplayGain
+
+# mods.c:1050
+en Plays every song at the level its ReplayGain tags ask for. The player reads such tags but never used them and has no setting for it; this adds a "ReplayGain" row at the end of Play settings: OFF (the start value), Album or Track. Works with the EQ and on every output; DSD is never changed.
+tr Reprodueix cada cançó al nivell que demanen les seves etiquetes ReplayGain. El reproductor llegeix aquestes etiquetes però no les feia servir mai i no té cap opció per a això; aquesta funció afegeix una fila «ReplayGain» al final de «Reproducció»: DESACTIVAT (el valor inicial), Àlbum o Pista. Funciona amb l'EQ i a totes les sortides; el DSD no es modifica mai.
+
+# mods.c:1052
+en Shuffle: no skipped songs
+tr Aleatori: cap cançó saltada
+
+# mods.c:1053
+en In shuffle play with Gapless on, every gapless track change skipped a song of the shuffled order, and Previous on the first song made it play twice. Now every song of a round plays once, in order; the first song of a new round starts the normal way.
+tr En reproducció aleatòria amb «Sense pausa» activat, cada canvi de pista sense pausa saltava una cançó de l'ordre aleatori, i «Anterior» a la primera cançó la feia sonar dues vegades. Ara cada cançó d'una ronda sona una vegada, en ordre; la primera cançó d'una ronda nova comença de la manera normal.
+
+# mods.c:1055
+en Seek: the right place in MP3 and FLAC
+tr Cerca: el lloc correcte en MP3 i FLAC
+
+# mods.c:1056
+en Seeking in an MP3 with a LAME/Xing header, or in a FLAC with a picture, landed too early (by almost a minute with a large cover, or inside the picture), so the clock ran past the end of the song. Now the seek lands where the bar says.
+tr Cercar en un MP3 amb capçalera LAME/Xing, o en un FLAC amb una imatge, anava a parar massa aviat (gairebé un minut amb una caràtula gran, o dins la imatge), de manera que el rellotge passava del final de la cançó. Ara la cerca va a parar on indica la barra.
+
+# mods.c:1058
+en Seek: no click in MP3
+tr Cerca: sense clic en MP3
+
+# mods.c:1059
+en After every seek in an MP3 the decoder made its first one or two frames from missing data, a burst of noise up to full volume. Now these frames are silent and the music fades in within 6 ms.
+tr Després de cada cerca en un MP3, el descodificador generava els primers un o dos fotogrames a partir de dades que faltaven, una ràfega de soroll fins al volum màxim. Ara aquests fotogrames són silenciosos i la música entra gradualment en 6 ms.
+
+# mods.c:1061
+en Covers: fast, never the old one
+tr Caràtules: ràpides, mai l'antiga
+
+# mods.c:1062
+en After a track change the previous cover stayed on screen while the new one was decoded at full size. Now JPEG covers are decoded at a reduced size (2-10 times faster), the cover area turns black at once while a new cover loads (the default cover at once when there is none), a track from the same folder with the same picture keeps the cover on screen, and a track change stops a slow load at once.
+tr Després d'un canvi de pista, la caràtula anterior es quedava a la pantalla mentre la nova es descodificava a mida completa. Ara les caràtules JPEG es descodifiquen a mida reduïda (de 2 a 10 vegades més ràpid), l'àrea de la caràtula es torna negra immediatament mentre es carrega una caràtula nova (la caràtula predeterminada immediatament quan no n'hi ha), una pista de la mateixa carpeta amb la mateixa imatge manté la caràtula a la pantalla, i un canvi de pista atura immediatament una càrrega lenta.
+
+# mods.c:1064
+en Settings: Lock screen row
+tr «Configuració»: fila «Bloqueig»
+
+# mods.c:1065
+en A fourth row in the Settings menu, under System settings, goes to the lock screen at once (as the power key does with Lockscreen clock on).
+tr Una quarta fila al menú «Configuració», sota «Sistema», porta de seguida a la pantalla de bloqueig (com fa el botó d'engegada amb «Rellotge de bloqueig» activat).
+
+# mods.c:1067
+en Resume paused
+tr Represa en pausa
+
+# mods.c:1068
+en After a restart, with Resume mode (Play settings) on Song or Position, the interrupted song comes back at its place but paused: nothing plays until the play key.
+tr Després d'un reinici, amb «Represa» («Reproducció») a «Cançó» o «Posició», la cançó interrompuda torna al seu lloc però en pausa: no sona res fins a la tecla de reproducció.
+
+# mods.c:1070
+en Wake to Now Playing
+tr Despertar a «Ara sona»
+
+# mods.c:1071
+en While music plays, the screen comes back on Now Playing after the power key or the screen timeout turned it off (after the unlock swipe when the lock screen is on). Paused or stopped: as before.
+tr Mentre sona música, la pantalla apagada amb la tecla d'engegada o pel temps d'espera de la pantalla torna a «Ara sona» (després del lliscament de desbloqueig si el bloqueig està activat). En pausa o aturat: com abans.
+
+# mods.c:1087
+en Tap: most views
+tr Toc: la majoria de vistes
+
+# mods.c:1087
+en List rows, icons, text, sliders: most movement still a tap.
+tr Files de llista, icones, text, controls lliscants: moviment màxim que encara és un toc.
+
+# mods.c:1088
+en Tap: settings, buttons
+tr Toc: opcions, botons
+
+# mods.c:1088
+en Settings rows and buttons: most movement still a tap.
+tr Files de configuració i botons: moviment màxim que encara és un toc.
+
+# mods.c:1089
+en List scroll start
+tr Inici del desplaçament de llista
+
+# mods.c:1089
+en Scrolls when up/down movement beats sideways by this much.
+tr Es desplaça quan el moviment amunt/avall supera el lateral en aquesta quantitat.
+
+# mods.c:1090
+en Tap: file browser rows
+tr Toc: files de «Fitxers»
+
+# mods.c:1090
+en File browser rows, scrolling titles, pictures, e-book: finger speed at release still a tap (0 = only a perfectly still finger).
+tr Files de «Fitxers», títols que es desplacen, imatges, llibre electrònic: velocitat del dit en deixar anar que encara és un toc (0 = només un dit completament quiet).
+
+# mods.c:1215
+en (empty)
+tr (buit)
+
+# mods.c:1215
+en Library
+tr Categoria
+
+# mods.c:1215
+en Now playing
+tr Ara sona
+
+# mods.c:1215
+en File browser
+tr Fitxers
+
+# mods.c:1215
+en Recorder
+tr Enregistrament
+
+# mods.c:1215
+en Settings
+tr Configuració
+
+# mods.c:1215
+en E-book
+tr Llibre electrònic
+
+# mods.c:1215
+en Calculator
+tr Calculadora
+
+# mods.c:1215
+en Gallery
+tr Galeria
+
+# mods.c:2015
+en Now Playing: title, artist, album
+tr «Ara sona»: títol, artista, àlbum
+
+# mods.c:2015
+en The title and the artist above the cover, the album under it; the screen also gets a 12 px margin at both edges.
+tr El títol i l'artista damunt de la caràtula, l'àlbum a sota; la pantalla també té un marge de 12 px a cada costat.
+
+# mods.c:2017
+en Track Info: title, artist, album, genre
+tr «Info de la pista»: títol, artista, àlbum, gènere
+
+# mods.c:2017
+en The rows of the Track Info screen (from the Now Playing menu).
+tr Les files de la pantalla «Info de la pista» (des del menú d'«Ara sona»).
+
+# mods.c:2019
+en File browser: file and folder names
+tr «Fitxers»: noms de fitxers i carpetes
+
+# mods.c:2019
+en The names in the file browser rows.
+tr Els noms de les files de «Fitxers».
+
+# mods.c:2020
+en Everywhere else
+tr A qualsevol altre lloc
+
+# mods.c:2020
+en Every other single-line text field: menus, settings, picture and e-book titles.
+tr Qualsevol altre camp de text d'una línia: menús, configuració, títols d'imatges i de llibres electrònics.

@@ -1,0 +1,1755 @@
+# m3pfix window texts: Icelandic (is). Format: src/i18n.h; updated by research/tools/dev/i18n_catalog.py.
+# "en" is the English text (do not change it), "tr" its translation; \n is a line break.
+# Keep every %s, %d, %02d, ... in the same order; keep m3pfix, M3 Pro, ADB, FW1.1.1 and file names.
+
+# charsets.c:18
+en Factory setting (Chinese first)
+tr Verksmiðjustilling (kínverska fyrst)
+
+# charsets.c:19
+en As shipped by FiiO. Old tags in Chinese (GBK) show correctly; accented European letters usually do not.
+tr Eins og FiiO afhendir. Gömul merki á kínversku (GBK) birtast rétt; evrópskir sérstafir yfirleitt ekki.
+
+# charsets.c:21
+en Central European
+tr Mið-evrópskt
+
+# charsets.c:22
+en Hungarian, Polish, Czech, Slovak, Slovenian, Croatian, Bosnian, Serbian (Latin), Romanian, Albanian.
+tr Ungverska, pólska, tékkneska, slóvakíska, slóvenska, króatíska, bosníska, serbneska (latneskt letur), rúmenska, albanska.
+
+# charsets.c:24
+en Western European and Americas
+tr Vestur-evrópskt og Ameríka
+
+# charsets.c:25
+en English, German, French, Spanish, Portuguese, Italian, Dutch, Danish, Norwegian, Swedish, Finnish, Icelandic, Catalan, Irish, Indonesian, Malay, Swahili.
+tr Enska, þýska, franska, spænska, portúgalska, ítalska, hollenska, danska, norska, sænska, finnska, íslenska, katalónska, írska, indónesíska, malasíska, svahílí.
+
+# charsets.c:28
+en Cyrillic
+tr Kyrillískt
+
+# charsets.c:29
+en Russian, Ukrainian, Belarusian, Bulgarian, Serbian (Cyrillic), Macedonian, Kazakh, Kyrgyz, Mongolian.
+tr Rússneska, úkraínska, hvítrússneska, búlgarska, serbneska (kyrillískt letur), makedónska, kasakska, kirgisíska, mongólska.
+
+# charsets.c:31, language.c:442
+en Greek
+tr Grískt
+
+# charsets.c:31
+en Greek.
+tr Gríska.
+
+# charsets.c:32, language.c:457
+en Turkish
+tr Tyrkneskt
+
+# charsets.c:32
+en Turkish, Azerbaijani (Latin).
+tr Tyrkneska, aserska (latneskt letur).
+
+# charsets.c:33
+en Baltic
+tr Eystrasalt
+
+# charsets.c:33
+en Estonian, Latvian, Lithuanian.
+tr Eistneska, lettneska, litháíska.
+
+# charsets.c:34
+en Hebrew
+tr Hebreskt
+
+# charsets.c:34
+en Hebrew, Yiddish.
+tr Hebreska, jiddíska.
+
+# charsets.c:35
+en Arabic
+tr Arabískt
+
+# charsets.c:35
+en Arabic, Persian (Farsi), Urdu.
+tr Arabíska, persneska (farsí), úrdú.
+
+# charsets.c:36
+en Vietnamese
+tr Víetnamskt
+
+# charsets.c:36
+en Vietnamese.
+tr Víetnamska.
+
+# charsets.c:37, language.c:17, language.c:427
+en Thai
+tr Taílenskt
+
+# charsets.c:37
+en Thai.
+tr Taílenska.
+
+# charsets.c:38, language.c:16, language.c:422
+en Japanese
+tr Japanskt
+
+# charsets.c:38
+en Japanese.
+tr Japanska.
+
+# charsets.c:39, language.c:16, language.c:423
+en Korean
+tr Kóreskt
+
+# charsets.c:39
+en Korean.
+tr Kóreska.
+
+# charsets.c:40, language.c:15, language.c:420
+en Chinese (Traditional)
+tr Kínverskt (hefðbundið)
+
+# charsets.c:40
+en Taiwan, Hong Kong, Macau.
+tr Taívan, Hong Kong, Makaó.
+
+# charsets.c:41, language.c:15, language.c:419
+en Chinese (Simplified)
+tr Kínverskt (einfaldað)
+
+# charsets.c:41
+en Mainland China, Singapore. Same as the factory setting.
+tr Meginland Kína, Singapúr. Sama og verksmiðjustillingin.
+
+# charsets.c:46
+en Windows Central European
+tr Windows mið-evrópskt
+
+# charsets.c:47
+en ISO Central European (Latin-2)
+tr ISO mið-evrópskt (Latin-2)
+
+# charsets.c:48
+en Windows Western European
+tr Windows vestur-evrópskt
+
+# charsets.c:49
+en ISO Western European (Latin-1)
+tr ISO vestur-evrópskt (Latin-1)
+
+# charsets.c:50
+en ISO Western European with euro (Latin-9)
+tr ISO vestur-evrópskt með evru (Latin-9)
+
+# charsets.c:51
+en Windows Cyrillic
+tr Windows kyrillískt
+
+# charsets.c:52
+en Russian KOI8-R
+tr Rússneskt KOI8-R
+
+# charsets.c:53
+en Ukrainian KOI8-U
+tr Úkraínskt KOI8-U
+
+# charsets.c:54
+en DOS Cyrillic
+tr DOS kyrillískt
+
+# charsets.c:55
+en Windows Greek
+tr Windows grískt
+
+# charsets.c:56
+en ISO Greek
+tr ISO grískt
+
+# charsets.c:57
+en Windows Turkish
+tr Windows tyrkneskt
+
+# charsets.c:58
+en ISO Turkish (Latin-5)
+tr ISO tyrkneskt (Latin-5)
+
+# charsets.c:59
+en Windows Baltic
+tr Windows Eystrasalt
+
+# charsets.c:60
+en ISO Baltic (Latin-7)
+tr ISO Eystrasalt (Latin-7)
+
+# charsets.c:61
+en Windows Hebrew
+tr Windows hebreskt
+
+# charsets.c:62
+en ISO Hebrew
+tr ISO hebreskt
+
+# charsets.c:63
+en Windows Arabic
+tr Windows arabískt
+
+# charsets.c:64
+en ISO Arabic
+tr ISO arabískt
+
+# charsets.c:65
+en Windows Vietnamese
+tr Windows víetnamskt
+
+# charsets.c:66
+en Windows Thai
+tr Windows taílenskt
+
+# charsets.c:67
+en Thai TIS-620
+tr Taílenskt TIS-620
+
+# charsets.c:68
+en ISO South-Eastern European (Romanian, Latin-10)
+tr ISO suðaustur-evrópskt (rúmenska, Latin-10)
+
+# charsets.c:69
+en ISO South European (Maltese, Esperanto)
+tr ISO suður-evrópskt (maltneska, esperantó)
+
+# charsets.c:70
+en ISO North European (Latin-4)
+tr ISO norður-evrópskt (Latin-4)
+
+# charsets.c:71
+en ISO Nordic (Latin-6)
+tr ISO norrænt (Latin-6)
+
+# charsets.c:72
+en ISO Celtic (Latin-8)
+tr ISO keltneskt (Latin-8)
+
+# charsets.c:73
+en Armenian
+tr Armenskt
+
+# charsets.c:74
+en Georgian
+tr Georgískt
+
+# charsets.c:75
+en Mac Roman (old Mac files)
+tr Mac Roman (gamlar Mac-skrár)
+
+# charsets.c:76
+en Mac Central European
+tr Mac mið-evrópskt
+
+# charsets.c:77
+en DOS Western European
+tr DOS vestur-evrópskt
+
+# charsets.c:78
+en Chinese Simplified (GBK)
+tr Einfölduð kínverska (GBK)
+
+# charsets.c:79
+en Chinese Simplified (GB18030)
+tr Einfölduð kínverska (GB18030)
+
+# charsets.c:80
+en Chinese Simplified (GB2312)
+tr Einfölduð kínverska (GB2312)
+
+# charsets.c:81
+en Chinese Simplified (Windows)
+tr Einfölduð kínverska (Windows)
+
+# charsets.c:82
+en Chinese Simplified (EUC-CN)
+tr Einfölduð kínverska (EUC-CN)
+
+# charsets.c:83
+en Chinese Simplified (HZ)
+tr Einfölduð kínverska (HZ)
+
+# charsets.c:84
+en Chinese (ISO-2022-CN)
+tr Kínverska (ISO-2022-CN)
+
+# charsets.c:85
+en Chinese (ISO-2022-CN-EXT)
+tr Kínverska (ISO-2022-CN-EXT)
+
+# charsets.c:86
+en Chinese Traditional (Big5)
+tr Hefðbundin kínverska (Big5)
+
+# charsets.c:87
+en Chinese Traditional (Windows)
+tr Hefðbundin kínverska (Windows)
+
+# charsets.c:88
+en Chinese Traditional, Hong Kong
+tr Hefðbundin kínverska, Hong Kong
+
+# charsets.c:89
+en Chinese Traditional, Hong Kong 2004
+tr Hefðbundin kínverska, Hong Kong 2004
+
+# charsets.c:90
+en Chinese Traditional, Hong Kong 2001
+tr Hefðbundin kínverska, Hong Kong 2001
+
+# charsets.c:91
+en Chinese Traditional, Hong Kong 1999
+tr Hefðbundin kínverska, Hong Kong 1999
+
+# charsets.c:92
+en Japanese (Windows)
+tr Japanska (Windows)
+
+# charsets.c:93
+en Japanese (Shift JIS)
+tr Japanska (Shift JIS)
+
+# charsets.c:94
+en Japanese (EUC-JP)
+tr Japanska (EUC-JP)
+
+# charsets.c:95
+en Korean (Windows)
+tr Kóreska (Windows)
+
+# charsets.c:96
+en Korean (EUC-KR)
+tr Kóreska (EUC-KR)
+
+# charsets.c:97
+en Korean (Johab)
+tr Kóreska (Johab)
+
+# charsets.c:98
+en Korean (ISO-2022-KR)
+tr Kóreska (ISO-2022-KR)
+
+# eq.c:12
+en Rock
+tr Rokk
+
+# eq.c:12
+en Classical
+tr Klassík
+
+# eq.c:12
+en Jazz
+tr Djass
+
+# eq.c:12
+en Pop
+tr Popp
+
+# eq.c:12
+en Dance
+tr Dans
+
+# eq.c:13
+en Vocal
+tr Söngur
+
+# eq.c:13
+en Metal
+tr Þungarokk
+
+# language.c:15, language.c:421
+en English
+tr Enska
+
+# language.c:16, language.c:424
+en French
+tr Franska
+
+# language.c:16, language.c:425
+en German
+tr Þýska
+
+# language.c:17, language.c:426
+en Spanish
+tr Spænska
+
+# language.c:17, language.c:428
+en Russian
+tr Rússneska
+
+# language.c:17, language.c:429
+en Italian
+tr Ítalska
+
+# language.c:431
+en Albanian
+tr Albanska
+
+# language.c:432
+en Belarusian
+tr Hvítrússneska
+
+# language.c:433
+en Bulgarian
+tr Búlgarska
+
+# language.c:434
+en Catalan
+tr Katalónska
+
+# language.c:435
+en Croatian
+tr Króatíska
+
+# language.c:436
+en Czech
+tr Tékkneska
+
+# language.c:437
+en Danish
+tr Danska
+
+# language.c:438
+en Dutch
+tr Hollenska
+
+# language.c:439
+en Estonian
+tr Eistneska
+
+# language.c:440
+en Finnish
+tr Finnska
+
+# language.c:441
+en Galician
+tr Galisíska
+
+# language.c:443
+en Hungarian
+tr Ungverska
+
+# language.c:444
+en Icelandic
+tr Íslenska
+
+# language.c:445
+en Indonesian
+tr Indónesíska
+
+# language.c:446
+en Latvian
+tr Lettneska
+
+# language.c:447
+en Lithuanian
+tr Litháíska
+
+# language.c:448
+en Macedonian
+tr Makedónska
+
+# language.c:449
+en Norwegian
+tr Norska
+
+# language.c:450
+en Polish
+tr Pólska
+
+# language.c:451
+en Portuguese
+tr Portúgalska
+
+# language.c:452
+en Romanian
+tr Rúmenska
+
+# language.c:453
+en Serbian
+tr Serbneska
+
+# language.c:454
+en Slovak
+tr Slóvakíska
+
+# language.c:455
+en Slovenian
+tr Slóvenska
+
+# language.c:456
+en Swedish
+tr Sænska
+
+# language.c:458
+en Ukrainian
+tr Úkraínska
+
+# main.c:78
+en Player
+tr Spilari
+
+# main.c:78
+en Maintenance
+tr Viðhald
+
+# main.c:79
+en Bug fixes
+tr Villuleiðréttingar
+
+# main.c:79
+en Equalizer
+tr Tónjafnari
+
+# main.c:80
+en Features
+tr Eiginleikar
+
+# main.c:80
+en Language
+tr Tungumál
+
+# main.c:81
+en Log
+tr Annáll
+
+# main.c:148
+en Unsupported firmware
+tr Óstuddur fastbúnaður
+
+# main.c:148
+en Not read yet
+tr Ekki lesið enn
+
+# main.c:263
+en USB connection
+tr USB-tenging
+
+# main.c:267
+en Connect by USB with ADB enabled.
+tr Tengdu með USB og kveikt á ADB.
+
+# main.c:269
+en FW1.1.1  /  Factory code pages
+tr FW1.1.1  /  Upprunalegar kóðasíður
+
+# main.c:269
+en FW1.1.1  /  Modified code pages
+tr FW1.1.1  /  Breyttar kóðasíður
+
+# main.c:274, main.c:318
+en Read player
+tr Lesa spilara
+
+# main.c:275
+en Full backup (zip)
+tr Full afritun (zip)
+
+# main.c:277
+en Full backup and player copies are in m3pfix-data\\backups.
+tr Full afritun og afrit af spilaranum eru í m3pfix-data\\backups.
+
+# main.c:278
+en Full backup required: press "Full backup (zip)". Until it exists, m3pfix changes nothing on the player and the other controls stay locked.
+tr Full afritun nauðsynleg: ýttu á „Full afritun (zip)“. Þar til hún er til breytir m3pfix engu á spilaranum og aðrar stýringar eru læstar.
+
+# main.c:282
+en Copy FW1.1.1 update to SD card
+tr Afrita FW1.1.1-uppfærslu á SD-kort
+
+# main.c:283
+en Drop FiiO's M3Pro.zip here, then copy the update and install it on the player.
+tr Dragðu M3Pro.zip frá FiiO hingað, afritaðu svo uppfærsluna og settu hana upp á spilaranum.
+
+# main.c:291
+en Connect the player to this PC with a USB data cable and switch it on.
+tr Tengdu spilarann við þessa tölvu með USB-gagnasnúru og kveiktu á honum.
+
+# main.c:292
+en On the player open Settings, then System settings.
+tr Opnaðu „Stillingar“ (Settings) á spilaranum og svo „Kerfi“ (System settings).
+
+# main.c:293
+en Scroll to the end of the list and open About M3 Pro (the last row).
+tr Flettu neðst í listann og opnaðu „Um M3 Pro“ (About M3 Pro), síðustu línuna.
+
+# main.c:294
+en Tap the 3rd row - the SD card size, right under the firmware version (FW1.1.1) - 10 times quickly, less than half a second apart.
+tr Pikkaðu 10 sinnum hratt á 3. línuna – „Stærð microSD“ (Capacity of micro SD), beint undir fastbúnaðarútgáfunni (FW1.1.1) – með innan við hálfa sekúndu á milli.
+
+# main.c:296
+en The player shows ADB MODE. m3pfix then finds and reads the player by itself.
+tr Spilarinn sýnir ADB MODE. Þá finnur m3pfix spilarann og les hann sjálfkrafa.
+
+# main.c:298
+en Player found, reading...
+tr Spilari fundinn, les...
+
+# main.c:298
+en Connect the player
+tr Tengdu spilarann
+
+# main.c:311
+en ADB switched on this way stays on until the player restarts. With Permanent ADB (Maintenance page) it is on after every start, and steps 2 to 4 are not needed.
+tr ADB sem kveikt er á svona helst virkt þar til spilarinn endurræsist. Með „Varanlegt ADB“ (síðan „Viðhald“) er það virkt eftir hverja ræsingu og skref 2 til 4 eru óþörf.
+
+# main.c:314
+en The first time, m3pfix asks you to make a full backup of the player before anything else; it takes about a minute and a half.
+tr Í fyrsta sinn biður m3pfix þig um að taka fulla afritun af spilaranum áður en nokkuð annað er gert; það tekur um eina og hálfa mínútu.
+
+# main.c:326
+en System settings
+tr Kerfisstillingar
+
+# main.c:330, main.c:334
+en Keep USB debugging available after a restart.
+tr Halda USB-villuleit tiltækri eftir endurræsingu.
+
+# main.c:332
+en %s Boot script MD5: %s%s.
+tr %s MD5 ræsiskriftu: %s%s.
+
+# main.c:333
+en On, with a different boot script: switch it off and on to replace it.
+tr Kveikt, með annarri ræsiskriftu: slökktu og kveiktu til að skipta henni út.
+
+# main.c:335
+en unknown
+tr óþekkt
+
+# main.c:336
+en  (different)
+tr  (önnur)
+
+# main.c:336
+en  (current)
+tr  (núverandi)
+
+# main.c:337
+en Permanent ADB
+tr Varanlegt ADB
+
+# main.c:344
+en File transfer (mass storage) keeps ADB on, so m3pfix reaches the player in that mode too. Takes effect with 'Write to player'.
+tr Skráaflutningur (gagnageymsla) heldur ADB virku, svo m3pfix nær líka til spilarans í þeim ham. Tekur gildi með „Skrifa í spilara“.
+
+# main.c:355
+en Use this computer's local date and time.
+tr Nota staðartíma og dagsetningu þessarar tölvu.
+
+# main.c:362
+en Use this computer's local date and time. The M3 Pro's clock: %s.
+tr Nota staðartíma og dagsetningu þessarar tölvu. Klukka M3 Pro: %s.
+
+# main.c:364
+en Set clock from PC
+tr Stilla klukku úr tölvu
+
+# main.c:368, main.c:2026
+en Restart player
+tr Endurræsa spilara
+
+# main.c:386, main.c:1217
+en Saved as %s in %s
+tr Vistað sem %s í %s
+
+# main.c:390, main.c:1245
+en Loaded %s from %s. Press 'Write to player' to use it.
+tr %s hlaðið úr %s. Ýttu á „Skrifa í spilara“ til að nota það.
+
+# main.c:394, main.c:1248
+en %s failed: %s
+tr %s mistókst: %s
+
+# main.c:394, main.c:1248
+en Saving
+tr Vistun
+
+# main.c:394, main.c:1248
+en Loading
+tr Hleðsla
+
+# main.c:405
+en Factory reset (everything)
+tr Verksmiðjustillingar (allt)
+
+# main.c:406
+en Reset fixes, features, scrolling text, touch limits, home order, EQ and code pages, then review the write. Permanent ADB is kept.
+tr Endurstillir lagfæringar, eiginleika, rennandi texta, snertimörk, röð heimaskjás, EQ og kóðasíður, farðu síðan yfir skrifunina. Varanlegt ADB helst.
+
+# main.c:415
+en My settings
+tr Mínar stillingar
+
+# main.c:416
+en Code pages, switches, touch limits and home order in a small text file. After loading, 'Write to player' puts them on the player.
+tr Kóðasíður, rofar, snertimörk og röð heimaskjás í lítilli textaskrá. Eftir hleðslu setur „Skrifa í spilara“ þær á spilarann.
+
+# main.c:419, main.c:1321
+en Save as...
+tr Vista sem...
+
+# main.c:420, main.c:1322
+en Load...
+tr Hlaða...
+
+# main.c:444
+en Activity log
+tr Atvikaannáll
+
+# main.c:444
+en Latest activity
+tr Nýjasta virkni
+
+# main.c:455
+en An older version is on the player; 'Write to player' updates it. 
+tr Eldri útgáfa er á spilaranum; „Skrifa í spilara“ uppfærir hana. 
+
+# main.c:466
+en Feature switches
+tr Rofar eiginleika
+
+# main.c:466
+en Bug fix switches
+tr Rofar villuleiðréttinga
+
+# main.c:469, main.c:540
+en Switch all on
+tr Kveikja á öllu
+
+# main.c:488
+en Letter bar and slider
+tr Stafastika og sleði
+
+# main.c:494
+en Letter bar
+tr Stafastika
+
+# main.c:495
+en The strip of letters at the right edge of the album, artist, genre and song lists and of the file browser while they scroll; a drag on it jumps to a letter. Off: no strip, the right edge scrolls the list like the rest of it, and the file names reach closer to the right edge.
+tr Stafaröðin við hægri brún platna-, flytjenda-, tegunda- og laglista og skráavafrans meðan flett er; að draga eftir henni stekkur á staf. Af: engin stika, hægri brúnin flettir listanum eins og restin, og skráaheitin ná nær hægri brúninni.
+
+# main.c:502
+en Highlight the letters on screen
+tr Auðkenna stafina á skjánum
+
+# main.c:503
+en On the letter bar, a green box from the letter of the first item on screen to the letter of the last.
+tr Á stafastikunni grænn reitur frá staf fyrsta atriðisins á skjánum að staf þess síðasta.
+
+# main.c:508
+en Position slider
+tr Staðsetningarsleði
+
+# main.c:509
+en A thin green bar at the very right edge while a list scrolls: where it sits shows where the view is in the list, its length how much of the list is on the screen.
+tr Mjó græn stika alveg við hægri brúnina meðan listi flettist: staður hennar sýnir hvar sýnin er í listanum og lengdin hve stór hluti listans er á skjánum.
+
+# main.c:521, main.c:659
+en The player's setting
+tr Stilling spilarans
+
+# main.c:522
+en Always
+tr Alltaf
+
+# main.c:523
+en %d.%d s
+tr %d,%d s
+
+# main.c:524, main.c:661
+en %d s
+tr %d s
+
+# main.c:526
+en Stays after scrolling
+tr Helst eftir flettingu
+
+# main.c:529
+en How long the letter bar and the slider stay on the screen after the list stops. The player's setting: they go at the end of a swipe and at every new touch. Always: they are always there.
+tr Hve lengi stafastikan og sleðinn haldast á skjánum eftir að listinn stöðvast. Stilling spilarans: þau hverfa í lok stroku og við hverja nýja snertingu. Alltaf: þau eru alltaf til staðar.
+
+# main.c:537
+en Scrolling text
+tr Rennandi texti
+
+# main.c:538
+en A line that does not fit shows its start for 3 s, then slides slowly to its end, waits a moment there and slides back. Choose where.
+tr Lína sem kemst ekki fyrir sýnir upphaf sitt í 3 sekúndur, rennur svo hægt að endanum, bíður þar andartak og rennur til baka. Veldu hvar.
+
+# main.c:584, mods.c:1216
+en Lock screen
+tr Lásskjár
+
+# main.c:587
+en The playing song
+tr Lagið sem er spilað
+
+# main.c:587
+en The song's title and artist on the lock screen while music plays.
+tr Titill og flytjandi lagsins á lásskjánum meðan tónlist er spiluð.
+
+# main.c:591
+en Play/pause and skip buttons
+tr Hnappar fyrir spila/hlé og stökk
+
+# main.c:591
+en Under the song on the lock screen. Off: the panel shows only the song, and the swipe that unlocks works anywhere.
+tr Undir laginu á lásskjánum. Slökkt: spjaldið sýnir aðeins lagið, og strokan sem aflæsir virkar hvar sem er.
+
+# main.c:596
+en The home screen editor can also place a Lock screen icon.
+tr Heimaskjársritillinn getur líka sett „Lásskjár“-tákn.
+
+# main.c:602
+en Date and time
+tr Dagsetning og tími
+
+# main.c:603
+en The status bar clock and the clock faces of the lock screen; the date shows on the lock screen.
+tr Klukka stöðustikunnar og klukkuskífur lásskjásins; dagsetningin sést á lásskjánum.
+
+# main.c:608
+en Own date and time format
+tr Eigið dagsetningar- og tímasnið
+
+# main.c:608
+en Off: the player's own formats.
+tr Slökkt: eigin snið spilarans.
+
+# main.c:615
+en Match the player's language (%s)
+tr Eftir tungumáli spilarans (%s)
+
+# main.c:619
+en Each clock face's own
+tr Eigið snið hverrar skífu
+
+# main.c:620
+en Date
+tr Dagsetning
+
+# main.c:622
+en The player's 24-hour setting
+tr „24 tíma snið“ spilarans
+
+# main.c:622
+en 24 h
+tr 24 klst.
+
+# main.c:622
+en 12 h
+tr 12 klst.
+
+# main.c:623
+en Clock
+tr Klukka
+
+# main.c:626
+en Day of the week
+tr Vikudagur
+
+# main.c:626
+en The player's own weekday name after the date.
+tr Eigið heiti spilarans á vikudeginum á eftir dagsetningunni.
+
+# main.c:630
+en AM/PM
+tr f.h./e.h.
+
+# main.c:630
+en In 12 h mode; on the lock screen it moves to the date line when the time has seconds.
+tr Í 12 klst. ham; á lásskjánum færist það í dagsetningarlínuna þegar tíminn sýnir sekúndur.
+
+# main.c:636
+en Seconds on the lock screen
+tr Sekúndur á lásskjá
+
+# main.c:636
+en The lock screen's clock shows the seconds.
+tr Klukka lásskjásins sýnir sekúndurnar.
+
+# main.c:639
+en Seconds in the status bar
+tr Sekúndur í stöðustiku
+
+# main.c:640
+en Uses more battery: the status bar is redrawn every second while the screen is on (the player's own clock is redrawn every 5 seconds).
+tr Notar meiri rafhlöðu: stöðustikan er teiknuð upp á nýtt á hverri sekúndu meðan kveikt er á skjánum (eigin klukka spilarans á 5 sekúndna fresti).
+
+# main.c:650
+en Status bar: %s. Lock screen: %s, %s.
+tr Stöðustika: %s. Lásskjár: %s, %s.
+
+# main.c:651
+en each clock face's own date
+tr eigin dagsetning hverrar skífu
+
+# main.c:660
+en Never
+tr Aldrei
+
+# main.c:662
+en %d min
+tr %d mín
+
+# main.c:663
+en %d h
+tr %d klst
+
+# main.c:669
+en Screen off
+tr Skjár slokknar
+
+# main.c:670
+en How long the screen stays on without a touch or a key. "The player's setting" is the Backlight time of the player's own settings (30 s to 2 min); the player checks every 5 seconds. On the charger: while a charger or a computer powers the player.
+tr Hve lengi skjárinn er kveiktur án snertingar eða hnapps. „Stilling spilarans“ er baklýsingartíminn í stillingum spilarans (30 s til 2 mín); spilarinn athugar á 5 sekúndna fresti. Í hleðslu: meðan hleðslutæki eða tölva knýr spilarann.
+
+# main.c:673
+en On battery
+tr Á rafhlöðu
+
+# main.c:673
+en On the charger
+tr Í hleðslu
+
+# main.c:684
+en Never on battery: the screen stays on until the power key turns it off, which drains the battery.
+tr Aldrei á rafhlöðu: skjárinn logar þar til aflhnappurinn slekkur á honum, sem tæmir rafhlöðuna.
+
+# main.c:691
+en Not recommended features
+tr Eiginleikar sem ekki er mælt með
+
+# main.c:692
+en These change how the player works in ways most owners do not want. They are not recommended for general use: switch one on only if you know you need it.
+tr Þessir breyta virkni spilarans á þann hátt sem flestir eigendur vilja ekki. Ekki er mælt með þeim til almennrar notkunar: kveiktu aðeins á einum ef þú veist að þú þarft hann.
+
+# main.c:700
+en Touch limits
+tr Snertimörk
+
+# main.c:703
+en %s Factory %d%s%s.
+tr %s Verksmiðjugildi %d%s%s.
+
+# main.c:725
+en Factory values
+tr Verksmiðjugildi
+
+# main.c:730
+en Player font
+tr Letur spilarans
+
+# main.c:731
+en Read the player to see its font.
+tr Lestu spilarann til að sjá letrið.
+
+# main.c:732
+en Factory font (Microsoft YaHei, all languages).
+tr Upprunalegt letur (Microsoft YaHei, öll tungumál).
+
+# main.c:733
+en Custom font on trial, confirmed after a minute of use.
+tr Sérsniðið letur í prófun, staðfest eftir mínútu notkun.
+
+# main.c:733
+en Custom font installed.
+tr Sérsniðið letur uppsett.
+
+# main.c:735
+en Drop a .ttf or .otf file onto the window to use it for all text on the player.
+tr Dragðu .ttf- eða .otf-skrá á gluggann til að nota hana fyrir allan texta á spilaranum.
+
+# main.c:736
+en Factory reset
+tr Endurstilla
+
+# main.c:744
+en Home screen
+tr Heimaskjár
+
+# main.c:745
+en Drag icons to swap places. Empty slots stay where you leave them. Settings always stays on the home screen.
+tr Dragðu tákn til að víxla stöðum. Auðir reitir haldast þar sem þú skilur þá eftir. „Stillingar“ eru alltaf á heimaskjánum.
+
+# main.c:757
+en Empty
+tr Autt
+
+# main.c:761
+en Hide
+tr Fela
+
+# main.c:769
+en Hidden icons. Drag onto a slot, or click to fill the first empty slot.
+tr Falin tákn. Dragðu á reit, eða smelltu til að fylla fyrsta auða reitinn.
+
+# main.c:769
+en No hidden icons.
+tr Engin falin tákn.
+
+# main.c:799, main.c:925
+en Factory order
+tr Upprunaleg röð
+
+# main.c:836
+en Unknown encoding
+tr Óþekkt kóðun
+
+# main.c:896
+en Code page editor
+tr Kóðasíðuritill
+
+# main.c:897
+en Drag an encoding from the left onto a row to replace it, or select a row and click an arrow. Drag a row on the right to reorder.
+tr Dragðu kóðun frá vinstri á línu til að skipta henni út, eða veldu línu og smelltu á ör. Dragðu línu hægra megin til að breyta röðinni.
+
+# main.c:902
+en Fallback order  /  Row %02d
+tr Prófunarröð  /  Lína %02d
+
+# main.c:903
+en Available encodings
+tr Tiltækar kóðanir
+
+# main.c:917, main.c:1104, main.c:1316
+en Move up
+tr Færa upp
+
+# main.c:919, main.c:1106, main.c:1318
+en Move down
+tr Færa niður
+
+# main.c:922
+en Undo my changes
+tr Afturkalla breytingar mínar
+
+# main.c:927
+en Old ID3v1 and ANSI ID3v2 tags need a code page to display their letters. Unicode tags always show correctly.
+tr Gömul ID3v1-merki og ANSI ID3v2-merki þurfa kóðasíðu til að birta stafina. Unicode-merki birtast alltaf rétt.
+
+# main.c:928
+en The player uses the first encoding that reads the whole title. The factory list starts with Chinese and contains only Asian encodings.
+tr Spilarinn notar fyrstu kóðunina sem les allan titilinn. Upprunalegi listinn byrjar á kínversku og inniheldur aðeins asískar kóðanir.
+
+# main.c:929
+en Put the encodings of your language first, then write to the player. European encodings accept almost any text, so old Chinese, Japanese or Korean tags may then display incorrectly. 'Factory order' restores the original order.
+tr Settu kóðanir þíns tungumáls fremst og skrifaðu svo í spilarann. Evrópskar kóðanir taka við nánast hvaða texta sem er, svo gömul kínversk, japönsk eða kóresk merki geta þá birst rangt. „Upprunaleg röð“ endurheimtir upprunalegu röðina.
+
+# main.c:1003
+en Player language
+tr Tungumál spilarans
+
+# main.c:1011
+en The player's Language menu always has 11 languages. Drag a language from the left onto a row to put it there, or select a row and click an arrow; the language it replaces leaves the list. Drag a row, or use the buttons, to change the order. English, Chinese, Japanese and Korean stay in their rows, because the player treats those rows differently. Click a circle to choose the language the player starts in. The player program does not change.
+tr Valmyndin „Tungumál“ á spilaranum hefur alltaf 11 tungumál. Dragðu tungumál frá vinstri á línu til að setja það þar, eða veldu línu og smelltu á ör; tungumálið sem það kemur í staðinn fyrir fer af listanum. Dragðu línu, eða notaðu hnappana, til að breyta röðinni. Enska, kínverska, japanska og kóreska haldast í sínum línum, því spilarinn meðhöndlar þær línur öðruvísi. Smelltu á hring til að velja tungumálið sem spilarinn ræsist á. Forrit spilarans breytist ekki.
+
+# main.c:1021
+en Language list  /  Row %02d
+tr Tungumálalisti  /  Lína %02d
+
+# main.c:1022
+en Available languages
+tr Tiltæk tungumál
+
+# main.c:1071, main.c:1075
+en fixed
+tr fast
+
+# main.c:1112
+en Set on the player
+tr Stilla á spilara
+
+# main.c:1114
+en Factory list
+tr Upprunalegur listi
+
+# main.c:1258
+en EQ presets
+tr EQ-forstillingar
+
+# main.c:1261
+en The player's EQ menu: seven presets and Custom 1-3. Select one to edit it on the right. Drag a preset, or use the buttons, to change their order; Custom 1-3 stay at the end. 'Write to player' puts the changes on the player.
+tr EQ-valmynd spilarans: sjö forstillingar og „Sérsniðið 1-3“. Veldu eina til að breyta henni hægra megin. Dragðu forstillingu, eða notaðu hnappana, til að breyta röðinni; „Sérsniðið 1-3“ eru alltaf aftast. „Skrifa í spilara“ setur breytingarnar á spilarann.
+
+# main.c:1265
+en The preset names could not be read from the player: names and order cannot be changed now.
+tr Ekki tókst að lesa heiti forstillinganna úr spilaranum: ekki er hægt að breyta heitum og röð núna.
+
+# main.c:1275, main.c:1385
+en Custom %d
+tr Sérsniðið %d
+
+# main.c:1324
+en Factory EQ
+tr Upprunalegt EQ
+
+# main.c:1393
+en Name (empty: the factory name, in every language of the player):
+tr Heiti (autt: upprunalega heitið, á öllum tungumálum spilarans):
+
+# main.c:1480
+en A preset gets no headroom: a band above 0 dB can clip loud music. Prefer cuts.
+tr Forstilling fær ekkert borð fyrir báru: tíðniband yfir 0 dB getur yfirkeyrt háværa tónlist. Veldu frekar lækkanir.
+
+# main.c:1482
+en Custom curves use the player's fixed bands; the player's own EQ editor changes them too.
+tr Sérsniðnir ferlar nota föst tíðnibönd spilarans; EQ-ritill spilarans sjálfs breytir þeim líka.
+
+# main.c:1651
+en %s  /  %s
+tr %s  /  %s
+
+# main.c:1651
+en Replace row
+tr Skipta út línu
+
+# main.c:1651
+en Move row
+tr Færa línu
+
+# main.c:1677
+en Player found
+tr Spilari fundinn
+
+# main.c:1678, main.c:1682
+en Reading over USB
+tr Les um USB
+
+# main.c:1678
+en USB detected
+tr USB greint
+
+# main.c:1681
+en Working
+tr Í vinnslu
+
+# main.c:1682
+en Job in progress
+tr Verk í gangi
+
+# main.c:1685
+en M3 Pro connected
+tr M3 Pro tengdur
+
+# main.c:1689
+en Not connected
+tr Ekki tengt
+
+# main.c:1690
+en Waiting for USB
+tr Bíður eftir USB
+
+# main.c:1736, main.c:1740, main.c:1747
+en Pages
+tr Síður
+
+# main.c:1741
+en Language & code pages
+tr Tungumál og kóðasíður
+
+# main.c:1747
+en Close
+tr Loka
+
+# main.c:1763
+en Row %d is empty. Every row needs an encoding name.
+tr Lína %d er auð. Hver lína þarf heiti kóðunar.
+
+# main.c:1764
+en Row %d: "%s" is not an encoding the player knows.
+tr Lína %d: „%s“ er ekki kóðun sem spilarinn þekkir.
+
+# main.c:1768
+en Changes not yet written
+tr Óskrifaðar breytingar
+
+# main.c:1768
+en Full backup required
+tr Full afritun nauðsynleg
+
+# main.c:1769
+en Language changes not yet set: 'Set on the player' on the Language page
+tr Tungumálabreytingar ekki stilltar: „Stilla á spilara“ á síðunni „Tungumál“
+
+# main.c:1770
+en No pending changes
+tr Engar óafgreiddar breytingar
+
+# main.c:1770
+en Read the player to compare settings
+tr Lestu spilarann til að bera saman stillingar
+
+# main.c:1777, main.c:1793
+en Undo all changes
+tr Afturkalla allar breytingar
+
+# main.c:1777, main.c:1796, main.c:2014
+en Write to player
+tr Skrifa í spilara
+
+# main.c:1830
+en Language of m3pfix
+tr Tungumál m3pfix
+
+# main.c:1830
+en The player's own menu language is set on the Language page.
+tr Valmyndatungumál spilarans sjálfs er stillt á síðunni „Tungumál“.
+
+# main.c:1923
+en Before anything else, m3pfix makes a full backup of your player.
+tr Áður en nokkuð annað er gert tekur m3pfix fulla afritun af spilaranum þínum.
+
+# main.c:1924
+en It copies the whole memory of the player (every NAND partition and /data) into a zip file on this PC, in m3pfix-data\\backups. It only reads: nothing on the player changes. It takes about a minute and a half; keep the player connected until it is done.
+tr Það afritar allt minni spilarans (hverja NAND-sneið og /data) í zip-skrá á þessari tölvu, í m3pfix-data\\backups. Það les bara: engu er breytt á spilaranum. Það tekur um eina og hálfa mínútu; hafðu spilarann tengdan þar til því er lokið.
+
+# main.c:1927
+en Until this backup exists, m3pfix changes nothing on the player. With it, the player can always be brought back to the state it is in now.
+tr Þar til þessi afritun er til breytir m3pfix engu á spilaranum. Með henni er alltaf hægt að koma spilaranum aftur í núverandi ástand.
+
+# main.c:1939
+en Your M3 Pro is connected
+tr M3 Pro er tengdur
+
+# main.c:1946
+en Start the full backup
+tr Hefja fulla afritun
+
+# main.c:1947
+en Not now
+tr Ekki núna
+
+# main.c:1952
+en Full backup in progress
+tr Full afritun í gangi
+
+# main.c:1953
+en Full backup complete
+tr Fullri afritun lokið
+
+# main.c:1953
+en Full backup failed
+tr Full afritun mistókst
+
+# main.c:1956
+en m3pfix is copying the whole memory of the player (every NAND partition and /data) into a zip file on this PC. It only reads: nothing on the player changes.
+tr m3pfix afritar allt minni spilarans (hverja NAND-sneið og /data) í zip-skrá á þessari tölvu. Það les bara: engu er breytt á spilaranum.
+
+# main.c:1958
+en Do not unplug the player and do not close m3pfix until it is done. It takes about a minute and a half.
+tr Ekki aftengja spilarann og ekki loka m3pfix fyrr en þessu er lokið. Það tekur um eina og hálfa mínútu.
+
+# main.c:1962
+en The whole player is saved in m3pfix-data\\backups\\%s on this PC. The other controls are unlocked now.
+tr Allur spilarinn er vistaður í m3pfix-data\\backups\\%s á þessari tölvu. Aðrar stýringar eru nú opnar.
+
+# main.c:1964
+en Keep this file: with it the player can be brought back to this state.
+tr Geymdu þessa skrá: með henni er hægt að koma spilaranum aftur í þetta ástand.
+
+# main.c:1967
+en The backup did not finish and its file was deleted. The player was not changed. Check the cable and ADB, then press "Full backup (zip)" on the Player page.
+tr Afrituninni lauk ekki og skránni var eytt. Spilaranum var ekki breytt. Athugaðu snúruna og ADB og ýttu svo á „Full afritun (zip)“ á síðunni „Spilari“.
+
+# main.c:1996
+en %d %%  -  partition %d of %d (%s)  -  %llu of %llu MB  -  %d:%02d
+tr %d %%  -  sneið %d af %d (%s)  -  %llu af %llu MB  -  %d:%02d
+
+# main.c:1999
+en %d %%  -  %s  -  %d:%02d
+tr %d %%  -  %s  -  %d:%02d
+
+# main.c:2003
+en OK
+tr OK
+
+# main.c:2014, main.c:2047
+en Write and restart
+tr Skrifa og endurræsa
+
+# main.c:2015
+en The player will stop. The code pages, fixes, touch limits and home order are written and checked. If the check fails, the old bytes are put back automatically.\n\nDo not unplug the cable until the log says it is done.\n\nThe player saves settings only when switched off normally. Changes since the last power-off will be lost. If you changed any settings, switch the player off and on first.
+tr Spilarinn stöðvast. Kóðasíður, lagfæringar, snertimörk og röð heimaskjás eru skrifuð og athuguð. Ef athugunin mistekst eru gömlu bætin sett sjálfkrafa aftur.\n\nEkki taka snúruna úr sambandi fyrr en annállinn segir að því sé lokið.\n\nSpilarinn vistar stillingar aðeins þegar slökkt er á honum á venjulegan hátt. Breytingar frá því síðast var slökkt glatast. Ef þú breyttir einhverjum stillingum skaltu fyrst slökkva og kveikja á spilaranum.
+
+# main.c:2020
+en Turn permanent ADB off
+tr Slökkva á varanlegu ADB
+
+# main.c:2020
+en Turn permanent ADB on
+tr Kveikja á varanlegu ADB
+
+# main.c:2021
+en Turn off
+tr Slökkva
+
+# main.c:2021
+en Turn on
+tr Kveikja
+
+# main.c:2022
+en The boot script is removed. After the next restart, ADB needs the 10-tap trick again.
+tr Ræsiskriftunni er eytt. Eftir næstu endurræsingu þarf aftur 10-pikka bragðið fyrir ADB.
+
+# main.c:2023
+en A small boot script switches USB ADB on at every start, as the 10-tap trick does. Factory scripts are unchanged. Turning it off removes the script.
+tr Lítil ræsiskrifta kveikir á USB ADB við hverja ræsingu, eins og 10-pikka bragðið gerir. Upprunalegar skriftur eru óbreyttar. Ef slökkt er á þessu er skriftunni eytt.
+
+# main.c:2026
+en Restart
+tr Endurræsa
+
+# main.c:2027
+en The player reboots. Without permanent ADB, enable ADB again afterwards to make further changes.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Spilarinn endurræsist. Án varanlegs ADB þarf að kveikja aftur á ADB á eftir til að gera frekari breytingar.\n\nStillingar sem breytt var eftir að síðast var slökkt á venjulegan hátt glatast. Spilarinn vistar þær aðeins þegar slökkt er á honum.
+
+# main.c:2031
+en Factory font reset
+tr Endurheimta upprunalegt letur
+
+# main.c:2031
+en Restore
+tr Endurheimta
+
+# main.c:2032
+en The configuration is pointed at the factory font again, any custom font is deleted and the player reboots.\n\nSettings changed since the last normal power-off are lost.
+tr Stillingarnar vísa aftur á upprunalega letrið, sérsniðnu letri er eytt og spilarinn endurræsist.\n\nStillingar sem breytt var eftir að síðast var slökkt á venjulegan hátt glatast.
+
+# main.c:2036
+en Use this font on the player
+tr Nota þetta letur á spilaranum
+
+# main.c:2036
+en Install
+tr Setja upp
+
+# main.c:2037
+en %s, %.1f MB\nAccented Latin %d/%d, Cyrillic %d/%d, Greek %d/%d, Chinese/Japanese/Korean %d/%d.\n\nMissing letters appear empty in song titles and menus. The font goes to the data partition and the player reboots. If the player does not start with the font, the boot script restores the factory font.\n\nSettings changed since the last normal power-off are lost.
+tr %s, %.1f MB\nLatneskir sérstafir %d/%d, kyrillískt %d/%d, grískt %d/%d, kínverska/japanska/kóreska %d/%d.\n\nStafir sem vantar birtast auðir í lagaheitum og valmyndum. Letrið fer á gagnasneiðina og spilarinn endurræsist. Ef spilarinn ræsist ekki með letrinu endurheimtir ræsiskriftan upprunalega letrið.\n\nStillingar sem breytt var eftir að síðast var slökkt á venjulegan hátt glatast.
+
+# main.c:2047
+en Write the language list
+tr Skrifa tungumálalistann
+
+# main.c:2048
+en The player stops, the language texts are put into their places in its list, and it restarts. The first time, the factory language folders are copied on the player (about 1 MB), so that the factory list can always be put back.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Spilarinn stöðvast, tungumálatextarnir eru settir á sína staði í listanum hans og hann endurræsist. Í fyrsta sinn eru upprunalegu tungumálamöppurnar afritaðar á spilaranum (um 1 MB), svo alltaf sé hægt að setja upprunalega listann aftur.\n\nStillingar sem breytt var eftir að síðast var slökkt á venjulegan hátt glatast. Spilarinn vistar þær aðeins þegar slökkt er á honum.
+
+# main.c:2056
+en It starts in %s.
+tr Ræsist á: %s.
+
+# main.c:2059
+en Change the player's language
+tr Breyta tungumáli spilarans
+
+# main.c:2059
+en Change and restart
+tr Breyta og endurræsa
+
+# main.c:2060
+en The player stops, its menu language is set to %s, and it restarts in it.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Spilarinn stöðvast, valmyndatungumál hans er stillt á %s og hann endurræsist á því.\n\nStillingar sem breytt var eftir að síðast var slökkt á venjulegan hátt glatast. Spilarinn vistar þær aðeins þegar slökkt er á honum.
+
+# main.c:2100
+en Write only
+tr Aðeins skrifa
+
+# main.c:2101
+en Cancel
+tr Hætta við
+
+# mods.c:951
+en Keep ADB in file transfer mode
+tr Halda ADB í skráaflutningsham
+
+# mods.c:952
+en File transfer (mass storage) keeps ADB on. The player then shows up with the ADB USB id 18d1:d002 in this mode too.
+tr Skráaflutningur (gagnageymsla) heldur ADB virku. Spilarinn birtist þá líka með ADB USB-auðkenninu 18d1:d002 í þeim ham.
+
+# mods.c:955
+en Keep the lock-screen picture
+tr Halda mynd lásskjás
+
+# mods.c:956
+en A custom lock-screen picture is no longer reset to the theme default when the SD card is unmounted (around sleep).
+tr Sérsniðin mynd á lásskjá fer ekki lengur aftur í sjálfgefna mynd þemans þegar SD-kortið er aftengt (í kringum svefn).
+
+# mods.c:959
+en Recognise UTF-8 tags
+tr Þekkja UTF-8-merki
+
+# mods.c:960
+en Tags already in UTF-8 (M4A, FLAC, ID3v2.4) are shown as they are, not converted again as old code page tags (which garbled accented letters).
+tr Merki sem eru þegar í UTF-8 (M4A, FLAC, ID3v2.4) birtast eins og þau eru, en eru ekki umbreytt aftur eins og gömul kóðasíðumerki (sem rugluðu sérstöfum).
+
+# mods.c:963
+en Room below the last list item
+tr Pláss undir síðasta atriði lista
+
+# mods.c:964
+en Lists scroll one empty row further, so the last item is no longer at the bottom edge of the screen. Picker wheels are unchanged.
+tr Listar fletta einni auðri línu lengra, svo síðasta atriðið er ekki lengur við neðri brún skjásins. Valhjól eru óbreytt.
+
+# mods.c:967
+en Letter bar follows the finger
+tr Stafastika fylgir fingrinum
+
+# mods.c:968
+en Dragging on the letter bar at the right edge of the lists jumps to the letter under the finger, not one letter per 10 px of movement.
+tr Þegar dregið er á stafastikunni við hægri brún listanna er hoppað á stafinn undir fingrinum, ekki einn staf fyrir hverja 10 px hreyfingar.
+
+# mods.c:971
+en Letter bar: highlight and slider
+tr Stafastika: áhersla og sleði
+
+# mods.c:972
+en The letters of the items on screen are highlighted on the letter bar, and a green slider at the edge shows the position and size of the view in the list.
+tr Stafir atriðanna á skjánum eru auðkenndir á stafastikunni og grænn sleði við brúnina sýnir staðsetningu og stærð sýnarinnar í listanum.
+
+# mods.c:975
+en Letters for folders
+tr Stafir fyrir möppur
+
+# mods.c:976
+en In the file browser, folders use their first letter for the letter bar and its big letter, instead of always '#'.
+tr Í „Skrár“ nota möppur fyrsta staf sinn fyrir stafastikuna og stóra stafinn hennar, í stað þess að vera alltaf „#“.
+
+# mods.c:979
+en SD card: wait and retry longer
+tr SD-kort: bíða og reyna lengur
+
+# mods.c:980
+en After a card insert the player waits 1 s instead of 0.2 s, and after waking it retries the mount for about 3 s instead of 0.25 s.
+tr Eftir að kort er sett í bíður spilarinn í 1 s í stað 0,2 s, og eftir vakningu reynir hann að tengja kortið í um 3 s í stað 0,25 s.
+
+# mods.c:983
+en Resume: read the saved song once
+tr Halda áfram: vistaða lagið lesið einu sinni
+
+# mods.c:984
+en The resume point is deleted right after it is read at power-on, so a song that hangs on resume cannot hang every start. A normal power-off saves a new one.
+tr Áframhaldsstaðnum er eytt strax eftir að hann er lesinn við ræsingu, svo lag sem frýs við áframhald getur ekki fryst hverja ræsingu. Venjuleg slökkvun vistar nýjan.
+
+# mods.c:987
+en Seek: stop waiting after 10 s
+tr Spólun: hætt að bíða eftir 10 s
+
+# mods.c:988
+en A seek (resume position or seek bar) waited forever for the decoder; now it gives up after 10 s, so a file whose seek never ends cannot freeze playback.
+tr Spólun (áframhaldsstaða eða spólunarstika) beið endalaust eftir afkóðaranum; nú gefst hún upp eftir 10 s, svo skrá þar sem spólun lýkur aldrei getur ekki fryst spilun.
+
+# mods.c:991
+en Stop after 5 unplayable files
+tr Stöðva eftir 5 óspilanlegar skrár
+
+# mods.c:992
+en Five unplayable files in a row stop playback also while the play screen is open; before, it kept skipping through the whole list.
+tr Fimm óspilanlegar skrár í röð stöðva spilun líka þegar spilunarskjárinn er opinn; áður hélt hann áfram að hoppa í gegnum allan listann.
+
+# mods.c:995
+en USB during a scan: no endless wait
+tr USB við skönnun: engin endalaus bið
+
+# mods.c:996
+en Plugging in USB while the library is scanned can no longer freeze the player: the wait for the scanner checks every second whether the scan has ended.
+tr Að tengja USB á meðan safnið er skannað getur ekki lengur fryst spilarann: biðin eftir skannanum athugar á hverri sekúndu hvort skönnuninni sé lokið.
+
+# mods.c:999
+en Touch turns the screen on
+tr Snerting kveikir á skjánum
+
+# mods.c:1000
+en Screen off while playing: a touch turns it on like the power key (not from deep sleep); the rest of that swipe is ignored, so it cannot change the volume or the song.
+tr Slökkt á skjá við spilun: snerting kveikir á honum eins og aflhnappurinn (ekki úr djúpsvefni); restin af strokunni er hunsuð, svo hún getur ekki breytt hljóðstyrk eða lagi.
+
+# mods.c:1003
+en Tap to cancel a library update
+tr Pikka til að hætta við uppfærslu safns
+
+# mods.c:1004
+en While the media library is updated, a tap on the 'Updating' box stops the update; the songs found so far are kept, and 'Update now' scans again.
+tr Meðan miðlasafnið er uppfært stöðvar pikk á gluggann „Uppfærir miðlasafn…“ uppfærsluna; lögin sem hafa fundist haldast og „Uppfæra núna“ skannar aftur.
+
+# mods.c:1007
+en Custom EQ: no fixed 12 dB cut
+tr Sérsniðið EQ: engin föst 12 dB lækkun
+
+# mods.c:1008
+en A Custom EQ lowered the sound by 12 dB even with flat bands; now it lowers it only by the largest boost, so a curve without boosts keeps the full level and boosts still cannot clip.
+tr Sérsniðið EQ lækkaði hljóðið um 12 dB jafnvel með flöt bönd; nú lækkar það aðeins um mestu hækkunina, svo ferill án hækkana heldur fullum styrk og hækkanir geta samt ekki yfirkeyrt.
+
+# mods.c:1010
+en Gapless: no pause between tracks
+tr Án bils: ekkert hlé milli laga
+
+# mods.c:1011
+en With Gapless on (Play settings), the next track starts right after the last sample of the current one when both have the same format (another sample rate starts the normal way, with the DAC set up for it), and no track loses its last moment. Also from the last entry of a cue sheet to the next file, and MP3 (LAME/Xing header) and AAC M4A files (iTunSMPB or edit list) lose the encoder's silence at their start and end. A sample-rate change and DSD still pause briefly.
+tr Með „Án bils“ á (í „Spilun“) byrjar næsta lag strax eftir síðasta sýni núverandi lags þegar bæði hafa sama snið (önnur söfnunartíðni byrjar á venjulegan hátt, með DAC stillt fyrir hana), og ekkert lag missir síðasta augnablik sitt. Einnig frá síðustu færslu cue sheet að næstu skrá, og MP3-skrár (LAME/Xing-haus) og AAC M4A-skrár (iTunSMPB eða edit list) missa þögn kóðarans í upphafi og enda. Breyting á söfnunartíðni og DSD gera enn stutt hlé.
+
+# mods.c:1013
+en Cue sheets: every EAC layout
+tr Cue sheets: allar EAC-uppsetningar
+
+# mods.c:1014
+en Cue sheets with one file per track (EAC 'Multiple WAV Files With Gaps (Noncompliant)', 'With Corrected Gaps', 'With Left Out Gaps') play as their tracks, like 'Single WAV File' sheets. A file named with another extension (.wav for .flac) is found too. Files a sheet covers are not played twice; a sheet with a missing file is ignored and its files play as plain files.
+tr Cue sheets með einni skrá á lag (EAC „Multiple WAV Files With Gaps (Noncompliant)“, „With Corrected Gaps“, „With Left Out Gaps“) spilast sem lögin sín, eins og „Single WAV File“-sheets. Skrá sem er nefnd með annarri endingu (.wav fyrir .flac) finnst líka. Skrár sem sheet nær yfir eru ekki spilaðar tvisvar; sheet með skrá sem vantar er hunsað og skrár þess spilast sem venjulegar skrár.
+
+# mods.c:1016
+en Cue sheets as folders
+tr Cue sheets sem möppur
+
+# mods.c:1017
+en In the file browser a cue sheet is one folder row beside the audio files, instead of its tracks at the end of the list. Tapping it lists its tracks, and a track plays on through the sheet only; tapping an audio file plays the folder's files as they are, so nothing plays twice. Marked sheet rows add their tracks to favourites and play lists.
+tr Í „Skrár“ er cue sheet ein möppulína við hlið hljóðskránna, í stað þess að lögin þess séu aftast í listanum. Pikk á það listar lögin, og lag spilast áfram aðeins innan sheetsins; pikk á hljóðskrá spilar skrár möppunnar eins og þær eru, svo ekkert spilast tvisvar. Merktar sheet-línur bæta lögum sínum við eftirlæti og spilunarlista.
+
+# mods.c:1019
+en Save every setting without a power-off
+tr Vista allar stillingar án þess að slökkva
+
+# mods.c:1020
+en Changed settings (play and system settings, volume, play mode, Bluetooth) are saved 5 to 10 seconds after the last change, so a restart or a flat battery does not lose them; before, many were saved only when leaving the menu or at a normal power-off. Auto update (media library) is saved at the tap.
+tr Breyttar stillingar (spilunar- og kerfisstillingar, hljóðstyrkur, spilunarhamur, Bluetooth) eru vistaðar 5 til 10 sekúndum eftir síðustu breytingu, svo endurræsing eða tóm rafhlaða glatar þeim ekki; áður voru margar aðeins vistaðar þegar farið var úr valmyndinni eða við venjulega slökkvun. „Sjálfvirk uppfærsla“ (miðlasafn) er vistuð við pikkið.
+
+# mods.c:1022
+en Track numbers in cue sheets
+tr Lagnúmer í cue sheets
+
+# mods.c:1023
+en The file browser shows each cue sheet track with its track number before the title ("01 Title"). Only the list row changes, not the title on the Now Playing screen.
+tr „Skrár“ sýnir hvert lag cue sheet með lagnúmeri á undan titlinum („01 Titill“). Aðeins línan í listanum breytist, ekki titillinn á skjánum „Í spilun“.
+
+# mods.c:1025
+en No delete on the player
+tr Engin eyðing á spilaranum
+
+# mods.c:1026
+en The player cannot delete files: the Delete buttons of the file browser, M3U lists and the Now Playing screen are gone. Removing songs from favourites, play lists and the library, and formatting the card in Settings, still work.
+tr Spilarinn getur ekki eytt skrám: „Eyða“-hnapparnir í „Skrár“, M3U-listum og á skjánum „Í spilun“ eru horfnir. Að fjarlægja lög úr eftirlæti, spilunarlistum og safninu, og að forsníða kortið í „Stillingar“, virkar enn.
+
+# mods.c:1028
+en Taps at the bottom edge
+tr Pikk við neðri brún
+
+# mods.c:1029
+en A touch in the bottom 17 pixels of the screen started the 'swipe up to Home' and never reached a button, so the buttons of the bulk management bar took many taps. Now every tap there reaches its button, and a swipe up from the bottom edge still goes Home.
+tr Snerting í neðstu 17 dílum skjásins hóf „strok upp á heimaskjá“ og náði aldrei til hnapps, svo hnappar magnvinnslustikunnar þurftu mörg pikk. Nú nær hvert pikk þar til síns hnapps og strok upp frá neðri brún fer enn á heimaskjá.
+
+# mods.c:1031
+en No swipe up to Home
+tr Ekkert strok upp á heimaskjá
+
+# mods.c:1032
+en Swiping up from the bottom edge of the screen no longer goes to the Home screen (the Now Playing screen keeps its own swipes). Without B12 this also lets every tap at the bottom edge reach its button.
+tr Strok upp frá neðri brún skjásins fer ekki lengur á heimaskjáinn (skjárinn „Í spilun“ heldur sínum eigin strokum). Án B12 lætur þetta líka hvert pikk við neðri brúnina ná til síns hnapps.
+
+# mods.c:1034
+en Player log: written at once, kept
+tr Annáll spilarans: skrifaður strax, geymdur
+
+# mods.c:1035
+en The player's log (/data/userfs/app.log) reaches the file within 5 seconds instead of in 4 KB chunks, and when it passes 1 MB it is renamed to app.log.1 instead of deleted, so the last megabyte before it is kept.
+tr Annáll spilarans (/data/userfs/app.log) berst í skrána innan 5 sekúndna í stað 4 KB búta, og þegar hann fer yfir 1 MB er hann endurnefndur í app.log.1 í stað þess að vera eytt, svo síðasta megabætið á undan geymist.
+
+# mods.c:1037
+en Say when a cover is too large
+tr Láta vita þegar umslag er of stórt
+
+# mods.c:1038
+en The player skips a cover embedded in an M4A file when it is larger than 1.5 MB, and showed the default cover (or nothing better, when the folder's picture is too large to load) as if the song had none. Now it shows a picture that says 'Embedded cover too large'.
+tr Spilarinn sleppir umslagi sem er innfellt í M4A-skrá þegar það er stærra en 1,5 MB, og sýndi sjálfgefna umslagið (eða ekkert betra, þegar mynd möppunnar er of stór til að hlaða) eins og lagið hefði ekkert. Nú sýnir hann mynd sem segir „Embedded cover too large“.
+
+# mods.c:1040
+en Keep the clock at a restart
+tr Halda klukkunni við endurræsingu
+
+# mods.c:1041
+en During every restart or power-off FiiO's start script launches the player again; when it no longer finds its settings it set the clock to 2020-01-01, so the time was sometimes lost. Now the clock is kept.
+tr Við hverja endurræsingu eða slökkvun ræsir ræsiskrifta FiiO spilaraforritið aftur; þegar það fann ekki lengur stillingarnar sínar stillti það klukkuna á 2020-01-01, svo tíminn glataðist stundum. Nú helst klukkan.
+
+# mods.c:1043
+en Bitrate in Track Info
+tr Bitahraði í „Upplýsingar um lag“
+
+# mods.c:1044
+en Track Info shows the average bitrate next to the file size ("26.3MB  1411kbps"): file size by duration, so embedded pictures count too. A cue sheet track keeps only the size.
+tr „Upplýsingar um lag“ sýnir meðalbitahraða við hlið skráarstærðarinnar („26.3MB  1411kbps“): skráarstærð deilt með lengd, svo innfelldar myndir teljast líka með. Lag í cue sheet heldur aðeins stærðinni.
+
+# mods.c:1046
+en Cover pictures: cover, folder, front first
+tr Umslagsmyndir: cover, folder, front fyrst
+
+# mods.c:1047
+en When a song has no embedded cover, the player looked for folder and cover pictures by a name that never matched, and showed whichever picture of the folder came first. Now a picture named folder, cover or front (any case, JPG, PNG or BMP) is preferred, after one named like the song.
+tr Þegar lag hefur ekkert innfellt umslag leitaði spilarinn að folder- og cover-myndum undir heiti sem passaði aldrei og sýndi þá mynd möppunnar sem kom fyrst. Nú er mynd sem heitir folder, cover eða front (hástafir eða lágstafir, JPG, PNG eða BMP) tekin fram yfir, á eftir mynd sem heitir eins og lagið.
+
+# mods.c:1049
+en ReplayGain
+tr ReplayGain
+
+# mods.c:1050
+en Plays every song at the level its ReplayGain tags ask for. The player reads such tags but never used them and has no setting for it; this adds a "ReplayGain" row at the end of Play settings: OFF (the start value), Album or Track. Works with the EQ and on every output; DSD is never changed.
+tr Spilar hvert lag á þeim styrk sem ReplayGain-merki þess biðja um. Spilarinn les slík merki en notaði þau aldrei og hefur enga stillingu fyrir þau; þetta bætir línunni „ReplayGain“ aftast í „Spilun“: SLÖKKT (upphafsgildið), Plata eða Lag. Virkar með EQ og á öllum útgöngum; DSD er aldrei breytt.
+
+# mods.c:1052
+en Shuffle: no skipped songs
+tr Stokka: engum lögum sleppt
+
+# mods.c:1053
+en In shuffle play with Gapless on, every gapless track change skipped a song of the shuffled order, and Previous on the first song made it play twice. Now every song of a round plays once, in order; the first song of a new round starts the normal way.
+tr Í stokkaðri spilun með „Án bils“ á sleppti hver lagaskipti án bils lagi úr stokkuðu röðinni, og „Fyrra“ á fyrsta laginu lét það spilast tvisvar. Nú spilast hvert lag umferðar einu sinni, í röð; fyrsta lag nýrrar umferðar byrjar á venjulegan hátt.
+
+# mods.c:1055
+en Seek: the right place in MP3 and FLAC
+tr Spólun: réttur staður í MP3 og FLAC
+
+# mods.c:1056
+en Seeking in an MP3 with a LAME/Xing header, or in a FLAC with a picture, landed too early (by almost a minute with a large cover, or inside the picture), so the clock ran past the end of the song. Now the seek lands where the bar says.
+tr Spólun í MP3 með LAME/Xing-haus, eða í FLAC með mynd, lenti of snemma (um næstum mínútu með stóru umslagi, eða inni í myndinni), svo klukkan gekk fram yfir lok lagsins. Nú lendir spólunin þar sem stikan segir.
+
+# mods.c:1058
+en Seek: no click in MP3
+tr Spólun: enginn smellur í MP3
+
+# mods.c:1059
+en After every seek in an MP3 the decoder made its first one or two frames from missing data, a burst of noise up to full volume. Now these frames are silent and the music fades in within 6 ms.
+tr Eftir hverja spólun í MP3 bjó afkóðarinn til fyrsta einn eða tvo ramma sína úr gögnum sem vantaði, suðhviðu allt upp í fullan styrk. Nú eru þessir rammar þöglir og tónlistin hækkar inn á 6 ms.
+
+# mods.c:1061
+en Covers: fast, never the old one
+tr Umslög: hratt, aldrei það gamla
+
+# mods.c:1062
+en After a track change the previous cover stayed on screen while the new one was decoded at full size. Now JPEG covers are decoded at a reduced size (2-10 times faster), the cover area turns black at once while a new cover loads (the default cover at once when there is none), a track from the same folder with the same picture keeps the cover on screen, and a track change stops a slow load at once.
+tr Eftir lagaskipti hélst fyrra umslagið á skjánum meðan það nýja var afkóðað í fullri stærð. Nú eru JPEG-umslög afkóðuð í minni stærð (2-10 sinnum hraðar), umslagssvæðið verður strax svart meðan nýtt umslag hleðst (sjálfgefna umslagið strax þegar ekkert er), lag úr sömu möppu með sömu mynd heldur umslaginu á skjánum, og lagaskipti stöðva hæga hleðslu strax.
+
+# mods.c:1064
+en Settings: Lock screen row
+tr „Stillingar“: lína „Lásskjár“
+
+# mods.c:1065
+en A fourth row in the Settings menu, under System settings, goes to the lock screen at once (as the power key does with Lockscreen clock on).
+tr Fjórða lína í „Stillingar“-valmyndinni, undir „Kerfi“, fer strax á lásskjáinn (eins og aflhnappurinn gerir þegar kveikt er á „Klukka á lásskjá“).
+
+# mods.c:1067
+en Resume paused
+tr Halda áfram í biðstöðu
+
+# mods.c:1068
+en After a restart, with Resume mode (Play settings) on Song or Position, the interrupted song comes back at its place but paused: nothing plays until the play key.
+tr Eftir endurræsingu, með „Halda áfram“ (í „Spilun“) á „Lag“ eða „Staðsetning“, kemur lagið sem var rofið aftur á sinn stað en í biðstöðu: ekkert spilast fyrr en ýtt er á spilunarhnappinn.
+
+# mods.c:1070
+en Wake to Now Playing
+tr Vakna á „Í spilun“
+
+# mods.c:1071
+en While music plays, the screen comes back on Now Playing after the power key or the screen timeout turned it off (after the unlock swipe when the lock screen is on). Paused or stopped: as before.
+tr Meðan tónlist spilast kemur skjár sem slökkt var á með rofanum eða skjátímamörkum aftur á „Í spilun“ (eftir opnunarstrokuna þegar lásskjár er á). Í biðstöðu eða stöðvað: eins og áður.
+
+# mods.c:1087
+en Tap: most views
+tr Pikk: flestar sýnir
+
+# mods.c:1087
+en List rows, icons, text, sliders: most movement still a tap.
+tr Listalínur, tákn, texti, sleðar: mesta hreyfing sem enn telst pikk.
+
+# mods.c:1088
+en Tap: settings, buttons
+tr Pikk: stillingar, hnappar
+
+# mods.c:1088
+en Settings rows and buttons: most movement still a tap.
+tr Stillingalínur og hnappar: mesta hreyfing sem enn telst pikk.
+
+# mods.c:1089
+en List scroll start
+tr Upphaf listaflettingar
+
+# mods.c:1089
+en Scrolls when up/down movement beats sideways by this much.
+tr Flettir þegar hreyfing upp/niður er svona miklu meiri en til hliðar.
+
+# mods.c:1090
+en Tap: file browser rows
+tr Pikk: línur í „Skrár“
+
+# mods.c:1090
+en File browser rows, scrolling titles, pictures, e-book: finger speed at release still a tap (0 = only a perfectly still finger).
+tr Línur í „Skrár“, rennandi titlar, myndir, rafbók: fingurhraði við sleppingu sem enn telst pikk (0 = aðeins alveg kyrr fingur).
+
+# mods.c:1215
+en (empty)
+tr (autt)
+
+# mods.c:1215
+en Library
+tr Flokkar
+
+# mods.c:1215
+en Now playing
+tr Í spilun
+
+# mods.c:1215
+en File browser
+tr Skrár
+
+# mods.c:1215
+en Recorder
+tr Upptaka
+
+# mods.c:1215
+en Settings
+tr Stillingar
+
+# mods.c:1215
+en E-book
+tr Rafbók
+
+# mods.c:1215
+en Calculator
+tr Reiknivél
+
+# mods.c:1215
+en Gallery
+tr Myndir
+
+# mods.c:2015
+en Now Playing: title, artist, album
+tr „Í spilun“: titill, flytjandi, plata
+
+# mods.c:2015
+en The title and the artist above the cover, the album under it; the screen also gets a 12 px margin at both edges.
+tr Titillinn og flytjandinn fyrir ofan umslagið, platan fyrir neðan það; skjárinn fær líka 12 px spássíu við báðar brúnir.
+
+# mods.c:2017
+en Track Info: title, artist, album, genre
+tr „Upplýsingar um lag“: titill, flytjandi, plata, tegund
+
+# mods.c:2017
+en The rows of the Track Info screen (from the Now Playing menu).
+tr Línur skjásins „Upplýsingar um lag“ (úr valmynd „Í spilun“).
+
+# mods.c:2019
+en File browser: file and folder names
+tr „Skrár“: heiti skráa og möppa
+
+# mods.c:2019
+en The names in the file browser rows.
+tr Heitin í línum „Skrár“.
+
+# mods.c:2020
+en Everywhere else
+tr Alls staðar annars staðar
+
+# mods.c:2020
+en Every other single-line text field: menus, settings, picture and e-book titles.
+tr Allir aðrir textareitir á einni línu: valmyndir, stillingar, titlar mynda og rafbóka.

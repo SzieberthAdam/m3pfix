@@ -59,9 +59,9 @@ With m3pfix's Permanent ADB the boot script switches ADB on at every boot, N2 ke
 
 ### The owner's player
 
-Read on 2026-12-15 with `test_apply read`; all changes were written with m3pfix or `test_apply.exe` and checked by MD5 against the value computed beforehand.
+Read on 2026-12-20 with `test_apply read`; all changes were written with m3pfix or `test_apply.exe` and checked by MD5 against the value computed beforehand.
 
-- Player program `/usr/project/bin/player`: MD5 `14d8c1e02080124973652ecdbf7f8949` (2026-12-15, every switch of the table below).
+- Player program `/usr/project/bin/player`: MD5 `278eccc40500341f5b77139d855d4c69` (since 2026-12-22 about 11:36: every switch ON except F2 and F22, B22 in version 2; before it `123b1fec84f44f055bba905254f6e33e` with B22 version 1, `73530b05c90e4978235b3a637872a4fc` without B22, and `14d8c1e02080124973652ecdbf7f8949`, 2026-12-15, with F1).
 - Boot script `/etc/init.d/S89m3pfix_adb`: MD5 `fbdaddf64b6381c3e2538f99479f2b47` (ADB at boot, watcher, crash keeper with six-digit set numbers (B13), `app.log.1` (B14), font guard).
 - Code page table: modified (Central European first, B11); font: factory; home screen order: changed; touch limits: tap 1 px, buttons 2 px, list scroll 1 px, file browser rows 2 (B5b).
 - Menu language: English.
@@ -80,6 +80,10 @@ Read on 2026-12-15 with `test_apply read`; all changes were written with m3pfix 
 | B14 Player log written at once, kept | ON | Taps reach the log within seconds; rotation at 1 MB not seen yet |
 | B15 Say when a cover is too large | ON | Written; the placeholder on the owner's 3 MB covers not confirmed in these notes |
 | B16 Keep the clock at a restart | ON | Kept through the restart of 2026-12-15 08:40; to be watched over more restarts |
+| B18 Shuffle: no skipped songs | ON | Written 2026-12-20 |
+| B19 Seek: the right place in MP3 and FLAC | ON | Written 2026-12-20; checked by the owner with seeks |
+| B21 Seek: no click in MP3 | ON | Written 2026-12-20; not checked yet |
+| B22 Covers: fast, never the old one | ON (version 2); version 3 built, not written | Version 3 (2026-12-22): the first cover after a start is black too (version 2 left the default cover until the first decode ended, seen on 2026-12-22 with the 5000 × 5000 PNG album, which the owner left after 19 s of its 43 s); switch version 2 off with `build\test_apply-b22v2.exe mod B22 off` before writing version 3 |
 | B17 Cover pictures: cover, folder, front first | ON | Not yet (needs a folder with several pictures) |
 | F1 ReplayGain | ON | Yes (the owner, FLAC and MP3 test files); other formats and outputs not yet |
 | F2 Touch turns the screen on | off | (Optional; worked when on) |
@@ -97,11 +101,18 @@ Backups: full verified backups of all five NAND partitions are in `m3pfix-data/b
 ### m3pfix (2026-12-15)
 
 - First contact: m3pfix explains the full backup and waits for "Start the full backup" (or "Not now"); a progress panel shows it; nothing on the player changes before a full backup exists.
-- Every mod is treated as a first version (the owner's decision, 2026-12-15): nothing older was ever released, m3pfix neither recognises nor upgrades older bytes (`mod_state` returns 1, 0 or -1), and no page tells a version history.
-- If the bytes of a mod on the owner's player change, switch the mod off with a `test_apply.exe` built before the change, then the new one on.
-- The boot script is compared with the one of this m3pfix by MD5 (the Maintenance page shows "current" or "different").
-- `PLAYER_MD5_MASKED` in `src/charsets.h` is the MD5 of the stock player with every mod range masked; it changes whenever a mod is added (`build.bat test` prints the new value).
+- Released versions (the owner's rule since the public release, 2026-12-15): m3pfix 1.0 is public, so from then on every change of a mod's bytes must keep the bytes that a release wrote as a known older version: `Mod.old` in `src/mods.c` lists each released form (all its edits, with factory bytes), `mod_state` returns 2 for it, the window says "An older version is on the player", and the next write undoes it and writes the current bytes (`tests/test_mods.c` checks each older form: factory bytes, recognised, updated, switched off).
+Forms that never left the owner's player before 1.0 are not listed (the form his player holds when a released mod changes again before the next release is listed too, so that his player updates like any other; for B1 that is the form of 2026-12-20), and the documentation still describes only the current design.
+A mod id is never reused or renamed, because settings files name the ids.
+- The owner's player got every switch from m3pfix 1.0's bytes, so a later change reaches it through the same update path.
+- `PLAYER_MD5_MASKED` in `src/charsets.h` is the MD5 of the stock player with every mod range masked (also the EQ presets' floats since 2.0); it changes whenever a mod is added (`build.bat test` prints the new value).
+- m3pfix 2.0 (2026-12-23, `src/version.h`, shown after the name in the window): the Presets page is gone ("Switch all on" on the Bug fixes and Features pages; factory reset and My settings on Maintenance; the optional F2, F21, F22 in a "Not recommended features" group at the bottom of Features), the Equalizer page (F4, `src/eq.c`, `docs/eq.md`), the player's language list with 28 extra languages (F23), the window in 39 languages (every language the player can be set to).
 - No raygui any more (2026-12-15): the only UI library is raylib; there is no text field, because code page names cannot be edited any more (only picked from the pool and ordered).
+- Window languages (2026-12-22): every text of the window (not the log) is `T("...")` or, in tables, `N_("...")` (`src/i18n.h`); `research/tools/dev/i18n_catalog.py` brings `resources/lang/m3pfix-lang-<code>.txt` in step (the 10 languages of the player's Language menu besides English, and the 28 of the Language page; the window menu shows them in two columns), and `--check` lists what is missing; `build.bat test` checks the printf specifiers (`tests/test_i18n.c`).
+A new or changed English text needs the catalog run and its translations, otherwise that text shows in English.
+The language button (globe, the language's own name, "Language" in English) is at the top of every page and works also before the backup; the choice goes into `m3pfix.settings` next to the exe (the owner's rule: m3pfix stays one portable `m3pfix.exe`).
+Fonts come from Windows per language (`src/ui.c`, `FACES`: Microsoft YaHei, JhengHei, Yu Gothic, Malgun Gothic, Leelawadee UI, else Segoe UI), with only the characters the language's texts use.
+`M3PFIX_SCREENSHOT=<file>` (with `M3PFIX_SHOT_PAGE`, `M3PFIX_SHOT_MENU`) saves a picture of the window without touching USB, for checking a language.
 
 ### Safety lessons
 
@@ -114,7 +125,7 @@ Backups: full verified backups of all five NAND partitions are in `m3pfix-data/b
 
 1. A report in `research/investigations/<id>.md` (finding, fix, tests), written from static analysis (`research/tools/re/`: `dis.py`, `syms.py`, `xrefs.py`, `ptr.py`, `dead_funcs.py`) and read-only device checks.
 2. A generator `research/work/<id>/scripts/gen_<id>.py` that checks the stock bytes, assembles the patch with the small assembler in `research/work/B12/scripts/gen_b12.py` (`Asm`), runs it in the instruction-level emulator there (`Interp`) on the cases of the report, checks the overlap against `src/mods.c` (skipping its own rows), and writes `research/work/<id>/patch.json` with the MD5 of stock + the mod.
-3. The bytes go into `src/mods.c` (`E_<NAME>[]`, a `MODS[]` entry), the enum into `src/mods.h`, the order into `FIX_ORDER` or `FEATURE_ORDER` in `src/main.c`, the alone-MD5 into `tests/test_mods.c`, and `PLAYER_MD5_MASKED` into `src/charsets.h`.
+3. The bytes go into `src/mods.c` (`E_<NAME>[]`, a `MODS[]` entry; when a released mod changes, its released bytes go into a `ModOld` entry), the enum into `src/mods.h`, the order into `FIX_ORDER`, `FEATURE_ORDER` or (optional ones) `OPTIONAL_ORDER` in `src/main.c`, the alone-MD5 into `tests/test_mods.c`, and `PLAYER_MD5_MASKED` into `src/charsets.h`.
 4. A page `docs/mods/<id>.md` (switch, bytes written, how to verify), rows in the tables of `README.md`, `docs/README.md` and `docs/presets-and-settings.md`, a row in `research/BUGS.md`, a line in `research/README.md`.
 5. New code goes into dead functions of the player (code caves, below); check the table before taking one.
 
@@ -132,12 +143,15 @@ On the device, for the owner when the case comes up (the steps are in each repor
 6. B13: the next crash set gets a six-digit number; B14: `app.log` renamed to `app.log.1` at 1 MB.
 7. F17: tap the "Updating" box to cancel; F20 and F21: the remaining tests; B11b: a UTF-8 cue sheet line.
 8. F1 ReplayGain works on FLAC and MP3 test files; the remaining tests (other formats, EQ, Bluetooth, USB, DSD) are in `research/investigations/F1.md` (the owner has no tagged songs on the card; synthetic test files can be made with ffmpeg).
-9. Not on the device yet: an F12 home order with a gap, an F13 custom font.
+9. B21: seeks in a loud MP3 give no click.
+10. B22 version 3: the same album keeps its cover with no black; another album gives black at once, then its cover; the 5000 × 5000 PNG album black for about 43 s, then its cover; a skip during a slow load cancels it; no cover → the flower at once (the tests are in `research/investigations/B22.md`).
+11. F23 language list (since 2026-12-23 also 27 more languages from m3pfix: Albanian … Ukrainian, `resources/m3pfix-player-<code>.txt`, all checked by `research/tools/dev/check_player_lang.py`; none on the device yet): written 2026-12-23 (Hungarian in Thai's place, list `zh_CN zh_TW en fr de ja ko ru es hu it`); the owner chose Mixed on the player and it works; still to check: the circle's language written by m3pfix (the first write started in English, most likely because the window had dropped the choice after a failed try; fixed), clock face, e-book, gallery, and "Factory list" (every folder as before).
+12. Not on the device yet: an F12 home order with a gap, an F13 custom font.
 
 To build, in this order (the owner's list, 2026-12-15):
 
 1. Gapless for lossy files: cut the silence that MP3 and AAC encoders add at the start and end of a song (`research/investigations/F1.md`, "Not done: encoder delay and padding"); it only helps files that carry the delay (LAME/Xing header, `iTunSMPB`, or an M4A edit list).
-2. F4, an EQ editor in m3pfix: edit the player's factory EQ slots visually, reorder them, save, load and reset them.
+2. F4, the EQ editor: done in m3pfix 2.0 (2026-12-23, `docs/eq.md`); not tried on the device yet.
 The seven presets are tables in the player (`eq_rate` and `eq_point`, five bands each, any frequency and gain, Q 1.5), Custom 1–3 are the files `/eq_custom_1.txt` … `_3.txt` (62 / 250 / 1k / 4k / 16k Hz, ±12 dB), and the menu names are in `res/language/*/eq`; notes in `research/BUGS.md` and `research/investigations/B3.md` ("Notes for F4").
 3. Languages: menu languages the player does not have, Hungarian first (`docs/menu-language.md`).
 
@@ -234,6 +248,9 @@ Dead code that patches reuse; check this list before taking another cave.
 | String 0xa10d60–0xa10d71 | N2 |
 | `get_ss_power_supply` + `get_ss_usb_charge` 0x56dfb0–0x56e047 | B1 |
 | `get_ss_usb_charge` 0x56e048–0x56e087 | B1 `cue_play_next` |
+| `decoding` pre-open log block 0x4bb6f8–0x4bb7eb (rewritten in place) | B1 edit A and `fmt_check` |
+| `drop_song_list_table` 0x4936c8–0x493947 | B1 MP3 trimming (`mp3_trim`, `mp3_tag_ok`) |
+| `drop_song_list_table` + `delete_all_song_list` 0x493948–0x493e67 | B1 AAC trimming (`aac_trim`, `aac_elst`, `aac_tail`, `aac_smpb`, `aac_esds`, `aac_unseek`) |
 | `IsUnicode` + `IsUTF8` 0x515864–0x515ac3 (dead; not B11b's `IsUtf8`) | F18 `f18_open` and helpers |
 | `find_correct_audio_file` 0x515d74–0x515f7f (rewritten in place) | F18 `f18_find` |
 | `show_scroll_list_view_test` group 0x682110–0x682947 | F19 |
@@ -253,11 +270,34 @@ Dead code that patches reuse; check this list before taking another cave.
 | `show_view_pager_test` 0x683a70–0x683b73 | B15 `b15_big`, `b15_info`, `b15_outside`, the placeholder path and `b15_load` |
 | `.bss` 0xb29a28–0xb29a2f (data, 8 bytes) | B15 |
 | `bignum_isqrt` 0x6d3ee0–0x6d400b | F5 `f5_size` and its format |
+| `id3tag_set_albumart` (LAME, dead) 0x8877d4–0x887863 | B19 `b19_mp3_scale`, `b19_mp3_toc`, `b19_mp3_vbri`, `b19_flac_table` |
+| `id3tag_set_track` (LAME, dead) 0x888388–0x88846b | B21 `b21_out`, `b21_mark` |
+| `print_m3u_list` (dead debug print) 0x522304–0x52270f | B22 version 3 `b22_scale`, `b22_limg`, `b22_end`, `b22_black`, `b22_wait` |
+| `.bss` 0xb29a58–0xb29a67 (data, 16 bytes) | B22 (cancel flag, picture key) |
+| `load_image_callback` log block 0x4d05c8–0x4d076f (dead with B22) | B22 (only B22 may use it) |
 | `gapless_thread` group 0x4af2e0–0x4b0007 (`gapless.c`, dead) | F1 |
 | `.bss` 0xb29a30–0xb29a57 (data, 40 bytes) | F1 |
+| rest of `delete_all_song_list` 0x493e68–0x49439f | F24 `f24_walk`, `f24_one`, `f24_step`, `f24_find`, `f24_tick`, the mask word (1324 of 1336 bytes) |
+| rest of `print_m3u_list` 0x522710–0x5228b7 | F24 `f24_info` (all 424 bytes) |
+| `.bss` 0xb29a68–0xb29bff (data, 408 bytes) | F24 (tick, timer, 16-entry table) |
+| `print_audio_cue_list` (dead) 0x516e48–0x5173ef | F25 settings block and code (1448 of 1460 bytes) |
+| `.bss` 0xb29c00–0xb29c8b (data, 140 bytes) | F25 (status bar buffer, format buffer, seconds timer) |
+| `query_all_table` (dead) 0x476afc–0x476b63 | F27 flags word, `ls_any`, `ls_status`, `ls_ctrl` (104 bytes) |
+| `query_all_table` (dead) 0x476b68–0x476bcb | F28 `f28_start` (100 bytes) |
+| `query_all_table` (dead) 0x476bcc–0x476d63 | F29 `f29_wake`, `f29_unlock`, `f29_go` (408 bytes) |
+| `query_all_table` (dead) 0x476d64–0x476e2b | F24 `f24_post` (200 bytes) |
+| `print_db_list` (dead) 0x464adc–0x464b97 | F24 `f24_blit` (188 bytes; m3pfix writes the factory bytes up to 0x464c5f, where an older F24 form reached) |
+| `.bss` 0xb29f00–0xb29f03 (data, 4 bytes) | F29 (pending wake) |
+| `query_all_table` (dead) 0x476e2c–0x476ec3 | F9 slider hold `sl_stop`, `sl_up`, `sl_forget`, HOLD_TICKS (152 bytes) |
+| `gapless_thread` group (dead) 0x4b0008–0x4b00cb | F9 slider hold `hold_tick` (196 bytes) |
+| `show_draw_test` (dead) 0x67f944–0x67f9b7 | F9 slider hold `arm` (116 bytes) |
+| `right_bar_draw` 0x69d7b0–0x69d7cf | F9 `redraw` (32 bytes, after F9's body) |
+| `.bss` 0xb29f10–0xb29f1f (data, 16 bytes) | F9 slider hold (timer, list, ctx, count) |
+| `drop_like_song` (dead) 0x47dcb4–0x47ddcf | F30 `f30_time`, `f30_online`, the two paths, the two time words (284 bytes; the rest to 0x47e16f is free) |
+| `print_db_list` (dead) 0x464828–0x464adb | F26 `f26_title`, the title table (11 × 48 bytes), the home item 9 blocks |
 
-Still free: the rest of `get_ss_usb_charge` (0x56e088–0x56e09f, 24 bytes), the rest of `show_relative_layout_test` (0x682090–0x6820a3, 20 bytes), the rest of the `show_scroll_list_view_test` group (0x682948–0x68295f and 0x682b90–0x682b9f), the rest of the `show_side_back_test` group (0x682fc8–0x682fef, 40 bytes), the rest of `show_view_pager_test` (0x683b74–0x683bc3, 80 bytes), the rest of the `gapless_thread` group (0x4b0008–0x4b00d3, 204 bytes), the zeroed `.bss` page tail 0xb29a58–0xb29dff and 0xb29e18–0xb29ffb for data, and further `show_*_test` windows (`research/tools/re/syms.py player '_test$'`, check with `xrefs.py` and `ptr.py`).
+Still free: the rest of `query_all_table` (0x476ec4–0x476ee7, 36 bytes), the rest of `print_db_list` (0x464c60–0x464c93, 52 bytes), the rest of `get_ss_usb_charge` (0x56e088–0x56e09f, 24 bytes), the dead rest of the `decoding` pre-open log block (0x4bb7ec–0x4bb91f, 308 bytes; only B1's own code may use it, since it is dead only while B1 is on), the dead body of `mov_read_elst` after B1's jump (0x8c8518–0x8c8663, 332 bytes; only B1's own code may use it, since it is dead only while B1 is on), the rest of `show_relative_layout_test` (0x682090–0x6820a3, 20 bytes), the rest of the `show_scroll_list_view_test` group (0x682948–0x68295f and 0x682b90–0x682b9f), the rest of the `show_side_back_test` group (0x682fc8–0x682fef, 40 bytes), the rest of `show_view_pager_test` (0x683b74–0x683bc3, 80 bytes), the rest of the `gapless_thread` group (0x4b00cc–0x4b00d3, 8 bytes), the zeroed `.bss` page tail 0xb29c8c–0xb29dff (F25's scripts keep 0xb29c00–0xb29dff for F25) and 0xb29e18–0xb29ffb for data (F29 uses 0xb29f00, F9's slider hold 0xb29f10–0xb29f1f; F24's older forms used 0xb29e20), and further `show_*_test` windows (`research/tools/re/syms.py player '_test$'`, check with `xrefs.py` and `ptr.py`).
 
 ## Memory
 
-Project memories for cross-session continuity (in Claude Code's project memory folder): `fiio-m3-pro-project`, `fiio-m3-pro-root-method`, `work-inside-repo` (scripts and reports live in the repository), `verify-ui-full-screenshot`, `name-m3-pro`, `conversations-in-claude-folder`, `eac-terminology` (cue sheet terms follow Exact Audio Copy), `two-repos-publish` (the two repositories and the publish script), `no-versions-no-deep-sleep` (the owner's decisions of 2026-12-15).
+Project memories for cross-session continuity (in Claude Code's project memory folder): `fiio-m3-pro-project`, `fiio-m3-pro-root-method`, `work-inside-repo` (scripts and reports live in the repository), `verify-ui-full-screenshot`, `name-m3-pro`, `conversations-in-claude-folder`, `eac-terminology` (cue sheet terms follow Exact Audio Copy), `two-repos-publish` (the two repositories and the publish script), `no-versions-no-deep-sleep` (released versions stay recognised; no deep-sleep wake).

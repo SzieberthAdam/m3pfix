@@ -1,0 +1,65 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "B19",
+  "description": "Seeking in MP3 and FLAC files lands where the clock says (large tags and pictures)",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "9a21e62b8ea83c27b27fd930e0d6f541",
+  "edits": [
+    {
+      "va": "0x8b7fc8",
+      "file_offset": "0x4b7fc8",
+      "orig": "ac81998f",
+      "new": "f51d220c",
+      "note": "fmt_seek: lw $t9,-0x7e54($gp) (__divdi3) -> jal b19_mp3_scale (loads $t9 and sets $s3 = file size - audio start, the scale of the Xing/Info TOC)"
+    },
+    {
+      "va": "0x8b7fe8",
+      "file_offset": "0x4b7fe8",
+      "orig": "3800538c",
+      "new": "00000000",
+      "note": "fmt_seek: lw $s3,0x38($v0) (the whole file size) -> nop ($s3 set by b19_mp3_scale)"
+    },
+    {
+      "va": "0x8b80b8",
+      "file_offset": "0x4b80b8",
+      "orig": "1a000010",
+      "new": "fb1d2208",
+      "note": "fmt_seek: b 0x8b8124 at the exit of every TOC result -> j b19_mp3_toc (adds the audio start ctx+0x8c0 to the offset)"
+    },
+    {
+      "va": "0x8b84fc",
+      "file_offset": "0x4b84fc",
+      "orig": "0600e014",
+      "new": "ff1d2208",
+      "note": "fmt_seek: bnez $a3,0x8b8518 where every VBRI result meets -> j b19_mp3_vbri (adds the audio start, then the same branch)"
+    },
+    {
+      "va": "0x8c4964",
+      "file_offset": "0x4c4964",
+      "orig": "2400198e",
+      "new": "071e220c",
+      "note": "flac_read_header: lw $t9,0x24($s0) after the tell at the first frame -> jal b19_flac_table (seek point offsets += first frame - ID3v2 size; loads $t9)"
+    },
+    {
+      "va": "0x8c391c",
+      "file_offset": "0x4c391c",
+      "orig": "21104602",
+      "new": "2110c000",
+      "note": "flac_seek, no SEEKTABLE: addu $v0,$s2,$a2 -> addu $v0,$a2,$zero (the rounded first estimate already holds the first frame offset; stock added it a second time, past the end of the file with large metadata)"
+    },
+    {
+      "va": "0x8c3920",
+      "file_offset": "0x4c3920",
+      "orig": "2b905200",
+      "new": "21900000",
+      "note": "flac_seek, no SEEKTABLE: sltu $s2,$v0,$s2 (the carry of that addition) -> addu $s2,$zero,$zero"
+    },
+    {
+      "va": "0x8877d4",
+      "file_offset": "0x4877d4",
+      "orig": "27001c3cacf99c2721e09903c8ffbd270300c32c1000bcaf3000b5af3400bfaf2c00b4af2800b3af2400b2af2000b1af1c00b0af2001958c38006014ffff02240000a39025988000ff0004242590a0003b0064102588c0000500c42c300080143400bf8f890002243d0062101880858f1880858fbc81998f040006247845a52409f82003252040020300142441004014",
+      "new": "7800a88fac81998f3800138dc008098d0800e003239869027800a88fc008088d49e02208211048007800a88fc008088d0300e0142110480041e122080000000046e12208000000003809e98e0e0020193409e88e0c0000113c09ea8e23504a0008000b8d21606a012b688b0108000cad0c000b8d21586d010c000badffff2925f7ff2015180008250800e0032400198e",
+      "note": "cave in the dead id3tag_set_albumart (no call, branch, address pair, GOT entry or pointer reaches it): b19_mp3_scale, b19_mp3_toc, b19_mp3_vbri, b19_flac_table"
+    }
+  ]
+}

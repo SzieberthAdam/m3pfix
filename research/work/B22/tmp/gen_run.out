@@ -1,0 +1,71 @@
+stock words at the sites: as expected
+log block 0x4d05b4-0x4d0770: reached only at its first word ([('0x4cff48', 'blez', '0x4d05b4')])
+cave print_m3u_list 0x522304-0x5228b8: dead (no call, branch, address pair, GOT entry, GOT + addiu pair, stored pointer or dynamic symbol); 704 of 1460 bytes used
+overlap: none with src/mods.c, research/work/*/patch.json, B1's lossy sites and caves, HANDOFF caves
+0x646b84: jal 0x522304
+0x6480f4: jal 0x522378
+0x648140: lw $v0, 0x2c($fp)
+0x4d1344: jal 0x522420; nop
+0x4d1d6c: jal 0x522420; nop
+0x4cff70: jal 0x522540
+0x4d05b4: lw $v0, 0x40($fp); jal 0x522540; lw $a0, 0x94($v0); b 0x4d0770; nop
+cave: b22_scale 0x522304, b22_png 0x522378, b22_black 0x522420, b22_wait 0x522540
+read_jpeg (player code, static libjpeg), stock vs B22:
+  ok   700 x 700 baseline -> 314: sizes (314, 314) / (314, 314), 71.8 -> 39.1 M instructions, PSNR vs reference 27.3 / 28.1 dB
+  ok   700 x 700 baseline -> 68: sizes (68, 68) / (68, 68), 62.7 -> 8.0 M instructions, PSNR vs reference 23.8 / 30.9 dB
+  ok   700 x 700 progressive -> 314: sizes (314, 314) / (314, 314), 90.2 -> 57.5 M instructions, PSNR vs reference 27.3 / 28.1 dB
+  ok   700 x 700 progressive -> 68: sizes (68, 68) / (68, 68), 81.0 -> 28.9 M instructions, PSNR vs reference 23.8 / 30.9 dB
+  ok   300 x 300 -> (314, 314): no scaling, output identical to stock (result 0 / 0)
+  ok   300 x 300 -> (0, 0): no scaling, output identical to stock (result 0 / 0)
+  ok   300 x 300 -> (300, 0): no scaling, output identical to stock (result 0 / 0)
+  ok   1200 x 500 -> 314 (fill): sizes (754, 314) / (754, 314) (scale 6/8)
+  ok   2600 x 1300 -> 314 (fill): sizes (628, 314) / (628, 314), 389 -> 90 M instructions (scale 2/8)
+read_png (player code; libpng calls stubbed):
+  ok   stock 5000 x 5000 for 314 x 314: returns 0, small_scale called with the same arguments, png structures destroyed
+  ok   B22   5000 x 5000 for 314 x 314: returns -1, small_scale not called, png structures destroyed
+  ok   stock 1500 x 1500 for 314 x 314: returns 0, small_scale called with the same arguments, png structures destroyed
+  ok   B22   1500 x 1500 for 314 x 314: returns 0, small_scale called with the same arguments, png structures destroyed
+  ok   stock 1501 x 1500 for 314 x 314: returns 0, small_scale called with the same arguments, png structures destroyed
+  ok   B22   1501 x 1500 for 314 x 314: returns -1, small_scale not called, png structures destroyed
+  ok   stock 314 x 314 for 314 x 314: returns 0, small_scale called with the same arguments, png structures destroyed
+  ok   B22   314 x 314 for 314 x 314: returns 0, small_scale called with the same arguments, png structures destroyed
+  ok   stock 70000 x 70000 for 314 x 314: returns 0, small_scale called with the same arguments, png structures destroyed
+  ok   B22   70000 x 70000 for 314 x 314: returns -1, small_scale not called, png structures destroyed
+  ok   stock 5000 x 5000 for 68 x 68: returns 0, small_scale called with the same arguments, png structures destroyed
+  ok   B22   5000 x 5000 for 68 x 68: returns -1, small_scale not called, png structures destroyed
+  ok   stock 5000 x 5000 for 340 x 800: returns 0, small_scale called with the same arguments, png structures destroyed
+  ok   B22   5000 x 5000 for 340 x 800: returns 0, small_scale called with the same arguments, png structures destroyed
+  ok   stock 5000 x 5000 for 0 x 0: returns 0, small_scale called with the same arguments, png structures destroyed
+  ok   B22   5000 x 5000 for 0 x 0: returns 0, small_scale called with the same arguments, png structures destroyed
+  ok   stock 5000 x 5000 for 320 x 321: returns 0, small_scale called with the same arguments, png structures destroyed
+  ok   B22   5000 x 5000 for 320 x 321: returns 0, small_scale called with the same arguments, png structures destroyed
+b22_black:
+  ok   bitmaps 314 yes, 68 yes: ['lock', ('clear', '0x7401'), ('round_rect', '0x7401', 'black', [0, 0, 314, 314], 15), ('circle', '0xfc01', 'black', 34, 34, 34), 'unlock', ('msg', '0x186ad', 'flag98=1'), 'refresh']; $v0, $a1 as the stock words
+  ok   bitmaps 314 yes, 68 no: ['lock', ('clear', '0x7401'), ('round_rect', '0x7401', 'black', [0, 0, 314, 314], 15), 'unlock', ('msg', '0x186ad', 'flag98=1'), 'refresh']; $v0, $a1 as the stock words
+  ok   bitmaps 314 no, 68 yes: []; $v0, $a1 as the stock words
+load_image_action (real; get_out_side_cover and the drawing stubbed; an embedded JPEG decoded for real):
+  ok   B15 off stock embedded            : black 0, cover drawn 2, shown at the end: song, messages 1
+  ok   B15 off B22   embedded            : black 2, cover drawn 2, shown at the end: song, messages 2
+  ok   B15 off stock embedded, broken    : black 0, cover drawn 0, shown at the end: default, messages 1
+  ok   B15 off B22   embedded, broken    : black 2, cover drawn 0, shown at the end: default, messages 2
+  ok   B15 off stock folder picture      : black 0, cover drawn 2, shown at the end: song, messages 1, loads ['/x/album.jpg', '/x/album.jpg']
+  ok   B15 off B22   folder picture      : black 2, cover drawn 2, shown at the end: song, messages 2, loads ['/x/album.jpg', '/x/album.jpg']
+  ok   B15 off stock nothing             : black 0, cover drawn 0, shown at the end: default, messages 1, loads []
+  ok   B15 off B22   nothing             : black 0, cover drawn 0, shown at the end: default, messages 1, loads []
+  ok   B15 on  stock embedded            : black 0, cover drawn 2, shown at the end: song, messages 1
+  ok   B15 on  B22   embedded            : black 2, cover drawn 2, shown at the end: song, messages 2
+  ok   B15 on  stock embedded, broken    : black 0, cover drawn 0, shown at the end: default, messages 1
+  ok   B15 on  B22   embedded, broken    : black 2, cover drawn 0, shown at the end: default, messages 2
+  ok   B15 on  stock folder picture      : black 0, cover drawn 2, shown at the end: song, messages 1, loads ['/x/album.jpg', '/x/album.jpg']
+  ok   B15 on  B22   folder picture      : black 2, cover drawn 2, shown at the end: song, messages 2, loads ['/x/album.jpg', '/x/album.jpg']
+  ok   B15 on  stock nothing             : black 0, cover drawn 0, shown at the end: default, messages 1, loads []
+  ok   B15 on  B22   nothing             : black 0, cover drawn 0, shown at the end: default, messages 1, loads []
+  ok   B15 on  stock nothing, B15 track  : black 0, cover drawn 2, shown at the end: song, messages 1, loads ['/usr/project/res/m3pfix_cover_too_large.', '/usr/project/res/m3pfix_cover_too_large.']
+  ok   B15 on  B22   nothing, B15 track  : black 2, cover drawn 2, shown at the end: song, messages 2, loads ['/usr/project/res/m3pfix_cover_too_large.', '/usr/project/res/m3pfix_cover_too_large.']
+b22_wait / load_image_callback:
+  ok   cover view open  , loading thread busy for 0 polls: ['clear_queue', ('lock', 'worker'), ('free', 'old'), ('unlock', 'worker'), ('lock', '0xac'), 'copy', ('unlock', '0xac'), 'post']
+  ok   cover view open  , loading thread busy for 3 polls: ['clear_queue', ('lock', 'worker'), ('unlock', 'worker'), ('lock', 'worker'), ('unlock', 'worker'), ('lock', 'worker'), ('unlock', 'worker'), ('lock', 'worker'), ('free', 'old'), ('unlock', 'worker'), ('lock', '0xac'), 'copy', ('unlock', '0xac'), 'post']
+  ok   cover view closed, loading thread busy for 0 polls: [('lock', 'worker'), ('free', 'old'), ('unlock', 'worker'), ('lock', '0xac'), 'copy', ('unlock', '0xac')]
+  ok   cover view closed, loading thread busy for 3 polls: [('lock', 'worker'), ('unlock', 'worker'), ('lock', 'worker'), ('unlock', 'worker'), ('lock', 'worker'), ('unlock', 'worker'), ('lock', 'worker'), ('free', 'old'), ('unlock', 'worker'), ('lock', '0xac'), 'copy', ('unlock', '0xac')]
+  ok   worker stopping: no wait, nothing freed (['lock', 'unlock']); no worker: returns
+stock f52f17c351ec086b91154b490472d198 + B22 -> 9f397c2d401b09c4b19afd401c6bed1f

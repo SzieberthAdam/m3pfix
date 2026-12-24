@@ -1,0 +1,41 @@
+{
+  "target": "usr/project/bin/player",
+  "id": "F30",
+  "description": "Screen-off time on the charger and on battery (seconds; 0 the player's own setting, 32767 never); here battery 0, charger never",
+  "stock_md5": "f52f17c351ec086b91154b490472d198",
+  "patched_md5": "1afc6e50fcd3c878c96a26a8e133cd61",
+  "values": {
+    "battery_va": "0x47ddc8",
+    "charger_va": "0x47ddcc"
+  },
+  "edits": [
+    {
+      "va": "0x4691d0",
+      "file_offset": "0x691d0",
+      "orig": "f999110c",
+      "new": "2df7110c",
+      "note": "timer_cb: jal get_bn_time -> jal f30_time (the time for the power source)"
+    },
+    {
+      "va": "0x4691d8",
+      "file_offset": "0x691d8",
+      "orig": "79004228",
+      "new": "ff7f4228",
+      "note": "timer_cb: slti v0, 0x79 -> slti v0, 0x7fff (times up to 32766 s; 32767 = never)"
+    },
+    {
+      "va": "0x4691f4",
+      "file_offset": "0x691f4",
+      "orig": "f999110c",
+      "new": "2df7110c",
+      "note": "timer_cb: jal get_bn_time -> jal f30_time (the same time, for the comparison)"
+    },
+    {
+      "va": "0x47dcb4",
+      "file_offset": "0x7dcb4",
+      "orig": "78ffbd278400bfaf8000beaf7c00b6af7800b5af7400b4af7000b3af6c00b2af6800b1af6400b0af21f0a00306d4110c00000000a000023c70d942243c00c2af5800c0afaf00023c100f428c0000508c3c00c48f001e2b0c00000000211840005400c2275800c4271000a4af212000023c00c58f21306000213840005ad91f0c000000004000c2afffff02243800c2af4000c28f86004014000000005400c28f2120400091801f0c000000004000c2af4000c38f6500022404006214000000003800c0af740000100000000001c7140c000000004400c2afaf00023cb00f528c4400c28f1400428c6c0751244400c28f1000428c010050244400c28f1800568c4400c28f0800558c4400c28f0400548c4400c28f0000538c48212b0c",
+      "new": "e0ffbd271c00bfaf1800b0af4800043c49f7110c80dd8424218040004800043c49f7110ca3dd8424258002024800083cc8dd028dccdd098d0b1030010600401000000000ff7f4a3805004011000000000300001005004224f999110c000000001c00bf8f1800b08f0800e0032000bd27d8ffbd272400bfaf2000b0af70202b0c212800000c004004218040001800a0a3212000021800a527d41c2b0c01000624e41e2b0c212000021800a88331000239020000100100422c211000002400bf8f2000b08f0800e0032800bd272f7379732f636c6173732f706f7765725f737570706c792f7573622f6f6e6c696e65002f7379732f636c6173732f706f7765725f737570706c792f61632f6f6e6c696e650000000000000000ff7f0000",
+      "note": "cave (drop_like_song, dead): f30_time, f30_online, the two paths, then the battery and the charger value (seconds; 0 the player's own setting, 32767 never), 284 bytes"
+    }
+  ]
+}

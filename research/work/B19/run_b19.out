@@ -1,0 +1,180 @@
+== cbr_info_big.mp3: 11409646 bytes, audio frames at 7935861, Xing/Info: True, 8310 audio frames
+   open=0 +0x38(size)=11409646 +0x3c(ms)=217077 +0x40(toc flag)=1 +0x8c0(start)=7936278 +0x8c4(frame bytes)=417 +0x8c8(ms/frame)=26.1224
+   seek   0.0 s -> clock    0.00 s, offset   7936278: audio at 0.00 s
+   seek  10.0 s -> clock    9.98 s, offset    499787: audio at in the ID3 tag (7.4 MB before the audio)
+   seek  30.0 s -> clock   29.99 s, offset   1580450: audio at in the ID3 tag (6.4 MB before the audio)
+   seek  60.0 s -> clock   59.98 s, offset   3132327: audio at in the ID3 tag (4.8 MB before the audio)
+   seek 100.0 s -> clock  100.00 s, offset   5265086: audio at in the ID3 tag (2.7 MB before the audio)
+   seek 120.0 s -> clock  119.98 s, offset   6277095: audio at in the ID3 tag (1.7 MB before the audio)
+   seek 150.0 s -> clock  150.00 s, offset   7857501: audio at in the ID3 tag (0.1 MB before the audio)
+   seek 160.0 s -> clock  160.00 s, offset   8397704: audio at 28.84 s
+   seek 180.0 s -> clock  179.98 s, offset   9397045: audio at 91.30 s
+   seek 190.0 s -> clock  189.99 s, offset   9941646: audio at 125.34 s
+   seek 194.0 s -> clock  193.99 s, offset  10166926: audio at 139.42 s
+   seek 200.0 s -> clock  199.99 s, offset  10485829: audio at 159.35 s
+   seek 212.0 s -> clock  211.98 s, offset  11112349: audio at 198.50 s
+== cbr_info_mid.mp3: 4075904 bytes, audio frames at 602119, Xing/Info: True, 8310 audio frames
+   open=0 +0x38(size)=4075904 +0x3c(ms)=217077 +0x40(toc flag)=1 +0x8c0(start)=602536 +0x8c4(frame bytes)=417 +0x8c8(ms/frame)=26.1224
+   seek   0.0 s -> clock    0.00 s, offset    602536: audio at 0.00 s
+   seek  10.0 s -> clock    9.98 s, offset    178540: audio at in the ID3 tag (0.4 MB before the audio)
+   seek  30.0 s -> clock   29.99 s, offset    564589: audio at in the ID3 tag (0.0 MB before the audio)
+   seek  60.0 s -> clock   59.98 s, offset   1119133: audio at 32.29 s
+   seek 100.0 s -> clock  100.00 s, offset   1881073: audio at 79.91 s
+   seek 120.0 s -> clock  119.98 s, offset   2242607: audio at 102.50 s
+   seek 150.0 s -> clock  150.00 s, offset   2807270: audio at 137.80 s
+   seek 160.0 s -> clock  160.00 s, offset   2999949: audio at 149.84 s
+   seek 180.0 s -> clock  179.98 s, offset   3357305: audio at 172.17 s
+   seek 190.0 s -> clock  189.99 s, offset   3551656: audio at 184.32 s
+   seek 194.0 s -> clock  193.99 s, offset   3631904: audio at 189.34 s
+   seek 200.0 s -> clock  199.99 s, offset   3746007: audio at 196.47 s
+   seek 212.0 s -> clock  211.98 s, offset   3969615: audio at 210.44 s
+== cbr_info_notag.mp3: 3473785 bytes, audio frames at 0, Xing/Info: True, 8310 audio frames
+   open=0 +0x38(size)=3473785 +0x3c(ms)=217077 +0x40(toc flag)=1 +0x8c0(start)=417 +0x8c4(frame bytes)=417 +0x8c8(ms/frame)=26.1224
+   seek   0.0 s -> clock    0.00 s, offset       417: audio at 0.00 s
+   seek  10.0 s -> clock    9.98 s, offset    152554: audio at 9.51 s
+   seek  30.0 s -> clock   29.99 s, offset    481488: audio at 30.07 s
+   seek  60.0 s -> clock   59.98 s, offset    953781: audio at 59.59 s
+   seek 100.0 s -> clock  100.00 s, offset   1603290: audio at 100.18 s
+   seek 120.0 s -> clock  119.98 s, offset   1911326: audio at 119.43 s
+   seek 150.0 s -> clock  150.00 s, offset   2392397: audio at 149.50 s
+   seek 160.0 s -> clock  160.00 s, offset   2557073: audio at 159.79 s
+   seek 180.0 s -> clock  179.98 s, offset   2861347: audio at 178.81 s
+   seek 190.0 s -> clock  189.99 s, offset   3026859: audio at 189.15 s
+   seek 194.0 s -> clock  193.99 s, offset   3095404: audio at 193.44 s
+   seek 200.0 s -> clock  199.99 s, offset   3192789: audio at 199.52 s
+   seek 212.0 s -> clock  211.98 s, offset   3383378: audio at 211.44 s
+== cbr_info_small.mp3: 3505904 bytes, audio frames at 32119, Xing/Info: True, 8310 audio frames
+   open=0 +0x38(size)=3505904 +0x3c(ms)=217077 +0x40(toc flag)=1 +0x8c0(start)=32536 +0x8c4(frame bytes)=417 +0x8c8(ms/frame)=26.1224
+   seek   0.0 s -> clock    0.00 s, offset     32536: audio at 0.00 s
+   seek  10.0 s -> clock    9.98 s, offset    153744: audio at 7.58 s
+   seek  30.0 s -> clock   29.99 s, offset    486021: audio at 28.34 s
+   seek  60.0 s -> clock   59.98 s, offset    962495: audio at 58.12 s
+   seek 100.0 s -> clock  100.00 s, offset   1617855: audio at 99.08 s
+   seek 120.0 s -> clock  119.98 s, offset   1928816: audio at 118.52 s
+   seek 150.0 s -> clock  150.00 s, offset   2414485: audio at 148.87 s
+   seek 160.0 s -> clock  160.00 s, offset   2580415: audio at 159.24 s
+   seek 180.0 s -> clock  179.98 s, offset   2887615: audio at 178.44 s
+   seek 190.0 s -> clock  189.99 s, offset   3054798: audio at 188.89 s
+   seek 194.0 s -> clock  193.99 s, offset   3124180: audio at 193.23 s
+   seek 200.0 s -> clock  199.99 s, offset   3221982: audio at 199.34 s
+   seek 212.0 s -> clock  211.98 s, offset   3414661: audio at 211.38 s
+== cbr_noxing_big.mp3: 11409229 bytes, audio frames at 7935861, Xing/Info: False, 8310 audio frames
+   open=0 +0x38(size)=11409229 +0x3c(ms)=217025 +0x40(toc flag)=0 +0x8c0(start)=7936278 +0x8c4(frame bytes)=836 +0x8c8(ms/frame)=52.2449
+   seek   0.0 s -> clock    0.00 s, offset   7936278: audio at 0.03 s
+   seek  10.0 s -> clock    9.98 s, offset   8096357: audio at 10.03 s
+   seek  30.0 s -> clock   29.99 s, offset   8416514: audio at 30.04 s
+   seek  60.0 s -> clock   59.98 s, offset   8896749: audio at 60.06 s
+   seek 100.0 s -> clock  100.00 s, offset   9536644: audio at 100.05 s
+   seek 120.0 s -> clock  119.95 s, offset   9856801: audio at 120.06 s
+   seek 150.0 s -> clock  150.00 s, offset  10336618: audio at 150.05 s
+   seek 160.0 s -> clock  159.97 s, offset  10496696: audio at 160.05 s
+   seek 180.0 s -> clock  179.98 s, offset  10816853: audio at 180.06 s
+   seek 190.0 s -> clock  189.96 s, offset  10976932: audio at 190.07 s
+   seek 194.0 s -> clock  193.99 s, offset  11040879: audio at 194.06 s
+   seek 200.0 s -> clock  199.99 s, offset  11136592: audio at 200.05 s
+   seek 212.0 s -> clock  211.96 s, offset  11328853: audio at 212.06 s
+== cbr_noxing_mid.mp3: 4075487 bytes, audio frames at 602119, Xing/Info: False, 8310 audio frames
+   open=0 +0x38(size)=4075487 +0x3c(ms)=217025 +0x40(toc flag)=0 +0x8c0(start)=602536 +0x8c4(frame bytes)=836 +0x8c8(ms/frame)=52.2449
+   seek   0.0 s -> clock    0.00 s, offset    602536: audio at 0.03 s
+   seek  10.0 s -> clock    9.98 s, offset    762615: audio at 10.03 s
+   seek  30.0 s -> clock   29.99 s, offset   1082772: audio at 30.04 s
+   seek  60.0 s -> clock   59.98 s, offset   1563007: audio at 60.06 s
+   seek 100.0 s -> clock  100.00 s, offset   2202902: audio at 100.05 s
+   seek 120.0 s -> clock  119.95 s, offset   2523059: audio at 120.06 s
+   seek 150.0 s -> clock  150.00 s, offset   3002876: audio at 150.05 s
+   seek 160.0 s -> clock  159.97 s, offset   3162954: audio at 160.05 s
+   seek 180.0 s -> clock  179.98 s, offset   3483111: audio at 180.06 s
+   seek 190.0 s -> clock  189.96 s, offset   3643190: audio at 190.07 s
+   seek 194.0 s -> clock  193.99 s, offset   3707137: audio at 194.06 s
+   seek 200.0 s -> clock  199.99 s, offset   3802850: audio at 200.05 s
+   seek 212.0 s -> clock  211.96 s, offset   3995111: audio at 212.06 s
+== cbr_noxing_notag.mp3: 3473368 bytes, audio frames at 0, Xing/Info: False, 8310 audio frames
+   open=0 +0x38(size)=3473368 +0x3c(ms)=217025 +0x40(toc flag)=0 +0x8c0(start)=417 +0x8c4(frame bytes)=836 +0x8c8(ms/frame)=52.2449
+   seek   0.0 s -> clock    0.00 s, offset       417: audio at 0.03 s
+   seek  10.0 s -> clock    9.98 s, offset    160496: audio at 10.03 s
+   seek  30.0 s -> clock   29.99 s, offset    480653: audio at 30.04 s
+   seek  60.0 s -> clock   59.98 s, offset    960888: audio at 60.06 s
+   seek 100.0 s -> clock  100.00 s, offset   1600783: audio at 100.05 s
+   seek 120.0 s -> clock  119.95 s, offset   1920940: audio at 120.06 s
+   seek 150.0 s -> clock  150.00 s, offset   2400757: audio at 150.05 s
+   seek 160.0 s -> clock  159.97 s, offset   2560835: audio at 160.05 s
+   seek 180.0 s -> clock  179.98 s, offset   2880992: audio at 180.06 s
+   seek 190.0 s -> clock  189.96 s, offset   3041071: audio at 190.07 s
+   seek 194.0 s -> clock  193.99 s, offset   3105018: audio at 194.06 s
+   seek 200.0 s -> clock  199.99 s, offset   3200731: audio at 200.05 s
+   seek 212.0 s -> clock  211.96 s, offset   3392992: audio at 212.06 s
+== cbr_noxing_small.mp3: 3505487 bytes, audio frames at 32119, Xing/Info: False, 8310 audio frames
+   open=0 +0x38(size)=3505487 +0x3c(ms)=217025 +0x40(toc flag)=0 +0x8c0(start)=32536 +0x8c4(frame bytes)=836 +0x8c8(ms/frame)=52.2449
+   seek   0.0 s -> clock    0.00 s, offset     32536: audio at 0.03 s
+   seek  10.0 s -> clock    9.98 s, offset    192615: audio at 10.03 s
+   seek  30.0 s -> clock   29.99 s, offset    512772: audio at 30.04 s
+   seek  60.0 s -> clock   59.98 s, offset    993007: audio at 60.06 s
+   seek 100.0 s -> clock  100.00 s, offset   1632902: audio at 100.05 s
+   seek 120.0 s -> clock  119.95 s, offset   1953059: audio at 120.06 s
+   seek 150.0 s -> clock  150.00 s, offset   2432876: audio at 150.05 s
+   seek 160.0 s -> clock  159.97 s, offset   2592954: audio at 160.05 s
+   seek 180.0 s -> clock  179.98 s, offset   2913111: audio at 180.06 s
+   seek 190.0 s -> clock  189.96 s, offset   3073190: audio at 190.07 s
+   seek 194.0 s -> clock  193.99 s, offset   3137137: audio at 194.06 s
+   seek 200.0 s -> clock  199.99 s, offset   3232850: audio at 200.05 s
+   seek 212.0 s -> clock  211.96 s, offset   3425111: audio at 212.06 s
+== vbr_xing_big.mp3: 9869710 bytes, audio frames at 7935861, Xing/Info: True, 8310 audio frames
+   open=0 +0x38(size)=9869710 +0x3c(ms)=217077 +0x40(toc flag)=1 +0x8c0(start)=7936069 +0x8c4(frame bytes)=208 +0x8c8(ms/frame)=26.1224
+   seek   0.0 s -> clock    0.00 s, offset   7936069: audio at 0.00 s
+   seek  10.0 s -> clock    9.98 s, offset    663653: audio at in the ID3 tag (7.3 MB before the audio)
+   seek  30.0 s -> clock   29.99 s, offset   1552979: audio at in the ID3 tag (6.4 MB before the audio)
+   seek  60.0 s -> clock   59.98 s, offset   2695693: audio at in the ID3 tag (5.2 MB before the audio)
+   seek 100.0 s -> clock  100.00 s, offset   4479936: audio at in the ID3 tag (3.5 MB before the audio)
+   seek 120.0 s -> clock  119.98 s, offset   5429888: audio at in the ID3 tag (2.5 MB before the audio)
+   seek 150.0 s -> clock  150.00 s, offset   6947349: audio at in the ID3 tag (1.0 MB before the audio)
+   seek 160.0 s -> clock  160.00 s, offset   7225468: audio at in the ID3 tag (0.7 MB before the audio)
+   seek 180.0 s -> clock  179.98 s, offset   8093261: audio at 15.57 s
+   seek 190.0 s -> clock  189.99 s, offset   8735639: audio at 87.04 s
+   seek 194.0 s -> clock  193.99 s, offset   8857452: audio at 103.18 s
+   seek 200.0 s -> clock  199.99 s, offset   9037155: audio at 123.09 s
+   seek 212.0 s -> clock  211.98 s, offset   9741140: audio at 202.53 s
+== vbr_xing_mid.mp3: 2535968 bytes, audio frames at 602119, Xing/Info: True, 8310 audio frames
+   open=0 +0x38(size)=2535968 +0x3c(ms)=217077 +0x40(toc flag)=1 +0x8c0(start)=602327 +0x8c4(frame bytes)=208 +0x8c8(ms/frame)=26.1224
+   seek   0.0 s -> clock    0.00 s, offset    602327: audio at 0.00 s
+   seek  10.0 s -> clock    9.98 s, offset    170522: audio at in the ID3 tag (0.4 MB before the audio)
+   seek  30.0 s -> clock   29.99 s, offset    399029: audio at in the ID3 tag (0.2 MB before the audio)
+   seek  60.0 s -> clock   59.98 s, offset    692705: audio at 6.79 s
+   seek 100.0 s -> clock  100.00 s, offset   1151446: audio at 61.68 s
+   seek 120.0 s -> clock  119.98 s, offset   1395274: audio at 86.54 s
+   seek 150.0 s -> clock  150.00 s, offset   1785237: audio at 129.25 s
+   seek 160.0 s -> clock  160.00 s, offset   1856724: audio at 141.61 s
+   seek 180.0 s -> clock  179.98 s, offset   2079525: audio at 164.65 s
+   seek 190.0 s -> clock  189.99 s, offset   2244675: audio at 184.03 s
+   seek 194.0 s -> clock  193.99 s, offset   2276018: audio at 186.41 s
+   seek 200.0 s -> clock  199.99 s, offset   2322068: audio at 189.91 s
+   seek 212.0 s -> clock  211.98 s, offset   2503041: audio at 209.71 s
+== vbr_xing_notag.mp3: 1933849 bytes, audio frames at 0, Xing/Info: True, 8310 audio frames
+   open=0 +0x38(size)=1933849 +0x3c(ms)=217077 +0x40(toc flag)=1 +0x8c0(start)=208 +0x8c4(frame bytes)=208 +0x8c8(ms/frame)=26.1224
+   seek   0.0 s -> clock    0.00 s, offset       208: audio at 0.00 s
+   seek  10.0 s -> clock    9.98 s, offset    130116: audio at 9.77 s
+   seek  30.0 s -> clock   29.99 s, offset    304362: audio at 29.75 s
+   seek  60.0 s -> clock   59.98 s, offset    528206: audio at 60.08 s
+   seek 100.0 s -> clock  100.00 s, offset    877840: audio at 99.68 s
+   seek 120.0 s -> clock  119.98 s, offset   1063954: audio at 120.27 s
+   seek 150.0 s -> clock  150.00 s, offset   1361410: audio at 149.68 s
+   seek 160.0 s -> clock  160.00 s, offset   1416077: audio at 160.03 s
+   seek 180.0 s -> clock  179.98 s, offset   1585772: audio at 179.25 s
+   seek 190.0 s -> clock  189.99 s, offset   1711657: audio at 189.28 s
+   seek 194.0 s -> clock  193.99 s, offset   1735527: audio at 192.81 s
+   seek 200.0 s -> clock  199.99 s, offset   1770731: audio at 199.81 s
+   seek 212.0 s -> clock  211.98 s, offset   1908656: audio at 210.89 s
+== vbr_xing_small.mp3: 1965968 bytes, audio frames at 32119, Xing/Info: True, 8310 audio frames
+   open=0 +0x38(size)=1965968 +0x3c(ms)=217077 +0x40(toc flag)=1 +0x8c0(start)=32327 +0x8c4(frame bytes)=208 +0x8c8(ms/frame)=26.1224
+   seek   0.0 s -> clock    0.00 s, offset     32327: audio at 0.00 s
+   seek  10.0 s -> clock    9.98 s, offset    132405: audio at 7.52 s
+   seek  30.0 s -> clock   29.99 s, offset    309623: audio at 27.72 s
+   seek  60.0 s -> clock   59.98 s, offset    537025: audio at 54.47 s
+   seek 100.0 s -> clock  100.00 s, offset    892383: audio at 95.27 s
+   seek 120.0 s -> clock  119.98 s, offset   1081684: audio at 117.92 s
+   seek 150.0 s -> clock  150.00 s, offset   1383881: audio at 148.95 s
+   seek 160.0 s -> clock  160.00 s, offset   1439380: audio at 158.38 s
+   seek 180.0 s -> clock  179.98 s, offset   1612171: audio at 177.82 s
+   seek 190.0 s -> clock  189.99 s, offset   1740386: audio at 189.02 s
+   seek 194.0 s -> clock  193.99 s, offset   1764344: audio at 192.16 s
+   seek 200.0 s -> clock  199.99 s, offset   1800198: audio at 199.26 s
+   seek 212.0 s -> clock  211.98 s, offset   1940359: audio at 210.78 s

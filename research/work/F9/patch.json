@@ -4,6 +4,45 @@
   "description": "List letter bar: inside the list, letters of the visible items highlighted (rounded, original green), #83AE83 proportional slider at the screen edge, strip at its stock place",
   "stock_md5": "f52f17c351ec086b91154b490472d198",
   "patched_md5": "9df68465a570312e97d7d058973aab9b",
+  "switches": {
+    "SW": {
+      "va": "0x67fe4c",
+      "file_offset": "0x27fe4c",
+      "hl": "c4fd1908",
+      "strip": "0dfe1908",
+      "slider": "17fe1908",
+      "done": "4ffe1908",
+      "note": "clr_done: j hl (as written), j strip (no highlight), j slider (no letter bar), j done (neither letter bar nor slider)"
+    },
+    "SK": {
+      "va": "0x67f85c",
+      "file_offset": "0x27f85c",
+      "on": "2c00688e",
+      "off": "4ffe1908",
+      "note": "the slider's first word, or j done (no slider)"
+    },
+    "LB": {
+      "va": "0x69676c",
+      "file_offset": "0x29676c",
+      "on": "0800c28f",
+      "off": "5c0040ac",
+      "note": "slv_enable_right_action_vertical: lw v0, 8(fp) (stock), or sw zero, 0x5c(v0): the letter-bar lists without the right-edge touch mode (letter bar off)"
+    },
+    "GATE": {
+      "va": "0x69d73c",
+      "file_offset": "0x29d73c",
+      "on": "0a004010",
+      "redraw": "1c004010",
+      "note": "the body's test after view_group_get_win_fb_dirty: beqz v0, out (as F9 writes it), or beqz v0, redraw (the slider also in draws with only some rows dirty)"
+    },
+    "REDRAW": {
+      "va": "0x69d7b0",
+      "file_offset": "0x29d7b0",
+      "orig": "21306000213840007c1f2b0c0000000021e8c0032c00bf8f2800be8f3000bd27",
+      "new": "0000688e3800128da4034a8eff02092423482a014348090017fe190821003425",
+      "note": "redraw: bar_y and the adapter data, then j slider (with GATE; factory without it)"
+    }
+  },
   "edits": [
     {
       "va": "0x693e94",

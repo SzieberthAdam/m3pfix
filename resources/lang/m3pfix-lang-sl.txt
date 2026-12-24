@@ -1,0 +1,1755 @@
+# m3pfix window texts: Slovenian (sl). Format: src/i18n.h; updated by research/tools/dev/i18n_catalog.py.
+# "en" is the English text (do not change it), "tr" its translation; \n is a line break.
+# Keep every %s, %d, %02d, ... in the same order; keep m3pfix, M3 Pro, ADB, FW1.1.1 and file names.
+
+# charsets.c:18
+en Factory setting (Chinese first)
+tr Tovarniška nastavitev (najprej kitajščina)
+
+# charsets.c:19
+en As shipped by FiiO. Old tags in Chinese (GBK) show correctly; accented European letters usually do not.
+tr Kot ga dobavlja FiiO. Stare kitajske oznake (GBK) so prikazane pravilno, evropske črke z diakritičnimi znaki pa običajno ne.
+
+# charsets.c:21
+en Central European
+tr Srednjeevropsko
+
+# charsets.c:22
+en Hungarian, Polish, Czech, Slovak, Slovenian, Croatian, Bosnian, Serbian (Latin), Romanian, Albanian.
+tr Madžarščina, poljščina, češčina, slovaščina, slovenščina, hrvaščina, bosanščina, srbščina (latinica), romunščina, albanščina.
+
+# charsets.c:24
+en Western European and Americas
+tr Zahodnoevropsko in ameriško
+
+# charsets.c:25
+en English, German, French, Spanish, Portuguese, Italian, Dutch, Danish, Norwegian, Swedish, Finnish, Icelandic, Catalan, Irish, Indonesian, Malay, Swahili.
+tr Angleščina, nemščina, francoščina, španščina, portugalščina, italijanščina, nizozemščina, danščina, norveščina, švedščina, finščina, islandščina, katalonščina, irščina, indonezijščina, malajščina, svahili.
+
+# charsets.c:28
+en Cyrillic
+tr Cirilica
+
+# charsets.c:29
+en Russian, Ukrainian, Belarusian, Bulgarian, Serbian (Cyrillic), Macedonian, Kazakh, Kyrgyz, Mongolian.
+tr Ruščina, ukrajinščina, beloruščina, bolgarščina, srbščina (cirilica), makedonščina, kazaščina, kirgiščina, mongolščina.
+
+# charsets.c:31, language.c:442
+en Greek
+tr Grško
+
+# charsets.c:31
+en Greek.
+tr Grščina.
+
+# charsets.c:32, language.c:457
+en Turkish
+tr Turško
+
+# charsets.c:32
+en Turkish, Azerbaijani (Latin).
+tr Turščina, azerbajdžanščina (latinica).
+
+# charsets.c:33
+en Baltic
+tr Baltsko
+
+# charsets.c:33
+en Estonian, Latvian, Lithuanian.
+tr Estonščina, latvijščina, litovščina.
+
+# charsets.c:34
+en Hebrew
+tr Hebrejsko
+
+# charsets.c:34
+en Hebrew, Yiddish.
+tr Hebrejščina, jidiš.
+
+# charsets.c:35
+en Arabic
+tr Arabsko
+
+# charsets.c:35
+en Arabic, Persian (Farsi), Urdu.
+tr Arabščina, perzijščina (farsi), urdujščina.
+
+# charsets.c:36
+en Vietnamese
+tr Vietnamsko
+
+# charsets.c:36
+en Vietnamese.
+tr Vietnamščina.
+
+# charsets.c:37, language.c:17, language.c:427
+en Thai
+tr Tajsko
+
+# charsets.c:37
+en Thai.
+tr Tajščina.
+
+# charsets.c:38, language.c:16, language.c:422
+en Japanese
+tr Japonsko
+
+# charsets.c:38
+en Japanese.
+tr Japonščina.
+
+# charsets.c:39, language.c:16, language.c:423
+en Korean
+tr Korejsko
+
+# charsets.c:39
+en Korean.
+tr Korejščina.
+
+# charsets.c:40, language.c:15, language.c:420
+en Chinese (Traditional)
+tr Kitajsko (tradicionalno)
+
+# charsets.c:40
+en Taiwan, Hong Kong, Macau.
+tr Tajvan, Hongkong, Macao.
+
+# charsets.c:41, language.c:15, language.c:419
+en Chinese (Simplified)
+tr Kitajsko (poenostavljeno)
+
+# charsets.c:41
+en Mainland China, Singapore. Same as the factory setting.
+tr Celinska Kitajska, Singapur. Enako kot tovarniška nastavitev.
+
+# charsets.c:46
+en Windows Central European
+tr Windows srednjeevropsko
+
+# charsets.c:47
+en ISO Central European (Latin-2)
+tr ISO srednjeevropsko (Latin-2)
+
+# charsets.c:48
+en Windows Western European
+tr Windows zahodnoevropsko
+
+# charsets.c:49
+en ISO Western European (Latin-1)
+tr ISO zahodnoevropsko (Latin-1)
+
+# charsets.c:50
+en ISO Western European with euro (Latin-9)
+tr ISO zahodnoevropsko z evrom (Latin-9)
+
+# charsets.c:51
+en Windows Cyrillic
+tr Windows cirilica
+
+# charsets.c:52
+en Russian KOI8-R
+tr Ruska KOI8-R
+
+# charsets.c:53
+en Ukrainian KOI8-U
+tr Ukrajinska KOI8-U
+
+# charsets.c:54
+en DOS Cyrillic
+tr DOS cirilica
+
+# charsets.c:55
+en Windows Greek
+tr Windows grško
+
+# charsets.c:56
+en ISO Greek
+tr ISO grško
+
+# charsets.c:57
+en Windows Turkish
+tr Windows turško
+
+# charsets.c:58
+en ISO Turkish (Latin-5)
+tr ISO turško (Latin-5)
+
+# charsets.c:59
+en Windows Baltic
+tr Windows baltsko
+
+# charsets.c:60
+en ISO Baltic (Latin-7)
+tr ISO baltsko (Latin-7)
+
+# charsets.c:61
+en Windows Hebrew
+tr Windows hebrejsko
+
+# charsets.c:62
+en ISO Hebrew
+tr ISO hebrejsko
+
+# charsets.c:63
+en Windows Arabic
+tr Windows arabsko
+
+# charsets.c:64
+en ISO Arabic
+tr ISO arabsko
+
+# charsets.c:65
+en Windows Vietnamese
+tr Windows vietnamsko
+
+# charsets.c:66
+en Windows Thai
+tr Windows tajsko
+
+# charsets.c:67
+en Thai TIS-620
+tr Tajsko TIS-620
+
+# charsets.c:68
+en ISO South-Eastern European (Romanian, Latin-10)
+tr ISO jugovzhodnoevropsko (romunščina, Latin-10)
+
+# charsets.c:69
+en ISO South European (Maltese, Esperanto)
+tr ISO južnoevropsko (malteščina, esperanto)
+
+# charsets.c:70
+en ISO North European (Latin-4)
+tr ISO severnoevropsko (Latin-4)
+
+# charsets.c:71
+en ISO Nordic (Latin-6)
+tr ISO nordijsko (Latin-6)
+
+# charsets.c:72
+en ISO Celtic (Latin-8)
+tr ISO keltsko (Latin-8)
+
+# charsets.c:73
+en Armenian
+tr Armensko
+
+# charsets.c:74
+en Georgian
+tr Gruzijsko
+
+# charsets.c:75
+en Mac Roman (old Mac files)
+tr Mac Roman (stare datoteke Mac)
+
+# charsets.c:76
+en Mac Central European
+tr Mac srednjeevropsko
+
+# charsets.c:77
+en DOS Western European
+tr DOS zahodnoevropsko
+
+# charsets.c:78
+en Chinese Simplified (GBK)
+tr Poenostavljena kitajščina (GBK)
+
+# charsets.c:79
+en Chinese Simplified (GB18030)
+tr Poenostavljena kitajščina (GB18030)
+
+# charsets.c:80
+en Chinese Simplified (GB2312)
+tr Poenostavljena kitajščina (GB2312)
+
+# charsets.c:81
+en Chinese Simplified (Windows)
+tr Poenostavljena kitajščina (Windows)
+
+# charsets.c:82
+en Chinese Simplified (EUC-CN)
+tr Poenostavljena kitajščina (EUC-CN)
+
+# charsets.c:83
+en Chinese Simplified (HZ)
+tr Poenostavljena kitajščina (HZ)
+
+# charsets.c:84
+en Chinese (ISO-2022-CN)
+tr Kitajščina (ISO-2022-CN)
+
+# charsets.c:85
+en Chinese (ISO-2022-CN-EXT)
+tr Kitajščina (ISO-2022-CN-EXT)
+
+# charsets.c:86
+en Chinese Traditional (Big5)
+tr Tradicionalna kitajščina (Big5)
+
+# charsets.c:87
+en Chinese Traditional (Windows)
+tr Tradicionalna kitajščina (Windows)
+
+# charsets.c:88
+en Chinese Traditional, Hong Kong
+tr Tradicionalna kitajščina, Hongkong
+
+# charsets.c:89
+en Chinese Traditional, Hong Kong 2004
+tr Tradicionalna kitajščina, Hongkong 2004
+
+# charsets.c:90
+en Chinese Traditional, Hong Kong 2001
+tr Tradicionalna kitajščina, Hongkong 2001
+
+# charsets.c:91
+en Chinese Traditional, Hong Kong 1999
+tr Tradicionalna kitajščina, Hongkong 1999
+
+# charsets.c:92
+en Japanese (Windows)
+tr Japonščina (Windows)
+
+# charsets.c:93
+en Japanese (Shift JIS)
+tr Japonščina (Shift JIS)
+
+# charsets.c:94
+en Japanese (EUC-JP)
+tr Japonščina (EUC-JP)
+
+# charsets.c:95
+en Korean (Windows)
+tr Korejščina (Windows)
+
+# charsets.c:96
+en Korean (EUC-KR)
+tr Korejščina (EUC-KR)
+
+# charsets.c:97
+en Korean (Johab)
+tr Korejščina (Johab)
+
+# charsets.c:98
+en Korean (ISO-2022-KR)
+tr Korejščina (ISO-2022-KR)
+
+# eq.c:12
+en Rock
+tr Rock
+
+# eq.c:12
+en Classical
+tr Klasična
+
+# eq.c:12
+en Jazz
+tr Jazz
+
+# eq.c:12
+en Pop
+tr Pop
+
+# eq.c:12
+en Dance
+tr Dance
+
+# eq.c:13
+en Vocal
+tr Vokal
+
+# eq.c:13
+en Metal
+tr Metal
+
+# language.c:15, language.c:421
+en English
+tr Angleščina
+
+# language.c:16, language.c:424
+en French
+tr Francoščina
+
+# language.c:16, language.c:425
+en German
+tr Nemščina
+
+# language.c:17, language.c:426
+en Spanish
+tr Španščina
+
+# language.c:17, language.c:428
+en Russian
+tr Ruščina
+
+# language.c:17, language.c:429
+en Italian
+tr Italijanščina
+
+# language.c:431
+en Albanian
+tr Albanščina
+
+# language.c:432
+en Belarusian
+tr Beloruščina
+
+# language.c:433
+en Bulgarian
+tr Bolgarščina
+
+# language.c:434
+en Catalan
+tr Katalonščina
+
+# language.c:435
+en Croatian
+tr Hrvaščina
+
+# language.c:436
+en Czech
+tr Češčina
+
+# language.c:437
+en Danish
+tr Danščina
+
+# language.c:438
+en Dutch
+tr Nizozemščina
+
+# language.c:439
+en Estonian
+tr Estonščina
+
+# language.c:440
+en Finnish
+tr Finščina
+
+# language.c:441
+en Galician
+tr Galicijščina
+
+# language.c:443
+en Hungarian
+tr Madžarščina
+
+# language.c:444
+en Icelandic
+tr Islandščina
+
+# language.c:445
+en Indonesian
+tr Indonezijščina
+
+# language.c:446
+en Latvian
+tr Latvijščina
+
+# language.c:447
+en Lithuanian
+tr Litovščina
+
+# language.c:448
+en Macedonian
+tr Makedonščina
+
+# language.c:449
+en Norwegian
+tr Norveščina
+
+# language.c:450
+en Polish
+tr Poljščina
+
+# language.c:451
+en Portuguese
+tr Portugalščina
+
+# language.c:452
+en Romanian
+tr Romunščina
+
+# language.c:453
+en Serbian
+tr Srbščina
+
+# language.c:454
+en Slovak
+tr Slovaščina
+
+# language.c:455
+en Slovenian
+tr Slovenščina
+
+# language.c:456
+en Swedish
+tr Švedščina
+
+# language.c:458
+en Ukrainian
+tr Ukrajinščina
+
+# main.c:78
+en Player
+tr Predvajalnik
+
+# main.c:78
+en Maintenance
+tr Vzdrževanje
+
+# main.c:79
+en Bug fixes
+tr Popravki napak
+
+# main.c:79
+en Equalizer
+tr Izenačevalnik
+
+# main.c:80
+en Features
+tr Funkcije
+
+# main.c:80
+en Language
+tr Jezik
+
+# main.c:81
+en Log
+tr Dnevnik
+
+# main.c:148
+en Unsupported firmware
+tr Nepodprta vdelana programska oprema
+
+# main.c:148
+en Not read yet
+tr Še ni prebrano
+
+# main.c:263
+en USB connection
+tr Povezava USB
+
+# main.c:267
+en Connect by USB with ADB enabled.
+tr Povežite prek USB z vklopljenim ADB.
+
+# main.c:269
+en FW1.1.1  /  Factory code pages
+tr FW1.1.1  /  Tovarniške kodne strani
+
+# main.c:269
+en FW1.1.1  /  Modified code pages
+tr FW1.1.1  /  Spremenjene kodne strani
+
+# main.c:274, main.c:318
+en Read player
+tr Preberi predvajalnik
+
+# main.c:275
+en Full backup (zip)
+tr Polna kopija (zip)
+
+# main.c:277
+en Full backup and player copies are in m3pfix-data\\backups.
+tr Polna varnostna kopija in kopije s predvajalnika so v m3pfix-data\\backups.
+
+# main.c:278
+en Full backup required: press "Full backup (zip)". Until it exists, m3pfix changes nothing on the player and the other controls stay locked.
+tr Potrebna je polna varnostna kopija: pritisnite „Polna kopija (zip)“. Dokler ta ne obstaja, m3pfix na predvajalniku ne spremeni ničesar, ostali kontrolniki pa ostanejo zaklenjeni.
+
+# main.c:282
+en Copy FW1.1.1 update to SD card
+tr Kopiraj posodobitev FW1.1.1 na kartico SD
+
+# main.c:283
+en Drop FiiO's M3Pro.zip here, then copy the update and install it on the player.
+tr Sem povlecite FiiO-jevo datoteko M3Pro.zip, nato kopirajte posodobitev in jo namestite na predvajalniku.
+
+# main.c:291
+en Connect the player to this PC with a USB data cable and switch it on.
+tr Predvajalnik s podatkovnim kablom USB povežite s tem računalnikom in ga vklopite.
+
+# main.c:292
+en On the player open Settings, then System settings.
+tr Na predvajalniku odprite „Nastavitve“ (Settings), nato „Sistem“ (System settings).
+
+# main.c:293
+en Scroll to the end of the list and open About M3 Pro (the last row).
+tr Pomaknite se na konec seznama in odprite „O napravi M3 Pro“ (About M3 Pro), zadnjo vrstico.
+
+# main.c:294
+en Tap the 3rd row - the SD card size, right under the firmware version (FW1.1.1) - 10 times quickly, less than half a second apart.
+tr Tapnite 3. vrstico – „Velikost kartice microSD“ (Capacity of micro SD), takoj pod različico vdelane programske opreme (FW1.1.1) – 10-krat hitro zapored, v razmikih, krajših od pol sekunde.
+
+# main.c:296
+en The player shows ADB MODE. m3pfix then finds and reads the player by itself.
+tr Predvajalnik prikaže ADB MODE. m3pfix ga nato sam najde in prebere.
+
+# main.c:298
+en Player found, reading...
+tr Predvajalnik najden, branje...
+
+# main.c:298
+en Connect the player
+tr Povežite predvajalnik
+
+# main.c:311
+en ADB switched on this way stays on until the player restarts. With Permanent ADB (Maintenance page) it is on after every start, and steps 2 to 4 are not needed.
+tr Tako vklopljen ADB ostane vklopljen do ponovnega zagona predvajalnika. S „Trajni ADB“ (stran „Vzdrževanje“) je vklopljen po vsakem zagonu in koraki od 2 do 4 niso potrebni.
+
+# main.c:314
+en The first time, m3pfix asks you to make a full backup of the player before anything else; it takes about a minute and a half.
+tr Ob prvi uporabi m3pfix pred vsem drugim zahteva polno varnostno kopijo predvajalnika; traja približno minuto in pol.
+
+# main.c:326
+en System settings
+tr Sistemske nastavitve
+
+# main.c:330, main.c:334
+en Keep USB debugging available after a restart.
+tr Razhroščevanje USB ostane na voljo tudi po ponovnem zagonu.
+
+# main.c:332
+en %s Boot script MD5: %s%s.
+tr %s MD5 zagonskega skripta: %s%s.
+
+# main.c:333
+en On, with a different boot script: switch it off and on to replace it.
+tr Vklopljeno, a z drugačnim zagonskim skriptom: izklopite in znova vklopite, da ga zamenjate.
+
+# main.c:335
+en unknown
+tr neznano
+
+# main.c:336
+en  (different)
+tr  (drugačen)
+
+# main.c:336
+en  (current)
+tr  (trenutni)
+
+# main.c:337
+en Permanent ADB
+tr Trajni ADB
+
+# main.c:344
+en File transfer (mass storage) keeps ADB on, so m3pfix reaches the player in that mode too. Takes effect with 'Write to player'.
+tr Prenos datotek (masovni pomnilnik) ohrani ADB vklopljen, zato m3pfix doseže predvajalnik tudi v tem načinu. Začne veljati z „Zapiši v predvajalnik“.
+
+# main.c:355
+en Use this computer's local date and time.
+tr Uporabi lokalni datum in čas tega računalnika.
+
+# main.c:362
+en Use this computer's local date and time. The M3 Pro's clock: %s.
+tr Uporabi lokalni datum in čas tega računalnika. Ura naprave M3 Pro: %s.
+
+# main.c:364
+en Set clock from PC
+tr Nastavi uro iz računalnika
+
+# main.c:368, main.c:2026
+en Restart player
+tr Znova zaženi predvajalnik
+
+# main.c:386, main.c:1217
+en Saved as %s in %s
+tr Shranjeno kot %s v %s
+
+# main.c:390, main.c:1245
+en Loaded %s from %s. Press 'Write to player' to use it.
+tr Naloženo %s iz %s. Za uporabo pritisnite „Zapiši v predvajalnik“.
+
+# main.c:394, main.c:1248
+en %s failed: %s
+tr %s ni uspelo: %s
+
+# main.c:394, main.c:1248
+en Saving
+tr Shranjevanje
+
+# main.c:394, main.c:1248
+en Loading
+tr Nalaganje
+
+# main.c:405
+en Factory reset (everything)
+tr Tovarniška ponastavitev (vse)
+
+# main.c:406
+en Reset fixes, features, scrolling text, touch limits, home order, EQ and code pages, then review the write. Permanent ADB is kept.
+tr Ponastavi popravke, funkcije, drseče besedilo, meje dotika, vrstni red začetnega zaslona, EQ in kodne strani na tovarniške vrednosti, nato preglejte zapis. Trajni ADB ostane.
+
+# main.c:415
+en My settings
+tr Moje nastavitve
+
+# main.c:416
+en Code pages, switches, touch limits and home order in a small text file. After loading, 'Write to player' puts them on the player.
+tr Kodne strani, stikala, meje dotika in vrstni red začetnega zaslona v majhni besedilni datoteki. Po nalaganju jih „Zapiši v predvajalnik“ prenese na predvajalnik.
+
+# main.c:419, main.c:1321
+en Save as...
+tr Shrani kot...
+
+# main.c:420, main.c:1322
+en Load...
+tr Naloži...
+
+# main.c:444
+en Activity log
+tr Dnevnik dejavnosti
+
+# main.c:444
+en Latest activity
+tr Zadnja dejavnost
+
+# main.c:455
+en An older version is on the player; 'Write to player' updates it. 
+tr Na predvajalniku je starejša različica; „Zapiši v predvajalnik“ jo posodobi. 
+
+# main.c:466
+en Feature switches
+tr Stikala funkcij
+
+# main.c:466
+en Bug fix switches
+tr Stikala popravkov
+
+# main.c:469, main.c:540
+en Switch all on
+tr Vklopi vse
+
+# main.c:488
+en Letter bar and slider
+tr Črkovna vrstica in drsnik
+
+# main.c:494
+en Letter bar
+tr Črkovna vrstica
+
+# main.c:495
+en The strip of letters at the right edge of the album, artist, genre and song lists and of the file browser while they scroll; a drag on it jumps to a letter. Off: no strip, the right edge scrolls the list like the rest of it, and the file names reach closer to the right edge.
+tr Pas črk ob desnem robu seznamov albumov, izvajalcev, zvrsti in skladb ter brskalnika datotek med pomikanjem; vlečenje po njem skoči na črko. Izklopljeno: brez pasu, desni rob pomika seznam kot ostali del, imena datotek pa segajo bliže desnemu robu.
+
+# main.c:502
+en Highlight the letters on screen
+tr Poudari črke na zaslonu
+
+# main.c:503
+en On the letter bar, a green box from the letter of the first item on screen to the letter of the last.
+tr Na črkovni vrstici zeleno polje od črke prvega elementa na zaslonu do črke zadnjega.
+
+# main.c:508
+en Position slider
+tr Drsnik položaja
+
+# main.c:509
+en A thin green bar at the very right edge while a list scrolls: where it sits shows where the view is in the list, its length how much of the list is on the screen.
+tr Tanek zelen pas čisto ob desnem robu, ko se seznam pomika: njegovo mesto kaže, kje v seznamu je pogled, njegova dolžina, koliko seznama je na zaslonu.
+
+# main.c:521, main.c:659
+en The player's setting
+tr Nastavitev predvajalnika
+
+# main.c:522
+en Always
+tr Vedno
+
+# main.c:523
+en %d.%d s
+tr %d,%d s
+
+# main.c:524, main.c:661
+en %d s
+tr %d s
+
+# main.c:526
+en Stays after scrolling
+tr Ostane po pomikanju
+
+# main.c:529
+en How long the letter bar and the slider stay on the screen after the list stops. The player's setting: they go at the end of a swipe and at every new touch. Always: they are always there.
+tr Kako dolgo črkovna vrstica in drsnik ostaneta na zaslonu, ko se seznam ustavi. Nastavitev predvajalnika: izgineta na koncu poteze in ob vsakem novem dotiku. Vedno: sta vedno tam.
+
+# main.c:537
+en Scrolling text
+tr Drseče besedilo
+
+# main.c:538
+en A line that does not fit shows its start for 3 s, then slides slowly to its end, waits a moment there and slides back. Choose where.
+tr Vrstica, ki ne gre v okvir, 3 s kaže svoj začetek, nato počasi zdrsne do konca, tam malo počaka in zdrsne nazaj. Izberite, kje.
+
+# main.c:584, mods.c:1216
+en Lock screen
+tr Zaklenjen zaslon
+
+# main.c:587
+en The playing song
+tr Skladba, ki se predvaja
+
+# main.c:587
+en The song's title and artist on the lock screen while music plays.
+tr Naslov in izvajalec skladbe na zaklenjenem zaslonu, medtem ko se predvaja glasba.
+
+# main.c:591
+en Play/pause and skip buttons
+tr Gumbi za predvajanje/premor in preskok
+
+# main.c:591
+en Under the song on the lock screen. Off: the panel shows only the song, and the swipe that unlocks works anywhere.
+tr Pod skladbo na zaklenjenem zaslonu. Izklopljeno: plošča prikazuje samo skladbo, poteg za odklepanje pa deluje kjer koli.
+
+# main.c:596
+en The home screen editor can also place a Lock screen icon.
+tr Urejevalnik začetnega zaslona lahko postavi tudi ikono „Zaklenjen zaslon“.
+
+# main.c:602
+en Date and time
+tr Datum in ura
+
+# main.c:603
+en The status bar clock and the clock faces of the lock screen; the date shows on the lock screen.
+tr Ura v vrstici stanja in številčnice zaklenjenega zaslona; datum je prikazan na zaklenjenem zaslonu.
+
+# main.c:608
+en Own date and time format
+tr Lastna oblika datuma in ure
+
+# main.c:608
+en Off: the player's own formats.
+tr Izklopljeno: lastne oblike predvajalnika.
+
+# main.c:615
+en Match the player's language (%s)
+tr Po jeziku predvajalnika (%s)
+
+# main.c:619
+en Each clock face's own
+tr Lastni vsake številčnice
+
+# main.c:620
+en Date
+tr Datum
+
+# main.c:622
+en The player's 24-hour setting
+tr „24-urni zapis“ predvajalnika
+
+# main.c:622
+en 24 h
+tr 24 h
+
+# main.c:622
+en 12 h
+tr 12 h
+
+# main.c:623
+en Clock
+tr Ura
+
+# main.c:626
+en Day of the week
+tr Dan v tednu
+
+# main.c:626
+en The player's own weekday name after the date.
+tr Ime dneva iz predvajalnika za datumom.
+
+# main.c:630
+en AM/PM
+tr AM/PM
+
+# main.c:630
+en In 12 h mode; on the lock screen it moves to the date line when the time has seconds.
+tr V 12-urnem načinu; na zaklenjenem zaslonu se premakne v vrstico datuma, ko ima čas sekunde.
+
+# main.c:636
+en Seconds on the lock screen
+tr Sekunde na zaklenjenem zaslonu
+
+# main.c:636
+en The lock screen's clock shows the seconds.
+tr Ura zaklenjenega zaslona prikazuje sekunde.
+
+# main.c:639
+en Seconds in the status bar
+tr Sekunde v vrstici stanja
+
+# main.c:640
+en Uses more battery: the status bar is redrawn every second while the screen is on (the player's own clock is redrawn every 5 seconds).
+tr Porabi več baterije: pri vklopljenem zaslonu se vrstica stanja izriše vsako sekundo (lastna ura predvajalnika se izriše vsakih 5 sekund).
+
+# main.c:650
+en Status bar: %s. Lock screen: %s, %s.
+tr Vrstica stanja: %s. Zaklenjen zaslon: %s, %s.
+
+# main.c:651
+en each clock face's own date
+tr lastni datum vsake številčnice
+
+# main.c:660
+en Never
+tr Nikoli
+
+# main.c:662
+en %d min
+tr %d min
+
+# main.c:663
+en %d h
+tr %d h
+
+# main.c:669
+en Screen off
+tr Izklop zaslona
+
+# main.c:670
+en How long the screen stays on without a touch or a key. "The player's setting" is the Backlight time of the player's own settings (30 s to 2 min); the player checks every 5 seconds. On the charger: while a charger or a computer powers the player.
+tr Kako dolgo zaslon ostane vklopljen brez dotika ali tipke. »Nastavitev predvajalnika« je čas osvetlitve iz nastavitev predvajalnika (30 s do 2 min); predvajalnik preverja vsakih 5 sekund. Na polnilniku: dokler predvajalnik napaja polnilnik ali računalnik.
+
+# main.c:673
+en On battery
+tr Na bateriji
+
+# main.c:673
+en On the charger
+tr Na polnilniku
+
+# main.c:684
+en Never on battery: the screen stays on until the power key turns it off, which drains the battery.
+tr Nikoli na bateriji: zaslon sveti, dokler ga gumb za vklop ne izklopi, kar prazni baterijo.
+
+# main.c:691
+en Not recommended features
+tr Odsvetovane funkcije
+
+# main.c:692
+en These change how the player works in ways most owners do not want. They are not recommended for general use: switch one on only if you know you need it.
+tr Te spremenijo delovanje predvajalnika na način, ki ga večina lastnikov ne želi. Za splošno uporabo niso priporočene: katero vklopite le, če veste, da jo potrebujete.
+
+# main.c:700
+en Touch limits
+tr Meje dotika
+
+# main.c:703
+en %s Factory %d%s%s.
+tr %s Tovarniško: %d%s%s.
+
+# main.c:725
+en Factory values
+tr Tovarniške vrednosti
+
+# main.c:730
+en Player font
+tr Pisava predvajalnika
+
+# main.c:731
+en Read the player to see its font.
+tr Preberite predvajalnik, da vidite njegovo pisavo.
+
+# main.c:732
+en Factory font (Microsoft YaHei, all languages).
+tr Tovarniška pisava (Microsoft YaHei, vsi jeziki).
+
+# main.c:733
+en Custom font on trial, confirmed after a minute of use.
+tr Pisava po meri na preizkusu, potrjena po minuti uporabe.
+
+# main.c:733
+en Custom font installed.
+tr Pisava po meri je nameščena.
+
+# main.c:735
+en Drop a .ttf or .otf file onto the window to use it for all text on the player.
+tr Na okno povlecite datoteko .ttf ali .otf, da jo predvajalnik uporabi za vse besedilo.
+
+# main.c:736
+en Factory reset
+tr Tovarniška ponastavitev
+
+# main.c:744
+en Home screen
+tr Začetni zaslon
+
+# main.c:745
+en Drag icons to swap places. Empty slots stay where you leave them. Settings always stays on the home screen.
+tr Povlecite ikone, da zamenjajo mesti. Prazna mesta ostanejo, kjer jih pustite. „Nastavitve“ vedno ostanejo na začetnem zaslonu.
+
+# main.c:757
+en Empty
+tr Prazno
+
+# main.c:761
+en Hide
+tr Skrij
+
+# main.c:769
+en Hidden icons. Drag onto a slot, or click to fill the first empty slot.
+tr Skrite ikone. Povlecite na mesto ali kliknite, da zapolnite prvo prazno mesto.
+
+# main.c:769
+en No hidden icons.
+tr Ni skritih ikon.
+
+# main.c:799, main.c:925
+en Factory order
+tr Tovarniški vrstni red
+
+# main.c:836
+en Unknown encoding
+tr Neznano kodiranje
+
+# main.c:896
+en Code page editor
+tr Urejevalnik kodnih strani
+
+# main.c:897
+en Drag an encoding from the left onto a row to replace it, or select a row and click an arrow. Drag a row on the right to reorder.
+tr Kodiranje z leve povlecite na vrstico, da jo zamenjate, ali izberite vrstico in kliknite puščico. Vrstni red spremenite tako, da povlečete vrstico na desni.
+
+# main.c:902
+en Fallback order  /  Row %02d
+tr Nadomestni vrstni red  /  Vrstica %02d
+
+# main.c:903
+en Available encodings
+tr Razpoložljiva kodiranja
+
+# main.c:917, main.c:1104, main.c:1316
+en Move up
+tr Premakni gor
+
+# main.c:919, main.c:1106, main.c:1318
+en Move down
+tr Premakni dol
+
+# main.c:922
+en Undo my changes
+tr Razveljavi moje spremembe
+
+# main.c:927
+en Old ID3v1 and ANSI ID3v2 tags need a code page to display their letters. Unicode tags always show correctly.
+tr Stare oznake ID3v1 in oznake ANSI ID3v2 za prikaz črk potrebujejo kodno stran. Oznake Unicode so vedno prikazane pravilno.
+
+# main.c:928
+en The player uses the first encoding that reads the whole title. The factory list starts with Chinese and contains only Asian encodings.
+tr Predvajalnik uporabi prvo kodiranje, ki prebere celoten naslov. Tovarniški seznam se začne s kitajščino in vsebuje samo azijska kodiranja.
+
+# main.c:929
+en Put the encodings of your language first, then write to the player. European encodings accept almost any text, so old Chinese, Japanese or Korean tags may then display incorrectly. 'Factory order' restores the original order.
+tr Kodiranja svojega jezika postavite na začetek, nato zapišite v predvajalnik. Evropska kodiranja sprejmejo skoraj vsako besedilo, zato se lahko stare kitajske, japonske ali korejske oznake nato prikažejo napačno. „Tovarniški vrstni red“ obnovi prvotni vrstni red.
+
+# main.c:1003
+en Player language
+tr Jezik predvajalnika
+
+# main.c:1011
+en The player's Language menu always has 11 languages. Drag a language from the left onto a row to put it there, or select a row and click an arrow; the language it replaces leaves the list. Drag a row, or use the buttons, to change the order. English, Chinese, Japanese and Korean stay in their rows, because the player treats those rows differently. Click a circle to choose the language the player starts in. The player program does not change.
+tr Meni „Jezik“ predvajalnika ima vedno 11 jezikov. Jezik z leve povlecite na vrstico, da ga postavite tja, ali izberite vrstico in kliknite puščico; jezik, ki ga zamenja, zapusti seznam. Vrstni red spremenite tako, da povlečete vrstico ali uporabite gumbe. Angleščina, kitajščina, japonščina in korejščina ostanejo v svojih vrsticah, ker predvajalnik te vrstice obravnava drugače. Kliknite krog, da izberete jezik, v katerem se predvajalnik zažene. Program predvajalnika se ne spremeni.
+
+# main.c:1021
+en Language list  /  Row %02d
+tr Seznam jezikov  /  Vrstica %02d
+
+# main.c:1022
+en Available languages
+tr Razpoložljivi jeziki
+
+# main.c:1071, main.c:1075
+en fixed
+tr fiksno
+
+# main.c:1112
+en Set on the player
+tr Nastavi na predvajalniku
+
+# main.c:1114
+en Factory list
+tr Tovarniški seznam
+
+# main.c:1258
+en EQ presets
+tr Prednastavitve EQ
+
+# main.c:1261
+en The player's EQ menu: seven presets and Custom 1-3. Select one to edit it on the right. Drag a preset, or use the buttons, to change their order; Custom 1-3 stay at the end. 'Write to player' puts the changes on the player.
+tr Meni EQ predvajalnika: sedem prednastavitev in Po meri 1-3. Izberite eno, da jo uredite na desni. Vrstni red spremenite tako, da povlečete prednastavitev ali uporabite gumbe; Po meri 1-3 ostanejo na koncu. „Zapiši v predvajalnik“ prenese spremembe na predvajalnik.
+
+# main.c:1265
+en The preset names could not be read from the player: names and order cannot be changed now.
+tr Imen prednastavitev ni bilo mogoče prebrati iz predvajalnika: imen in vrstnega reda zdaj ni mogoče spremeniti.
+
+# main.c:1275, main.c:1385
+en Custom %d
+tr Po meri %d
+
+# main.c:1324
+en Factory EQ
+tr Tovarniški EQ
+
+# main.c:1393
+en Name (empty: the factory name, in every language of the player):
+tr Ime (prazno: tovarniško ime v vseh jezikih predvajalnika):
+
+# main.c:1480
+en A preset gets no headroom: a band above 0 dB can clip loud music. Prefer cuts.
+tr Prednastavitev nima rezerve: pas nad 0 dB lahko pri glasni glasbi povzroči popačenje. Raje znižujte.
+
+# main.c:1482
+en Custom curves use the player's fixed bands; the player's own EQ editor changes them too.
+tr Krivulje po meri uporabljajo fiksne pasove predvajalnika; spreminja jih tudi lastni urejevalnik EQ predvajalnika.
+
+# main.c:1651
+en %s  /  %s
+tr %s  /  %s
+
+# main.c:1651
+en Replace row
+tr Zamenjaj vrstico
+
+# main.c:1651
+en Move row
+tr Premakni vrstico
+
+# main.c:1677
+en Player found
+tr Predvajalnik najden
+
+# main.c:1678, main.c:1682
+en Reading over USB
+tr Branje prek USB
+
+# main.c:1678
+en USB detected
+tr Zaznan USB
+
+# main.c:1681
+en Working
+tr V teku
+
+# main.c:1682
+en Job in progress
+tr Opravilo v teku
+
+# main.c:1685
+en M3 Pro connected
+tr M3 Pro povezan
+
+# main.c:1689
+en Not connected
+tr Ni povezan
+
+# main.c:1690
+en Waiting for USB
+tr Čakanje na USB
+
+# main.c:1736, main.c:1740, main.c:1747
+en Pages
+tr Strani
+
+# main.c:1741
+en Language & code pages
+tr Jezik in kodne strani
+
+# main.c:1747
+en Close
+tr Zapri
+
+# main.c:1763
+en Row %d is empty. Every row needs an encoding name.
+tr Vrstica %d je prazna. Vsaka vrstica potrebuje ime kodiranja.
+
+# main.c:1764
+en Row %d: "%s" is not an encoding the player knows.
+tr Vrstica %d: „%s“ ni kodiranje, ki ga predvajalnik pozna.
+
+# main.c:1768
+en Changes not yet written
+tr Spremembe še niso zapisane
+
+# main.c:1768
+en Full backup required
+tr Potrebna je polna varnostna kopija
+
+# main.c:1769
+en Language changes not yet set: 'Set on the player' on the Language page
+tr Spremembe jezika še niso nastavljene: „Nastavi na predvajalniku“ na strani „Jezik“
+
+# main.c:1770
+en No pending changes
+tr Ni čakajočih sprememb
+
+# main.c:1770
+en Read the player to compare settings
+tr Za primerjavo nastavitev preberite predvajalnik
+
+# main.c:1777, main.c:1793
+en Undo all changes
+tr Razveljavi vse spremembe
+
+# main.c:1777, main.c:1796, main.c:2014
+en Write to player
+tr Zapiši v predvajalnik
+
+# main.c:1830
+en Language of m3pfix
+tr Jezik programa m3pfix
+
+# main.c:1830
+en The player's own menu language is set on the Language page.
+tr Jezik menijev predvajalnika se nastavi na strani „Jezik“.
+
+# main.c:1923
+en Before anything else, m3pfix makes a full backup of your player.
+tr m3pfix pred vsem drugim naredi polno varnostno kopijo vašega predvajalnika.
+
+# main.c:1924
+en It copies the whole memory of the player (every NAND partition and /data) into a zip file on this PC, in m3pfix-data\\backups. It only reads: nothing on the player changes. It takes about a minute and a half; keep the player connected until it is done.
+tr Celoten pomnilnik predvajalnika (vse razdelke NAND in /data) kopira v datoteko zip na tem računalniku, v m3pfix-data\\backups. Samo bere: na predvajalniku se nič ne spremeni. Traja približno minuto in pol; predvajalnik naj ostane povezan, dokler ni končano.
+
+# main.c:1927
+en Until this backup exists, m3pfix changes nothing on the player. With it, the player can always be brought back to the state it is in now.
+tr Dokler ta varnostna kopija ne obstaja, m3pfix na predvajalniku ne spremeni ničesar. Z njo je predvajalnik vedno mogoče vrniti v sedanje stanje.
+
+# main.c:1939
+en Your M3 Pro is connected
+tr Vaš M3 Pro je povezan
+
+# main.c:1946
+en Start the full backup
+tr Začni polno varnostno kopiranje
+
+# main.c:1947
+en Not now
+tr Ne zdaj
+
+# main.c:1952
+en Full backup in progress
+tr Polno varnostno kopiranje poteka
+
+# main.c:1953
+en Full backup complete
+tr Polna varnostna kopija je končana
+
+# main.c:1953
+en Full backup failed
+tr Polno varnostno kopiranje ni uspelo
+
+# main.c:1956
+en m3pfix is copying the whole memory of the player (every NAND partition and /data) into a zip file on this PC. It only reads: nothing on the player changes.
+tr m3pfix kopira celoten pomnilnik predvajalnika (vse razdelke NAND in /data) v datoteko zip na tem računalniku. Samo bere: na predvajalniku se nič ne spremeni.
+
+# main.c:1958
+en Do not unplug the player and do not close m3pfix until it is done. It takes about a minute and a half.
+tr Ne odklopite predvajalnika in ne zaprite programa m3pfix, dokler ni končano. Traja približno minuto in pol.
+
+# main.c:1962
+en The whole player is saved in m3pfix-data\\backups\\%s on this PC. The other controls are unlocked now.
+tr Celoten predvajalnik je shranjen v m3pfix-data\\backups\\%s na tem računalniku. Ostali kontrolniki so zdaj odklenjeni.
+
+# main.c:1964
+en Keep this file: with it the player can be brought back to this state.
+tr Shranite to datoteko: z njo je predvajalnik mogoče vrniti v to stanje.
+
+# main.c:1967
+en The backup did not finish and its file was deleted. The player was not changed. Check the cable and ADB, then press "Full backup (zip)" on the Player page.
+tr Varnostno kopiranje se ni končalo in njegova datoteka je bila izbrisana. Predvajalnik ni bil spremenjen. Preverite kabel in ADB, nato na strani „Predvajalnik“ pritisnite „Polna kopija (zip)“.
+
+# main.c:1996
+en %d %%  -  partition %d of %d (%s)  -  %llu of %llu MB  -  %d:%02d
+tr %d %%  -  razdelek %d od %d (%s)  -  %llu od %llu MB  -  %d:%02d
+
+# main.c:1999
+en %d %%  -  %s  -  %d:%02d
+tr %d %%  -  %s  -  %d:%02d
+
+# main.c:2003
+en OK
+tr V redu
+
+# main.c:2014, main.c:2047
+en Write and restart
+tr Zapiši in znova zaženi
+
+# main.c:2015
+en The player will stop. The code pages, fixes, touch limits and home order are written and checked. If the check fails, the old bytes are put back automatically.\n\nDo not unplug the cable until the log says it is done.\n\nThe player saves settings only when switched off normally. Changes since the last power-off will be lost. If you changed any settings, switch the player off and on first.
+tr Predvajalnik se bo ustavil. Kodne strani, popravki, meje dotika in vrstni red začetnega zaslona se zapišejo in preverijo. Če preverjanje ne uspe, se stari bajti samodejno vrnejo.\n\nKabla ne odklopite, dokler dnevnik ne javi, da je končano.\n\nPredvajalnik shrani nastavitve le ob običajnem izklopu. Spremembe od zadnjega izklopa bodo izgubljene. Če ste spremenili nastavitve, predvajalnik najprej izklopite in znova vklopite.
+
+# main.c:2020
+en Turn permanent ADB off
+tr Izklopi trajni ADB
+
+# main.c:2020
+en Turn permanent ADB on
+tr Vklopi trajni ADB
+
+# main.c:2021
+en Turn off
+tr Izklopi
+
+# main.c:2021
+en Turn on
+tr Vklopi
+
+# main.c:2022
+en The boot script is removed. After the next restart, ADB needs the 10-tap trick again.
+tr Zagonski skript je odstranjen. Po naslednjem ponovnem zagonu ADB spet potrebuje trik z 10 dotiki.
+
+# main.c:2023
+en A small boot script switches USB ADB on at every start, as the 10-tap trick does. Factory scripts are unchanged. Turning it off removes the script.
+tr Majhen zagonski skript ob vsakem zagonu vklopi USB ADB, tako kot trik z 10 dotiki. Tovarniški skripti ostanejo nespremenjeni. Izklop odstrani skript.
+
+# main.c:2026
+en Restart
+tr Znova zaženi
+
+# main.c:2027
+en The player reboots. Without permanent ADB, enable ADB again afterwards to make further changes.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Predvajalnik se znova zažene. Brez trajnega ADB morate za nadaljnje spremembe nato znova vklopiti ADB.\n\nNastavitve, spremenjene od zadnjega običajnega izklopa, bodo izgubljene. Predvajalnik jih shrani le ob izklopu.
+
+# main.c:2031
+en Factory font reset
+tr Ponastavitev tovarniške pisave
+
+# main.c:2031
+en Restore
+tr Obnovi
+
+# main.c:2032
+en The configuration is pointed at the factory font again, any custom font is deleted and the player reboots.\n\nSettings changed since the last normal power-off are lost.
+tr Konfiguracija spet kaže na tovarniško pisavo, morebitna pisava po meri se izbriše in predvajalnik se znova zažene.\n\nNastavitve, spremenjene od zadnjega običajnega izklopa, bodo izgubljene.
+
+# main.c:2036
+en Use this font on the player
+tr Uporabi to pisavo na predvajalniku
+
+# main.c:2036
+en Install
+tr Namesti
+
+# main.c:2037
+en %s, %.1f MB\nAccented Latin %d/%d, Cyrillic %d/%d, Greek %d/%d, Chinese/Japanese/Korean %d/%d.\n\nMissing letters appear empty in song titles and menus. The font goes to the data partition and the player reboots. If the player does not start with the font, the boot script restores the factory font.\n\nSettings changed since the last normal power-off are lost.
+tr %s, %.1f MB\nLatinica z diakritiki %d/%d, cirilica %d/%d, grščina %d/%d, kitajščina/japonščina/korejščina %d/%d.\n\nManjkajoče črke so v naslovih skladb in menijih prikazane prazne. Pisava gre na podatkovni razdelek in predvajalnik se znova zažene. Če se predvajalnik s pisavo ne zažene, zagonski skript obnovi tovarniško pisavo.\n\nNastavitve, spremenjene od zadnjega običajnega izklopa, bodo izgubljene.
+
+# main.c:2047
+en Write the language list
+tr Zapiši seznam jezikov
+
+# main.c:2048
+en The player stops, the language texts are put into their places in its list, and it restarts. The first time, the factory language folders are copied on the player (about 1 MB), so that the factory list can always be put back.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Predvajalnik se ustavi, besedila jezikov se postavijo na svoja mesta v njegovem seznamu in predvajalnik se znova zažene. Prvič se na predvajalniku kopirajo tovarniške jezikovne mape (približno 1 MB), da je tovarniški seznam vedno mogoče vrniti.\n\nNastavitve, spremenjene od zadnjega običajnega izklopa, bodo izgubljene. Predvajalnik jih shrani le ob izklopu.
+
+# main.c:2056
+en It starts in %s.
+tr Zažene se v jeziku: %s.
+
+# main.c:2059
+en Change the player's language
+tr Spremeni jezik predvajalnika
+
+# main.c:2059
+en Change and restart
+tr Spremeni in znova zaženi
+
+# main.c:2060
+en The player stops, its menu language is set to %s, and it restarts in it.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Predvajalnik se ustavi, jezik njegovih menijev se nastavi (%s) in predvajalnik se znova zažene v tem jeziku.\n\nNastavitve, spremenjene od zadnjega običajnega izklopa, bodo izgubljene. Predvajalnik jih shrani le ob izklopu.
+
+# main.c:2100
+en Write only
+tr Samo zapiši
+
+# main.c:2101
+en Cancel
+tr Prekliči
+
+# mods.c:951
+en Keep ADB in file transfer mode
+tr Ohrani ADB v načinu prenosa datotek
+
+# mods.c:952
+en File transfer (mass storage) keeps ADB on. The player then shows up with the ADB USB id 18d1:d002 in this mode too.
+tr Prenos datotek (masovni pomnilnik) ohrani ADB vklopljen. Predvajalnik se tedaj tudi v tem načinu prikaže z ID-jem USB za ADB 18d1:d002.
+
+# mods.c:955
+en Keep the lock-screen picture
+tr Ohrani sliko zaklenjenega zaslona
+
+# mods.c:956
+en A custom lock-screen picture is no longer reset to the theme default when the SD card is unmounted (around sleep).
+tr Slika zaklenjenega zaslona po meri se ob odklopu kartice SD (okoli spanja) ne ponastavi več na privzeto sliko teme.
+
+# mods.c:959
+en Recognise UTF-8 tags
+tr Prepoznaj oznake UTF-8
+
+# mods.c:960
+en Tags already in UTF-8 (M4A, FLAC, ID3v2.4) are shown as they are, not converted again as old code page tags (which garbled accented letters).
+tr Oznake, ki so že v UTF-8 (M4A, FLAC, ID3v2.4), so prikazane takšne, kot so, in niso znova pretvorjene kot stare oznake s kodno stranjo (kar je pokvarilo črke z diakritiki).
+
+# mods.c:963
+en Room below the last list item
+tr Prostor pod zadnjim elementom seznama
+
+# mods.c:964
+en Lists scroll one empty row further, so the last item is no longer at the bottom edge of the screen. Picker wheels are unchanged.
+tr Seznami se pomaknejo eno prazno vrstico dlje, zato zadnji element ni več ob spodnjem robu zaslona. Izbirna kolesca so nespremenjena.
+
+# mods.c:967
+en Letter bar follows the finger
+tr Črkovna vrstica sledi prstu
+
+# mods.c:968
+en Dragging on the letter bar at the right edge of the lists jumps to the letter under the finger, not one letter per 10 px of movement.
+tr Vlečenje po črkovni vrstici ob desnem robu seznamov skoči na črko pod prstom, ne za eno črko na vsakih 10 px premika.
+
+# mods.c:971
+en Letter bar: highlight and slider
+tr Črkovna vrstica: poudarek in drsnik
+
+# mods.c:972
+en The letters of the items on screen are highlighted on the letter bar, and a green slider at the edge shows the position and size of the view in the list.
+tr Črke elementov na zaslonu so na črkovni vrstici poudarjene, zelen drsnik ob robu pa kaže položaj in velikost pogleda v seznamu.
+
+# mods.c:975
+en Letters for folders
+tr Črke za mape
+
+# mods.c:976
+en In the file browser, folders use their first letter for the letter bar and its big letter, instead of always '#'.
+tr V pogledu „Datoteke“ mape za črkovno vrstico in njeno veliko črko uporabijo svojo prvo črko namesto vedno '#'.
+
+# mods.c:979
+en SD card: wait and retry longer
+tr Kartica SD: daljše čakanje in ponovni poskusi
+
+# mods.c:980
+en After a card insert the player waits 1 s instead of 0.2 s, and after waking it retries the mount for about 3 s instead of 0.25 s.
+tr Po vstavitvi kartice predvajalnik čaka 1 s namesto 0,2 s, po bujenju pa priklop kartice poskuša približno 3 s namesto 0,25 s.
+
+# mods.c:983
+en Resume: read the saved song once
+tr Nadaljevanje: shranjeno skladbo prebere enkrat
+
+# mods.c:984
+en The resume point is deleted right after it is read at power-on, so a song that hangs on resume cannot hang every start. A normal power-off saves a new one.
+tr Točka nadaljevanja se izbriše takoj, ko je ob vklopu prebrana, zato skladba, ki se ob nadaljevanju obesi, ne more obesiti vsakega zagona. Običajen izklop shrani novo.
+
+# mods.c:987
+en Seek: stop waiting after 10 s
+tr Pomik: čakanje največ 10 s
+
+# mods.c:988
+en A seek (resume position or seek bar) waited forever for the decoder; now it gives up after 10 s, so a file whose seek never ends cannot freeze playback.
+tr Pomik (položaj nadaljevanja ali vrstica napredka) je na dekoder čakal v nedogled; zdaj odneha po 10 s, zato datoteka, katere pomik se nikoli ne konča, ne more zamrzniti predvajanja.
+
+# mods.c:991
+en Stop after 5 unplayable files
+tr Ustavi po 5 nepredvajljivih datotekah
+
+# mods.c:992
+en Five unplayable files in a row stop playback also while the play screen is open; before, it kept skipping through the whole list.
+tr Pet nepredvajljivih datotek zapored ustavi predvajanje tudi, ko je odprt zaslon predvajanja; prej je predvajalnik preskakoval ves seznam.
+
+# mods.c:995
+en USB during a scan: no endless wait
+tr USB med pregledovanjem: brez neskončnega čakanja
+
+# mods.c:996
+en Plugging in USB while the library is scanned can no longer freeze the player: the wait for the scanner checks every second whether the scan has ended.
+tr Priklop USB med pregledovanjem knjižnice ne more več zamrzniti predvajalnika: čakanje na pregledovalnik vsako sekundo preveri, ali se je pregled končal.
+
+# mods.c:999
+en Touch turns the screen on
+tr Dotik vklopi zaslon
+
+# mods.c:1000
+en Screen off while playing: a touch turns it on like the power key (not from deep sleep); the rest of that swipe is ignored, so it cannot change the volume or the song.
+tr Zaslon je med predvajanjem izklopljen: dotik ga vklopi kot tipka za vklop (ne iz globokega spanja); preostanek tega poteza se prezre, zato ne more spremeniti glasnosti ali skladbe.
+
+# mods.c:1003
+en Tap to cancel a library update
+tr Dotik prekliče posodobitev knjižnice
+
+# mods.c:1004
+en While the media library is updated, a tap on the 'Updating' box stops the update; the songs found so far are kept, and 'Update now' scans again.
+tr Med posodabljanjem knjižnice dotik okna „Posodabljanje knjižnice…“ ustavi posodobitev; do tedaj najdene skladbe ostanejo, „Posodobi zdaj“ pa znova pregleda kartico.
+
+# mods.c:1007
+en Custom EQ: no fixed 12 dB cut
+tr EQ po meri: brez fiksnega znižanja za 12 dB
+
+# mods.c:1008
+en A Custom EQ lowered the sound by 12 dB even with flat bands; now it lowers it only by the largest boost, so a curve without boosts keeps the full level and boosts still cannot clip.
+tr EQ „Po meri“ je zvok znižal za 12 dB tudi pri ravnih pasovih; zdaj ga zniža le za največji dvig, zato krivulja brez dvigov ohrani polno raven, dvigi pa še vedno ne morejo povzročiti popačenja.
+
+# mods.c:1010
+en Gapless: no pause between tracks
+tr Brez premora: brez pavze med skladbami
+
+# mods.c:1011
+en With Gapless on (Play settings), the next track starts right after the last sample of the current one when both have the same format (another sample rate starts the normal way, with the DAC set up for it), and no track loses its last moment. Also from the last entry of a cue sheet to the next file, and MP3 (LAME/Xing header) and AAC M4A files (iTunSMPB or edit list) lose the encoder's silence at their start and end. A sample-rate change and DSD still pause briefly.
+tr Ko je vklopljeno „Brez premora“ (nastavitve „Predvajanje“), se naslednja skladba začne takoj po zadnjem vzorcu trenutne, če imata obe enak format (druga frekvenca vzorčenja se začne na običajen način, z DAC-om, nastavljenim zanjo), in nobena skladba ne izgubi zadnjega trenutka. Tako tudi od zadnjega vnosa datoteke cue do naslednje datoteke, datoteke MP3 (glava LAME/Xing) in AAC M4A (iTunSMPB ali seznam urejanj) pa izgubijo kodirnikovo tišino na začetku in koncu. Sprememba frekvence vzorčenja in DSD še vedno povzročita kratek premor.
+
+# mods.c:1013
+en Cue sheets: every EAC layout
+tr Datoteke cue: vse postavitve EAC
+
+# mods.c:1014
+en Cue sheets with one file per track (EAC 'Multiple WAV Files With Gaps (Noncompliant)', 'With Corrected Gaps', 'With Left Out Gaps') play as their tracks, like 'Single WAV File' sheets. A file named with another extension (.wav for .flac) is found too. Files a sheet covers are not played twice; a sheet with a missing file is ignored and its files play as plain files.
+tr Datoteke cue z eno datoteko na skladbo (EAC „Multiple WAV Files With Gaps (Noncompliant)“, „With Corrected Gaps“, „With Left Out Gaps“) se predvajajo po svojih skladbah, tako kot datoteke „Single WAV File“. Najdena je tudi datoteka, poimenovana z drugo končnico (.wav za .flac). Datoteke, ki jih zajema datoteka cue, se ne predvajajo dvakrat; datoteka cue z manjkajočo datoteko se prezre, njene datoteke pa se predvajajo kot navadne datoteke.
+
+# mods.c:1016
+en Cue sheets as folders
+tr Datoteke cue kot mape
+
+# mods.c:1017
+en In the file browser a cue sheet is one folder row beside the audio files, instead of its tracks at the end of the list. Tapping it lists its tracks, and a track plays on through the sheet only; tapping an audio file plays the folder's files as they are, so nothing plays twice. Marked sheet rows add their tracks to favourites and play lists.
+tr V pogledu „Datoteke“ je datoteka cue ena vrstica mape poleg zvočnih datotek, namesto da bi bile njene skladbe na koncu seznama. Dotik nanjo prikaže njene skladbe, skladba pa se nadaljuje le skozi datoteko cue; dotik zvočne datoteke predvaja datoteke mape take, kot so, zato se nič ne predvaja dvakrat. Označene vrstice datotek cue dodajo svoje skladbe med priljubljene in na sezname predvajanja.
+
+# mods.c:1019
+en Save every setting without a power-off
+tr Shrani vsako nastavitev brez izklopa
+
+# mods.c:1020
+en Changed settings (play and system settings, volume, play mode, Bluetooth) are saved 5 to 10 seconds after the last change, so a restart or a flat battery does not lose them; before, many were saved only when leaving the menu or at a normal power-off. Auto update (media library) is saved at the tap.
+tr Spremenjene nastavitve (nastavitve predvajanja in sistema, glasnost, način predvajanja, Bluetooth) se shranijo 5 do 10 sekund po zadnji spremembi, zato jih ponovni zagon ali prazna baterija ne izgubi; prej so se mnoge shranile le ob izhodu iz menija ali ob običajnem izklopu. „Samodejna posodobitev“ (knjižnice) se shrani ob dotiku.
+
+# mods.c:1022
+en Track numbers in cue sheets
+tr Številke skladb v datotekah cue
+
+# mods.c:1023
+en The file browser shows each cue sheet track with its track number before the title ("01 Title"). Only the list row changes, not the title on the Now Playing screen.
+tr Pogled „Datoteke“ vsako skladbo datoteke cue prikaže s številko skladbe pred naslovom („01 Naslov“). Spremeni se le vrstica seznama, ne naslov na zaslonu „Predvaja se“.
+
+# mods.c:1025
+en No delete on the player
+tr Brez brisanja na predvajalniku
+
+# mods.c:1026
+en The player cannot delete files: the Delete buttons of the file browser, M3U lists and the Now Playing screen are gone. Removing songs from favourites, play lists and the library, and formatting the card in Settings, still work.
+tr Predvajalnik ne more brisati datotek: gumbov „Izbriši“ v pogledu „Datoteke“, na seznamih M3U in na zaslonu „Predvaja se“ ni več. Odstranjevanje skladb iz priljubljenih, seznamov predvajanja in knjižnice ter formatiranje kartice v „Nastavitvah“ še vedno delujejo.
+
+# mods.c:1028
+en Taps at the bottom edge
+tr Dotiki ob spodnjem robu
+
+# mods.c:1029
+en A touch in the bottom 17 pixels of the screen started the 'swipe up to Home' and never reached a button, so the buttons of the bulk management bar took many taps. Now every tap there reaches its button, and a swipe up from the bottom edge still goes Home.
+tr Dotik v spodnjih 17 slikovnih pikah zaslona je sprožil „poteg navzgor na začetni zaslon“ in ni nikoli dosegel gumba, zato so gumbi vrstice za skupinsko upravljanje potrebovali veliko dotikov. Zdaj vsak dotik tam doseže svoj gumb, poteg navzgor od spodnjega roba pa še vedno vodi na začetni zaslon.
+
+# mods.c:1031
+en No swipe up to Home
+tr Brez potega navzgor na začetni zaslon
+
+# mods.c:1032
+en Swiping up from the bottom edge of the screen no longer goes to the Home screen (the Now Playing screen keeps its own swipes). Without B12 this also lets every tap at the bottom edge reach its button.
+tr Poteg navzgor od spodnjega roba zaslona ne vodi več na začetni zaslon (zaslon „Predvaja se“ ohrani svoje poteze). Brez B12 to tudi omogoči, da vsak dotik ob spodnjem robu doseže svoj gumb.
+
+# mods.c:1034
+en Player log: written at once, kept
+tr Dnevnik predvajalnika: zapisan takoj, ohranjen
+
+# mods.c:1035
+en The player's log (/data/userfs/app.log) reaches the file within 5 seconds instead of in 4 KB chunks, and when it passes 1 MB it is renamed to app.log.1 instead of deleted, so the last megabyte before it is kept.
+tr Dnevnik predvajalnika (/data/userfs/app.log) pride v datoteko v 5 sekundah namesto v kosih po 4 KB, in ko preseže 1 MB, se preimenuje v app.log.1, namesto da bi se izbrisal, zato se zadnji megabajt pred tem ohrani.
+
+# mods.c:1037
+en Say when a cover is too large
+tr Opozori, ko je naslovnica prevelika
+
+# mods.c:1038
+en The player skips a cover embedded in an M4A file when it is larger than 1.5 MB, and showed the default cover (or nothing better, when the folder's picture is too large to load) as if the song had none. Now it shows a picture that says 'Embedded cover too large'.
+tr Predvajalnik preskoči naslovnico, vdelano v datoteko M4A, če je večja od 1,5 MB, in je prikazal privzeto naslovnico (ali nič boljšega, če je bila slika mape prevelika za nalaganje), kot da skladba nima naslovnice. Zdaj prikaže sliko z napisom „Embedded cover too large“.
+
+# mods.c:1040
+en Keep the clock at a restart
+tr Ohrani uro ob ponovnem zagonu
+
+# mods.c:1041
+en During every restart or power-off FiiO's start script launches the player again; when it no longer finds its settings it set the clock to 2020-01-01, so the time was sometimes lost. Now the clock is kept.
+tr Ob vsakem ponovnem zagonu ali izklopu FiiO-jev zagonski skript znova zažene predvajalnik; ko ta ni več našel svojih nastavitev, je uro nastavil na 2020-01-01, zato se je čas včasih izgubil. Zdaj se ura ohrani.
+
+# mods.c:1043
+en Bitrate in Track Info
+tr Bitna hitrost v „Podatki o skladbi“
+
+# mods.c:1044
+en Track Info shows the average bitrate next to the file size ("26.3MB  1411kbps"): file size by duration, so embedded pictures count too. A cue sheet track keeps only the size.
+tr „Podatki o skladbi“ prikažejo povprečno bitno hitrost poleg velikosti datoteke („26.3MB  1411kbps“): velikost datoteke, deljena s trajanjem, zato štejejo tudi vdelane slike. Skladba datoteke cue ohrani samo velikost.
+
+# mods.c:1046
+en Cover pictures: cover, folder, front first
+tr Naslovnice: najprej cover, folder, front
+
+# mods.c:1047
+en When a song has no embedded cover, the player looked for folder and cover pictures by a name that never matched, and showed whichever picture of the folder came first. Now a picture named folder, cover or front (any case, JPG, PNG or BMP) is preferred, after one named like the song.
+tr Ko skladba nima vdelane naslovnice, je predvajalnik slike folder in cover iskal po imenu, ki se ni nikoli ujemalo, in prikazal tisto sliko mape, ki je bila prva. Zdaj ima prednost slika z imenom folder, cover ali front (poljubne velike/male črke, JPG, PNG ali BMP), takoj za sliko z enakim imenom kot skladba.
+
+# mods.c:1049
+en ReplayGain
+tr ReplayGain
+
+# mods.c:1050
+en Plays every song at the level its ReplayGain tags ask for. The player reads such tags but never used them and has no setting for it; this adds a "ReplayGain" row at the end of Play settings: OFF (the start value), Album or Track. Works with the EQ and on every output; DSD is never changed.
+tr Vsako skladbo predvaja na ravni, ki jo zahtevajo njene oznake ReplayGain. Predvajalnik take oznake prebere, a jih ni nikoli uporabil in zanje nima nastavitve; to doda vrstico „ReplayGain“ na konec nastavitev „Predvajanje“: IZKLOP (začetna vrednost), Album ali Skladba. Deluje z EQ in na vsakem izhodu; DSD se nikoli ne spremeni.
+
+# mods.c:1052
+en Shuffle: no skipped songs
+tr Naključno: brez preskočenih skladb
+
+# mods.c:1053
+en In shuffle play with Gapless on, every gapless track change skipped a song of the shuffled order, and Previous on the first song made it play twice. Now every song of a round plays once, in order; the first song of a new round starts the normal way.
+tr Pri naključnem predvajanju z vklopljenim „Brez premora“ je vsaka menjava skladbe brez premora preskočila skladbo premešanega vrstnega reda, „Prejšnja“ na prvi skladbi pa jo je predvajala dvakrat. Zdaj se vsaka skladba kroga predvaja enkrat, po vrsti; prva skladba novega kroga se začne na običajen način.
+
+# mods.c:1055
+en Seek: the right place in MP3 and FLAC
+tr Pomik: pravo mesto v MP3 in FLAC
+
+# mods.c:1056
+en Seeking in an MP3 with a LAME/Xing header, or in a FLAC with a picture, landed too early (by almost a minute with a large cover, or inside the picture), so the clock ran past the end of the song. Now the seek lands where the bar says.
+tr Pomik v MP3 z glavo LAME/Xing ali v FLAC s sliko je pristal prezgodaj (pri veliki naslovnici za skoraj minuto ali znotraj slike), zato je ura tekla čez konec skladbe. Zdaj pomik pristane tam, kjer kaže vrstica.
+
+# mods.c:1058
+en Seek: no click in MP3
+tr Pomik: brez klika v MP3
+
+# mods.c:1059
+en After every seek in an MP3 the decoder made its first one or two frames from missing data, a burst of noise up to full volume. Now these frames are silent and the music fades in within 6 ms.
+tr Po vsakem pomiku v MP3 je dekoder prvi okvir ali dva naredil iz manjkajočih podatkov, kar je bil sunek šuma do polne glasnosti. Zdaj sta ta okvirja tiha, glasba pa se postopno ojača v 6 ms.
+
+# mods.c:1061
+en Covers: fast, never the old one
+tr Naslovnice: hitro, nikoli stara
+
+# mods.c:1062
+en After a track change the previous cover stayed on screen while the new one was decoded at full size. Now JPEG covers are decoded at a reduced size (2-10 times faster), the cover area turns black at once while a new cover loads (the default cover at once when there is none), a track from the same folder with the same picture keeps the cover on screen, and a track change stops a slow load at once.
+tr Po menjavi skladbe je prejšnja naslovnica ostala na zaslonu, medtem ko se je nova dekodirala v polni velikosti. Zdaj se naslovnice JPEG dekodirajo v zmanjšani velikosti (2- do 10-krat hitreje), območje naslovnice takoj počrni, medtem ko se nalaga nova (takoj privzeta naslovnica, če je ni), skladba iz iste mape z isto sliko ohrani naslovnico na zaslonu, menjava skladbe pa počasno nalaganje takoj ustavi.
+
+# mods.c:1064
+en Settings: Lock screen row
+tr Nastavitve: vrstica „Zaklenjen zaslon“
+
+# mods.c:1065
+en A fourth row in the Settings menu, under System settings, goes to the lock screen at once (as the power key does with Lockscreen clock on).
+tr Četrta vrstica v meniju „Nastavitve“, pod „Sistem“, takoj odpre zaklenjen zaslon (kot tipka za vklop, ko je vklopljena „Ura na zaklenjenem zaslonu“).
+
+# mods.c:1067
+en Resume paused
+tr Nadaljevanje na premoru
+
+# mods.c:1068
+en After a restart, with Resume mode (Play settings) on Song or Position, the interrupted song comes back at its place but paused: nothing plays until the play key.
+tr Po ponovnem zagonu, ko je „Nadaljevanje“ (nastavitve „Predvajanje“) na „Skladba“ ali „Položaj“, se prekinjena skladba vrne na svoje mesto, a zaustavljena: nič se ne predvaja do tipke za predvajanje.
+
+# mods.c:1070
+en Wake to Now Playing
+tr Prebujanje na „Predvaja se“
+
+# mods.c:1071
+en While music plays, the screen comes back on Now Playing after the power key or the screen timeout turned it off (after the unlock swipe when the lock screen is on). Paused or stopped: as before.
+tr Ko se predvaja glasba, se zaslon, ki ga je izklopila tipka za vklop ali časovna omejitev zaslona, vrne na „Predvaja se“ (po odklepnem potegu, ko je zaklenjen zaslon vklopljen). Zaustavljeno ali ustavljeno: kot doslej.
+
+# mods.c:1087
+en Tap: most views
+tr Dotik: večina pogledov
+
+# mods.c:1087
+en List rows, icons, text, sliders: most movement still a tap.
+tr Vrstice seznamov, ikone, besedilo, drsniki: največji premik, ki še šteje kot dotik.
+
+# mods.c:1088
+en Tap: settings, buttons
+tr Dotik: nastavitve, gumbi
+
+# mods.c:1088
+en Settings rows and buttons: most movement still a tap.
+tr Vrstice nastavitev in gumbi: največji premik, ki še šteje kot dotik.
+
+# mods.c:1089
+en List scroll start
+tr Začetek pomikanja seznama
+
+# mods.c:1089
+en Scrolls when up/down movement beats sideways by this much.
+tr Seznam se pomika, ko premik gor/dol za toliko preseže premik vstran.
+
+# mods.c:1090
+en Tap: file browser rows
+tr Dotik: vrstice v „Datoteke“
+
+# mods.c:1090
+en File browser rows, scrolling titles, pictures, e-book: finger speed at release still a tap (0 = only a perfectly still finger).
+tr Vrstice v pogledu „Datoteke“, drseči naslovi, slike, e-knjige: hitrost prsta ob spustu, ki še šteje kot dotik (0 = samo popolnoma miren prst).
+
+# mods.c:1215
+en (empty)
+tr (prazno)
+
+# mods.c:1215
+en Library
+tr Kategorije
+
+# mods.c:1215
+en Now playing
+tr Predvaja se
+
+# mods.c:1215
+en File browser
+tr Datoteke
+
+# mods.c:1215
+en Recorder
+tr Snemanje
+
+# mods.c:1215
+en Settings
+tr Nastavitve
+
+# mods.c:1215
+en E-book
+tr E-knjige
+
+# mods.c:1215
+en Calculator
+tr Kalkulator
+
+# mods.c:1215
+en Gallery
+tr Galerija
+
+# mods.c:2015
+en Now Playing: title, artist, album
+tr „Predvaja se“: naslov, izvajalec, album
+
+# mods.c:2015
+en The title and the artist above the cover, the album under it; the screen also gets a 12 px margin at both edges.
+tr Naslov in izvajalec nad ovitkom, album pod njim; zaslon dobi tudi 12 px roba na obeh straneh.
+
+# mods.c:2017
+en Track Info: title, artist, album, genre
+tr „Podatki o skladbi“: naslov, izvajalec, album, žanr
+
+# mods.c:2017
+en The rows of the Track Info screen (from the Now Playing menu).
+tr Vrstice zaslona „Podatki o skladbi“ (iz menija „Predvaja se“).
+
+# mods.c:2019
+en File browser: file and folder names
+tr „Datoteke“: imena datotek in map
+
+# mods.c:2019
+en The names in the file browser rows.
+tr Imena v vrsticah brskalnika datotek.
+
+# mods.c:2020
+en Everywhere else
+tr Povsod drugje
+
+# mods.c:2020
+en Every other single-line text field: menus, settings, picture and e-book titles.
+tr Vsako drugo enovrstično besedilno polje: meniji, nastavitve, naslovi slik in e-knjig.

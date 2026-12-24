@@ -8,6 +8,7 @@ Nothing in it was tried on a device; the description comes from the player's cod
 
 1. Put an empty file named `M3Pro20200418.bin` in the root of the SD card (the content does not matter, only the name).
 2. Open Settings: a fourth row, `tool`, appears below the usual three; no restart is needed.
+   With [F26](mods/F26.md)'s Lock screen row on, it is the fifth row.
 3. Tap it: three buttons, Touch test, Display test and Other test.
 
 To hide it again, delete the file and open Settings once more.

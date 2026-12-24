@@ -4,7 +4,7 @@
 
 ## Status
 
-Root cause found (static analysis, checked against the owner's card and `app.log` read-only); part of the B1 switch in m3pfix and on the owner's player (player MD5 `14d8c1e02080124973652ecdbf7f8949`, 2026-12-15); the cue sheet transitions are not tested yet.
+Root cause found (static analysis, checked against the owner's card and `app.log` read-only); part of the B1 switch in m3pfix; the cue sheet transitions are not tested yet.
 
 Fixability: binary patch, the cue sheet part of B1 ([B1](B1.md), `research/work/B1/patch.json`).
 Its four edits need B1's code and change two of its words, so they belong to the B1 switch.
@@ -69,7 +69,7 @@ With a start of minutes it is the wrong music, so the early start is limited.
 
 ## Proposed fix
 
-B1c (`research/work/B1c/patch.json`, generator `research/work/B1c/scripts/gen_cue_gapless.py`, apply and list `research/work/B1c/scripts/apply_check.py`):
+B1c (code and emulation in `research/work/B1c/scripts/gen_cue_gapless.py`, which `research/work/B1/scripts/gen_gapless.py` imports to build the whole switch into `research/work/B1/patch.json`; apply and list with `research/work/B1/scripts/apply_check.py`):
 
 1. Let a cue entry start the next file early: B1's own test "current song is a cue or ISO entry" becomes "current song is an ISO entry".
 The queued next stream only becomes the head when the current stream reaches the end of its file, and the pre-open only happens in the last 5 s of that file.
@@ -85,7 +85,7 @@ Non-cue playback is unchanged: with neither song a cue or ISO entry, `cue_play_n
 
 ## Patch
 
-Four edits; base is stock + B1 (MD5 `c946ce595826887f864f69362a85804e`); stock + B1 + B1c MD5 `a2f0d241c92fc3e1e0bc96acbc2f5e79`.
+Four edits inside the Gapless switch; stock + the whole switch MD5 `04939a6fd3f38c08d1783ca380e8bcf0`.
 
 | VA | Bytes on | Change |
 | --- | --- | --- |
@@ -94,9 +94,9 @@ Four edits; base is stock + B1 (MD5 `c946ce595826887f864f69362a85804e`); stock +
 | 0x56e048-0x56e087 | stock (free cave) | `cue_play_next`, 16 words. |
 | 0x4beb3c-0x4beb43 | stock | `jal release_decoder_handler; nop` → `jal release_cur_and_next; sb $zero,0x41($fp)`. |
 
-The words 0x4bb74c and 0x4bb77c are inside B1's edit A (0x4bb6f8-0x4bb78b), so m3pfix writes that edit with both changes merged; the other two edits sit on stock bytes.
+The words 0x4bb74c and 0x4bb77c are inside B1's edit A (0x4bb6f8-0x4bb7eb, with B1's format check), so `research/work/B1/patch.json` and m3pfix have that edit with both changes merged; the other two edits sit on stock bytes.
 Code cave: 0x56e048-0x56e087 (64 bytes) in the dead `get_ss_usb_charge`; 0x56e088-0x56e09f (24 bytes) and the whole 0x67ff54-0x67ffeb stay free.
-The generator checks the cave is dead (no branch, `lui`/`addiu` address or stored pointer into 0x56dfb0-0x56e09f), that nothing branches into the reopen delay slot, every `orig` against stock + B1, and that no range overlaps any `research/work/*/patch.json`, `src/mods.c` (263 ranges with B11) except the two B1 words.
+The generator checks the cave is dead (no branch, `lui`/`addiu` address or stored pointer into 0x56dfb0-0x56e09f), that nothing branches into the reopen delay slot, every `orig` against stock + B1, and (in `gen_gapless.py`) that no range of the switch overlaps any other `research/work/*/patch.json` or `src/mods.c` array (B11 included).
 
 `cue_play_next` is called from B1's edit A with `$a0` = the next handle and `$fp` = the frame of `decoding`, and returns to B1's `b 0x4bbc94`:
 
@@ -124,10 +124,11 @@ Emulation in the generator (small MIPS interpreter over B1's edit A as patched p
 - Plain files, current and next: 0x202, 0x201, PLAY, exactly as B1.
 - Current cue entry, next a plain file, a cue entry at 0, at 2000 ms and at 5000 ms: PLAY.
 - Next cue entry at 5001 ms or 180 s (current cue or plain): the next handle is released with `ps->handle1` already 0, no PLAY.
-- Current or next ISO, current or next DSD (0x16, 0x17, 0x18), no media object: no PLAY, as B1.
+- Current or next ISO, both files DSD (0x16, 0x17, 0x18), no media object: no PLAY, as B1.
+- A next file of another sample rate, channel count or PCM/DSD kind (also after a cue entry, and for a next cue entry): B1's format check releases it before any `av_ioctl`, and the normal path opens it (and seeks to INDEX 01 for a cue entry).
 - Reopen: with a next handle, it is released and cleared first, then handle0; without, only handle0; `0x41($fp)` is 0 afterwards; `$sp` and `$fp` restored.
 
-Run: `python -E -P research/work/B1c/scripts/gen_cue_gapless.py firmware/rootfs/out/usr/project/bin/player research/work/B1/patch.json research/work/B1c/patch.json` (output in `research/work/B1c/gen_output.txt`, not in git).
+Run: `python -E -P research/work/B1/scripts/gen_gapless.py firmware/rootfs/out/usr/project/bin/player research/work/B1/patch.json` (it runs this emulation too).
 
 ### What becomes gapless and what does not
 
@@ -148,7 +149,7 @@ Run: `python -E -P research/work/B1c/scripts/gen_cue_gapless.py firmware/rootfs/
 
 ## Proposed on-device tests
 
-Write B1 with m3pfix; stock + B1 + B1c can be compared without installing: `adb push player_b1_b1c.bin /tmp/` and `adb shell md5sum /tmp/player_b1_b1c.bin` must print `a2f0d241c92fc3e1e0bc96acbc2f5e79` (the installed player carries more mods, so its own MD5 differs).
+Write B1 with m3pfix; stock + the switch can be compared without installing: make `player_b1.bin` with `research/work/B1/scripts/apply_check.py`, `adb push player_b1.bin /tmp/` and `adb shell md5sum /tmp/player_b1.bin` must print `04939a6fd3f38c08d1783ca380e8bcf0` (the installed player carries more mods, so its own MD5 differs).
 Gapless on (Settings, Playback, `GAP=2`), play mode "list once" or "repeat list".
 
 1. An album as one FLAC + cue (for example `Elva - Quiet Fires and Distant Bells_flac.cue` or the Moon Harbor sheet, which has an INDEX 00 pregap at 31:19:05): every track change inside the file must be seamless, also with Gapless off; the title and clock must change at the track boundaries.

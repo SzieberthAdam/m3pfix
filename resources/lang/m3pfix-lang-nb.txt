@@ -1,0 +1,1755 @@
+# m3pfix window texts: Norwegian (nb). Format: src/i18n.h; updated by research/tools/dev/i18n_catalog.py.
+# "en" is the English text (do not change it), "tr" its translation; \n is a line break.
+# Keep every %s, %d, %02d, ... in the same order; keep m3pfix, M3 Pro, ADB, FW1.1.1 and file names.
+
+# charsets.c:18
+en Factory setting (Chinese first)
+tr Fabrikkinnstilling (kinesisk først)
+
+# charsets.c:19
+en As shipped by FiiO. Old tags in Chinese (GBK) show correctly; accented European letters usually do not.
+tr Slik FiiO leverer den. Gamle tagger på kinesisk (GBK) vises riktig, men europeiske bokstaver med aksent vanligvis ikke.
+
+# charsets.c:21
+en Central European
+tr Sentraleuropeisk
+
+# charsets.c:22
+en Hungarian, Polish, Czech, Slovak, Slovenian, Croatian, Bosnian, Serbian (Latin), Romanian, Albanian.
+tr Ungarsk, polsk, tsjekkisk, slovakisk, slovensk, kroatisk, bosnisk, serbisk (latinsk), rumensk, albansk.
+
+# charsets.c:24
+en Western European and Americas
+tr Vesteuropeisk og Amerika
+
+# charsets.c:25
+en English, German, French, Spanish, Portuguese, Italian, Dutch, Danish, Norwegian, Swedish, Finnish, Icelandic, Catalan, Irish, Indonesian, Malay, Swahili.
+tr Engelsk, tysk, fransk, spansk, portugisisk, italiensk, nederlandsk, dansk, norsk, svensk, finsk, islandsk, katalansk, irsk, indonesisk, malayisk, swahili.
+
+# charsets.c:28
+en Cyrillic
+tr Kyrillisk
+
+# charsets.c:29
+en Russian, Ukrainian, Belarusian, Bulgarian, Serbian (Cyrillic), Macedonian, Kazakh, Kyrgyz, Mongolian.
+tr Russisk, ukrainsk, belarusisk, bulgarsk, serbisk (kyrillisk), makedonsk, kasakhisk, kirgisisk, mongolsk.
+
+# charsets.c:31, language.c:442
+en Greek
+tr Gresk
+
+# charsets.c:31
+en Greek.
+tr Gresk.
+
+# charsets.c:32, language.c:457
+en Turkish
+tr Tyrkisk
+
+# charsets.c:32
+en Turkish, Azerbaijani (Latin).
+tr Tyrkisk, aserbajdsjansk (latinsk).
+
+# charsets.c:33
+en Baltic
+tr Baltisk
+
+# charsets.c:33
+en Estonian, Latvian, Lithuanian.
+tr Estisk, latvisk, litauisk.
+
+# charsets.c:34
+en Hebrew
+tr Hebraisk
+
+# charsets.c:34
+en Hebrew, Yiddish.
+tr Hebraisk, jiddisk.
+
+# charsets.c:35
+en Arabic
+tr Arabisk
+
+# charsets.c:35
+en Arabic, Persian (Farsi), Urdu.
+tr Arabisk, persisk (farsi), urdu.
+
+# charsets.c:36
+en Vietnamese
+tr Vietnamesisk
+
+# charsets.c:36
+en Vietnamese.
+tr Vietnamesisk.
+
+# charsets.c:37, language.c:17, language.c:427
+en Thai
+tr Thai
+
+# charsets.c:37
+en Thai.
+tr Thai.
+
+# charsets.c:38, language.c:16, language.c:422
+en Japanese
+tr Japansk
+
+# charsets.c:38
+en Japanese.
+tr Japansk.
+
+# charsets.c:39, language.c:16, language.c:423
+en Korean
+tr Koreansk
+
+# charsets.c:39
+en Korean.
+tr Koreansk.
+
+# charsets.c:40, language.c:15, language.c:420
+en Chinese (Traditional)
+tr Kinesisk (tradisjonell)
+
+# charsets.c:40
+en Taiwan, Hong Kong, Macau.
+tr Taiwan, Hongkong, Macao.
+
+# charsets.c:41, language.c:15, language.c:419
+en Chinese (Simplified)
+tr Kinesisk (forenklet)
+
+# charsets.c:41
+en Mainland China, Singapore. Same as the factory setting.
+tr Fastlands-Kina, Singapore. Samme som fabrikkinnstillingen.
+
+# charsets.c:46
+en Windows Central European
+tr Windows sentraleuropeisk
+
+# charsets.c:47
+en ISO Central European (Latin-2)
+tr ISO sentraleuropeisk (Latin-2)
+
+# charsets.c:48
+en Windows Western European
+tr Windows vesteuropeisk
+
+# charsets.c:49
+en ISO Western European (Latin-1)
+tr ISO vesteuropeisk (Latin-1)
+
+# charsets.c:50
+en ISO Western European with euro (Latin-9)
+tr ISO vesteuropeisk med euro (Latin-9)
+
+# charsets.c:51
+en Windows Cyrillic
+tr Windows kyrillisk
+
+# charsets.c:52
+en Russian KOI8-R
+tr Russisk KOI8-R
+
+# charsets.c:53
+en Ukrainian KOI8-U
+tr Ukrainsk KOI8-U
+
+# charsets.c:54
+en DOS Cyrillic
+tr DOS kyrillisk
+
+# charsets.c:55
+en Windows Greek
+tr Windows gresk
+
+# charsets.c:56
+en ISO Greek
+tr ISO gresk
+
+# charsets.c:57
+en Windows Turkish
+tr Windows tyrkisk
+
+# charsets.c:58
+en ISO Turkish (Latin-5)
+tr ISO tyrkisk (Latin-5)
+
+# charsets.c:59
+en Windows Baltic
+tr Windows baltisk
+
+# charsets.c:60
+en ISO Baltic (Latin-7)
+tr ISO baltisk (Latin-7)
+
+# charsets.c:61
+en Windows Hebrew
+tr Windows hebraisk
+
+# charsets.c:62
+en ISO Hebrew
+tr ISO hebraisk
+
+# charsets.c:63
+en Windows Arabic
+tr Windows arabisk
+
+# charsets.c:64
+en ISO Arabic
+tr ISO arabisk
+
+# charsets.c:65
+en Windows Vietnamese
+tr Windows vietnamesisk
+
+# charsets.c:66
+en Windows Thai
+tr Windows thai
+
+# charsets.c:67
+en Thai TIS-620
+tr Thai TIS-620
+
+# charsets.c:68
+en ISO South-Eastern European (Romanian, Latin-10)
+tr ISO sørøsteuropeisk (rumensk, Latin-10)
+
+# charsets.c:69
+en ISO South European (Maltese, Esperanto)
+tr ISO søreuropeisk (maltesisk, esperanto)
+
+# charsets.c:70
+en ISO North European (Latin-4)
+tr ISO nordeuropeisk (Latin-4)
+
+# charsets.c:71
+en ISO Nordic (Latin-6)
+tr ISO nordisk (Latin-6)
+
+# charsets.c:72
+en ISO Celtic (Latin-8)
+tr ISO keltisk (Latin-8)
+
+# charsets.c:73
+en Armenian
+tr Armensk
+
+# charsets.c:74
+en Georgian
+tr Georgisk
+
+# charsets.c:75
+en Mac Roman (old Mac files)
+tr Mac Roman (gamle Mac-filer)
+
+# charsets.c:76
+en Mac Central European
+tr Mac sentraleuropeisk
+
+# charsets.c:77
+en DOS Western European
+tr DOS vesteuropeisk
+
+# charsets.c:78
+en Chinese Simplified (GBK)
+tr Forenklet kinesisk (GBK)
+
+# charsets.c:79
+en Chinese Simplified (GB18030)
+tr Forenklet kinesisk (GB18030)
+
+# charsets.c:80
+en Chinese Simplified (GB2312)
+tr Forenklet kinesisk (GB2312)
+
+# charsets.c:81
+en Chinese Simplified (Windows)
+tr Forenklet kinesisk (Windows)
+
+# charsets.c:82
+en Chinese Simplified (EUC-CN)
+tr Forenklet kinesisk (EUC-CN)
+
+# charsets.c:83
+en Chinese Simplified (HZ)
+tr Forenklet kinesisk (HZ)
+
+# charsets.c:84
+en Chinese (ISO-2022-CN)
+tr Kinesisk (ISO-2022-CN)
+
+# charsets.c:85
+en Chinese (ISO-2022-CN-EXT)
+tr Kinesisk (ISO-2022-CN-EXT)
+
+# charsets.c:86
+en Chinese Traditional (Big5)
+tr Tradisjonell kinesisk (Big5)
+
+# charsets.c:87
+en Chinese Traditional (Windows)
+tr Tradisjonell kinesisk (Windows)
+
+# charsets.c:88
+en Chinese Traditional, Hong Kong
+tr Tradisjonell kinesisk, Hongkong
+
+# charsets.c:89
+en Chinese Traditional, Hong Kong 2004
+tr Tradisjonell kinesisk, Hongkong 2004
+
+# charsets.c:90
+en Chinese Traditional, Hong Kong 2001
+tr Tradisjonell kinesisk, Hongkong 2001
+
+# charsets.c:91
+en Chinese Traditional, Hong Kong 1999
+tr Tradisjonell kinesisk, Hongkong 1999
+
+# charsets.c:92
+en Japanese (Windows)
+tr Japansk (Windows)
+
+# charsets.c:93
+en Japanese (Shift JIS)
+tr Japansk (Shift JIS)
+
+# charsets.c:94
+en Japanese (EUC-JP)
+tr Japansk (EUC-JP)
+
+# charsets.c:95
+en Korean (Windows)
+tr Koreansk (Windows)
+
+# charsets.c:96
+en Korean (EUC-KR)
+tr Koreansk (EUC-KR)
+
+# charsets.c:97
+en Korean (Johab)
+tr Koreansk (Johab)
+
+# charsets.c:98
+en Korean (ISO-2022-KR)
+tr Koreansk (ISO-2022-KR)
+
+# eq.c:12
+en Rock
+tr Rock
+
+# eq.c:12
+en Classical
+tr Klassisk
+
+# eq.c:12
+en Jazz
+tr Jazz
+
+# eq.c:12
+en Pop
+tr Pop
+
+# eq.c:12
+en Dance
+tr Dance
+
+# eq.c:13
+en Vocal
+tr Vokal
+
+# eq.c:13
+en Metal
+tr Metal
+
+# language.c:15, language.c:421
+en English
+tr Engelsk
+
+# language.c:16, language.c:424
+en French
+tr Fransk
+
+# language.c:16, language.c:425
+en German
+tr Tysk
+
+# language.c:17, language.c:426
+en Spanish
+tr Spansk
+
+# language.c:17, language.c:428
+en Russian
+tr Russisk
+
+# language.c:17, language.c:429
+en Italian
+tr Italiensk
+
+# language.c:431
+en Albanian
+tr Albansk
+
+# language.c:432
+en Belarusian
+tr Belarusisk
+
+# language.c:433
+en Bulgarian
+tr Bulgarsk
+
+# language.c:434
+en Catalan
+tr Katalansk
+
+# language.c:435
+en Croatian
+tr Kroatisk
+
+# language.c:436
+en Czech
+tr Tsjekkisk
+
+# language.c:437
+en Danish
+tr Dansk
+
+# language.c:438
+en Dutch
+tr Nederlandsk
+
+# language.c:439
+en Estonian
+tr Estisk
+
+# language.c:440
+en Finnish
+tr Finsk
+
+# language.c:441
+en Galician
+tr Galisisk
+
+# language.c:443
+en Hungarian
+tr Ungarsk
+
+# language.c:444
+en Icelandic
+tr Islandsk
+
+# language.c:445
+en Indonesian
+tr Indonesisk
+
+# language.c:446
+en Latvian
+tr Latvisk
+
+# language.c:447
+en Lithuanian
+tr Litauisk
+
+# language.c:448
+en Macedonian
+tr Makedonsk
+
+# language.c:449
+en Norwegian
+tr Norsk
+
+# language.c:450
+en Polish
+tr Polsk
+
+# language.c:451
+en Portuguese
+tr Portugisisk
+
+# language.c:452
+en Romanian
+tr Rumensk
+
+# language.c:453
+en Serbian
+tr Serbisk
+
+# language.c:454
+en Slovak
+tr Slovakisk
+
+# language.c:455
+en Slovenian
+tr Slovensk
+
+# language.c:456
+en Swedish
+tr Svensk
+
+# language.c:458
+en Ukrainian
+tr Ukrainsk
+
+# main.c:78
+en Player
+tr Spiller
+
+# main.c:78
+en Maintenance
+tr Vedlikehold
+
+# main.c:79
+en Bug fixes
+tr Feilrettinger
+
+# main.c:79
+en Equalizer
+tr Equalizer
+
+# main.c:80
+en Features
+tr Funksjoner
+
+# main.c:80
+en Language
+tr Språk
+
+# main.c:81
+en Log
+tr Logg
+
+# main.c:148
+en Unsupported firmware
+tr Firmware støttes ikke
+
+# main.c:148
+en Not read yet
+tr Ikke lest ennå
+
+# main.c:263
+en USB connection
+tr USB-tilkobling
+
+# main.c:267
+en Connect by USB with ADB enabled.
+tr Koble til med USB med ADB slått på.
+
+# main.c:269
+en FW1.1.1  /  Factory code pages
+tr FW1.1.1  /  Fabrikkens kodetabeller
+
+# main.c:269
+en FW1.1.1  /  Modified code pages
+tr FW1.1.1  /  Endrede kodetabeller
+
+# main.c:274, main.c:318
+en Read player
+tr Les spilleren
+
+# main.c:275
+en Full backup (zip)
+tr Full sikkerhetskopi (zip)
+
+# main.c:277
+en Full backup and player copies are in m3pfix-data\\backups.
+tr Full sikkerhetskopi og kopier fra spilleren ligger i m3pfix-data\\backups.
+
+# main.c:278
+en Full backup required: press "Full backup (zip)". Until it exists, m3pfix changes nothing on the player and the other controls stay locked.
+tr Full sikkerhetskopi kreves: trykk «Full sikkerhetskopi (zip)». Inntil den finnes, endrer m3pfix ingenting på spilleren, og de andre kontrollene forblir låst.
+
+# main.c:282
+en Copy FW1.1.1 update to SD card
+tr Kopier FW1.1.1-oppdateringen til SD-kortet
+
+# main.c:283
+en Drop FiiO's M3Pro.zip here, then copy the update and install it on the player.
+tr Slipp FiiOs M3Pro.zip her, kopier deretter oppdateringen og installer den på spilleren.
+
+# main.c:291
+en Connect the player to this PC with a USB data cable and switch it on.
+tr Koble spilleren til denne PC-en med en USB-datakabel og slå den på.
+
+# main.c:292
+en On the player open Settings, then System settings.
+tr Åpne «Innstillinger» (Settings) på spilleren, deretter «System» (System settings).
+
+# main.c:293
+en Scroll to the end of the list and open About M3 Pro (the last row).
+tr Rull til slutten av listen og åpne «Om M3 Pro» (About M3 Pro), den siste raden.
+
+# main.c:294
+en Tap the 3rd row - the SD card size, right under the firmware version (FW1.1.1) - 10 times quickly, less than half a second apart.
+tr Trykk på 3. rad – «Kapasitet på microSD» (Capacity of micro SD), rett under firmwareversjonen (FW1.1.1) – 10 ganger raskt, med mindre enn et halvt sekund mellom hvert trykk.
+
+# main.c:296
+en The player shows ADB MODE. m3pfix then finds and reads the player by itself.
+tr Spilleren viser ADB MODE. m3pfix finner og leser deretter spilleren av seg selv.
+
+# main.c:298
+en Player found, reading...
+tr Spiller funnet, leser...
+
+# main.c:298
+en Connect the player
+tr Koble til spilleren
+
+# main.c:311
+en ADB switched on this way stays on until the player restarts. With Permanent ADB (Maintenance page) it is on after every start, and steps 2 to 4 are not needed.
+tr ADB som slås på på denne måten, forblir på til spilleren startes på nytt. Med «Permanent ADB» («Vedlikehold»-siden) er den på etter hver oppstart, og trinn 2 til 4 trengs ikke.
+
+# main.c:314
+en The first time, m3pfix asks you to make a full backup of the player before anything else; it takes about a minute and a half.
+tr Første gang ber m3pfix deg om å ta en full sikkerhetskopi av spilleren før noe annet; det tar omtrent halvannet minutt.
+
+# main.c:326
+en System settings
+tr Systeminnstillinger
+
+# main.c:330, main.c:334
+en Keep USB debugging available after a restart.
+tr Hold USB-feilsøking tilgjengelig etter en omstart.
+
+# main.c:332
+en %s Boot script MD5: %s%s.
+tr %s Oppstartsskript MD5: %s%s.
+
+# main.c:333
+en On, with a different boot script: switch it off and on to replace it.
+tr På, med et annet oppstartsskript: slå av og på for å erstatte det.
+
+# main.c:335
+en unknown
+tr ukjent
+
+# main.c:336
+en  (different)
+tr  (avvikende)
+
+# main.c:336
+en  (current)
+tr  (gjeldende)
+
+# main.c:337
+en Permanent ADB
+tr Permanent ADB
+
+# main.c:344
+en File transfer (mass storage) keeps ADB on, so m3pfix reaches the player in that mode too. Takes effect with 'Write to player'.
+tr Filoverføring (masselagring) holder ADB på, så m3pfix når spilleren også i den modusen. Trer i kraft med «Skriv til spilleren».
+
+# main.c:355
+en Use this computer's local date and time.
+tr Bruk denne datamaskinens lokale dato og klokkeslett.
+
+# main.c:362
+en Use this computer's local date and time. The M3 Pro's clock: %s.
+tr Bruk denne datamaskinens lokale dato og klokkeslett. Klokken i M3 Pro: %s.
+
+# main.c:364
+en Set clock from PC
+tr Still klokken fra PC
+
+# main.c:368, main.c:2026
+en Restart player
+tr Start spilleren på nytt
+
+# main.c:386, main.c:1217
+en Saved as %s in %s
+tr Lagret som %s i %s
+
+# main.c:390, main.c:1245
+en Loaded %s from %s. Press 'Write to player' to use it.
+tr Lastet inn %s fra %s. Trykk «Skriv til spilleren» for å bruke det.
+
+# main.c:394, main.c:1248
+en %s failed: %s
+tr %s mislyktes: %s
+
+# main.c:394, main.c:1248
+en Saving
+tr Lagring
+
+# main.c:394, main.c:1248
+en Loading
+tr Innlasting
+
+# main.c:405
+en Factory reset (everything)
+tr Fabrikkinnstillinger (alt)
+
+# main.c:406
+en Reset fixes, features, scrolling text, touch limits, home order, EQ and code pages, then review the write. Permanent ADB is kept.
+tr Tilbakestiller rettinger, funksjoner, rullende tekst, berøringsgrenser, startskjermrekkefølge, EQ og kodetabeller, deretter går du gjennom skrivingen. Permanent ADB beholdes.
+
+# main.c:415
+en My settings
+tr Mine innstillinger
+
+# main.c:416
+en Code pages, switches, touch limits and home order in a small text file. After loading, 'Write to player' puts them on the player.
+tr Kodetabeller, brytere, berøringsgrenser og startskjermrekkefølge i en liten tekstfil. Etter innlasting legger «Skriv til spilleren» dem på spilleren.
+
+# main.c:419, main.c:1321
+en Save as...
+tr Lagre som...
+
+# main.c:420, main.c:1322
+en Load...
+tr Last inn...
+
+# main.c:444
+en Activity log
+tr Aktivitetslogg
+
+# main.c:444
+en Latest activity
+tr Siste aktivitet
+
+# main.c:455
+en An older version is on the player; 'Write to player' updates it. 
+tr En eldre versjon er på spilleren; «Skriv til spilleren» oppdaterer den. 
+
+# main.c:466
+en Feature switches
+tr Funksjonsbrytere
+
+# main.c:466
+en Bug fix switches
+tr Feilrettingsbrytere
+
+# main.c:469, main.c:540
+en Switch all on
+tr Slå på alle
+
+# main.c:488
+en Letter bar and slider
+tr Bokstavlinje og glider
+
+# main.c:494
+en Letter bar
+tr Bokstavlinje
+
+# main.c:495
+en The strip of letters at the right edge of the album, artist, genre and song lists and of the file browser while they scroll; a drag on it jumps to a letter. Off: no strip, the right edge scrolls the list like the rest of it, and the file names reach closer to the right edge.
+tr Stripen med bokstaver ved høyre kant av album-, artist-, sjanger- og sanglistene og av filleseren under rulling; et drag på den hopper til en bokstav. Av: ingen stripe, høyre kant ruller listen som resten, og filnavnene når nærmere høyre kant.
+
+# main.c:502
+en Highlight the letters on screen
+tr Uthev bokstavene på skjermen
+
+# main.c:503
+en On the letter bar, a green box from the letter of the first item on screen to the letter of the last.
+tr På bokstavlinjen en grønn boks fra bokstaven til det første elementet på skjermen til bokstaven til det siste.
+
+# main.c:508
+en Position slider
+tr Posisjonsglider
+
+# main.c:509
+en A thin green bar at the very right edge while a list scrolls: where it sits shows where the view is in the list, its length how much of the list is on the screen.
+tr En tynn grønn stolpe helt ute ved høyre kant mens en liste ruller: plassen viser hvor visningen er i listen, og lengden hvor mye av listen som er på skjermen.
+
+# main.c:521, main.c:659
+en The player's setting
+tr Spillerens innstilling
+
+# main.c:522
+en Always
+tr Alltid
+
+# main.c:523
+en %d.%d s
+tr %d,%d s
+
+# main.c:524, main.c:661
+en %d s
+tr %d s
+
+# main.c:526
+en Stays after scrolling
+tr Blir etter rulling
+
+# main.c:529
+en How long the letter bar and the slider stay on the screen after the list stops. The player's setting: they go at the end of a swipe and at every new touch. Always: they are always there.
+tr Hvor lenge bokstavlinjen og glideren blir på skjermen etter at listen har stoppet. Spillerens innstilling: de forsvinner på slutten av et sveip og ved hver ny berøring. Alltid: de er der alltid.
+
+# main.c:537
+en Scrolling text
+tr Rullende tekst
+
+# main.c:538
+en A line that does not fit shows its start for 3 s, then slides slowly to its end, waits a moment there and slides back. Choose where.
+tr En linje som ikke får plass, viser starten i 3 s, glir så sakte til slutten, venter litt der og glir tilbake. Velg hvor.
+
+# main.c:584, mods.c:1216
+en Lock screen
+tr Låseskjerm
+
+# main.c:587
+en The playing song
+tr Sangen som spilles
+
+# main.c:587
+en The song's title and artist on the lock screen while music plays.
+tr Sangens tittel og artist på låseskjermen mens musikk spilles.
+
+# main.c:591
+en Play/pause and skip buttons
+tr Spill av/pause- og hoppeknapper
+
+# main.c:591
+en Under the song on the lock screen. Off: the panel shows only the song, and the swipe that unlocks works anywhere.
+tr Under sangen på låseskjermen. Av: panelet viser bare sangen, og sveipet som låser opp virker hvor som helst.
+
+# main.c:596
+en The home screen editor can also place a Lock screen icon.
+tr Startskjermredigereren kan også plassere et «Låseskjerm»-ikon.
+
+# main.c:602
+en Date and time
+tr Dato og klokkeslett
+
+# main.c:603
+en The status bar clock and the clock faces of the lock screen; the date shows on the lock screen.
+tr Klokken i statuslinjen og urskivene på låseskjermen; datoen vises på låseskjermen.
+
+# main.c:608
+en Own date and time format
+tr Eget dato- og tidsformat
+
+# main.c:608
+en Off: the player's own formats.
+tr Av: spillerens egne formater.
+
+# main.c:615
+en Match the player's language (%s)
+tr Følg spillerens språk (%s)
+
+# main.c:619
+en Each clock face's own
+tr Hver urskives egen
+
+# main.c:620
+en Date
+tr Dato
+
+# main.c:622
+en The player's 24-hour setting
+tr Spillerens «24-timersformat»
+
+# main.c:622
+en 24 h
+tr 24 t
+
+# main.c:622
+en 12 h
+tr 12 t
+
+# main.c:623
+en Clock
+tr Klokke
+
+# main.c:626
+en Day of the week
+tr Ukedag
+
+# main.c:626
+en The player's own weekday name after the date.
+tr Spillerens eget navn på ukedagen etter datoen.
+
+# main.c:630
+en AM/PM
+tr AM/PM
+
+# main.c:630
+en In 12 h mode; on the lock screen it moves to the date line when the time has seconds.
+tr I 12 t-modus; på låseskjermen flyttes det til datolinjen når klokkeslettet har sekunder.
+
+# main.c:636
+en Seconds on the lock screen
+tr Sekunder på låseskjermen
+
+# main.c:636
+en The lock screen's clock shows the seconds.
+tr Låseskjermens klokke viser sekundene.
+
+# main.c:639
+en Seconds in the status bar
+tr Sekunder i statuslinjen
+
+# main.c:640
+en Uses more battery: the status bar is redrawn every second while the screen is on (the player's own clock is redrawn every 5 seconds).
+tr Bruker mer batteri: statuslinjen tegnes på nytt hvert sekund mens skjermen er på (spillerens egen klokke tegnes på nytt hvert 5. sekund).
+
+# main.c:650
+en Status bar: %s. Lock screen: %s, %s.
+tr Statuslinje: %s. Låseskjerm: %s, %s.
+
+# main.c:651
+en each clock face's own date
+tr hver urskives egen dato
+
+# main.c:660
+en Never
+tr Aldri
+
+# main.c:662
+en %d min
+tr %d min
+
+# main.c:663
+en %d h
+tr %d t
+
+# main.c:669
+en Screen off
+tr Skjerm av
+
+# main.c:670
+en How long the screen stays on without a touch or a key. "The player's setting" is the Backlight time of the player's own settings (30 s to 2 min); the player checks every 5 seconds. On the charger: while a charger or a computer powers the player.
+tr Hvor lenge skjermen er på uten berøring eller tast. «Spillerens innstilling» er baklystiden i spillerens egne innstillinger (30 s til 2 min); spilleren sjekker hvert 5. sekund. På laderen: mens en lader eller en datamaskin gir spilleren strøm.
+
+# main.c:673
+en On battery
+tr På batteri
+
+# main.c:673
+en On the charger
+tr På laderen
+
+# main.c:684
+en Never on battery: the screen stays on until the power key turns it off, which drains the battery.
+tr Aldri på batteri: skjermen er på til av/på-knappen slår den av, og det tømmer batteriet.
+
+# main.c:691
+en Not recommended features
+tr Funksjoner som ikke anbefales
+
+# main.c:692
+en These change how the player works in ways most owners do not want. They are not recommended for general use: switch one on only if you know you need it.
+tr Disse endrer hvordan spilleren fungerer, på måter de fleste eiere ikke ønsker. De anbefales ikke til vanlig bruk: slå på en av dem bare hvis du vet at du trenger den.
+
+# main.c:700
+en Touch limits
+tr Berøringsgrenser
+
+# main.c:703
+en %s Factory %d%s%s.
+tr %s Fabrikk %d%s%s.
+
+# main.c:725
+en Factory values
+tr Fabrikkverdier
+
+# main.c:730
+en Player font
+tr Spillerens skrift
+
+# main.c:731
+en Read the player to see its font.
+tr Les spilleren for å se skriften.
+
+# main.c:732
+en Factory font (Microsoft YaHei, all languages).
+tr Fabrikkskrift (Microsoft YaHei, alle språk).
+
+# main.c:733
+en Custom font on trial, confirmed after a minute of use.
+tr Egen skrift på prøve, bekreftes etter et minutts bruk.
+
+# main.c:733
+en Custom font installed.
+tr Egen skrift installert.
+
+# main.c:735
+en Drop a .ttf or .otf file onto the window to use it for all text on the player.
+tr Slipp en .ttf- eller .otf-fil på vinduet for å bruke den til all tekst på spilleren.
+
+# main.c:736
+en Factory reset
+tr Fabrikkinnstilling
+
+# main.c:744
+en Home screen
+tr Startskjerm
+
+# main.c:745
+en Drag icons to swap places. Empty slots stay where you leave them. Settings always stays on the home screen.
+tr Dra ikoner for å bytte plass. Tomme plasser blir der du lar dem være. «Innstillinger» blir alltid på startskjermen.
+
+# main.c:757
+en Empty
+tr Tom
+
+# main.c:761
+en Hide
+tr Skjul
+
+# main.c:769
+en Hidden icons. Drag onto a slot, or click to fill the first empty slot.
+tr Skjulte ikoner. Dra til en plass, eller klikk for å fylle den første tomme plassen.
+
+# main.c:769
+en No hidden icons.
+tr Ingen skjulte ikoner.
+
+# main.c:799, main.c:925
+en Factory order
+tr Fabrikkrekkefølge
+
+# main.c:836
+en Unknown encoding
+tr Ukjent koding
+
+# main.c:896
+en Code page editor
+tr Redigering av kodetabeller
+
+# main.c:897
+en Drag an encoding from the left onto a row to replace it, or select a row and click an arrow. Drag a row on the right to reorder.
+tr Dra en koding fra venstre til en rad for å erstatte den, eller velg en rad og klikk på en pil. Dra en rad til høyre for å endre rekkefølgen.
+
+# main.c:902
+en Fallback order  /  Row %02d
+tr Reserverekkefølge  /  Rad %02d
+
+# main.c:903
+en Available encodings
+tr Tilgjengelige kodinger
+
+# main.c:917, main.c:1104, main.c:1316
+en Move up
+tr Flytt opp
+
+# main.c:919, main.c:1106, main.c:1318
+en Move down
+tr Flytt ned
+
+# main.c:922
+en Undo my changes
+tr Angre endringene mine
+
+# main.c:927
+en Old ID3v1 and ANSI ID3v2 tags need a code page to display their letters. Unicode tags always show correctly.
+tr Gamle ID3v1- og ANSI ID3v2-tagger trenger en kodetabell for å vise bokstavene sine. Unicode-tagger vises alltid riktig.
+
+# main.c:928
+en The player uses the first encoding that reads the whole title. The factory list starts with Chinese and contains only Asian encodings.
+tr Spilleren bruker den første kodingen som leser hele tittelen. Fabrikklisten starter med kinesisk og inneholder bare asiatiske kodinger.
+
+# main.c:929
+en Put the encodings of your language first, then write to the player. European encodings accept almost any text, so old Chinese, Japanese or Korean tags may then display incorrectly. 'Factory order' restores the original order.
+tr Sett kodingene for ditt språk først, og skriv deretter til spilleren. Europeiske kodinger godtar nesten all tekst, så gamle kinesiske, japanske eller koreanske tagger kan da vises feil. «Fabrikkrekkefølge» gjenoppretter den opprinnelige rekkefølgen.
+
+# main.c:1003
+en Player language
+tr Spillerens språk
+
+# main.c:1011
+en The player's Language menu always has 11 languages. Drag a language from the left onto a row to put it there, or select a row and click an arrow; the language it replaces leaves the list. Drag a row, or use the buttons, to change the order. English, Chinese, Japanese and Korean stay in their rows, because the player treats those rows differently. Click a circle to choose the language the player starts in. The player program does not change.
+tr Språk-menyen på spilleren har alltid 11 språk. Dra et språk fra venstre til en rad for å plassere det der, eller velg en rad og klikk på en pil; språket det erstatter, forsvinner fra listen. Dra en rad, eller bruk knappene, for å endre rekkefølgen. Engelsk, kinesisk, japansk og koreansk blir i sine rader, fordi spilleren behandler disse radene annerledes. Klikk på en sirkel for å velge språket spilleren starter på. Spillerprogrammet endres ikke.
+
+# main.c:1021
+en Language list  /  Row %02d
+tr Språkliste  /  Rad %02d
+
+# main.c:1022
+en Available languages
+tr Tilgjengelige språk
+
+# main.c:1071, main.c:1075
+en fixed
+tr fast
+
+# main.c:1112
+en Set on the player
+tr Bruk på spilleren
+
+# main.c:1114
+en Factory list
+tr Fabrikkliste
+
+# main.c:1258
+en EQ presets
+tr EQ-forhåndsinnstillinger
+
+# main.c:1261
+en The player's EQ menu: seven presets and Custom 1-3. Select one to edit it on the right. Drag a preset, or use the buttons, to change their order; Custom 1-3 stay at the end. 'Write to player' puts the changes on the player.
+tr Spillerens EQ-meny: sju forhåndsinnstillinger og Egendefinert 1-3. Velg en for å redigere den til høyre. Dra en forhåndsinnstilling, eller bruk knappene, for å endre rekkefølgen; Egendefinert 1-3 blir stående på slutten. «Skriv til spilleren» legger endringene på spilleren.
+
+# main.c:1265
+en The preset names could not be read from the player: names and order cannot be changed now.
+tr Navnene på forhåndsinnstillingene kunne ikke leses fra spilleren: navn og rekkefølge kan ikke endres nå.
+
+# main.c:1275, main.c:1385
+en Custom %d
+tr Egendefinert %d
+
+# main.c:1324
+en Factory EQ
+tr Fabrikk-EQ
+
+# main.c:1393
+en Name (empty: the factory name, in every language of the player):
+tr Navn (tomt: fabrikknavnet, på alle spillerens språk):
+
+# main.c:1480
+en A preset gets no headroom: a band above 0 dB can clip loud music. Prefer cuts.
+tr En forhåndsinnstilling får ingen takhøyde: et bånd over 0 dB kan gi klipping i høy musikk. Senk heller enn å heve.
+
+# main.c:1482
+en Custom curves use the player's fixed bands; the player's own EQ editor changes them too.
+tr Egendefinerte kurver bruker spillerens faste bånd; spillerens egen EQ-redigering endrer dem også.
+
+# main.c:1651
+en %s  /  %s
+tr %s  /  %s
+
+# main.c:1651
+en Replace row
+tr Erstatt rad
+
+# main.c:1651
+en Move row
+tr Flytt rad
+
+# main.c:1677
+en Player found
+tr Spiller funnet
+
+# main.c:1678, main.c:1682
+en Reading over USB
+tr Leser over USB
+
+# main.c:1678
+en USB detected
+tr USB oppdaget
+
+# main.c:1681
+en Working
+tr Arbeider
+
+# main.c:1682
+en Job in progress
+tr Jobb pågår
+
+# main.c:1685
+en M3 Pro connected
+tr M3 Pro tilkoblet
+
+# main.c:1689
+en Not connected
+tr Ikke tilkoblet
+
+# main.c:1690
+en Waiting for USB
+tr Venter på USB
+
+# main.c:1736, main.c:1740, main.c:1747
+en Pages
+tr Sider
+
+# main.c:1741
+en Language & code pages
+tr Språk og kodetabeller
+
+# main.c:1747
+en Close
+tr Lukk
+
+# main.c:1763
+en Row %d is empty. Every row needs an encoding name.
+tr Rad %d er tom. Hver rad trenger et kodingsnavn.
+
+# main.c:1764
+en Row %d: "%s" is not an encoding the player knows.
+tr Rad %d: «%s» er ikke en koding spilleren kjenner.
+
+# main.c:1768
+en Changes not yet written
+tr Endringer ikke skrevet ennå
+
+# main.c:1768
+en Full backup required
+tr Full sikkerhetskopi kreves
+
+# main.c:1769
+en Language changes not yet set: 'Set on the player' on the Language page
+tr Språkendringer ikke brukt ennå: «Bruk på spilleren» på «Språk»-siden
+
+# main.c:1770
+en No pending changes
+tr Ingen ventende endringer
+
+# main.c:1770
+en Read the player to compare settings
+tr Les spilleren for å sammenligne innstillinger
+
+# main.c:1777, main.c:1793
+en Undo all changes
+tr Angre alle endringer
+
+# main.c:1777, main.c:1796, main.c:2014
+en Write to player
+tr Skriv til spilleren
+
+# main.c:1830
+en Language of m3pfix
+tr Språk for m3pfix
+
+# main.c:1830
+en The player's own menu language is set on the Language page.
+tr Spillerens eget menyspråk velges på «Språk»-siden.
+
+# main.c:1923
+en Before anything else, m3pfix makes a full backup of your player.
+tr Før noe annet tar m3pfix en full sikkerhetskopi av spilleren din.
+
+# main.c:1924
+en It copies the whole memory of the player (every NAND partition and /data) into a zip file on this PC, in m3pfix-data\\backups. It only reads: nothing on the player changes. It takes about a minute and a half; keep the player connected until it is done.
+tr Den kopierer hele minnet til spilleren (alle NAND-partisjoner og /data) til en zip-fil på denne PC-en, i m3pfix-data\\backups. Den bare leser: ingenting på spilleren endres. Det tar omtrent halvannet minutt; hold spilleren tilkoblet til den er ferdig.
+
+# main.c:1927
+en Until this backup exists, m3pfix changes nothing on the player. With it, the player can always be brought back to the state it is in now.
+tr Inntil denne sikkerhetskopien finnes, endrer m3pfix ingenting på spilleren. Med den kan spilleren alltid settes tilbake til tilstanden den er i nå.
+
+# main.c:1939
+en Your M3 Pro is connected
+tr Din M3 Pro er tilkoblet
+
+# main.c:1946
+en Start the full backup
+tr Start full sikkerhetskopi
+
+# main.c:1947
+en Not now
+tr Ikke nå
+
+# main.c:1952
+en Full backup in progress
+tr Full sikkerhetskopi pågår
+
+# main.c:1953
+en Full backup complete
+tr Full sikkerhetskopi fullført
+
+# main.c:1953
+en Full backup failed
+tr Full sikkerhetskopi mislyktes
+
+# main.c:1956
+en m3pfix is copying the whole memory of the player (every NAND partition and /data) into a zip file on this PC. It only reads: nothing on the player changes.
+tr m3pfix kopierer hele minnet til spilleren (alle NAND-partisjoner og /data) til en zip-fil på denne PC-en. Den bare leser: ingenting på spilleren endres.
+
+# main.c:1958
+en Do not unplug the player and do not close m3pfix until it is done. It takes about a minute and a half.
+tr Ikke koble fra spilleren og ikke lukk m3pfix før den er ferdig. Det tar omtrent halvannet minutt.
+
+# main.c:1962
+en The whole player is saved in m3pfix-data\\backups\\%s on this PC. The other controls are unlocked now.
+tr Hele spilleren er lagret i m3pfix-data\\backups\\%s på denne PC-en. De andre kontrollene er nå låst opp.
+
+# main.c:1964
+en Keep this file: with it the player can be brought back to this state.
+tr Ta vare på denne filen: med den kan spilleren settes tilbake til denne tilstanden.
+
+# main.c:1967
+en The backup did not finish and its file was deleted. The player was not changed. Check the cable and ADB, then press "Full backup (zip)" on the Player page.
+tr Sikkerhetskopien ble ikke fullført, og filen ble slettet. Spilleren ble ikke endret. Sjekk kabelen og ADB, og trykk deretter «Full sikkerhetskopi (zip)» på «Spiller»-siden.
+
+# main.c:1996
+en %d %%  -  partition %d of %d (%s)  -  %llu of %llu MB  -  %d:%02d
+tr %d %%  -  partisjon %d av %d (%s)  -  %llu av %llu MB  -  %d:%02d
+
+# main.c:1999
+en %d %%  -  %s  -  %d:%02d
+tr %d %%  -  %s  -  %d:%02d
+
+# main.c:2003
+en OK
+tr OK
+
+# main.c:2014, main.c:2047
+en Write and restart
+tr Skriv og start på nytt
+
+# main.c:2015
+en The player will stop. The code pages, fixes, touch limits and home order are written and checked. If the check fails, the old bytes are put back automatically.\n\nDo not unplug the cable until the log says it is done.\n\nThe player saves settings only when switched off normally. Changes since the last power-off will be lost. If you changed any settings, switch the player off and on first.
+tr Spilleren stopper. Kodetabellene, rettingene, berøringsgrensene og startskjermrekkefølgen skrives og kontrolleres. Hvis kontrollen mislykkes, settes de gamle bytene automatisk tilbake.\n\nIkke koble fra kabelen før loggen sier at det er ferdig.\n\nSpilleren lagrer innstillinger bare når den slås av normalt. Endringer siden siste avslåing går tapt. Hvis du har endret innstillinger, slå spilleren av og på først.
+
+# main.c:2020
+en Turn permanent ADB off
+tr Slå av permanent ADB
+
+# main.c:2020
+en Turn permanent ADB on
+tr Slå på permanent ADB
+
+# main.c:2021
+en Turn off
+tr Slå av
+
+# main.c:2021
+en Turn on
+tr Slå på
+
+# main.c:2022
+en The boot script is removed. After the next restart, ADB needs the 10-tap trick again.
+tr Oppstartsskriptet fjernes. Etter neste omstart trenger ADB 10-trykkstrikset igjen.
+
+# main.c:2023
+en A small boot script switches USB ADB on at every start, as the 10-tap trick does. Factory scripts are unchanged. Turning it off removes the script.
+tr Et lite oppstartsskript slår på USB-ADB ved hver oppstart, slik 10-trykkstrikset gjør. Fabrikkskriptene er uendret. Å slå det av fjerner skriptet.
+
+# main.c:2026
+en Restart
+tr Start på nytt
+
+# main.c:2027
+en The player reboots. Without permanent ADB, enable ADB again afterwards to make further changes.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Spilleren starter på nytt. Uten permanent ADB må du slå på ADB igjen etterpå for å gjøre flere endringer.\n\nInnstillinger som er endret siden siste normale avslåing, går tapt. Spilleren lagrer dem bare når den slås av.
+
+# main.c:2031
+en Factory font reset
+tr Tilbakestill til fabrikkskrift
+
+# main.c:2031
+en Restore
+tr Gjenopprett
+
+# main.c:2032
+en The configuration is pointed at the factory font again, any custom font is deleted and the player reboots.\n\nSettings changed since the last normal power-off are lost.
+tr Konfigurasjonen peker igjen på fabrikkskriften, en eventuell egen skrift slettes, og spilleren starter på nytt.\n\nInnstillinger som er endret siden siste normale avslåing, går tapt.
+
+# main.c:2036
+en Use this font on the player
+tr Bruk denne skriften på spilleren
+
+# main.c:2036
+en Install
+tr Installer
+
+# main.c:2037
+en %s, %.1f MB\nAccented Latin %d/%d, Cyrillic %d/%d, Greek %d/%d, Chinese/Japanese/Korean %d/%d.\n\nMissing letters appear empty in song titles and menus. The font goes to the data partition and the player reboots. If the player does not start with the font, the boot script restores the factory font.\n\nSettings changed since the last normal power-off are lost.
+tr %s, %.1f MB\nLatin med aksenter %d/%d, kyrillisk %d/%d, gresk %d/%d, kinesisk/japansk/koreansk %d/%d.\n\nManglende bokstaver vises tomme i sangtitler og menyer. Skriften legges på datapartisjonen, og spilleren starter på nytt. Hvis spilleren ikke starter med skriften, gjenoppretter oppstartsskriptet fabrikkskriften.\n\nInnstillinger som er endret siden siste normale avslåing, går tapt.
+
+# main.c:2047
+en Write the language list
+tr Skriv språklisten
+
+# main.c:2048
+en The player stops, the language texts are put into their places in its list, and it restarts. The first time, the factory language folders are copied on the player (about 1 MB), so that the factory list can always be put back.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Spilleren stopper, språktekstene legges på plass i listen, og den starter på nytt. Første gang kopieres fabrikkens språkmapper på spilleren (omtrent 1 MB), slik at fabrikklisten alltid kan settes tilbake.\n\nInnstillinger som er endret siden siste normale avslåing, går tapt. Spilleren lagrer dem bare når den slås av.
+
+# main.c:2056
+en It starts in %s.
+tr Den starter på %s.
+
+# main.c:2059
+en Change the player's language
+tr Endre spillerens språk
+
+# main.c:2059
+en Change and restart
+tr Endre og start på nytt
+
+# main.c:2060
+en The player stops, its menu language is set to %s, and it restarts in it.\n\nSettings changed since the last normal power-off are lost. The player saves them only when switched off.
+tr Spilleren stopper, menyspråket settes til %s, og den starter på nytt med det.\n\nInnstillinger som er endret siden siste normale avslåing, går tapt. Spilleren lagrer dem bare når den slås av.
+
+# main.c:2100
+en Write only
+tr Bare skriv
+
+# main.c:2101
+en Cancel
+tr Avbryt
+
+# mods.c:951
+en Keep ADB in file transfer mode
+tr Behold ADB i filoverføringsmodus
+
+# mods.c:952
+en File transfer (mass storage) keeps ADB on. The player then shows up with the ADB USB id 18d1:d002 in this mode too.
+tr Filoverføring (masselagring) holder ADB på. Spilleren vises da med ADB-USB-ID-en 18d1:d002 også i denne modusen.
+
+# mods.c:955
+en Keep the lock-screen picture
+tr Behold låseskjermbildet
+
+# mods.c:956
+en A custom lock-screen picture is no longer reset to the theme default when the SD card is unmounted (around sleep).
+tr Et eget låseskjermbilde tilbakestilles ikke lenger til temaets standard når SD-kortet avmonteres (rundt hvilemodus).
+
+# mods.c:959
+en Recognise UTF-8 tags
+tr Gjenkjenn UTF-8-tagger
+
+# mods.c:960
+en Tags already in UTF-8 (M4A, FLAC, ID3v2.4) are shown as they are, not converted again as old code page tags (which garbled accented letters).
+tr Tagger som allerede er i UTF-8 (M4A, FLAC, ID3v2.4), vises som de er, og konverteres ikke på nytt som gamle kodetabell-tagger (noe som ødela bokstaver med aksent).
+
+# mods.c:963
+en Room below the last list item
+tr Plass under siste listeelement
+
+# mods.c:964
+en Lists scroll one empty row further, so the last item is no longer at the bottom edge of the screen. Picker wheels are unchanged.
+tr Lister ruller én tom rad lenger, så det siste elementet ikke lenger står helt nederst på skjermen. Hjulvelgere er uendret.
+
+# mods.c:967
+en Letter bar follows the finger
+tr Bokstavlinjen følger fingeren
+
+# mods.c:968
+en Dragging on the letter bar at the right edge of the lists jumps to the letter under the finger, not one letter per 10 px of movement.
+tr Å dra på bokstavlinjen ved høyre kant av listene hopper til bokstaven under fingeren, ikke én bokstav per 10 px bevegelse.
+
+# mods.c:971
+en Letter bar: highlight and slider
+tr Bokstavlinje: utheving og glider
+
+# mods.c:972
+en The letters of the items on screen are highlighted on the letter bar, and a green slider at the edge shows the position and size of the view in the list.
+tr Bokstavene til elementene på skjermen utheves på bokstavlinjen, og en grønn glider i kanten viser posisjonen og størrelsen til visningen i listen.
+
+# mods.c:975
+en Letters for folders
+tr Bokstaver for mapper
+
+# mods.c:976
+en In the file browser, folders use their first letter for the letter bar and its big letter, instead of always '#'.
+tr I «Filer» bruker mapper sin første bokstav for bokstavlinjen og den store bokstaven, i stedet for alltid «#».
+
+# mods.c:979
+en SD card: wait and retry longer
+tr SD-kort: vent og prøv lenger
+
+# mods.c:980
+en After a card insert the player waits 1 s instead of 0.2 s, and after waking it retries the mount for about 3 s instead of 0.25 s.
+tr Etter at et kort settes inn, venter spilleren 1 s i stedet for 0,2 s, og etter oppvåkning prøver den monteringen på nytt i omtrent 3 s i stedet for 0,25 s.
+
+# mods.c:983
+en Resume: read the saved song once
+tr Gjenoppta: les den lagrede sangen én gang
+
+# mods.c:984
+en The resume point is deleted right after it is read at power-on, so a song that hangs on resume cannot hang every start. A normal power-off saves a new one.
+tr Gjenopptakspunktet slettes rett etter at det er lest ved oppstart, så en sang som henger ved gjenopptak, ikke kan henge hver oppstart. En normal avslåing lagrer et nytt.
+
+# mods.c:987
+en Seek: stop waiting after 10 s
+tr Spoling: slutt å vente etter 10 s
+
+# mods.c:988
+en A seek (resume position or seek bar) waited forever for the decoder; now it gives up after 10 s, so a file whose seek never ends cannot freeze playback.
+tr En spoling (gjenopptaksposisjon eller spolelinje) ventet for alltid på dekoderen; nå gir den opp etter 10 s, så en fil der spolingen aldri blir ferdig, ikke kan fryse avspillingen.
+
+# mods.c:991
+en Stop after 5 unplayable files
+tr Stopp etter 5 uspillbare filer
+
+# mods.c:992
+en Five unplayable files in a row stop playback also while the play screen is open; before, it kept skipping through the whole list.
+tr Fem uspillbare filer på rad stopper avspillingen også mens avspillingsskjermen er åpen; før hoppet den gjennom hele listen.
+
+# mods.c:995
+en USB during a scan: no endless wait
+tr USB under skanning: ingen endeløs venting
+
+# mods.c:996
+en Plugging in USB while the library is scanned can no longer freeze the player: the wait for the scanner checks every second whether the scan has ended.
+tr Å koble til USB mens biblioteket skannes, kan ikke lenger fryse spilleren: ventingen på skanneren sjekker hvert sekund om skanningen er ferdig.
+
+# mods.c:999
+en Touch turns the screen on
+tr Berøring slår på skjermen
+
+# mods.c:1000
+en Screen off while playing: a touch turns it on like the power key (not from deep sleep); the rest of that swipe is ignored, so it cannot change the volume or the song.
+tr Skjermen av under avspilling: en berøring slår den på som av/på-knappen (ikke fra dyp hvile); resten av sveipet ignoreres, så det ikke kan endre volumet eller sangen.
+
+# mods.c:1003
+en Tap to cancel a library update
+tr Trykk for å avbryte bibliotekoppdatering
+
+# mods.c:1004
+en While the media library is updated, a tap on the 'Updating' box stops the update; the songs found so far are kept, and 'Update now' scans again.
+tr Mens mediebiblioteket oppdateres, stopper et trykk på «Oppdaterer mediebibliotek…»-boksen oppdateringen; sangene som er funnet så langt, beholdes, og «Oppdater nå» skanner på nytt.
+
+# mods.c:1007
+en Custom EQ: no fixed 12 dB cut
+tr Egendefinert EQ: ikke fast kutt på 12 dB
+
+# mods.c:1008
+en A Custom EQ lowered the sound by 12 dB even with flat bands; now it lowers it only by the largest boost, so a curve without boosts keeps the full level and boosts still cannot clip.
+tr En egendefinert EQ («Egendefinert») senket lyden med 12 dB selv med flate bånd; nå senker den den bare med den største forsterkningen, så en kurve uten forsterkninger beholder fullt nivå, og forsterkninger fortsatt ikke kan klippe.
+
+# mods.c:1010
+en Gapless: no pause between tracks
+tr Sømløs: ingen pause mellom spor
+
+# mods.c:1011
+en With Gapless on (Play settings), the next track starts right after the last sample of the current one when both have the same format (another sample rate starts the normal way, with the DAC set up for it), and no track loses its last moment. Also from the last entry of a cue sheet to the next file, and MP3 (LAME/Xing header) and AAC M4A files (iTunSMPB or edit list) lose the encoder's silence at their start and end. A sample-rate change and DSD still pause briefly.
+tr Med «Sømløs» slått på («Avspilling»), starter neste spor rett etter siste sample av det nåværende når begge har samme format (en annen samplingsfrekvens starter på vanlig måte, med DAC-en satt opp for den), og ingen spor mister sitt siste øyeblikk. Også fra siste oppføring i et cue sheet til neste fil, og MP3- (LAME/Xing-header) og AAC M4A-filer (iTunSMPB eller edit list) mister koderens stillhet i starten og slutten. Bytte av samplingsfrekvens og DSD gir fortsatt en kort pause.
+
+# mods.c:1013
+en Cue sheets: every EAC layout
+tr Cue sheets: alle EAC-oppsett
+
+# mods.c:1014
+en Cue sheets with one file per track (EAC 'Multiple WAV Files With Gaps (Noncompliant)', 'With Corrected Gaps', 'With Left Out Gaps') play as their tracks, like 'Single WAV File' sheets. A file named with another extension (.wav for .flac) is found too. Files a sheet covers are not played twice; a sheet with a missing file is ignored and its files play as plain files.
+tr Cue sheets med én fil per spor (EAC 'Multiple WAV Files With Gaps (Noncompliant)', 'With Corrected Gaps', 'With Left Out Gaps') spilles som sporene sine, slik som 'Single WAV File'-sheets. En fil som er navngitt med en annen filendelse (.wav for .flac), blir også funnet. Filer et sheet dekker, spilles ikke to ganger; et sheet med en manglende fil ignoreres, og filene spilles som vanlige filer.
+
+# mods.c:1016
+en Cue sheets as folders
+tr Cue sheets som mapper
+
+# mods.c:1017
+en In the file browser a cue sheet is one folder row beside the audio files, instead of its tracks at the end of the list. Tapping it lists its tracks, and a track plays on through the sheet only; tapping an audio file plays the folder's files as they are, so nothing plays twice. Marked sheet rows add their tracks to favourites and play lists.
+tr I «Filer» er et cue sheet én mapperad ved siden av lydfilene, i stedet for at sporene står på slutten av listen. Et trykk på det lister sporene, og et spor spiller videre bare gjennom sheetet; et trykk på en lydfil spiller mappens filer som de er, så ingenting spilles to ganger. Markerte sheet-rader legger sporene sine til favoritter og spillelister.
+
+# mods.c:1019
+en Save every setting without a power-off
+tr Lagre alle innstillinger uten avslåing
+
+# mods.c:1020
+en Changed settings (play and system settings, volume, play mode, Bluetooth) are saved 5 to 10 seconds after the last change, so a restart or a flat battery does not lose them; before, many were saved only when leaving the menu or at a normal power-off. Auto update (media library) is saved at the tap.
+tr Endrede innstillinger (avspillings- og systeminnstillinger, volum, avspillingsmodus, Bluetooth) lagres 5 til 10 sekunder etter siste endring, så en omstart eller et flatt batteri ikke mister dem; før ble mange bare lagret når menyen ble forlatt eller ved normal avslåing. «Automatisk oppdatering» (mediebibliotek) lagres ved trykket.
+
+# mods.c:1022
+en Track numbers in cue sheets
+tr Spornumre i cue sheets
+
+# mods.c:1023
+en The file browser shows each cue sheet track with its track number before the title ("01 Title"). Only the list row changes, not the title on the Now Playing screen.
+tr «Filer» viser hvert cue sheet-spor med spornummeret foran tittelen («01 Tittel»). Bare listeraden endres, ikke tittelen på «Spilles nå»-skjermen.
+
+# mods.c:1025
+en No delete on the player
+tr Ingen sletting på spilleren
+
+# mods.c:1026
+en The player cannot delete files: the Delete buttons of the file browser, M3U lists and the Now Playing screen are gone. Removing songs from favourites, play lists and the library, and formatting the card in Settings, still work.
+tr Spilleren kan ikke slette filer: «Slett»-knappene i «Filer», M3U-lister og på «Spilles nå»-skjermen er borte. Å fjerne sanger fra favoritter, spillelister og biblioteket, og å formatere kortet i «Innstillinger», fungerer fortsatt.
+
+# mods.c:1028
+en Taps at the bottom edge
+tr Trykk i nederste kant
+
+# mods.c:1029
+en A touch in the bottom 17 pixels of the screen started the 'swipe up to Home' and never reached a button, so the buttons of the bulk management bar took many taps. Now every tap there reaches its button, and a swipe up from the bottom edge still goes Home.
+tr En berøring i de nederste 17 pikslene av skjermen startet «sveip opp til Hjem» og nådde aldri en knapp, så knappene i linjen for massebehandling krevde mange trykk. Nå når hvert trykk der knappen sin, og et sveip opp fra nederste kant går fortsatt til Hjem.
+
+# mods.c:1031
+en No swipe up to Home
+tr Ingen sveip opp til Hjem
+
+# mods.c:1032
+en Swiping up from the bottom edge of the screen no longer goes to the Home screen (the Now Playing screen keeps its own swipes). Without B12 this also lets every tap at the bottom edge reach its button.
+tr Å sveipe opp fra nederste kant av skjermen går ikke lenger til startskjermen («Spilles nå»-skjermen beholder sine egne sveip). Uten B12 lar dette også hvert trykk i nederste kant nå knappen sin.
+
+# mods.c:1034
+en Player log: written at once, kept
+tr Spillerlogg: skrives straks, beholdes
+
+# mods.c:1035
+en The player's log (/data/userfs/app.log) reaches the file within 5 seconds instead of in 4 KB chunks, and when it passes 1 MB it is renamed to app.log.1 instead of deleted, so the last megabyte before it is kept.
+tr Spillerens logg (/data/userfs/app.log) når filen innen 5 sekunder i stedet for i biter på 4 KB, og når den passerer 1 MB, får den nytt navn til app.log.1 i stedet for å slettes, så den siste megabyten før beholdes.
+
+# mods.c:1037
+en Say when a cover is too large
+tr Si fra når et omslag er for stort
+
+# mods.c:1038
+en The player skips a cover embedded in an M4A file when it is larger than 1.5 MB, and showed the default cover (or nothing better, when the folder's picture is too large to load) as if the song had none. Now it shows a picture that says 'Embedded cover too large'.
+tr Spilleren hopper over et omslag som er innebygd i en M4A-fil, når det er større enn 1,5 MB, og viste standardomslaget (eller ikke noe bedre, når mappens bilde er for stort til å lastes) som om sangen ikke hadde noe. Nå viser den et bilde med teksten 'Embedded cover too large'.
+
+# mods.c:1040
+en Keep the clock at a restart
+tr Behold klokken ved omstart
+
+# mods.c:1041
+en During every restart or power-off FiiO's start script launches the player again; when it no longer finds its settings it set the clock to 2020-01-01, so the time was sometimes lost. Now the clock is kept.
+tr Ved hver omstart eller avslåing starter FiiOs oppstartsskript spilleren igjen; når den ikke lenger fant innstillingene sine, satte den klokken til 2020-01-01, så tiden gikk noen ganger tapt. Nå beholdes klokken.
+
+# mods.c:1043
+en Bitrate in Track Info
+tr Bitrate i «Sporinfo»
+
+# mods.c:1044
+en Track Info shows the average bitrate next to the file size ("26.3MB  1411kbps"): file size by duration, so embedded pictures count too. A cue sheet track keeps only the size.
+tr «Sporinfo» viser gjennomsnittlig bitrate ved siden av filstørrelsen («26.3MB  1411kbps»): filstørrelse delt på varighet, så innebygde bilder teller også. Et cue sheet-spor beholder bare størrelsen.
+
+# mods.c:1046
+en Cover pictures: cover, folder, front first
+tr Omslagsbilder: cover, folder, front først
+
+# mods.c:1047
+en When a song has no embedded cover, the player looked for folder and cover pictures by a name that never matched, and showed whichever picture of the folder came first. Now a picture named folder, cover or front (any case, JPG, PNG or BMP) is preferred, after one named like the song.
+tr Når en sang ikke har innebygd omslag, lette spilleren etter folder- og cover-bilder med et navn som aldri passet, og viste det bildet i mappen som kom først. Nå foretrekkes et bilde som heter folder, cover eller front (store eller små bokstaver, JPG, PNG eller BMP), etter et som heter det samme som sangen.
+
+# mods.c:1049
+en ReplayGain
+tr ReplayGain
+
+# mods.c:1050
+en Plays every song at the level its ReplayGain tags ask for. The player reads such tags but never used them and has no setting for it; this adds a "ReplayGain" row at the end of Play settings: OFF (the start value), Album or Track. Works with the EQ and on every output; DSD is never changed.
+tr Spiller hver sang på nivået ReplayGain-taggene ber om. Spilleren leser slike tagger, men brukte dem aldri og har ingen innstilling for det; dette legger til en «ReplayGain»-rad på slutten av «Avspilling»: AV (startverdien), Album eller Spor. Fungerer med EQ og på alle utganger; DSD endres aldri.
+
+# mods.c:1052
+en Shuffle: no skipped songs
+tr Tilfeldig: ingen hoppede sanger
+
+# mods.c:1053
+en In shuffle play with Gapless on, every gapless track change skipped a song of the shuffled order, and Previous on the first song made it play twice. Now every song of a round plays once, in order; the first song of a new round starts the normal way.
+tr Ved tilfeldig avspilling med «Sømløs» på hoppet hvert sømløse sporbytte over en sang i den tilfeldige rekkefølgen, og Forrige på den første sangen fikk den til å spilles to ganger. Nå spilles hver sang i en runde én gang, i rekkefølge; den første sangen i en ny runde starter på vanlig måte.
+
+# mods.c:1055
+en Seek: the right place in MP3 and FLAC
+tr Spoling: riktig sted i MP3 og FLAC
+
+# mods.c:1056
+en Seeking in an MP3 with a LAME/Xing header, or in a FLAC with a picture, landed too early (by almost a minute with a large cover, or inside the picture), so the clock ran past the end of the song. Now the seek lands where the bar says.
+tr Spoling i en MP3 med LAME/Xing-header, eller i en FLAC med bilde, havnet for tidlig (nesten et minutt med et stort omslag, eller inne i bildet), så klokken gikk forbi slutten av sangen. Nå havner spolingen der linjen viser.
+
+# mods.c:1058
+en Seek: no click in MP3
+tr Spoling: ingen klikk i MP3
+
+# mods.c:1059
+en After every seek in an MP3 the decoder made its first one or two frames from missing data, a burst of noise up to full volume. Now these frames are silent and the music fades in within 6 ms.
+tr Etter hver spoling i en MP3 laget dekoderen sine første én eller to rammer av manglende data, et støyutbrudd opptil fullt volum. Nå er disse rammene stille, og musikken tones inn i løpet av 6 ms.
+
+# mods.c:1061
+en Covers: fast, never the old one
+tr Omslag: raskt, aldri det gamle
+
+# mods.c:1062
+en After a track change the previous cover stayed on screen while the new one was decoded at full size. Now JPEG covers are decoded at a reduced size (2-10 times faster), the cover area turns black at once while a new cover loads (the default cover at once when there is none), a track from the same folder with the same picture keeps the cover on screen, and a track change stops a slow load at once.
+tr Etter et sporbytte ble forrige omslag stående på skjermen mens det nye ble dekodet i full størrelse. Nå dekodes JPEG-omslag i redusert størrelse (2–10 ganger raskere), omslagsområdet blir svart straks mens et nytt omslag lastes (standardomslaget straks når det ikke finnes noe), et spor fra samme mappe med samme bilde beholder omslaget på skjermen, og et sporbytte stopper en treg innlasting straks.
+
+# mods.c:1064
+en Settings: Lock screen row
+tr Innstillinger: «Låseskjerm»-rad
+
+# mods.c:1065
+en A fourth row in the Settings menu, under System settings, goes to the lock screen at once (as the power key does with Lockscreen clock on).
+tr En fjerde rad i menyen «Innstillinger», under «System», går straks til låseskjermen (slik av/på-knappen gjør når «Klokke på låseskjermen» er på).
+
+# mods.c:1067
+en Resume paused
+tr Fortsett på pause
+
+# mods.c:1068
+en After a restart, with Resume mode (Play settings) on Song or Position, the interrupted song comes back at its place but paused: nothing plays until the play key.
+tr Etter en omstart, med «Fortsett avspilling» («Avspilling») på «Sang» eller «Posisjon», kommer den avbrutte sangen tilbake på sin plass, men satt på pause: ingenting spilles før avspillingstasten.
+
+# mods.c:1070
+en Wake to Now Playing
+tr Vekk til «Spilles nå»
+
+# mods.c:1071
+en While music plays, the screen comes back on Now Playing after the power key or the screen timeout turned it off (after the unlock swipe when the lock screen is on). Paused or stopped: as before.
+tr Mens musikken spiller, kommer skjermen som av/på-tasten eller skjermens tidsavbrudd slo av, tilbake på «Spilles nå» (etter opplåsingssveipet når låseskjermen er på). På pause eller stoppet: som før.
+
+# mods.c:1087
+en Tap: most views
+tr Trykk: de fleste visninger
+
+# mods.c:1087
+en List rows, icons, text, sliders: most movement still a tap.
+tr Listerader, ikoner, tekst, glidebrytere: største bevegelse som fortsatt er et trykk.
+
+# mods.c:1088
+en Tap: settings, buttons
+tr Trykk: innstillinger, knapper
+
+# mods.c:1088
+en Settings rows and buttons: most movement still a tap.
+tr Innstillingsrader og knapper: største bevegelse som fortsatt er et trykk.
+
+# mods.c:1089
+en List scroll start
+tr Start av listerulling
+
+# mods.c:1089
+en Scrolls when up/down movement beats sideways by this much.
+tr Ruller når opp/ned-bevegelsen er så mye større enn sidebevegelsen.
+
+# mods.c:1090
+en Tap: file browser rows
+tr Trykk: rader i Filer
+
+# mods.c:1090
+en File browser rows, scrolling titles, pictures, e-book: finger speed at release still a tap (0 = only a perfectly still finger).
+tr Rader i «Filer», rullende titler, bilder, e-bok: største fingerhastighet ved slipp som fortsatt er et trykk (0 = bare en helt stille finger).
+
+# mods.c:1215
+en (empty)
+tr (tom)
+
+# mods.c:1215
+en Library
+tr Kategori
+
+# mods.c:1215
+en Now playing
+tr Spilles nå
+
+# mods.c:1215
+en File browser
+tr Filer
+
+# mods.c:1215
+en Recorder
+tr Opptak
+
+# mods.c:1215
+en Settings
+tr Innstillinger
+
+# mods.c:1215
+en E-book
+tr E-bok
+
+# mods.c:1215
+en Calculator
+tr Kalkulator
+
+# mods.c:1215
+en Gallery
+tr Bilder
+
+# mods.c:2015
+en Now Playing: title, artist, album
+tr «Spilles nå»: tittel, artist, album
+
+# mods.c:2015
+en The title and the artist above the cover, the album under it; the screen also gets a 12 px margin at both edges.
+tr Tittelen og artisten over omslaget, albumet under det; skjermen får også en marg på 12 px ved begge kanter.
+
+# mods.c:2017
+en Track Info: title, artist, album, genre
+tr «Sporinfo»: tittel, artist, album, sjanger
+
+# mods.c:2017
+en The rows of the Track Info screen (from the Now Playing menu).
+tr Radene på «Sporinfo»-skjermen (fra menyen i «Spilles nå»).
+
+# mods.c:2019
+en File browser: file and folder names
+tr «Filer»: fil- og mappenavn
+
+# mods.c:2019
+en The names in the file browser rows.
+tr Navnene i radene i filleseren.
+
+# mods.c:2020
+en Everywhere else
+tr Alle andre steder
+
+# mods.c:2020
+en Every other single-line text field: menus, settings, picture and e-book titles.
+tr Alle andre tekstfelt på én linje: menyer, innstillinger, bilde- og e-boktitler.

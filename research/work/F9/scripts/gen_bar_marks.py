@@ -39,6 +39,7 @@ STRIP_W = 20                                        # quick_search_bar.png width
 POS_X, POS_W, POS_MIN, POS_RGB = 336, 4, 24, (0x83, 0xae, 0x83)   # #83AE83, 4 px, rounded ends
 HL_RGB = (0x7a, 0xaa, 0x7a)   # shows as about (131, 174, 131) under the strip's 10 % white
 STOPPING_TIMER, END_CLAMP_CALL = 0x694650, 0x693e94
+LB_SITE = 0x69676c                                  # slv_enable_right_action_vertical: lw v0, 8(fp)
 R = dict(zero=0, v0=2, v1=3, a0=4, a1=5, a2=6, a3=7, t0=8, t1=9, t2=10, t3=11, t4=12, t5=13, t6=14, t9=25,
          s0=16, s1=17, s2=18, s3=19, s4=20, s5=21, s6=22, sp=29, ra=31)
 SAVED = ['s0', 's1', 's2', 's3', 's4', 's5', 's6']
@@ -86,6 +87,22 @@ BODY_PROG = [
     'sif_ret',
     ('jr', 'ra'),
     ('nop',),
+]
+
+# redraw (the Slider block, 2026-12-24): while the finger drags, the list also draws with only some rows dirty
+# (neither slv+0x90 nor the window framebuffer); those rows blit over the slider column, and the stock test sent such
+# a draw to `out`, so the slider was missing in those frames and flickered.  The slider is opaque and may be drawn
+# again over itself, so the test's `beqz v0, out` (GATE) goes here instead: bar_y and the adapter data as at `draw`,
+# then the slider only (no title-bar clear, no highlight, no strip: the strip is semi-transparent).  In the 40 free
+# bytes after the body (factory, no longer reached); m3pfix writes GATE and REDRAW with F9 as part of the Slider block.
+GATE, REDRAW = 0x69d73c, 0x69d7b0
+REDRAW_PROG = [
+    'redraw',
+    ('lw', 't0', 0, 's3'),
+    ('lw', 's2', 0x38, 't0'),
+    ('lw', 't2', 0x3a4, 's2'), ('li', 't1', 767), ('subu', 't1', 't1', 't2'), ('sra', 't1', 't1', 1),
+    ('j', 'slider'),
+    ('addiu', 's4', 't1', 33),
 ]
 
 CAVE2_PROG = [
@@ -187,6 +204,7 @@ CAVE_PROG = [
     ('jal', FBWB),                        # FillBoxWithBitmap(hdc, 315, bar_y, w, h, &bmp)
     ('move', 'a0', 's1'),
     # slider: length = track * visible rows / items, position by the first visible row
+    'slider',                             # its first word is the slider switch: j done (no slider)
     ('lw', 't0', 0x2c, 's3'), ('lw', 't1', 0x30, 's3'),
     ('subu', 't0', 't0', 't1'), ('addiu', 't0', 't0', 1),   # range = count - slots + 1
     ('blez', 't0', 'done'),
@@ -283,6 +301,14 @@ def assemble(chunks):
     return outs
 
 
+def dis(b, va):
+    return [f'{x.mnemonic} {x.op_str}'.strip() for x in Cs(CS_ARCH_MIPS, CS_MODE_MIPS32 + CS_MODE_LITTLE_ENDIAN).disasm(b, va)]
+
+
+def asm1(ins):
+    return assemble([(LB_SITE, [ins])])[0]
+
+
 def emulate(code_at, mem, args, stubs):
     """Run from BODY with call stubs; returns the list of (function, args) calls."""
     reg = [0] * 32
@@ -372,11 +398,12 @@ def slot(ch):
     return 0 if ch == '#' else 27 if ch == '*' else min(max(ord(ch) - 0x60, 0), 27)
 
 
-def check(body, cave, cave2):
+def check(body, cave, cave2, hl=True, bar=True, slider=True, redraw=None):
     def code_at(pc):
         if BODY <= pc < BODY + len(body): k, c = pc - BODY, body
         elif CAVE <= pc < CAVE + len(cave): k, c = pc - CAVE, cave
         elif CAVE2 <= pc < CAVE2 + len(cave2): k, c = pc - CAVE2, cave2
+        elif redraw and REDRAW <= pc < REDRAW + len(redraw): k, c = pc - REDRAW, redraw
         else: raise RuntimeError(f'pc {pc:#x} outside the patch')
         return int.from_bytes(c[k:k + 4], 'little')
 
@@ -405,8 +432,19 @@ def check(body, cave, cave2):
                 got = [c[0] for c in calls]
                 if not enable:
                     assert got == [], got
-                elif not dirty:
+                elif not dirty and not redraw:
                     assert got == ['dirty'], got
+                elif not dirty:
+                    h = bottom - top
+                    rng = count - slots + 1
+                    exp = ['dirty'] + (['color', 'attr', 'fill', 'fill'] if slider and rng > 0 and rowh > 0 else [])
+                    assert got == exp, (got, exp)
+                    if len(got) > 1:
+                        bar_y = (767 - 678) // 2 + 33
+                        ln = min(max(678 * (h // rowh) // count, POS_MIN), 678)
+                        y = bar_y + min(max(first, 0), rng) * (678 - ln) // rng
+                        fills = [c[1][:5] for c in calls if c[0] == 'fill']
+                        assert fills == [(0x777, POS_X + 1, y, POS_W - 2, ln), (0x777, POS_X, y + 1, POS_W, ln - 2)], fills
                 else:
                     h = bottom - top
                     bar_y = (767 - 678) // 2 + 33
@@ -414,7 +452,7 @@ def check(body, cave, cave2):
                     above = top + yoff - bar_y
                     if above > 0:
                         exp_fills.append((0x777, 315, bar_y, 25, above))
-                    if count > 0:
+                    if count > 0 and hl and bar:
                         k0 = 1 if toff + rowh // 2 < 0 else 0
                         k1 = (h - toff - rowh // 2 - 1) // rowh
                         s1 = slot(names[min(first + k0, count - 1)])
@@ -425,9 +463,9 @@ def check(body, cave, cave2):
                             exp_fills.append((0x777, 315 + d, bar_y + top_off + 2 - d, 20 - 2 * d,
                                               bot_off - top_off - 2 * (2 - d)))
                     fb = [c[1] for c in calls if c[0] == 'fbwb']
-                    assert fb == [(0x777, 315, bar_y, 20, 678, data + 0x398)], fb
+                    assert fb == ([(0x777, 315, bar_y, 20, 678, data + 0x398)] if bar else []), fb
                     rng = count - slots + 1
-                    if rng > 0:
+                    if rng > 0 and slider:
                         ln = min(max(678 * (h // rowh) // count, POS_MIN), 678)
                         y = bar_y + min(max(first, 0), rng) * (678 - ln) // rng
                         exp_fills.append((0x777, POS_X + 1, y, POS_W - 2, ln))
@@ -435,11 +473,11 @@ def check(body, cave, cave2):
                     fills = [c[1][:5] for c in calls if c[0] == 'fill']
                     assert fills == exp_fills, (fills, exp_fills)
                     order = [c[0] for c in calls if c[0] in ('fill', 'fbwb')]
-                    if count > 0:
+                    if count > 0 and hl and bar:
                         n_hl = 4 if above > 0 else 3
                         assert order[:n_hl + 1] == ['fill'] * n_hl + ['fbwb'], order   # clear and highlight under the strip
                     colors = [c[1][:3] for c in calls if c[0] == 'color']
-                    assert colors == ([TITLE_BG] if above > 0 else []) + ([HL_RGB] if count > 0 else []) + ([POS_RGB] if rng > 0 else []), colors
+                    assert colors == ([TITLE_BG] if above > 0 else []) + ([HL_RGB] if count > 0 and hl and bar else []) + ([POS_RGB] if rng > 0 and slider else []), colors
                 n += 1
     return n
 
@@ -462,6 +500,57 @@ def main():
         for it in prog:
             if isinstance(it, str): labels[it] = pc
             else: pc += 4
+    # the switches (the Slider block of m3pfix): clr's last jump (SW) goes to the highlight, the strip, the slider or
+    # the end; the slider's first word (SK) is itself or j done.  Letter bar off is SW to the slider or the end, with
+    # the letter-bar lists' right-edge touch mode left off (LB, below).
+    j = lambda lab: (0x08000000 | labels[lab] >> 2).to_bytes(4, 'little')
+    sw, sk = labels['clr_done'], labels['slider']
+    k, k2 = sw - CAVE2, sk - CAVE
+    j_hl, j_strip, j_slider, j_done = j('hl'), j('strip'), j('slider'), j('done')
+    assert cave2[k:k + 4] == j_hl
+    sk_on = cave[k2:k2 + 4]
+    assert dis(sk_on, sk) == ['lw $t0, 0x2c($s3)'] and dis(cave[k2 + 4:k2 + 8], sk + 4) == ['lw $t1, 0x30($s3)']
+    for bar in (True, False):
+        for hl in ((True, False) if bar else (False,)):
+            for slider in (True, False):
+                w_sw = (j_hl if hl else j_strip) if bar else (j_slider if slider else j_done)
+                w_sk = sk_on if slider else j_done
+                c2 = cave2[:k] + w_sw + cave2[k + 4:]
+                c1 = cave[:k2] + w_sk + cave[k2 + 4:]
+                n = check(body, c1, c2, hl=hl, bar=bar, slider=slider)
+                print(f'{n} emulated cases OK: letter bar {"on" if bar else "off"}, highlight {"on" if hl else "off"}, '
+                      f'slider {"on" if slider else "off"}')
+    # LB: slv_enable_right_action_vertical (0x69674c) is called by exactly the letter-bar lists (album, artist,
+    # genre, song list, file browser), after slv_enable_rigth_action; ctx+0x5c turns on the right-edge touch mode
+    # (on_list_view_touch_event 0x6949b0: a touch down within 15 px of the right edge) and the big letter
+    # (slv_draw 0x69358c).  With the letter bar off its reload of ctx (lw v0, 8(fp)) becomes sw zero, 0x5c(v0):
+    # v0 is already ctx there, ctx+0x80 is still stored, so right_bar_draw still runs (the slider), but the right edge
+    # scrolls the list like the rest of it.
+    lb = LB_SITE - BASE
+    assert dis(img[lb - 8:lb + 12], LB_SITE - 8) == ['lw $v0, 0x80($v0)', 'sw $v0, 8($fp)', 'lw $v0, 8($fp)',
+                                                     'lw $v1, 0x1c($fp)', 'sw $v1, 0x80($v0)'], 'not the stock enable'
+    lb_off = asm1(('sw', 'zero', 0x5c, 'v0'))
+    assert dis(lb_off, LB_SITE) == ['sw $zero, 0x5c($v0)']
+    print('letter bar off word: ok')
+    # GATE and REDRAW: the slider also in the draws with only some rows dirty
+    assert len(body) == REDRAW - BODY and REDRAW + 40 == BODY + BODY_SIZE
+    allc = [(BODY, BODY_PROG), (CAVE, CAVE_PROG), (CAVE2, CAVE2_PROG), (REDRAW, REDRAW_PROG)]
+    red = assemble(allc)[3]
+    assert len(red) <= 40, len(red)
+    gate_new = assemble(allc + [(GATE, [('beqz', 'v0', 'redraw')])])[4]
+    gk = GATE - BODY
+    assert dis(body[gk:gk + 4], GATE) == [f'beqz $v0, {labels["out"]:#x}'], dis(body[gk:gk + 4], GATE)
+    assert dis(body[gk - 8:gk], GATE - 8) == ['jal 0x610e24', 'move $a0, $s0']
+    body_r = body[:gk] + gate_new + body[gk + 4:]
+    for bar in (True, False):
+        for hl in ((True, False) if bar else (False,)):
+            for slider in (True, False):
+                w_sw = (j_hl if hl else j_strip) if bar else (j_slider if slider else j_done)
+                c2 = cave2[:k] + w_sw + cave2[k + 4:]
+                c1 = cave[:k2] + (sk_on if slider else j_done) + cave[k2 + 4:]
+                n = check(body_r, c1, c2, hl=hl, bar=bar, slider=slider, redraw=red)
+                print(f'{n} emulated cases OK with the slider redraw: letter bar {"on" if bar else "off"}, highlight '
+                      f'{"on" if hl else "off"}, slider {"on" if slider else "off"}')
     sif = labels['stop_if_fling']
     for fl in (0, 1):
         mem = {0x1000 + 0x80: 0x2000, 0x2000 + 0x38: fl}
@@ -488,6 +577,24 @@ def main():
                'description': 'List letter bar: inside the list, letters of the visible items highlighted '
                               '(rounded, original green), #83AE83 proportional slider at the screen edge, strip at its stock place',
                'stock_md5': hashlib.md5(img).hexdigest(), 'patched_md5': hashlib.md5(new).hexdigest(),
+               'switches': {
+                   'SW': {'va': hex(sw), 'file_offset': hex(sw - BASE), 'hl': j_hl.hex(), 'strip': j_strip.hex(),
+                          'slider': j_slider.hex(), 'done': j_done.hex(),
+                          'note': 'clr_done: j hl (as written), j strip (no highlight), j slider (no letter bar), '
+                                  'j done (neither letter bar nor slider)'},
+                   'SK': {'va': hex(sk), 'file_offset': hex(sk - BASE), 'on': sk_on.hex(), 'off': j_done.hex(),
+                          'note': 'the slider\'s first word, or j done (no slider)'},
+                   'LB': {'va': hex(LB_SITE), 'file_offset': hex(LB_SITE - BASE), 'on': img[lb:lb + 4].hex(),
+                          'off': lb_off.hex(),
+                          'note': 'slv_enable_right_action_vertical: lw v0, 8(fp) (stock), or sw zero, 0x5c(v0): '
+                                  'the letter-bar lists without the right-edge touch mode (letter bar off)'},
+                   'GATE': {'va': hex(GATE), 'file_offset': hex(GATE - BASE), 'on': body[gk:gk + 4].hex(),
+                            'redraw': gate_new.hex(),
+                            'note': 'the body\'s test after view_group_get_win_fb_dirty: beqz v0, out (as F9 writes it), '
+                                    'or beqz v0, redraw (the slider also in draws with only some rows dirty)'},
+                   'REDRAW': {'va': hex(REDRAW), 'file_offset': hex(REDRAW - BASE),
+                              'orig': img[REDRAW - BASE:REDRAW - BASE + len(red)].hex(), 'new': red.hex(),
+                              'note': 'redraw: bar_y and the adapter data, then j slider (with GATE; factory without it)'}},
                'edits': edits}, open(out, 'w'), indent=2)
     print('wrote', out, hashlib.md5(new).hexdigest())
 

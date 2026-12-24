@@ -34,10 +34,13 @@ So every byte outside the patch regions is exactly the FW1.1.1 build.
 3. Every patch region must hold either its factory or its patched bytes (`state_from_image`):
    - the code page code patch is `48 00 c3 8f` (factory) or `29 00 00 10` (patched);
    - each mod is "on" if all its ranges hold the patched bytes, "off" if all hold the factory bytes (`mod_state`); a mix is refused;
+   - a mod that an earlier m3pfix release wrote in another form (listed in `Mod.old` in `src/mods.c`) reads as "on, an older version": the switch stays on, and the next write undoes the older bytes and writes the current ones;
    - the home tables must decode to a valid order (`home_read`) and the touch words to values in range (`touch_read`).
 4. The code page table is decoded (`cs_from_bytes`); a damaged table is reported and can be repaired by writing the factory table.
 
 If any check fails, m3pfix says "not the known FW1.1.1 build" and writes nothing.
+The header then shows "Unsupported firmware".
+A read that fails before these checks (the player still starting after a restart, a broken USB transfer) shows "Not read yet" instead, and m3pfix reads again by itself, up to five times, 3 s apart; "Read player" also starts a read.
 On the first read of a given file m3pfix saves it as `m3pfix-data\backups\player-<full md5>.bin` next to `m3pfix.exe`.
 
 ## 3. Building the wanted file

@@ -12,6 +12,9 @@ void settings_default_path(char *path, int size)
     snprintf(path, size, "%s\\my-settings.txt", dir);
 }
 
+/* F24 parts in the file, in the order of MARQUEE[] */
+static const char *const SCROLL_NAMES[MARQUEE_PARTS] = {"nowplaying", "songinfo", "files", "other"};
+
 bool settings_save(const PatchWanted *w, const char *path, char *err, int err_size)
 {
     FILE *f = fopen(path, "w");
@@ -25,6 +28,24 @@ bool settings_save(const PatchWanted *w, const char *path, char *err, int err_si
         if (w->mod_on[m]) { fprintf(f, "%s%s", first ? "" : ",", MODS[m].id); first = false; }
     fprintf(f, "\ntouch=");
     for (int i = 0; i < TOUCH_COUNT; i++) fprintf(f, "%s%d", i ? "," : "", w->touch[i]);
+    fprintf(f, "\nscroll=");
+    first = true;
+    for (int i = 0; i < MARQUEE_PARTS; i++)
+        if (w->marquee & MARQUEE[i].bit) { fprintf(f, "%s%s", first ? "" : ",", SCROLL_NAMES[i]); first = false; }
+    if (w->lockui)
+        fprintf(f, "\nlockscreen=%s%s%s", w->lockui & LOCKUI_NO_SONG ? "nosong" : "",
+                w->lockui == (LOCKUI_NO_SONG | LOCKUI_NO_BUTTONS) ? "," : "", w->lockui & LOCKUI_NO_BUTTONS ? "nobuttons" : "");
+    if (w->bar_off) fprintf(f, "\nletterbar=off");
+    else if (w->barhl_off) fprintf(f, "\nletterbar=nohighlight");
+    if (w->slider_off) fprintf(f, "\nslider=off");
+    if (w->mod_on[MOD_BARMARKS]) {
+        if (w->hold == HOLD_ALWAYS) fprintf(f, "\nsliderhold=always");
+        else fprintf(f, "\nsliderhold=%d", w->hold);
+    }
+    if (w->scroff[0] || w->scroff[1]) fprintf(f, "\nscreenoff=%d,%d", w->scroff[0], w->scroff[1]);
+    if (w->dt.on)
+        fprintf(f, "\ndatetime=%d,%d,%d,%d,%d,%d,%s", w->dt.date, w->dt.weekday, w->dt.hours, w->dt.ampm, w->dt.lock_sec,
+                w->dt.bar_sec, w->dt.lang);
     fprintf(f, "\nhome=");
     for (int s = 0; s < HOME_SLOTS; s++) fprintf(f, "%s%d", s ? "," : "", w->home_order[s]);
     fprintf(f, "\n");
@@ -52,6 +73,14 @@ bool settings_load(PatchWanted *w, const char *path, char *err, int err_size)
     FILE *f = fopen(path, "r");
     if (!f) { snprintf(err, err_size, "cannot open %s", path); return false; }
     PatchWanted n = *w;
+    n.marquee = 0; /* a file without a scroll line (older than F24): no scrolling texts */
+    dt_off(&n.dt);  /* the same for F25: the player's own date and time */
+    n.lockui = 0;   /* and F27: the stock lock screen */
+    n.barhl_off = false; /* F9 with its highlight, */
+    n.bar_off = false;   /* its letter bar */
+    n.slider_off = false; /* and its slider */
+    n.hold = HOLD_DEFAULT; /* and the hold of both */
+    n.scroff[0] = n.scroff[1] = 0; /* F30: the player's own screen-off time */
     bool have_cp = false, have_mods = false, have_touch = false, have_home = false, ok = true;
     char line[2048];
     while (ok && fgets(line, sizeof line, f)) {
@@ -89,6 +118,53 @@ bool settings_load(PatchWanted *w, const char *path, char *err, int err_size)
             for (int i = 0; i < k; i++) n.touch[i] = atoi(tok[i]);
             if (!touch_valid(n.touch)) { snprintf(err, err_size, "touch: a value is out of range"); ok = false; }
             have_touch = true;
+        } else if (strcmp(key, "scroll") == 0) {
+            int k = val[0] ? split(val, tok, 64) : 0;
+            for (int i = 0; i < k && ok; i++) {
+                int b = -1;
+                for (int j = 0; j < MARQUEE_PARTS; j++)
+                    if (strcmp(tok[i], SCROLL_NAMES[j]) == 0) b = MARQUEE[j].bit;
+                if (b < 0) { snprintf(err, err_size, "scroll: unknown part '%s'", tok[i]); ok = false; }
+                else n.marquee |= b;
+            }
+        } else if (strcmp(key, "lockscreen") == 0) {
+            int k = val[0] ? split(val, tok, 64) : 0;
+            for (int i = 0; i < k && ok; i++) {
+                if (!strcmp(tok[i], "nosong")) n.lockui |= LOCKUI_NO_SONG;
+                else if (!strcmp(tok[i], "nobuttons")) n.lockui |= LOCKUI_NO_BUTTONS;
+                else { snprintf(err, err_size, "lockscreen: unknown part '%s'", tok[i]); ok = false; }
+            }
+        } else if (strcmp(key, "screenoff") == 0) {
+            int k = split(val, tok, 64);
+            if (k != 2) { snprintf(err, err_size, "screenoff: %d values, need 2", k); ok = false; break; }
+            for (int i = 0; i < 2 && ok; i++) {
+                n.scroff[i] = atoi(tok[i]);
+                bool known = false;
+                for (int c = 0; c < SCROFF_CHOICE_COUNT; c++) known |= SCROFF_CHOICES[c] == n.scroff[i];
+                if (!known) { snprintf(err, err_size, "screenoff: %d is not one of the choices", n.scroff[i]); ok = false; }
+            }
+        } else if (strcmp(key, "letterbar") == 0) {
+            if (!strcmp(val, "nohighlight")) n.barhl_off = true;
+            else if (!strcmp(val, "off")) n.bar_off = true;
+            else if (val[0]) { snprintf(err, err_size, "letterbar: unknown value '%.40s'", val); ok = false; }
+        } else if (strcmp(key, "sliderhold") == 0) {
+            n.hold = !strcmp(val, "always") ? HOLD_ALWAYS : atoi(val);
+            bool known = false;
+            for (int c = 0; c < HOLD_CHOICE_COUNT; c++) known |= HOLD_CHOICES[c] == n.hold;
+            if (!known) { snprintf(err, err_size, "sliderhold: %.20s is not one of the choices", val); ok = false; }
+        } else if (strcmp(key, "slider") == 0) {
+            if (!strcmp(val, "off")) n.slider_off = true;
+            else if (val[0]) { snprintf(err, err_size, "slider: unknown value '%.40s'", val); ok = false; }
+        } else if (strcmp(key, "datetime") == 0) {
+            int k = split(val, tok, 64);
+            if (k != 7) { snprintf(err, err_size, "datetime: %d values, need 7", k); ok = false; break; }
+            n.dt.on = true;
+            n.dt.date = atoi(tok[0]); n.dt.weekday = atoi(tok[1]) != 0; n.dt.hours = atoi(tok[2]);
+            n.dt.ampm = atoi(tok[3]) != 0; n.dt.lock_sec = atoi(tok[4]) != 0; n.dt.bar_sec = atoi(tok[5]) != 0;
+            snprintf(n.dt.lang, sizeof n.dt.lang, "%.7s", tok[6]);
+            if (n.dt.date < -1 || n.dt.date >= DT_DATES || n.dt.hours < 0 || n.dt.hours > 2) {
+                snprintf(err, err_size, "datetime: a value is out of range"); ok = false;
+            }
         } else if (strcmp(key, "home") == 0) {
             int k = split(val, tok, 64);
             if (k != HOME_SLOTS) { snprintf(err, err_size, "home: %d values, need %d", k, HOME_SLOTS); ok = false; break; }

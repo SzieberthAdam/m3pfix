@@ -1,0 +1,14 @@
+T=188: clock 187.98 audio 119.09 offset 68.88 s; end of audio at clock 286.0 s; formula 496*(1-T/D)=66.4
+T=189: clock 189.00 audio 122.75 offset 66.25 s; end of audio at clock 283.3 s; formula 496*(1-T/D)=64.2
+T=190: clock 189.99 audio 125.34 offset 64.65 s; end of audio at clock 281.7 s; formula 496*(1-T/D)=61.9
+T=191: clock 190.98 audio 127.90 offset 63.09 s; end of audio at clock 280.2 s; formula 496*(1-T/D)=59.6
+T=192: clock 191.97 audio 131.71 offset 60.26 s; end of audio at clock 277.3 s; formula 496*(1-T/D)=57.3
+T=193: clock 192.99 audio 135.55 offset 57.44 s; end of audio at clock 274.5 s; formula 496*(1-T/D)=55.0
+T=194: clock 193.99 audio 139.42 offset 54.57 s; end of audio at clock 271.6 s; formula 496*(1-T/D)=52.7
+T=195: clock 194.98 audio 143.26 offset 51.72 s; end of audio at clock 268.8 s; formula 496*(1-T/D)=50.4
+T=196: clock 196.00 audio 146.29 offset 49.71 s; end of audio at clock 266.8 s; formula 496*(1-T/D)=48.2
+T=197: clock 196.99 audio 148.87 offset 48.12 s; end of audio at clock 265.2 s; formula 496*(1-T/D)=45.9
+T=198: clock 197.98 audio 152.01 offset 45.98 s; end of audio at clock 263.1 s; formula 496*(1-T/D)=43.6
+T=199: clock 198.97 audio 155.87 offset 43.10 s; end of audio at clock 260.2 s; formula 496*(1-T/D)=41.3
+T=200: clock 199.99 audio 159.35 offset 40.65 s; end of audio at clock 257.7 s; formula 496*(1-T/D)=39.0
+T=201: clock 200.99 audio 161.91 offset 39.08 s; end of audio at clock 256.2 s; formula 496*(1-T/D)=36.7

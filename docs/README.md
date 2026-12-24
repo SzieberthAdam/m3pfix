@@ -20,7 +20,7 @@ All of these are byte changes in `/usr/project/bin/player` (FW1.1.1), written wi
 | [B11b](mods/B11b.md) | Recognise UTF-8 tags | Fix | |
 | [F7](mods/F7.md) | Room below the last list item | Feature | |
 | [F8](mods/F8.md) | Letter bar follows the finger | Feature | |
-| [F9](mods/F9.md) | Letter bar: highlight and slider | Feature | |
+| [F9](mods/F9.md) | "Letter bar and slider" block | Feature | |
 | [F10](mods/F10.md) | Letters for folders | Feature | |
 | [B7](mods/B7.md) | SD card: wait and retry longer | Fix | |
 | [B8](mods/B8.md) | Resume: read the saved song once | Fix | |
@@ -43,6 +43,17 @@ All of these are byte changes in `/usr/project/bin/player` (FW1.1.1), written wi
 | [F5](mods/F5.md) | Bitrate in Track Info | Feature | |
 | [F1](mods/F1.md) | ReplayGain | Feature | |
 | [B17](mods/B17.md) | Cover pictures: cover, folder, front first | Fix | |
+| [B18](mods/B18.md) | Shuffle: no skipped songs | Fix | |
+| [B19](mods/B19.md) | Seek: the right place in MP3 and FLAC | Fix | |
+| [B21](mods/B21.md) | Seek: no click in MP3 | Fix | |
+| [B22](mods/B22.md) | Covers: fast, never the old one | Fix | |
+| [F24](mods/F24.md) | Scrolling text | Feature, four parts | |
+| [F25](mods/F25.md) | Date and time formats | Feature | |
+| [F26](mods/F26.md) | Instant lock screen | Feature | |
+| [F27](mods/F27.md) | Lock screen: song and buttons | Feature | |
+| [F28](mods/F28.md) | Resume paused | Feature | |
+| [F29](mods/F29.md) | Wake to Now Playing | Feature | |
+| [F30](mods/F30.md) | Screen-off time on the charger and on battery | Feature | |
 
 The byte counts of the mods are on their pages, in the generated "Bytes written" section.
 
@@ -52,7 +63,8 @@ The byte counts of the mods are on their pages, in the generated "Bytes written"
 | --- | --- | --- |
 | [Permanent ADB](permanent-adb.md) | "Permanent ADB" switch in Maintenance | Creates or deletes the boot script `/etc/init.d/S89m3pfix_adb` (ADB at boot, ADB watcher, crash keeper, font guard) |
 | [Player font](font.md) | Drop a font; "Factory reset" in Player font | `/etc/MiniGUI.cfg` and a font file on `/data` |
-| [Menu language](menu-language.md) | "Set on the player" on the Language page | The one row of the `LANGUAGE` table in `/data/userfs/song.db` |
+| [Equalizer](eq.md) | "Write to player" with changes on the Equalizer page | The presets' curves in `/usr/project/bin/player`, their names in the language folders, `/eq_custom_1.txt` … `_3.txt` |
+| [Menu language](menu-language.md) | "Set on the player" on the Language page | The one row of the `LANGUAGE` table in `/data/userfs/song.db`, and the language folders of the player's list |
 | [Clock](clock.md) | "Set clock from PC" | System clock and hardware clock |
 | [Firmware copy](firmware-copy.md) | "Copy FW1.1.1 update to SD card" | `M3Pro.zip` in the root of the SD card |
 | [Restart](writing.md#restart-player) | "Restart player" | Reboots the device |
@@ -61,7 +73,7 @@ The byte counts of the mods are on their pages, in the generated "Bytes written"
 
 | Page | Buttons |
 | --- | --- |
-| [Presets and settings](presets-and-settings.md) | "Bug fixes only", "Recommended", "Factory reset (everything)", "Save as...", "Load..." |
+| [Switch all on and settings](presets-and-settings.md) | "Switch all on", "Factory reset (everything)", "Save as...", "Load..." |
 
 ## Read-only
 

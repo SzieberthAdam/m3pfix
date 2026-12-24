@@ -2,6 +2,7 @@
 #include "raymath.h"
 #include <math.h>
 #include <stdio.h>
+#include <stdlib.h>
 #include <string.h>
 
 /* Owner's FW1.1.1 reference: theme_config.json supplies theme1 pink and the
@@ -31,31 +32,200 @@ static bool paint, enabled;
 static Rectangle clip;
 static Vector2 mouse, press;
 
-static Font load_face(const char *path, int size)
+/* ---- fonts: one Windows font per language of the window (i18n.h), with the characters its texts use ---- */
+
+static const struct { const char *code, *regular, *bold; } FACES[] = {
+    {"zh_CN", "msyh.ttc", "msyhbd.ttc"}, {"zh_TW", "msjh.ttc", "msjhbd.ttc"}, {"ja", "YuGothM.ttc", "YuGothB.ttc"},
+    {"ko", "malgun.ttf", "malgunbd.ttf"}, {"th", "LeelawUI.ttf", "LeelaUIb.ttf"},
+};
+#define LATIN_REGULAR "segoeui.ttf"
+#define LATIN_BOLD "seguisb.ttf"
+
+/* A TrueType collection (.ttc) holds several fonts; raylib reads only a single one. Copy the first font of the
+ * collection into a .ttf of its own: the table directory with the offsets made relative to the new file. */
+static unsigned char *ttc_first(const unsigned char *d, int len, int *out_len)
 {
-    int points[384], n = 0;
-    for (int c = 32; c <= 126; c++) points[n++] = c;
-    for (int c = 160; c <= 383; c++) points[n++] = c; /* Latin-1 and Extended-A, including double acutes */
-    Font f = LoadFontEx(path, size, points, n);
+    #define BE32(p) ((unsigned)(p)[0] << 24 | (unsigned)(p)[1] << 16 | (unsigned)(p)[2] << 8 | (p)[3])
+    #define BE16(p) ((unsigned)(p)[0] << 8 | (p)[1])
+    if (len < 16 || memcmp(d, "ttcf", 4)) return NULL;
+    unsigned off = BE32(d + 12);
+    if (off + 12 > (unsigned)len) return NULL;
+    unsigned tables = BE16(d + off + 4), head = 12 + 16 * tables;
+    if (off + head > (unsigned)len) return NULL;
+    unsigned total = head;
+    for (unsigned i = 0; i < tables; i++) {
+        const unsigned char *r = d + off + 12 + 16 * i;
+        unsigned to = BE32(r + 8), tl = BE32(r + 12);
+        if (to > (unsigned)len || tl > (unsigned)len - to) return NULL;
+        total += (tl + 3) & ~3u;
+    }
+    unsigned char *o = calloc(1, total);
+    if (!o) return NULL;
+    memcpy(o, d + off, head);
+    unsigned at = head;
+    for (unsigned i = 0; i < tables; i++) {
+        unsigned char *r = o + 12 + 16 * i;
+        unsigned to = BE32(r + 8), tl = BE32(r + 12);
+        memcpy(o + at, d + to, tl);
+        r[8] = (unsigned char)(at >> 24); r[9] = (unsigned char)(at >> 16);
+        r[10] = (unsigned char)(at >> 8); r[11] = (unsigned char)at;
+        at += (tl + 3) & ~3u;
+    }
+    *out_len = (int)total;
+    return o;
+    #undef BE32
+    #undef BE16
+}
+
+/* The characters to put in a font: printable ASCII, Latin-1 and Latin Extended-A (Hungarian double acutes), and
+ * every character of text. */
+static int *codepoints(const char *text, int *count)
+{
+    static unsigned char seen[0x10000 / 8];
+    memset(seen, 0, sizeof seen);
+    for (int c = 32; c <= 126; c++) seen[c >> 3] |= 1 << (c & 7);
+    for (int c = 160; c <= 383; c++) seen[c >> 3] |= 1 << (c & 7);
+    for (const char *s = text; s && *s;) {
+        int bytes, c = GetCodepointNext(s, &bytes);
+        s += bytes;
+        if (c >= 32 && c < 0x10000) seen[c >> 3] |= 1 << (c & 7);
+    }
+    int n = 0;
+    for (int c = 0; c < 0x10000; c++) if (seen[c >> 3] & (1 << (c & 7))) n++;
+    int *cp = malloc(sizeof *cp * (size_t)n);
+    n = 0;
+    if (cp) for (int c = 0; c < 0x10000; c++) if (seen[c >> 3] & (1 << (c & 7))) cp[n++] = c;
+    *count = n;
+    return cp;
+}
+
+/* the file's bytes, a collection cut to its first font; NULL if the file is missing */
+static unsigned char *face_file(const char *file, int *len)
+{
+    char path[300];
+    snprintf(path, sizeof path, "C:/Windows/Fonts/%s", file);
+    if (!FileExists(path)) return NULL;
+    unsigned char *d = LoadFileData(path, len);
+    if (!d) return NULL;
+    int n;
+    unsigned char *single = ttc_first(d, *len, &n);
+    if (single) {
+        UnloadFileData(d);
+        d = MemAlloc((unsigned)n);
+        memcpy(d, single, (size_t)n);
+        free(single);
+        *len = n;
+    }
+    return d;
+}
+
+static Font face_from(const unsigned char *data, int len, int size, const char *text)
+{
+    int n, *cp = codepoints(text, &n);
+    Font f = data && cp ? LoadFontFromMemory(".ttf", data, len, size, cp, n) : (Font){0};
+    free(cp);
     if (!f.texture.id) f = GetFontDefault();
-    SetTextureFilter(f.texture, TEXTURE_FILTER_BILINEAR);
+    else SetTextureFilter(f.texture, TEXTURE_FILTER_BILINEAR);
     return f;
 }
 
-void ui_init(void)
+static void unload_fonts(void)
 {
-    for (int i = 0; i < 4; i++) {
-        fonts[i][0] = load_face("C:/Windows/Fonts/segoeui.ttf", sizes[i]);
-        fonts[i][1] = load_face("C:/Windows/Fonts/seguisb.ttf", sizes[i]);
+    for (int i = 0; i < 4; i++)
+        for (int b = 0; b < 2; b++) {
+            if (fonts[i][b].texture.id && fonts[i][b].texture.id != GetFontDefault().texture.id) UnloadFont(fonts[i][b]);
+            fonts[i][b] = (Font){0};
+        }
+}
+
+void ui_fonts(const char *code, const char *text)
+{
+    unload_fonts();
+    const char *files[2] = {LATIN_REGULAR, LATIN_BOLD};
+    for (size_t i = 0; i < sizeof FACES / sizeof FACES[0]; i++)
+        if (!strcmp(code, FACES[i].code)) { files[0] = FACES[i].regular; files[1] = FACES[i].bold; }
+    for (int b = 0; b < 2; b++) {
+        int len = 0;
+        unsigned char *d = face_file(files[b], &len);
+        if (!d && b) d = face_file(files[0], &len);                    /* no bold face: the regular one */
+        if (!d) d = face_file(b ? LATIN_BOLD : LATIN_REGULAR, &len);    /* the language's font is missing */
+        for (int i = 0; i < 4; i++) fonts[i][b] = face_from(d, len, sizes[i], text);
+        if (d) UnloadFileData(d);
     }
+}
+
+/* A glyph's advance. raylib's own DrawTextEx/MeasureTextEx advance a glyph of zero advance by its width, which
+ * breaks combining marks (Thai vowel and tone marks sit on the letter before them); a loaded TrueType glyph keeps
+ * its own advance here, 0 included (only raylib's bitmap default font has no advances). */
+static float advance_of(Font f, int glyph)
+{
+    float a = f.glyphs[glyph].advanceX;
+    if (!a && f.texture.id == GetFontDefault().texture.id) a = f.recs[glyph].width;
+    return a;
+}
+
+static float run(Font f, const char *s, float x, float y, float size, Color c, bool draw)
+{
+    float k = size/f.baseSize, w = 0;
+    while (*s) {
+        int bytes, cp = GetCodepointNext(s, &bytes);
+        s += bytes;
+        int g = GetGlyphIndex(f, cp);
+        if (draw && cp != ' ' && cp != '\t') DrawTextCodepoint(f, cp, (Vector2){x + w, y}, size, c);
+        w += advance_of(f, g)*k;
+    }
+    return w;
+}
+
+/* language names, each in its own language's font: one font per language code and size, with the characters of the
+ * first name drawn with it */
+typedef struct { char code[8]; int size; Font font; } NameFont;
+static NameFont name_fonts[96];
+static int name_font_count;
+
+static Font *name_font(const char *code, const char *s, int size)
+{
+    for (int i = 0; i < name_font_count; i++)
+        if (name_fonts[i].size == size && !strcmp(name_fonts[i].code, code)) return &name_fonts[i].font;
+    if (name_font_count == (int)(sizeof name_fonts / sizeof name_fonts[0])) return NULL;
+    const char *file = LATIN_REGULAR;
+    for (size_t i = 0; i < sizeof FACES / sizeof FACES[0]; i++)
+        if (!strcmp(code, FACES[i].code)) file = FACES[i].regular;
+    int len = 0;
+    unsigned char *d = face_file(file, &len);
+    NameFont *n = &name_fonts[name_font_count++];
+    snprintf(n->code, sizeof n->code, "%s", code);
+    n->size = size;
+    n->font = face_from(d, len, size, s);
+    if (d) UnloadFileData(d);
+    return &n->font;
+}
+
+void ui_name_text_size(const char *code, const char *s, float x, float y, int size, Color color)
+{
+    if (!paint || y + size < clip.y || y >= clip.y + clip.height) return;
+    Font *f = name_font(code, s, size);
+    if (f) run(*f, s, roundf(x), roundf(y), size, color, true);
+}
+
+void ui_name_text(const char *code, const char *s, float x, float y, Color color)
+{
+    ui_name_text_size(code, s, x, y, BODY, color);
+}
+
+float ui_name_width(const char *code, const char *s)
+{
+    for (int i = 0; i < name_font_count; i++)
+        if (name_fonts[i].size == BODY && !strcmp(name_fonts[i].code, code)) return run(name_fonts[i].font, s, 0, 0, BODY, P.ink, false);
+    return ui_width(s, BODY, false);
 }
 
 void ui_close(void)
 {
-    for (int i = 0; i < 4; i++) {
-        for (int b = 0; b < 2; b++)
-            if (fonts[i][b].texture.id != GetFontDefault().texture.id) UnloadFont(fonts[i][b]);
-    }
+    unload_fonts();
+    for (int i = 0; i < name_font_count; i++)
+        if (name_fonts[i].font.texture.id && name_fonts[i].font.texture.id != GetFontDefault().texture.id)
+            UnloadFont(name_fonts[i].font);
 }
 
 void ui_frame(void)
@@ -104,10 +274,10 @@ void ui_mark(float x, float y)
 void ui_text(const char *s, float x, float y, int size, Color color, bool bold)
 {
     if (paint && y + size >= clip.y && y < clip.y + clip.height)
-        DrawTextEx(face(size, bold), s, (Vector2){roundf(x), roundf(y)}, size, 0, color);
+        run(face(size, bold), s, roundf(x), roundf(y), size, color, true);
 }
 
-float ui_width(const char *s, int size, bool bold) { return MeasureTextEx(face(size, bold), s, size, 0).x; }
+float ui_width(const char *s, int size, bool bold) { return run(face(size, bold), s, 0, 0, size, P.ink, false); }
 
 void ui_center(Rectangle r, const char *s, int size, Color color, bool bold)
 {
@@ -128,8 +298,7 @@ static float wrap(const char *s, float x, float y, float width, int size, Color 
             int bytes;
             int cp = GetCodepointNext(s, &bytes);
             int glyph = GetGlyphIndex(font, cp);
-            float advance = font.glyphs[glyph].advanceX;
-            if (!advance) advance = font.recs[glyph].width;
+            float advance = advance_of(font, glyph);
             advance *= (float)size/font.baseSize;
             if (n && (used + advance > width || n + bytes >= (int)sizeof line)) {
                 if (*s != ' ' && space) s = space;
@@ -200,7 +369,12 @@ bool ui_button(Rectangle r, const char *s, ButtonStyle style)
     Color fill = style == PRIMARY ? P.accent : P.control;
     if (ui_hover(r)) fill = style == PRIMARY ? ColorLerp(fill, P.ink, .12f) : P.hover;
     if (!modal || ui_hover(r)) ui_box(r, enabled ? fill : P.well);
-    ui_center(r, s, BODY, enabled ? ink : P.disabled, style == PRIMARY || style == DIALOG_PRIMARY);
+    bool bold = style == PRIMARY || style == DIALOG_PRIMARY;
+    Color c = enabled ? ink : P.disabled;
+    /* a label longer than the button (some languages): the smaller size, and if that is not enough, cut */
+    if (ui_width(s, BODY, bold) <= r.width - 2*GAP) ui_center(r, s, BODY, c, bold);
+    else if (ui_width(s, CAPTION, bold) <= r.width - 2*GAP) ui_center(r, s, CAPTION, c, bold);
+    else ui_fit(s, r.x + GAP, r.y + (r.height-CAPTION)/2, r.width - 2*GAP, CAPTION, c, bold);
     return ui_click(r);
 }
 
@@ -327,6 +501,11 @@ void ui_icon(Icon icon, float x, float y, Color c)
     case GLYPH_PLAYER: BOX(3,0,12,18); SEG(6,14,12,14); break;
     case GLYPH_FIX: BOX(4,4,10,11); SEG(7,1,7,4); SEG(11,1,11,4);
         for (int i=6; i<=12; i+=3) { SEG(1,i,4,i); SEG(14,i,17,i); } break;
+    case GLYPH_GLOBE: /* a globe: the circle, the equator, two meridians */
+        DrawRing((Vector2){x+9,y+9}, 7.6f, 9.2f, 0, 360, 32, c);
+        SEG(1,9,17,9); SEG(9,1,9,17);
+        DrawEllipseLines((int)(x+9), (int)(y+9), 3.5f, 8, c); DrawEllipseLines((int)(x+9), (int)(y+9), 4.2f, 8, c);
+        break;
     case GLYPH_FEATURE: case GLYPH_HOME:
         for (int i=0; i<4; i++) BOX(1+9*(i%2),1+9*(i/2),7,7);
         break;
